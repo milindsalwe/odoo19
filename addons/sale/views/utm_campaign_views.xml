@@ -12,7 +12,13 @@
                     class="btn-outline-primary rounded-pill me-1 order-1">
                     <span class="badge">
                         <field name="currency_id" invisible="True"/>
-                        <field name="invoiced_amount" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                        <div class="o_form_field o_stat_info">
+                            <span class="o_stat_value">
+                                <field name="currency_id" invisible="1"/> <!-- Needed for the monetary widget of the invoiced_amount field. -->
+                                <field name="invoiced_amount" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                            </span>
+                            <span class="o_stat_text">Revenues</span>
+                        </div>
                     </span>
                 </a>
                 <a t-if="record.quotation_count" href="#" title="Quotations" role="button"
