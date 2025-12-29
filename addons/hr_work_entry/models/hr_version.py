@@ -231,6 +231,7 @@ class HrVersion(models.Model):
             worked_leaves = mapped_worked_leaves[resource.id]
 
             real_attendances = attendances - leaves - worked_leaves
+            one_day_leaves = Intervals()
             if not calendar:
                 real_leaves = leaves
                 real_worked_leaves = worked_leaves - real_leaves
@@ -249,6 +250,19 @@ class HrVersion(models.Model):
                 real_worked_leaves = (
                     (static_attendances & multi_day_worked_leaves) | one_day_worked_leaves
                 ) - real_leaves
+            elif calendar.duration_based:
+                hour_based_leaves, day_based_leaves = self._split_hour_based_and_other_leaves(leaves, tz)
+                hour_based_worked_leaves, day_based_worked_leaves = self._split_hour_based_and_other_leaves(worked_leaves, tz)
+                if version.has_static_work_entries():
+                    static_attendances = attendances
+                else:
+                    static_attendances = calendar._attendance_intervals_batch(
+                        start_dt, end_dt, resources=resource, tz=tz)[resource.id]
+                real_leaves = (static_attendances & day_based_leaves) | hour_based_leaves
+                real_worked_leaves = (
+                    (static_attendances & day_based_worked_leaves) | hour_based_worked_leaves
+                ) - real_leaves
+                one_day_leaves = hour_based_leaves
 
             elif version.has_static_work_entries() or not leaves:
                 # Empty leaves means empty real_leaves
@@ -262,6 +276,13 @@ class HrVersion(models.Model):
                 real_worked_leaves = (static_attendances & worked_leaves) - real_leaves
 
             real_attendances = self._get_real_attendances(attendances, leaves, worked_leaves)
+            if calendar and calendar.duration_based and one_day_leaves:
+                # real_leaves kept the one-day leaves' full raw duration above even where it falls
+                # outside the synthetic attendance window (intentional). real_attendances above only
+                # subtracted the portion that overlapped that window, so without this step Attendance +
+                # Leave could exceed the day's configured capacity.
+                real_attendances = self._reconcile_real_attendances_with_one_day_leaves(
+                    real_attendances, attendances, one_day_leaves)
 
             if not version.has_static_work_entries():
                 # An attendance based version might have an invalid planning, by definition it may not happen with
@@ -341,6 +362,83 @@ class HrVersion(models.Model):
     # will override in attendance bridge to add overtime vals
     def _get_real_attendances(self, attendances, leaves, worked_leaves):
         return attendances - leaves - worked_leaves
+
+    def _split_by_local_day(self, intervals, tz):
+        chunks = []
+        for start, stop, meta in intervals:
+            day_cursor = start
+            while day_cursor < stop:
+                next_midnight = tz.localize(datetime.combine(day_cursor.date() + timedelta(days=1), time.min))
+                chunk_end = min(stop, next_midnight)
+                chunks.append((day_cursor, chunk_end, meta))
+                day_cursor = chunk_end
+        return Intervals(chunks, keep_distinct=True)
+
+    def _get_hour_based_leaves(self, leaves):
+        return self.env['resource.calendar.leaves']
+
+    def _split_hour_based_and_other_leaves(self, intervals, tz):
+        daily_chunks = self._split_by_local_day(intervals, tz)
+        all_leaves = self.env['resource.calendar.leaves']
+        for start, stop, meta in daily_chunks:
+            all_leaves |= meta
+        hour_based_leave_ids = set(self._get_hour_based_leaves(all_leaves).ids)
+        hour_based_chunks, other_chunks = [], []
+        for start, stop, meta in daily_chunks:
+            chunks = hour_based_chunks if set(meta.ids) & hour_based_leave_ids else other_chunks
+            chunks.append((start, stop, meta))
+        return Intervals(hour_based_chunks, keep_distinct=True), Intervals(other_chunks, keep_distinct=True)
+
+    def _reconcile_real_attendances_with_one_day_leaves(self, real_attendances, attendances, one_day_leaves):
+        """For duration_based calendars, one-day leaves keep their full raw requested duration even
+        where they fall outside the calendar's synthetic (noon-centered) attendance window.
+        real_attendances only had the overlapping portion subtracted, so shrink each affected day's
+        remaining attendance by whatever additional duration the leave still needs, trimming from the
+        latest sub-interval backward (clock placement isn't meaningful for this calendar type, only
+        the total duration is).
+        """
+        def hours_by_day(intervals):
+            result = defaultdict(float)
+            for start, stop, _dummy in intervals:
+                result[start.date()] += (stop - start).total_seconds() / 3600
+            return result
+
+        leave_hours_by_day = hours_by_day(one_day_leaves)
+        attendance_hours_by_day = hours_by_day(attendances)
+        real_attendance_hours_by_day = hours_by_day(real_attendances)
+
+        excess_by_day = {}
+        for day, leave_hours in leave_hours_by_day.items():
+            desired = max(0.0, attendance_hours_by_day.get(day, 0.0) - leave_hours)
+            excess = real_attendance_hours_by_day.get(day, 0.0) - desired
+            if not float_is_zero(excess, precision_digits=4):
+                excess_by_day[day] = excess
+        if not excess_by_day:
+            return real_attendances
+
+        kept_intervals = []
+        by_day = defaultdict(list)
+        for interval in real_attendances:
+            day = interval[0].date()
+            if day in excess_by_day:
+                by_day[day].append(interval)
+            else:
+                kept_intervals.append(interval)
+
+        for day, day_intervals in by_day.items():
+            remaining_excess = max(0.0, excess_by_day[day])
+            for start, stop, meta in sorted(day_intervals, key=lambda i: i[0], reverse=True):
+                if remaining_excess <= 0:
+                    kept_intervals.append((start, stop, meta))
+                    continue
+                length = (stop - start).total_seconds() / 3600
+                if remaining_excess >= length:
+                    remaining_excess -= length
+                    continue
+                kept_intervals.append((start, stop - timedelta(hours=remaining_excess), meta))
+                remaining_excess = 0
+
+        return Intervals(kept_intervals, keep_distinct=True)
 
     def _get_work_entries_values(self, date_start, date_stop):
         """
@@ -500,7 +598,14 @@ class HrVersion(models.Model):
     def _generate_work_entries_postprocess_adapt_to_calendar(self, vals):
         if 'work_entry_type_id' not in vals:
             return False
-        return self.env['hr.work.entry.type'].browse(vals['work_entry_type_id']).is_leave
+        if not self.env['hr.work.entry.type'].browse(vals['work_entry_type_id']).is_leave:
+            return False
+        # Duration-based calendars have no internal working-hour gaps (lunch periods are disallowed on
+        # them), so a leave interval's elapsed time already equals its real duration. Recomputing it
+        # against the calendar's attendance intervals would incorrectly zero out leaves that fall outside
+        # the calendar's synthetic (noon-centered) attendance window.
+        version = self.env['hr.version'].browse(vals.get('version_id'))
+        return not version.resource_calendar_id.duration_based
 
     @api.model
     def _generate_work_entries_postprocess(self, vals_list):

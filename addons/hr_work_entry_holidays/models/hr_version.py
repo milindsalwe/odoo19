@@ -60,6 +60,10 @@ class HrVersion(models.Model):
             return self._get_leave_work_entry_type_dates(rc_leave, interval_start, interval_stop, self.employee_id)
         return self.env.ref('hr_work_entry.work_entry_type_leave')
 
+    def _get_hour_based_leaves(self, leaves):
+        return super()._get_hour_based_leaves(leaves) | leaves.filtered(
+            lambda leave: leave.holiday_id.request_unit_hours)
+
     def _get_sub_leave_domain(self):
         # see https://github.com/odoo/enterprise/pull/15091
         return super()._get_sub_leave_domain() | Domain('holiday_id.employee_id', 'in', self.employee_id.ids)
@@ -67,4 +71,12 @@ class HrVersion(models.Model):
     @api.model
     def _generate_work_entries_postprocess_adapt_to_calendar(self, vals):
         res = super()._generate_work_entries_postprocess_adapt_to_calendar(vals)
-        return res or (not 'work_entry_type_id' not in vals and vals.get('leave_id'))
+        if res:
+            return res
+        if 'work_entry_type_id' not in vals or not vals.get('leave_id'):
+            return False
+        # Same reasoning as the base override: duration-based calendars have no internal gaps, so the
+        # leave interval's elapsed time is already correct and shouldn't be reintersected with attendance.
+        version = self.env['hr.version'].browse(vals.get('version_id'))
+        return not version.resource_calendar_id.duration_based
+        # return res or (not 'work_entry_type_id' not in vals and vals.get('leave_id'))

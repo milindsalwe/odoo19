@@ -625,6 +625,46 @@ Versions:
                         days = 1 if not leave.request_unit_half or leave.request_date_from_period != leave.request_date_to_period else 0.5
                     else:
                         days = hours / 24
+                elif calendar.duration_based and leave.request_unit_hours:
+                    resource_calendar_leaves = self.env['resource.calendar.leaves']
+                    public_holidays = resource_calendar_leaves.search([
+                        ('resource_id', '=', False),
+                        ('date_from', '<', leave.date_to),
+                        ('date_to', '>', leave.date_from),
+                        ('calendar_id', 'in', [False, calendar.id]),
+                        ('company_id', '=', leave.company_id.id)
+                    ]) if not leave.holiday_status_id.include_public_holidays_in_duration else resource_calendar_leaves
+                    leave_intervals = Intervals([(leave.date_from, leave.date_to, leave)])
+                    if public_holidays:
+                        leave_intervals -= Intervals([(ph.date_from, ph.date_to, ph) for ph in public_holidays])
+                    schedule = defaultdict(lambda: (0.0, 0.0))
+                    for attendance in calendar.attendance_ids:
+                        if attendance.display_type or attendance.day_period == 'lunch':
+                            continue
+                        key = (attendance.week_type, int(attendance.dayofweek))
+                        scheduled_hours, scheduled_days = schedule[key]
+                        schedule[key] = (scheduled_hours + attendance.duration_hours, scheduled_days + attendance.duration_days)
+                    calendar_tz = pytz.timezone(calendar.tz)
+                    hours = days = 0.0
+                    current_date = pytz.utc.localize(leave.date_from).astimezone(calendar_tz).date()
+                    end_date = pytz.utc.localize(leave.date_to).astimezone(calendar_tz).date()
+                    CalendarAttendance = self.env['resource.calendar.attendance']
+                    while current_date <= end_date:
+                        week_type = str(CalendarAttendance.get_week_type(current_date)) if calendar.two_weeks_calendar else False
+                        scheduled_hours, scheduled_days = schedule.get((week_type, current_date.weekday()), (0.0, 0.0))
+                        if scheduled_hours:
+                            day_start = calendar_tz.localize(datetime.combine(current_date, time.min)).astimezone(pytz.utc).replace(tzinfo=None)
+                            day_end = calendar_tz.localize(datetime.combine(current_date + timedelta(days=1), time.min)).astimezone(pytz.utc).replace(tzinfo=None)
+                            day_hours = sum(
+                                (min(stop, day_end) - max(start, day_start)).total_seconds() / 3600
+                                for start, stop, dummy in leave_intervals
+                                if start < day_end and stop > day_start
+                            )
+                            consumed_hours = min(day_hours, scheduled_hours)
+                            if consumed_hours > 0:
+                                hours += consumed_hours
+                                days += scheduled_days * (consumed_hours / scheduled_hours)
+                        current_date += timedelta(days=1)
                 elif leave.leave_type_request_unit == 'day' and check_leave_type:
                     # list of tuples (day, hours)
                     work_time_per_day_list = work_time_per_day_mapped[leave.date_from, leave.date_to, leave.holiday_status_id.include_public_holidays_in_duration, calendar][leave.employee_id.id]
