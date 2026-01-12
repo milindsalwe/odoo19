@@ -4,6 +4,7 @@
 from odoo import _, api, Command, fields, models
 from odoo.osv import expression
 from odoo.exceptions import ValidationError
+from odoo.tools.safe_eval import safe_eval
 
 
 class StockPickingType(models.Model):
@@ -45,6 +46,14 @@ class StockPickingType(models.Model):
 
     def action_batch(self):
         action = self.env['ir.actions.act_window']._for_xml_id("stock_picking_batch.stock_picking_batch_action")
+        eval_context = safe_eval(action.get("context", "{}"))
+        context = dict(
+            self.env.context, 
+            default_picking_type_id=self.id, 
+            search_default_picking_type_id=self.id, 
+            **eval_context
+        )
+        action["context"] = context
         if self.env.context.get("view_mode"):
             del action["mobile_view_mode"]
             del action["views"]
