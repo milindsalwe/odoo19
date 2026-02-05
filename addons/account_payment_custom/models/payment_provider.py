@@ -1,6 +1,6 @@
 # Part of Odoo. See LICENSE file for full copyright and licensing details.
 
-from odoo import api, models
+from odoo import api, fields, models
 
 from odoo.addons.account_payment_custom import const
 from odoo.addons.payment import utils as payment_utils
@@ -8,6 +8,27 @@ from odoo.addons.payment import utils as payment_utils
 
 class PaymentProvider(models.Model):
     _inherit = "payment.provider"
+
+    bank_account_id = fields.Many2one(
+        string="Bank Account",
+        comodel_name="res.partner.bank",
+        domain='[("partner_id", "=", company_partner_id)]',
+        compute="_compute_bank_account_id",
+        store=True,
+        readonly=False,
+        copy=False,
+        check_company=True,
+    )
+    company_partner_id = fields.Many2one(
+        comodel_name="res.partner", related="company_id.partner_id"
+    )
+
+    # === COMPUTE METHODS === #
+
+    @api.depends("company_id")
+    def _compute_bank_account_id(self):
+        for provider in self:
+            provider.bank_account_id = provider.company_id.partner_id.bank_ids[:1]
 
     # === CRUD METHODS === #
 
@@ -59,6 +80,8 @@ class PaymentProvider(models.Model):
             return self.custom_mode
         return res
 
+    # === BUSINESS METHODS === #
+
     def _find_available_providers(self, *args, is_invoice=False, report=None, **kwargs):
         """Override of `payment` to exclude pay_on_invoice providers for invoices."""
         providers = super()._find_available_providers(
@@ -74,3 +97,9 @@ class PaymentProvider(models.Model):
                 reason=const.REPORT_REASONS_MAPPING["unavailable_for_invoices"],
             )
         return providers
+
+    def _get_custom_bank_account(self):
+        """Override of `payment_custom` to return the provider's configured bank account."""
+        if self.custom_mode == "wire_transfer":
+            return self.bank_account_id
+        return super()._get_custom_bank_account()
