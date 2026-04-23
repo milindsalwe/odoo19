@@ -732,7 +732,7 @@ class CustomerPortal(Controller):
                     # Only set to invalid field if the additional identifier is already set on the
                     # partner.
                     if partner_sudo_value != value and bool(partner_sudo_value):
-                        invalid_fields.add(additional_identifier.lower())
+                        invalid_fields.add(f'additional_identifier_{additional_identifier}')
                         error_messages.append(get_commercial_field_error_msg(additional_identifier))
 
                 # Company name shouldn't be updated anywhere but the main and company address, even
