@@ -17,6 +17,8 @@ _logger = get_payment_logger(__name__)
 
 class PaypalController(http.Controller):
     _complete_url = "/payment/paypal/complete_order"
+    _return_url = "/payment/paypal/return"
+    _cancel_url = "/payment/paypal/cancel"
     _webhook_url = "/payment/paypal/webhook/"
 
     @http.route(_complete_url, type="jsonrpc", auth="public", methods=["POST"])
@@ -35,6 +37,13 @@ class PaypalController(http.Controller):
             ._search_by_reference("paypal", {"reference_id": reference})
         )
         if tx_sudo:
+            if tx_sudo.payment_method_code == "card":
+                order_details = tx_sudo._send_api_request("GET", f"/v2/checkout/orders/{order_id}")
+                card_info = order_details.get("payment_source", {}).get("card", {})
+                auth_result = card_info.get("authentication_result", {})
+                if auth_result and auth_result.get("liability_shift") != "POSSIBLE":
+                    raise ValidationError(self.env._("3D Secure authentication failed."))
+
             idempotency_key = payment_utils.generate_idempotency_key(
                 tx_sudo, scope="payment_request_controller"
             )
@@ -51,6 +60,75 @@ class PaypalController(http.Controller):
             if tx_sudo:
                 tx_sudo._record(normalized_response)
 
+    @http.route(
+        _return_url,
+        type="http",
+        auth="public",
+        methods=["GET", "POST"],
+        csrf=False,
+        save_session=False,
+    )
+    def paypal_return_from_checkout(self, **data):
+        """Process the payment data sent by PayPal after redirection from an alternative payment
+        method checkout.
+
+        :param dict data: The transaction reference embedded in the return URL, together
+                          with the data appended by PayPal (e.g. `token`, `PayerID`).
+        """
+        _logger.info("Handling redirection from PayPal with data:\n%s", pprint.pformat(data))
+        tx_sudo = (
+            self
+            .env["payment.transaction"]
+            .sudo()
+            ._search_by_reference("paypal", {"reference_id": data.get("reference")})
+        )
+        if tx_sudo:
+            try:
+                order_details = tx_sudo._send_api_request(
+                    "GET", f"/v2/checkout/orders/{tx_sudo.provider_reference}"
+                )
+            except ValidationError:
+                _logger.warning("Unable to fetch the order details from PayPal.")
+            else:
+                normalized_data = self._normalize_paypal_data(order_details, from_webhook=True)
+                tx_sudo._record(normalized_data)
+        return request.redirect("/payment/status")
+
+    @http.route(
+        _cancel_url,
+        type="http",
+        auth="public",
+        methods=["GET", "POST"],
+        csrf=False,
+        save_session=False,
+    )
+    def paypal_cancel_payment(self, **data):
+        """Process the payment cancellation initated by the customer sent by PayPal after
+        redirection from an alternative payment method checkout.
+
+        :param dict data: The transaction reference embedded in the return URL, together
+                            with the data appended by PayPal (e.g. `token`, `PayerID`).
+        """
+        _logger.info("Handling redirection from PayPal with data:\n%s", pprint.pformat(data))
+        tx_sudo = (
+            self
+            .env["payment.transaction"]
+            .sudo()
+            ._search_by_reference("paypal", {"reference_id": data.get("reference")})
+        )
+        if tx_sudo:
+            try:
+                order_details = tx_sudo._send_api_request(
+                    "GET", f"/v2/checkout/orders/{tx_sudo.provider_reference}"
+                )
+            except ValidationError:
+                _logger.warning("Unable to fetch the order details from PayPal.")
+            else:
+                normalized_data = self._normalize_paypal_data(order_details, from_webhook=True)
+                normalized_data["status"] = "CANCELED"
+                tx_sudo._record(normalized_data)
+        return request.redirect("/payment/status")
+
     @http.route(_webhook_url, type="http", auth="public", methods=["POST"], csrf=False)
     def paypal_webhook(self):
         """Process the payment data sent by PayPal to the webhook.
@@ -62,11 +140,13 @@ class PaypalController(http.Controller):
         """
         data = request.get_json_data()
         _logger.info("Notification received from PayPal with data:\n%s", pprint.pformat(data))
-        event_type = data.get("event_type")
-        if event_type and event_type in const.CHECKOUT_WEBHOOK_EVENTS:
-            self._handle_checkout_notification(data)
-        elif event_type and event_type in const.MERCHANT_WEBHOOK_EVENTS:
-            self._handle_merchant_notification(data)
+        if event_type := data.get("event_type"):
+            if event_type in const.CHECKOUT_WEBHOOK_EVENTS:
+                self._handle_checkout_notification(data)
+            elif event_type in const.CAPTURE_WEBHOOK_EVENTS:
+                self._handle_capture_notification(data)
+            elif event_type in const.MERCHANT_WEBHOOK_EVENTS:
+                self._handle_merchant_notification(data)
         return request.make_json_response("")
 
     def _handle_checkout_notification(self, data):
@@ -76,6 +156,10 @@ class PaypalController(http.Controller):
         :return: None
         """
         normalized_data = self._normalize_paypal_data(data.get("resource"), from_webhook=True)
+        if data.get("event_type") == "CHECKOUT.ORDER.DECLINED":
+            normalized_data["status"] = "DECLINED"
+            if errors := normalized_data.get("most_recent_errors"):
+                normalized_data["state_message"] = errors[0].get("description")
         tx_sudo = (
             self.env["payment.transaction"].sudo()._search_by_reference("paypal", normalized_data)
         )
@@ -83,6 +167,40 @@ class PaypalController(http.Controller):
             return
 
         # Check the origin and integrity of the notification.
+        try:
+            self._verify_notification_origin(data, tx_sudo)
+        except ValidationError:
+            tx_sudo.with_context(
+                # The verification request is idempotent; the handler is safe to replay.
+                payment_safe_write=True
+            )._set_error(self.env._("Unable to verify the payment data"))
+        else:
+            tx_sudo._record(normalized_data)
+
+    def _handle_capture_notification(self, data):
+        """Process a payment capture notification and record the payment on the transaction.
+
+        :param dict data: The notification data sent by PayPal.
+        :return: None
+        """
+        resource = data.get("resource", {})
+        tx_sudo = self.env["payment.transaction"].sudo()
+        order_id = resource.get("supplementary_data", {}).get("related_ids", {}).get("order_id")
+        if order_id:
+            tx_sudo = tx_sudo.search(
+                [("provider_code", "=", "paypal"), ("provider_reference", "=", order_id)], limit=1
+            )
+        if not tx_sudo:
+            return
+
+        normalized_data = {
+            "reference_id": tx_sudo.reference,
+            "id": resource.get("id"),
+            "status": resource.get("status"),
+            "txn_type": "CAPTURE",
+            "amount": resource.get("amount"),
+        }
+
         try:
             self._verify_notification_origin(data, tx_sudo)
         except ValidationError:
