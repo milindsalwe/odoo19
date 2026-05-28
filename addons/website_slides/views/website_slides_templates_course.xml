@@ -736,8 +736,8 @@
 
                             <form t-attf-action="/slides/#{slug(channel)}" role="search" method="get" class="my-2 my-lg-0">
                                 <div class="input-group position-relative">
-                                    <input type="text" class="form-control border" name="search" placeholder="Search in content" t-att-value="search"/>
-                                    <button class="btn border" type="submit" aria-label="Search" title="Search">
+                                    <input type="text" class="form-control border oe_search_box" name="search" placeholder="Search in content" t-att-value="search"/>
+                                    <button class="btn border oe_search_button" type="submit" aria-label="Search" title="Search">
                                         <i class="fa fa-search"/>
                                     </button>
                                 </div>

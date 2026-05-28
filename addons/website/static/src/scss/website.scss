@@ -2552,11 +2552,6 @@ $ribbon-padding: 100px;
         }
     }
 
-    .oe_search_box:focus, .oe_search_button:focus {
-        z-index: 1;
-        box-shadow: none !important;
-    }
-
     &.o_keyboard_navigation {
         .oe_search_box:focus, .oe_search_button:focus {
             outline: $border-width * 2 solid $primary;
@@ -2581,6 +2576,10 @@ $ribbon-padding: 100px;
     }
 }
 
+.oe_search_box:focus, .oe_search_button:focus {
+    z-index: 1;
+    box-shadow: none !important;
+}
 
 // Search results
 .o_searchbar_form .o_dropdown_menu, .o_searchbar_result {
@@ -3515,6 +3514,30 @@ input[value*="data-oe-translation-source-sha"] {
 .input-group-text-subtle ~ .form-control:not(:focus),
 .input-group-text-subtle ~ .form-select:not(:focus):not(:hover) {
     border-left-width: 0;
+}
+
+// Apply the input focus shadow only on the bottom side when "Bottom Shadow"
+// theme option is enabled.
+@if o-website-value('input-focus-shadow') == 'bottom' {
+    $-input-focus-bottom-shadow: 0 $input-btn-focus-width 0 0 $input-btn-focus-color;
+
+    .form-control:focus:not(.quantity, .o_wevent_input_nb_tickets, .oe_search_box),
+    .form-select:focus {
+        box-shadow: $-input-focus-bottom-shadow;
+    }
+
+    .input-group:not(.css_quantity):has(
+        > .form-control:focus:not(.quantity, .o_wevent_input_nb_tickets, .oe_search_box),
+        > .form-select:focus
+    ) {
+        border-radius: $input-border-radius;
+        box-shadow: $-input-focus-bottom-shadow;
+
+        > .form-control:focus,
+        > .form-select:focus {
+            box-shadow: none;
+        }
+    }
 }
 
 .form-control:not(:focus):has(~ .input-group-text-subtle),
