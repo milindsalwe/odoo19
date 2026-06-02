@@ -8,6 +8,7 @@ import { escapeRegExp } from "@web/core/utils/strings";
 import { useService, useAutofocus } from "@web/core/utils/hooks";
 import { isVisible } from "@web/core/utils/ui";
 import { CheckBox } from "@web/core/checkbox/checkbox";
+import { ConfirmationDialog } from "@web/core/confirmation_dialog/confirmation_dialog";
 import { MediaDialog } from "@html_editor/main/media/media_dialog/media_dialog";
 import { getMimetype } from "@html_editor/utils/image";
 import { WebsiteDialog } from "./dialog";
@@ -605,6 +606,9 @@ export class TitleDescription extends Component {
         defaultTitle: String,
         previewDescription: String,
         url: String,
+        isPublished: Boolean,
+        isVisibilityPublic: Boolean,
+        save: Function,
     };
     static components = {
         SEOPreview,
@@ -614,6 +618,8 @@ export class TitleDescription extends Component {
     setup() {
         this.seoContext = proxy(seoContext);
         this.website = useService("website");
+        this.dialogs = useService("dialog");
+        this.websiteCustomMenus = useService("website_custom_menus");
         useAutofocus({ ref: this.autofocusRef });
 
         this.state = proxy({
@@ -708,6 +714,23 @@ export class TitleDescription extends Component {
 
     autoFill() {
         getSeo(this);
+    }
+
+    openPagePropertiesDialog() {
+        const saveAndOpen = async () => {
+            await this.props.save(false);
+            this.websiteCustomMenus.open({
+                xmlid: "website.menu_page_properties",
+            });
+        };
+        this.dialogs.add(ConfirmationDialog, {
+            title: _t("Unsaved changes"),
+            body: _t("You made changes to your page's SEO settings, do you want to save them?"),
+            confirmLabel: _t("Save and go to Page Properties"),
+            cancelLabel: _t("Go back"),
+            confirm: saveAndOpen,
+            cancel: () => {},
+        });
     }
 
     /**
@@ -1007,6 +1030,8 @@ export class OptimizeSEODialog extends Component {
             this.data = await rpc("/website/get_seo_data", {
                 res_id: this.object.id,
                 res_model: this.object.model,
+                main_object_id: mainObject.id,
+                main_object_model: mainObject.model,
             });
 
             if (this.data.multi_lang) {
@@ -1025,6 +1050,10 @@ export class OptimizeSEODialog extends Component {
 
             // If website.page, hide the google preview & tell user his page is currently unindexed
             this.isIndexed = "website_indexed" in this.data ? this.data.website_indexed : true;
+            // If its publishable object, tell user his page is currently unpublished.
+            this.isPublished = this.data.website_is_published ?? true;
+            // If website.page, tell user his page is currently public or not.
+            this.isVisibilityPublic = this.data.website_page_visibility ?? true;
             this.seoNameHelp = _t(
                 "This value will be escaped to be compliant with all major browsers and used in url. Keep it empty to use the default name of the record."
             );
@@ -1114,7 +1143,7 @@ export class OptimizeSEODialog extends Component {
         return el && el.content;
     }
 
-    async save() {
+    async save(refresh = true) {
         const data = {};
         if (this.canEditTitle) {
             data.website_meta_title = seoContext.title;
@@ -1184,11 +1213,13 @@ export class OptimizeSEODialog extends Component {
 
         await Promise.all(rpcCalls);
 
-        this.website.goToWebsite({
-            path: this.url.replace(
-                this.previousSeoName || this.seoNameDefault,
-                seoContext.seoName || this.seoNameDefault
-            ),
-        });
+        if (refresh) {
+            this.website.goToWebsite({
+                path: this.url.replace(
+                    this.previousSeoName || this.seoNameDefault,
+                    seoContext.seoName || this.seoNameDefault
+                ),
+            });
+        }
     }
 }
