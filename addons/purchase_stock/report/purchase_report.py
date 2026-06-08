@@ -19,11 +19,11 @@ class PurchaseReport(models.Model):
                 spt.warehouse_id as picking_type_id, po.effective_date as effective_date,
                 extract(
                     epoch from age(
-                        l.date_planned,
                         COALESCE(
-                            order_effective_date.date_done,
-                            po.date_order
-                        )
+                            MIN(order_effective_date.date_done),
+                            l.date_planned
+                        ),
+                        po.date_order
                     )
                 )/(24*60*60)::decimal(16,2) as days_to_arrival
             """, super()._select()
@@ -36,10 +36,8 @@ class PurchaseReport(models.Model):
                 LEFT JOIN stock_picking_type spt ON (spt.id=po.picking_type_id)
                 LEFT JOIN (
                     SELECT MIN(picking.date_done)                                   AS date_done,
-                        purchase.id                                                 AS purchase_id
-                    FROM purchase_order                                             AS purchase
-                    JOIN purchase_order_line                                        AS order_line
-                        ON order_line.order_id = purchase.id
+                        order_line.id                                               AS line_id
+                    FROM purchase_order_line                                        AS order_line
                     JOIN stock_move                                                 AS move
                         ON move.purchase_line_id = order_line.id
                     JOIN stock_picking                                              AS picking
@@ -50,11 +48,11 @@ class PurchaseReport(models.Model):
                         AND location_dest.usage != 'supplier'
                         AND picking.date_done IS NOT NULL
                     GROUP BY
-                        purchase.id
+                        order_line.id
                 ) order_effective_date
-                    ON order_effective_date.purchase_id = l.order_id
+                    ON order_effective_date.line_id = l.id
             """, super()._from()
         )
 
     def _group_by(self) -> SQL:
-        return SQL("%s, spt.warehouse_id, effective_date, order_effective_date.date_done", super()._group_by())
+        return SQL("%s, spt.warehouse_id, effective_date", super()._group_by())
