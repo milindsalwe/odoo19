@@ -288,6 +288,10 @@ export class ImageShapeOptionPlugin extends Plugin {
             shapeColors: newDataset.shapeColors,
         });
 
+        if (!svg) {
+            return;
+        }
+
         const svgAspectRatio =
             parseInt(svg.getAttribute("width")) / parseInt(svg.getAttribute("height"));
         const imgAspectRatio = svg.dataset.imgAspectRatio;
@@ -296,6 +300,7 @@ export class ImageShapeOptionPlugin extends Plugin {
         if ((isNewImage || isNewShape) && !("aspectRatio" in newDataset)) {
             const data = getImageTransformationData({ ...img.dataset, ...newDataset });
 
+<<<<<<< 151e951903f675b867262aed749d0bd5490f1438
             // We consider the aspect ratio as default if it has not been set or
             // if it has the aspect ratio of the current shape set on the image.
             const isDefaultAspectRatio =
@@ -305,6 +310,19 @@ export class ImageShapeOptionPlugin extends Plugin {
                 newDataset.aspectRatio = this.isTogglableRatioShape(shapeId)
                     ? this.aspectRatioShape(shapeId)
                     : undefined;
+||||||| 84f703b755688901685c03f999cc49f843a7fc9d
+            // The togglable ratio is squared by default.
+            const shouldBeSquared =
+                this.imageShapes[shapeId].togglableRatio && !img.dataset.aspectRatio;
+            if (shouldBeSquared && !shouldPreventGifTransformation(data)) {
+                newDataset.aspectRatio = "1/1";
+=======
+            // The togglable ratio is squared by default.
+            const shouldBeSquared =
+                this.getImageShape(shapeId).togglableRatio && !img.dataset.aspectRatio;
+            if (shouldBeSquared && !shouldPreventGifTransformation(data)) {
+                newDataset.aspectRatio = "1/1";
+>>>>>>> 2bed8ba49b663ecc0df0d63580b0d1cdc7035d2c
             }
         }
 
@@ -378,6 +396,10 @@ export class ImageShapeOptionPlugin extends Plugin {
      */
     async computeShape(svgText, params) {
         const { shapeId, shapeFlip, shapeRotate, shapeAnimationSpeed, shapeColors } = params;
+
+        if (!this.imageShapes[shapeId]) {
+            return;
+        }
         // Apply the colors to the shape.
         svgText = this.replaceSvgColors(svgText, shapeColors.split(";"));
         // Apply the right animation speed if there is an animated shape.
@@ -488,36 +510,42 @@ export class ImageShapeOptionPlugin extends Plugin {
         const svgColors = this.getSvgColors(shapeSvgText);
         return svgColors.map((color, i) => (color !== null ? `o-color-${i + 1}` : null));
     }
+
+    getImageShape(shapeId) {
+        return this.imageShapes[shapeId] || {};
+    }
+
     applyShapeColors(editingElement, newColors) {}
     isTransformableShape(shapeId) {
         if (!shapeId) {
             return false;
         }
-        const canTransform = this.imageShapes[shapeId].transform;
+        const canTransform = this.getImageShape(shapeId).transform;
         return typeof canTransform === "undefined" ? true : canTransform;
     }
     isTechnicalShape(shapeId) {
         if (!shapeId) {
             return false;
         }
-        return this.imageShapes[shapeId].isTechnical;
+        return this.getImageShape(shapeId).isTechnical;
     }
     getShapeLabel(shapeId) {
         if (!shapeId) {
             return _t("None");
         }
-        return this.imageShapes[shapeId].selectLabel || _t("None");
+        return this.getImageShape(shapeId).selectLabel || _t("None");
     }
     isAnimableShape(shape) {
         if (!shape) {
             return false;
         }
-        return this.imageShapes[shape].animated;
+        return !!this.getImageShape(shape).animated;
     }
     isTogglableRatioShape(shape) {
         if (!shape) {
             return false;
         }
+<<<<<<< 151e951903f675b867262aed749d0bd5490f1438
         return this.imageShapes[shape].togglableRatio ?? false;
     }
     aspectRatioShape(shape) {
@@ -525,6 +553,11 @@ export class ImageShapeOptionPlugin extends Plugin {
             return undefined;
         }
         return this.imageShapes[shape].aspectRatio || "1/1";
+||||||| 84f703b755688901685c03f999cc49f843a7fc9d
+        return this.imageShapes[shape].togglableRatio;
+=======
+        return !!this.getImageShape(shape).togglableRatio;
+>>>>>>> 2bed8ba49b663ecc0df0d63580b0d1cdc7035d2c
     }
     getImageShapeGroups() {
         if (!this.imageShapeGroups) {
