@@ -191,8 +191,13 @@ export class GeneratePrinterData {
                 unit_price: line.currencyDisplayPriceUnit,
                 product_unit_price: line.product_id.displayPriceUnit,
                 price_subtotal_incl: line.currencyDisplayPrice,
+<<<<<<< 292534dc15c5af15c465332765734fdfd666969f
                 is_service_fee_line: line.isServiceFeeLine(),
                 service_fee_display_info: line.getServiceFeeDisplayInfo(),
+||||||| d84009ac58b9eb381f8d67ed20e02d361ac1f1e6
+=======
+                no_discount_price: formatCurrency(line.displayPriceNoDiscount, line.currency.id),
+>>>>>>> 52c6098136a87497fc5ec8f43bc180877fff15c5
             };
         });
     }
