@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="l10n_in_report_export_commercial_invoice_edi_inherit" inherit_id="l10n_in.report_export_commercial_invoice_doc">
+
+        <xpath expr="//div[@id='export_informations']" position="inside">
+            <t t-set="edi_json" t-value="o._get_l10n_in_edi_response_json() if o.l10n_in_edi_status == 'sent' else {}"/>
+
+            <div class="col-auto col-3 mw-100 mb-2" name="ack_no" t-if="edi_json and edi_json.get('AckNo')">
+                <strong>Acknowledgement</strong>
+                <p class="m-0" t-out="edi_json.get('AckNo', '')"/>
+            </div>
+        </xpath>
+
+    </template>
+</odoo>
