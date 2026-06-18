@@ -15,20 +15,14 @@ registry.category("web_tour.tours").add("PosLoyaltyFreeProductTour", {
             Dialog.confirm("Open Register"),
 
             ProductScreen.addOrderline("Desk Organizer", "2"),
+            PosLoyalty.claimReward('Add "Free Product - Desk Organizer"'),
+            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "0", "1"),
 
-            // At this point, the free_product program is triggered.
-            // The reward button should be highlighted.
-            PosLoyalty.isRewardButtonHighlighted(true),
-            // Since the reward button is highlighted, clicking the reward product should be added as reward.
-            ProductScreen.clickDisplayedProduct("Desk Organizer", "3"),
-            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "-5.10", "1"),
-            // In the succeeding 2 clicks on the product, it is considered as a regular product.
-            // In the third click, the product will be added as reward.
             ProductScreen.clickDisplayedProduct("Desk Organizer"),
             ProductScreen.clickDisplayedProduct("Desk Organizer"),
-            PosLoyalty.isRewardButtonHighlighted(true),
-            ProductScreen.clickDisplayedProduct("Desk Organizer", true, "6"),
-            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "-10.20", "2"),
+            // After adding the next line we should have 4 Desk Organizers, and 2 free
+            ProductScreen.selectedOrderlineHas("Desk Organizer", "4"),
+            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "0", "2"),
 
             ProductScreen.clickDisplayedProduct("Desk Organizer"),
             PosLoyalty.isRewardButtonHighlighted(false),
@@ -36,17 +30,21 @@ registry.category("web_tour.tours").add("PosLoyaltyFreeProductTour", {
             // Finalize order that consumed a reward.
             PosLoyalty.finalizeOrder("Cash", "30"),
 
-            ProductScreen.clickDisplayedProduct("Desk Organizer", true, "1"),
-            ProductScreen.clickDisplayedProduct("Desk Organizer", true, "2"),
             ProductScreen.clickDisplayedProduct("Desk Organizer"),
-            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "-5.10", "1"),
+            ProductScreen.clickDisplayedProduct("Desk Organizer"),
+            PosLoyalty.claimReward('Add "Free Product - Desk Organizer"'),
+            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "0", "1"),
+            ProductScreen.clickOrderline("Desk Organizer", "2"),
             ProductScreen.clickNumpad("9"),
             ProductScreen.selectedOrderlineHas("Desk Organizer", "9"),
-            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "-15.30", "3"),
+            PosLoyalty.hasRewardLine("Free Product - Desk Organizer", "0", "4"),
+            ProductScreen.clickLine("Free Product - Desk Organizer", "4"),
+            ProductScreen.clickNumpad("⌫"),
+            ProductScreen.selectedOrderlineHas("Desk Organizer", "9"),
             ProductScreen.clickNumpad("⌫"),
             ProductScreen.selectedOrderlineHas("Desk Organizer", "0"),
-            ProductScreen.clickDisplayedProduct("Desk Organizer", true, "1"),
-            ProductScreen.clickDisplayedProduct("Desk Organizer", true, "2"),
+            ProductScreen.clickDisplayedProduct("Desk Organizer"),
+            ProductScreen.clickDisplayedProduct("Desk Organizer"),
             PosLoyalty.isRewardButtonHighlighted(true),
             // Finalize order but without the reward.
             // This step is important. When syncing the order, no reward should be synced.
@@ -57,25 +55,23 @@ registry.category("web_tour.tours").add("PosLoyaltyFreeProductTour", {
             PosLoyalty.isRewardButtonHighlighted(false),
             ProductScreen.clickDisplayedProduct("Magnetic Board"),
             PosLoyalty.isRewardButtonHighlighted(true),
-            ProductScreen.clickDisplayedProduct("Whiteboard Pen"),
+            PosLoyalty.claimReward('Add "Free Product - Whiteboard Pen"'),
             PosLoyalty.isRewardButtonHighlighted(false),
-            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "-3.20", "1"),
+            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "0", "1"),
             ProductScreen.clickOrderline("Magnetic Board", "3"),
             ProductScreen.selectedOrderlineHas("Magnetic Board", "3"),
             ProductScreen.clickNumpad("6"),
             ProductScreen.selectedOrderlineHas("Magnetic Board", "6"),
-            PosLoyalty.isRewardButtonHighlighted(true),
-            PosLoyalty.claimReward("Free Product - Whiteboard Pen"),
             PosLoyalty.isRewardButtonHighlighted(false),
-            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "-6.40", "2"),
+            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "0", "2"),
             // Finalize order that consumed a reward.
             PosLoyalty.orderTotalIs("11.88"),
             PosLoyalty.finalizeOrder("Cash", "20"),
 
             ProductScreen.addOrderline("Magnetic Board", "6"),
-            ProductScreen.clickDisplayedProduct("Whiteboard Pen"),
-            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "-3.20", "1"),
-            PosLoyalty.isRewardButtonHighlighted(true),
+            PosLoyalty.claimReward('Add "Free Product - Whiteboard Pen"'),
+            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "0", "2"),
+            PosLoyalty.isRewardButtonHighlighted(false),
 
             ProductScreen.clickOrderline("Magnetic Board", "6"),
             ProductScreen.clickNumpad("⌫"),
@@ -88,7 +84,7 @@ registry.category("web_tour.tours").add("PosLoyaltyFreeProductTour", {
             ProductScreen.selectedOrderlineHas("Magnetic Board", "2"),
             ProductScreen.clickDisplayedProduct("Magnetic Board"),
             ProductScreen.selectedOrderlineHas("Magnetic Board", "3"),
-            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "-3.20", "1"),
+            PosLoyalty.hasRewardLine("Free Product - Whiteboard Pen", "0", "1"),
             PosLoyalty.isRewardButtonHighlighted(false),
 
             PosLoyalty.orderTotalIs("5.94"),
@@ -104,11 +100,15 @@ registry.category("web_tour.tours").add("PosLoyaltyFreeProductTour", {
             PosLoyalty.isRewardButtonHighlighted(true),
             // Click reward product. Should be automatically added as reward.
             ProductScreen.clickDisplayedProduct("Desk Pad"),
-            PosLoyalty.isRewardButtonHighlighted(false),
-            PosLoyalty.hasRewardLine("Free Product", "-1.98", "1"),
+            PosLoyalty.isRewardButtonHighlighted(true),
+            PosLoyalty.claimReward("Free Product - [Desk Pad, Monitor Stand]"),
+            Dialog.is({ title: "Please select a product for this reward" }),
+            SelectionPopup.has("Monitor Stand"),
+            SelectionPopup.has("Desk Pad", { run: "click" }),
+            Dialog.isNot(),
+            PosLoyalty.hasRewardLine("Free Product - Desk Pad", "0", "1"),
             // Remove the reward line. The next steps will check if cashier
             // can select from the different reward products.
-            ProductScreen.clickNumpad("⌫"),
             ProductScreen.clickNumpad("⌫"),
             Dialog.isNot(),
             PosLoyalty.isRewardButtonHighlighted(true),
@@ -118,8 +118,7 @@ registry.category("web_tour.tours").add("PosLoyaltyFreeProductTour", {
             SelectionPopup.has("Desk Pad", { run: "click" }),
             Dialog.isNot(),
             PosLoyalty.isRewardButtonHighlighted(false),
-            PosLoyalty.hasRewardLine("Free Product", "-1.98", "1"),
-            ProductScreen.clickNumpad("⌫"),
+            PosLoyalty.hasRewardLine("Free Product - Desk Pad", "0", "1"),
             ProductScreen.clickNumpad("⌫"),
             Dialog.isNot(),
             PosLoyalty.isRewardButtonHighlighted(true),
@@ -129,9 +128,8 @@ registry.category("web_tour.tours").add("PosLoyaltyFreeProductTour", {
             SelectionPopup.has("Monitor Stand", { run: "click" }),
             Dialog.isNot(),
             PosLoyalty.isRewardButtonHighlighted(false),
-            ProductScreen.selectedOrderlineHas("Monitor Stand", "1", "3.19"),
-            PosLoyalty.hasRewardLine("Free Product", "-3.19", "1"),
-            PosLoyalty.orderTotalIs("4.81"),
+            ProductScreen.selectedOrderlineHas("Free Product - Monitor Stand", "1", "0"),
+            PosLoyalty.orderTotalIs("6.79"),
             PosLoyalty.finalizeOrder("Cash", "10"),
         ].flat(),
 });
@@ -199,14 +197,8 @@ registry.category("web_tour.tours").add("PosLoyaltySpecificDiscountWithFreeProdu
             Dialog.confirm("Open Register"),
             ProductScreen.clickDisplayedProduct("Test Product A"),
             ProductScreen.clickDisplayedProduct("Test Product C"),
-            PosLoyalty.orderTotalIs("130.00"),
-            PosLoyalty.isRewardButtonHighlighted(true, false),
-            {
-                content: `click Reward button`,
-                trigger: ProductScreen.controlButtonTrigger("Reward"),
-                run: "click",
-            },
-            Dialog.cancel(),
+            PosLoyalty.hasRewardLine("10% on Test Product C", "-10.00", "1"),
+            PosLoyalty.hasRewardLine("Free Product - Test Product B", "0.00", "1"),
             PosLoyalty.orderTotalIs("130.00"),
         ].flat(),
 });
