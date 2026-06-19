@@ -8,7 +8,8 @@ import {
     start,
     startServer,
 } from "@mail/../tests/mail_test_helpers";
-import { describe, globals, test } from "@odoo/hoot";
+import { describe, expect, globals, test } from "@odoo/hoot";
+import { queryOne, setInputRange } from "@odoo/hoot-dom";
 import { mockDate } from "@odoo/hoot-mock";
 import { Command, patchWithCleanup, serverState } from "@web/../tests/web_test_helpers";
 
@@ -37,14 +38,8 @@ test("make voice message in chat", async () => {
             return res;
         },
         async fetchFile() {
-            return super.fetchFile("/mail/static/src/audio/call-invitation.mp3");
-        },
-        _fetch(url) {
-            if (url.includes("call-invitation.mp3")) {
-                const realFetch = globals.fetch;
-                return realFetch(...arguments);
-            }
-            return super._fetch(...arguments);
+            const response = await globals.fetch("/mail/static/src/audio/call-invitation.mp3");
+            return response.blob();
         },
     });
     mockGetMedia();
@@ -90,7 +85,20 @@ test("make voice message in chat", async () => {
     await voicePlayerDrawn;
     await contains(".o-mail-VoicePlayer button[title='Play']");
     await contains(".o-mail-VoicePlayer canvas", { count: 2 }); // 1 for global waveforms, 1 for played waveforms
-    await contains(".o-mail-VoicePlayer:text('00 : 03')"); // duration of call-invitation_.mp3
+    await contains(".o-mail-VoicePlayer:contains('00 : 04')"); // duration of call-invitation.mp3
+    await click(".o-mail-VoicePlayer button[title='Play']");
+    await contains(".o-mail-VoicePlayer button[title='Pause']");
+    await click("button[title='Playback speed']");
+    await click(".dropdown-menu button:contains('2x')");
+    await contains("button[title='Playback speed']:contains('2x')");
+    expect(queryOne(".o-mail-VoicePlayer audio").playbackRate).toBe(2);
+    await click("button[title='Volume']");
+    await contains("input[type='range'][max='1']");
+    await setInputRange("input[type='range'][max='1']", 0.5);
+    expect(queryOne(".o-mail-VoicePlayer audio").volume).toBe(0.5);
+    queryOne(".o-mail-VoicePlayer audio").dispatchEvent(new Event("ended"));
+    await contains(".o-mail-VoicePlayer:contains('00 : 04')");
+    await contains(".o-mail-VoicePlayer button[title='Replay']");
     await click(".o-mail-Composer button[title='More Actions']");
     await contains(".dropdown-item:contains('Attach Files')"); // check menu loaded
     await contains(".dropdown-item:contains('Voice Message')", { count: 0 }); // only 1 voice message at a time
