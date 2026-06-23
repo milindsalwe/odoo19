@@ -8,16 +8,16 @@ from odoo.addons.hr_holidays.tests.common import TestHrHolidaysCommon
 
 
 @tagged('post_install', '-at_install', 'accruals')
-class TestAccrualAllocations(TestHrHolidaysCommon):
+class TestAccrualAllocationss(TestHrHolidaysCommon):
     @classmethod
     def setUpClass(cls):
-        super(TestAccrualAllocations, cls).setUpClass()
+        super(TestAccrualAllocationss, cls).setUpClass()
         cls.work_entry_type = cls.env['hr.work.entry.type'].create({
             'name': 'Accrual Time Off',
             'code': 'Accrual Time Off',
             'count_as': 'absence',
             'requires_allocation': True,
-            'allocation_validation_type': 'no',
+            'allocation_validation_type': 'no_validation',
             'request_unit': 'day',
             'unit_of_measure': 'day',
         })
@@ -67,7 +67,5 @@ class TestAccrualAllocations(TestHrHolidaysCommon):
                 'number_of_days': 0,
             })
 
-            allocations_data = allocation._process_accrual_plans()
-            allocation._update_accrual_from_data(allocations_data, log=False)
-
+            allocation._update_accrual()
             self.assertEqual(allocation.number_of_days, 0)
