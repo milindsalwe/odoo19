@@ -126,6 +126,7 @@ class StockPicking(models.Model):
             'bom_id': bom.id,
             'location_src_id': subcontracting_location.id,
             'location_dest_id': subcontracting_location.id,
+            'move_dest_ids': [Command.set(subcontract_move.ids)],
             'product_qty': subcontract_move.product_uom_qty or subcontract_move.quantity,
             'picking_type_id': warehouse.subcontracting_type_id.id,
             'date_start': subcontract_move.date - relativedelta(days=bom.produce_delay),
@@ -177,6 +178,4 @@ class StockPicking(models.Model):
             grouped_mo.with_context(self._get_subcontract_mo_confirmation_ctx()).action_confirm()
             for mo, move in zip(grouped_mo, moves):
                 mo.date_finished = move.date
-                finished_move = mo.move_finished_ids.filtered(lambda m: m.product_id == move.product_id)
-                finished_move.move_dest_ids = [Command.link(move.id)]
             grouped_mo.action_assign()
