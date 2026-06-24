@@ -951,7 +951,22 @@ class ProductTemplate(models.Model):
                 "target_type": "public",
             }
         return super()._get_access_action(access_uid=access_uid, force_website=force_website)
+<<<<<<< 8ff8a228f6e05e12899a44ffc6883f7b034cf2c8
 
     @api.model
     def _allow_publish_rating_stats(self):
         return True
+||||||| 03bc85d83ed0ff25d84a4c2e1cde9c9b110fddbe
+=======
+
+    @api.model
+    def _get_mail_message_access(self, res_ids, operation, model_name=None):
+        if (
+            (not model_name or model_name == 'product.template')
+            and operation == 'create'
+            and not self.env.user._is_internal()
+            and not self.env['website'].is_view_active('website_sale.product_comment')
+        ):
+            return 'write'
+        return super()._get_mail_message_access(res_ids, operation, model_name=model_name)
+>>>>>>> 8108edcf841c449c339a8ebf6c56a5dc4ceb58b8
