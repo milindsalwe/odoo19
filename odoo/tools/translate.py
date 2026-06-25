@@ -47,6 +47,7 @@ if typing.TYPE_CHECKING:
     from collections.abc import Callable
     from typing import Literal
     from odoo.api import Environment
+    from odoo.orm.fields import Field
     from odoo.orm.fields_textual import BaseString
 
 __all__ = [
@@ -747,6 +748,7 @@ class ParsedTranslation:
 
 def adapt_translated_field_value(
     env: Environment,
+    field: Field,
     val: dict[str, str] | str | Literal[False] | None,
     adapter: Callable[[str, str], str],
 ) -> dict[str, str] | str | Literal[False] | None:
@@ -757,6 +759,7 @@ def adapt_translated_field_value(
     applying the adapter to each value, preserving None and False as-is.
 
     :param env: the Odoo environment
+    :param field: the translated field
     :param val: the value to adapt; can be a dict {lang: value}, a plain string,
                 or None/False
     :param adapter: callable(lang, value) -> str; receives language code and value,
@@ -767,7 +770,15 @@ def adapt_translated_field_value(
         return val
     if not isinstance(val, dict):
         return adapter(env.lang or 'en_US', val)
-    return {k: adapter(k, v) for k, v in val.items()}
+    assert field.translate
+    adapted = {k: adapter(k, v) for k, v in val.items()}
+    if isinstance(val, StoredTranslations):
+        model = env[field.model_name]
+        return StoredTranslations({
+            k: field.convert_to_cache(v, model)
+            for k, v in adapted.items()
+        })
+    return adapted
 
 
 def get_translation(module: str, lang: str, source: str, args: tuple | dict) -> str:
