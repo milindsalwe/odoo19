@@ -5137,10 +5137,16 @@ test(`aggregates monetary (currency field not set)`, async () => {
         "300.00",
         "0.00",
     ]);
+<<<<<<< 9b9a2c8f96a24cd7970060ccdf7fd860f0e8dfa4
     expect(`tfoot`).toHaveText("$ 2,000.00?");
     await toggleMultiCurrencyPopover("tfoot span sup");
     expect(".o_multi_currency_popover").toHaveCount(1);
     expect(".o_multi_currency_popover").toHaveText("2,000.00 without currency");
+||||||| de0de0a304d9c2c706df2657430992719fc85df0
+    expect(`tfoot`).toHaveText("$ 0.00?");
+=======
+    expect(`tfoot`).toHaveText("$ 2,000.00?");
+>>>>>>> 0c32aac110fd7407ff9f5ea01829b55a08bf0d44
 });
 
 test(`aggregates monetary (currency field not set on first record)`, async () => {
@@ -5165,12 +5171,18 @@ test(`aggregates monetary (currency field not set on first record)`, async () =>
         "300.00 €",
         "0.00",
     ]);
+<<<<<<< 9b9a2c8f96a24cd7970060ccdf7fd860f0e8dfa4
     expect(`tfoot`).toHaveText("$ 1,850.00?");
     await toggleMultiCurrencyPopover("tfoot span sup");
     expect(".o_multi_currency_popover").toHaveCount(1);
     expect(".o_multi_currency_popover").toHaveText(
         "3,700.00 € at $ 0.50 on Jun 13\n1,850.00 without currency"
     );
+||||||| de0de0a304d9c2c706df2657430992719fc85df0
+    expect(`tfoot`).toHaveText("$ 0.00?");
+=======
+    expect(`tfoot`).toHaveText("$ 2,000.00?");
+>>>>>>> 0c32aac110fd7407ff9f5ea01829b55a08bf0d44
 });
 
 test(`aggregates monetary with custom digits (same currency)`, async () => {
