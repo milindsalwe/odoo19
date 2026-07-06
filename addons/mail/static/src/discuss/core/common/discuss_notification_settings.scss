@@ -1,3 +1,7 @@
-.o-mail-DiscussNotificationSettings button.o-selected {
+.o-mail-DiscussNotificationSettings label.o-selected {
     background-color: var(--mail-DiscussNotificationSettings-btnSelectedBg, $gray-200);
+}
+
+.o-mail-DiscussNotificationSettings .o-mail-notification-radio-item:focus-visible .form-check-input {
+    outline: 1px solid var(--mail-DiscussNotificationSettings-outlineColor, #{$gray-500});
 }
