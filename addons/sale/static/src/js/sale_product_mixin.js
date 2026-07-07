@@ -148,7 +148,6 @@ export const saleProductMixin = () => ({
             // custom attributes don't need to be given to the configurator for new products.
             customPtavs = await this._getCustomPtavs(saleOrderLine);
         }
-        const orderLines = this._getOrderLines();
         const { products, optional_products } = data;
         this.dialog.add(ProductConfiguratorDialog, {
             productTemplateId: saleOrderLine.product_template_id.id,
@@ -168,9 +167,10 @@ export const saleProductMixin = () => ({
                     ? [applyProduct(this.props.record, mainProduct)]
                     : [];
 
+                const orderLines = this._getOrderLines();
                 for (const [i, product] of optionalProducts.entries()) {
                     const index =
-                    orderLines.records.indexOf(this.props.record)
+                        orderLines.records.indexOf(this.props.record)
                         + selectedComboItems.length
                         + i;
                     const line = await orderLines.addNewRecordAtIndex(index, {
@@ -187,7 +187,7 @@ export const saleProductMixin = () => ({
                 if (!selectedComboItems.length) {
                     // Don't delete the main product if it's a combo product as it has been added
                     // from combo configurator
-                    orderLines.delete(this.props.record);
+                    this._getOrderLines().delete(this.props.record);
                 }
             },
             ...this._getAdditionalDialogProps(),

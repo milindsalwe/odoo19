@@ -79,9 +79,6 @@ class SaleOrderTemplateLine(models.Model):
         related="product_template_id.has_configurable_attributes",
         depends=["product_template_id"],
     )
-    currency_id = fields.Many2one(
-        string="Currency", comodel_name="res.currency", compute="_compute_currency_id"
-    )
     name = fields.Text(
         string="Description",
         compute="_compute_name",
@@ -141,10 +138,6 @@ class SaleOrderTemplateLine(models.Model):
     def _search_product_template_id(self, operator, value):
         return [("product_id.product_tmpl_id", operator, value)]
 
-    @api.depends_context("company")
-    def _compute_currency_id(self):
-        self.currency_id = self.env.company.currency_id
-
     @api.depends("product_id")
     def _compute_name(self):
         for line in self:
@@ -172,18 +165,20 @@ class SaleOrderTemplateLine(models.Model):
         )
         if not self.product_custom_attribute_value_ids and not no_variant_ptavs:
             return ""
-        name = ""
+        lines = []
         custom_ptavs = (
             self.product_custom_attribute_value_ids.custom_product_template_attribute_value_id
         )
         multi_ptavs = no_variant_ptavs.filtered(lambda ptav: ptav.display_type == "multi").sorted()
         for ptav in no_variant_ptavs - multi_ptavs - custom_ptavs:
-            name += "\n" + ptav.display_name
+            lines.append(ptav.display_name)
         for pta, ptavs in multi_ptavs.grouped("attribute_id").items():
-            name += "\n" + self.env._(
-                "%(attribute)s: %(values)s",
-                attribute=pta.name,
-                values=", ".join(ptav.name for ptav in ptavs),
+            lines.append(
+                self.env._(
+                    "%(attribute)s: %(values)s",
+                    attribute=pta.name,
+                    values=", ".join(ptav.name for ptav in ptavs),
+                )
             )
         custom_values = self.product_custom_attribute_value_ids
         sorted_custom_ptav = custom_values.custom_product_template_attribute_value_id.sorted()
@@ -191,8 +186,8 @@ class SaleOrderTemplateLine(models.Model):
             pacv = self.product_custom_attribute_value_ids.filtered(
                 lambda pcav: pcav.custom_product_template_attribute_value_id == patv
             )
-            name += "\n" + pacv.display_name
-        return name
+            lines.append(pacv.display_name)
+        return "".join("\n" + line for line in lines)
 
     @api.depends("product_id")
     def _compute_custom_attribute_values(self):
