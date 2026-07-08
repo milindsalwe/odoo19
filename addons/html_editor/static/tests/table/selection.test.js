@@ -3,6 +3,7 @@ import { setupEditor, testEditor } from "../_helpers/editor";
 import { unformat } from "../_helpers/format";
 import {
     bold,
+    getElementTouchPosition,
     insertText,
     resetSize,
     setColor,
