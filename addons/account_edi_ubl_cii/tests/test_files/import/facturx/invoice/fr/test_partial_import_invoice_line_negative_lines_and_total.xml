@@ -37,6 +37,7 @@
     </ram:IncludedSupplyChainTradeLineItem>
     <ram:SpecifiedTradeSettlementHeaderMonetarySummation>
         <ram:TaxBasisTotalAmount>-1300.00</ram:TaxBasisTotalAmount>
+        <ram:GrandTotalAmount>-1300.00</ram:GrandTotalAmount>
     </ram:SpecifiedTradeSettlementHeaderMonetarySummation>
   </rsm:SupplyChainTradeTransaction>
 </rsm:CrossIndustryInvoice>

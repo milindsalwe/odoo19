@@ -32,15 +32,11 @@ class CiiImportFacturXFR(TestCiiFacturXCommon, TestUblCiiFRCommon):
                     'quantity': 1.0,
                     'price_unit': 1000.0,
                     'tax_ids': tax_20.ids,
-                    'deferred_start_date': fields.Date.from_string("2026-02-01"),
-                    'deferred_end_date': fields.Date.from_string("2026-05-01"),
                 },
                 {
                     'quantity': 3.0,
                     'price_unit': 2000.0,
                     'tax_ids': tax_20.ids,
-                    'deferred_start_date': fields.Date.from_string("2026-03-01"),
-                    'deferred_end_date': fields.Date.from_string("2026-06-01"),
                 },
             ],
         )
