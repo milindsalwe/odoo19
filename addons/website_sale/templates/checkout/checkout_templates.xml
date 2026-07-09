@@ -217,6 +217,18 @@
                                         <t t-call="website_sale.total" _cart_total_classes.f="pt-2"/>
                                     </div>
                                     <div
+                                        t-if="website_sale_order.amount_paid and not website_sale_order._is_paid()"
+                                        id="amount_paid"
+                                        class="d-flex justify-content-between text-success mb-2"
+                                    >
+                                        <strong>Already Paid</strong>
+                                        <span
+                                            class="monetary_field"
+                                            t-field="website_sale_order.amount_paid"
+                                            t-options='{"widget": "monetary", "display_currency": website_sale_order.currency_id}'
+                                        />
+                                    </div>
+                                    <div
                                         t-if="show_navigation_button"
                                         class="o_cta_navigation_container px-0"
                                     >

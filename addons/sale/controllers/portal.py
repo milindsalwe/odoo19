@@ -280,6 +280,8 @@ class CustomerPortal(payment_portal.PaymentPortal):
                 amount = payment_amount
             else:
                 amount = order_sudo._get_prepayment_required_amount()
+        # TODO-PDA (portal) double check from where we receive payment_amount
+        # else payment_amount or currency.round(order_sudo.amount_total - order_sudo.amount_paid)?
         elif order_sudo.state == "sale":
             amount = payment_amount or order_sudo.amount_total
         else:
