@@ -2,8 +2,8 @@ import { Component, onMounted, onPatched, onWillStart, signal } from "@odoo/owl"
 import { localization } from "@web/core/l10n/localization";
 import { renderToFragment } from "@web/core/utils/render";
 
-export class FavoritePreview extends Component {
-    static template = "mass_mailing.FavoritePreview";
+export class TemplatePreview extends Component {
+    static template = "mass_mailing.TemplatePreview";
     static props = {
         template: Object,
         styleSheetsPromise: Promise,
@@ -20,15 +20,28 @@ export class FavoritePreview extends Component {
         });
         let template;
         onMounted(() => {
+            this.setupBackgroundColor();
             this.setupShadowRoot();
             template = this.props.template;
         });
         onPatched(() => {
+            this.setupBackgroundColor();
             if (this.props.template !== template) {
                 template = this.props.template;
                 this.root.replaceChildren(this.renderBodyContent());
             }
         });
+    }
+
+    /**
+     * Set the background color of the preview to be
+     * the same as the mailing's background color.
+     */
+    setupBackgroundColor() {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(this.props.template.bodyArch, "text/html");
+        const mailingBgColor = doc.querySelector(".o_layout").style.backgroundColor;
+        this.shadowRootRef().style.backgroundColor = mailingBgColor;
     }
 
     setupShadowRoot() {
@@ -38,7 +51,7 @@ export class FavoritePreview extends Component {
     }
 
     renderBodyContent() {
-        return renderToFragment("mass_mailing.FavoritePreviewBody", {
+        return renderToFragment("mass_mailing.TemplatePreviewBody", {
             ...this.props.template,
             isRTL: this.isRTL,
         });

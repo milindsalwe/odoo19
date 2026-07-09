@@ -1,0 +1,5 @@
+<t t-name="mass_mailing.KanbanMenu" t-inherit="web.KanbanMenu">
+    <xpath expr="//div[hasclass('o_dropdown_kanban')]" position="attributes">
+        <attribute name="style" add="top: 380px !important;" separator=" "/>
+    </xpath>
+</t>
