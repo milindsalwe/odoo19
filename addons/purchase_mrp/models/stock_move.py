@@ -17,17 +17,34 @@ class StockMove(models.Model):
 
     def _get_cost_ratio(self, quantity):
         self.ensure_one()
+<<<<<<< 0cc58bb28fa39e2a9872265f5fc4cf8d8403f936
         if self.bom_line_id.bom_id.type == "phantom":
             uom_quantity = self.uom_id._compute_quantity(self.quantity, self.product_id.uom_id)
             if not self.uom_id.is_zero(uom_quantity):
+||||||| e3aeb6886e94f142dea64213818f4d75af7223d2
+        if self.bom_line_id.bom_id.type == "phantom" and self.purchase_line_id.product_id != self.product_id:
+            uom_quantity = self.product_uom._compute_quantity(self.quantity, self.product_id.uom_id)
+            if not self.product_uom.is_zero(uom_quantity):
+=======
+        if self.bom_line_id.bom_id.type == "phantom" and self.purchase_line_id.product_id != self.product_id:
+            uom_quantity = self.product_uom._compute_quantity(self.quantity, self.product_id.uom_id)
+            if not self.product_id.uom_id.is_zero(uom_quantity):
+>>>>>>> 4f71f89bce9c8fbebe958bd80d8e55047ae2d9e9
                 unit_kit_purchase = 1
                 if self.purchase_line_id:
                     active_moves = self.purchase_line_id.move_ids.filtered(lambda m:
                         m.state != 'cancel' and m.product_id == self.product_id and m.picking_id != self.picking_id,
                     )
-                    active_quantity = quantity + sum(active_moves.mapped('quantity'))
+                    active_quantity = quantity + sum(
+                        move.product_uom._compute_quantity(move.quantity, self.product_id.uom_id)
+                        for move in active_moves
+                    )
                     if active_quantity:
-                        unit_kit_purchase = (quantity / active_quantity) * self.purchase_line_id.product_qty
+                        purchase_qty = self.purchase_line_id.product_uom_id._compute_quantity(
+                            self.purchase_line_id.product_qty,
+                            self.purchase_line_id.product_id.uom_id,
+                        )
+                        unit_kit_purchase = (quantity / active_quantity) * purchase_qty
                 return (self.cost_share / 100) * (quantity / uom_quantity) * unit_kit_purchase
         return super()._get_cost_ratio(quantity)
 
