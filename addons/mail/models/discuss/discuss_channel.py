@@ -1356,6 +1356,7 @@ class DiscussChannel(models.Model):
         country_code,
         create_member_params=None,
         post_joined_message=True,
+        joining=False,
     ):
         """
         :param guest_name: name of the persona
@@ -1364,25 +1365,28 @@ class DiscussChannel(models.Model):
 
         :param dict create_member_params: optional parameters to pass to the
             channel member create function.
+        :param joining: whether the persona is joining the channel (as opposed to being invited)
 
-        :rtype: tuple[partner, guest]
+        :rtype: tuple[partner, guest, member]
         """
         self.ensure_one()
         guest = self.env["mail.guest"]
         if member := self.self_member_id:
-            return member.partner_id, member.guest_id
-        if not self.env.user._is_public():
-            self._add_members(users=self.env.user, post_joined_message=post_joined_message)
+            return member.partner_id, member.guest_id, member
+        member = self.env["discuss.channel.member"]
+        if not self.env.user._is_public() and joining:
+            member = self._add_members(users=self.env.user, post_joined_message=post_joined_message)
         else:
             guest = guest._get_or_create_guest(
                 guest_name=guest_name, country_code=country_code, timezone=timezone
             )
-            self.with_context(guest=guest)._add_members(
-                guests=guest,
-                create_member_params=create_member_params,
-                post_joined_message=post_joined_message,
-            )
-        return self.env.user.partner_id if not guest else self.env["res.partner"], guest
+            if joining:
+                member = self.with_context(guest=guest)._add_members(
+                    guests=guest,
+                    create_member_params=create_member_params,
+                    post_joined_message=post_joined_message,
+                )
+        return self.env.user.partner_id if not guest else self.env["res.partner"], guest, member
 
     def _store_target(self):
         return (self, None)
