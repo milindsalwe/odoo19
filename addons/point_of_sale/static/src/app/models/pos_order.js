@@ -981,6 +981,14 @@ export class PosOrder extends PosOrderAccounting {
             return;
         }
 
+        // A refund order carries no preset of its own (see pos_store.createNewOrder),
+        // and its service fee lines are refunds of the original order's fee, picked by
+        // the cashier like any other line. Recompute must leave them alone: falling
+        // through would find no preset and delete them.
+        if (this.isRefund) {
+            return;
+        }
+
         if (!this.preset_id?.service_fee) {
             this.removeAllServiceFeeLines();
             return;
@@ -997,8 +1005,11 @@ export class PosOrder extends PosOrderAccounting {
             return;
         }
 
+        // Recompute owns the service fee lines: any order change re-applies the
+        // preset's fee. Key the existing fee lines by tax group to reconcile them.
+        const feeLines = this.serviceFeeLines || [];
         const serviceFeeLinesMap = {};
-        (this.serviceFeeLines || []).forEach((line) => {
+        feeLines.forEach((line) => {
             const key = taxKey(line.tax_ids);
             serviceFeeLinesMap[key] = line;
         });
@@ -1009,6 +1020,19 @@ export class PosOrder extends PosOrderAccounting {
                 line.prepareBaseLineForTaxesComputationExtraValues()
             )
         );
+        // A global discount line carries computation_key "global_discount" in its
+        // extra_tax_data. Reduction groups by {tax_ids, computation_key}, so keeping
+        // that key would split the fee base into two reduced lines with the same
+        // tax_ids (one for products, one for the discount). recomputeServiceFees keys
+        // its reconciliation map on tax_ids alone, collapsing them and creating a
+        // duplicate fee line on every recompute. Strip the key so the discount merges
+        // with the products under one tax group and yields a single net fee line.
+        baseLines.forEach((line) => {
+            line.computation_key = null;
+            if (line.extra_tax_data) {
+                line.extra_tax_data.computation_key = undefined;
+            }
+        });
 
         let priceUnit;
         if (preset.service_fee_based_on === "pre_discount") {
@@ -1019,10 +1043,51 @@ export class PosOrder extends PosOrderAccounting {
 
         accountTaxHelpers.add_tax_details_in_base_lines(baseLines, this.company_id);
         accountTaxHelpers.round_base_lines_tax_details(baseLines, this.company_id);
-        let amount = preset.service_fee_amount;
-        if (preset.service_fee_type === "percent") {
-            amount *= 100;
+        // A fixed fee is a per-unit amount the cashier can scale by editing one fee
+        // line's quantity. That intent is stamped into extra_tax_data.service_fee_qty
+        // on every fee line — the way the global discount stores discount_value/type
+        // (see pos_discount.applyDiscount) — so it survives the fee splitting into
+        // several tax-group lines (a mixed-tax cart, a promotion). Read it back from
+        // the line the cashier just edited (its qty no longer matches the stored
+        // value); otherwise every fee line already agrees, so read the first. A
+        // percentage fee is never scaled by the cashier, so its quantity stays 1.
+        let feeQty = 1;
+        // The preset's amount is only the default of a fixed fee: the cashier can
+        // price it like any other line. That price is read back and stored the same
+        // way as the quantity, and for the same reason it cannot be read back from
+        // `price_unit`: once the fee splits into several tax-group lines,
+        // `price_unit` holds that line's share of the fee only.
+        let feeAmount = preset.service_fee_amount;
+        if (preset.service_fee_type === "fixed" && feeLines.length) {
+            const editedLine = feeLines.find(
+                (line) =>
+                    line.extra_tax_data?.service_fee_qty != null &&
+                    (line.qty || 1) !== line.extra_tax_data.service_fee_qty
+            );
+            feeQty = (editedLine || feeLines[0]).qty || 1;
+            // A cashier-set price leaves the line "manual" — the marker any manually
+            // priced orderline carries — until the write-back below resets it. It is
+            // read as the preset's own amount is: a target total, taxes included, so
+            // that pricing the fee at 2 gives the same $2.00 fee as a preset of 2
+            // (the write-back below turns it into the tax-excluded `price_unit` that
+            // reaches that total). A stored amount is only honoured for the preset it
+            // was set on: switching preset means switching to that preset's fee.
+            const pricedLine = feeLines.find((line) => line.price_type === "manual");
+            const stampedLine = feeLines.find(
+                (line) =>
+                    line.extra_tax_data?.service_fee_amount != null &&
+                    line.extra_tax_data.service_fee_preset_id === preset.id
+            );
+            if (pricedLine) {
+                feeAmount = pricedLine.price_unit;
+            } else if (stampedLine) {
+                feeAmount = stampedLine.extra_tax_data.service_fee_amount;
+            }
         }
+        const amount =
+            preset.service_fee_type === "percent"
+                ? preset.service_fee_amount * 100
+                : feeAmount * feeQty;
         const serviceFeeBaseLines = accountTaxHelpers.reduce_base_lines_to_target_amount(
             baseLines,
             this.company_id,
@@ -1035,15 +1100,50 @@ export class PosOrder extends PosOrderAccounting {
                 }),
             }
         );
+        accountTaxHelpers.fix_base_lines_tax_details_on_manual_tax_amounts(
+            serviceFeeBaseLines,
+            this.company_id
+        );
 
         for (const baseLine of serviceFeeBaseLines) {
-            const extraTaxData = accountTaxHelpers.export_base_line_extra_tax_data(baseLine);
             const key = taxKey(baseLine.tax_ids);
+            if (feeQty > 1) {
+                // Spread the scaled total back over `feeQty` units. The exact
+                // per-tax totals travel with extra_tax_data (manual_tax_amounts),
+                // so the line total stays exact regardless of per-unit rounding.
+                baseLine.quantity = feeQty;
+                baseLine.price_unit = baseLine.price_unit / feeQty;
+            }
+            const extraTaxData = accountTaxHelpers.export_base_line_extra_tax_data(baseLine);
+            // Persist the cashier-set quantity and amount on the line, mirroring how
+            // the global discount persists discount_value: the next recompute reads
+            // them back so they survive the fee splitting into several tax-group lines.
+            extraTaxData.service_fee_qty = feeQty;
+            if (preset.service_fee_type === "fixed") {
+                extraTaxData.service_fee_amount = feeAmount;
+                extraTaxData.service_fee_preset_id = preset.id;
+            }
             const existingLine = serviceFeeLinesMap[key];
 
             if (existingLine) {
                 existingLine.extra_tax_data = extraTaxData;
+                // Reset `price_type` before writing `price_unit`: a manual price on a
+                // fee line is what schedules this recompute (see pos_store), so the
+                // write-back must no longer look like a cashier edit or it would
+                // schedule another recompute, forever.
+                existingLine.price_type = "automatic";
                 existingLine.price_unit = baseLine.price_unit;
+                // Reset the quantity to the target (1, except a fixed fee whose
+                // quantity the cashier scaled): switching a fixed fee preset to a
+                // percentage one must drop the old quantity, not multiply by it.
+                if (existingLine.qty !== feeQty) {
+                    existingLine.qty = feeQty;
+                }
+                // Keep the fee pinned to the last course (pos_restaurant) so it
+                // stays at the bottom of the order as courses come and go.
+                if (this.hasCourses?.()) {
+                    existingLine.course_id = this.getLastCourse();
+                }
                 delete serviceFeeLinesMap[key];
             } else {
                 priceUnit = baseLine.price_unit;
@@ -1053,8 +1153,8 @@ export class PosOrder extends PosOrderAccounting {
                     price_unit: priceUnit,
                     tax_ids: [["link", ...baseLine.tax_ids]],
                     product_tmpl_id: serviceFeeProduct.product_tmpl_id,
-                    qty: 1,
-                    price_type: "manual",
+                    qty: feeQty,
+                    price_type: "automatic",
                     // course_id is only available when pos_restaurant is installed
                     course_id: this.hasCourses?.() ? this.getLastCourse() : undefined,
                     extra_tax_data: extraTaxData,

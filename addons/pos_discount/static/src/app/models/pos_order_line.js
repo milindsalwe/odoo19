@@ -30,11 +30,18 @@ patch(PosOrderline.prototype, {
     },
 
     isServiceFeeApplicable() {
+        if (!this.isDiscountLine) {
+            return super.isServiceFeeApplicable();
+        }
+        // The global discount reduces the base the fee is taken from only for a fee
+        // that is a percentage of the order total after discount. A fixed fee is a
+        // flat amount no discount applies to, so it is carved out of the products
+        // alone — otherwise a discount covering the whole order collapses that base
+        // to zero, and a fee carved out of a zero base is no fee at all.
         return (
             super.isServiceFeeApplicable() &&
-            ((this.order_id.preset_id?.service_fee_based_on === "post_discount" &&
-                this.isDiscountLine) ||
-                !this.isDiscountLine)
+            this.order_id.preset_id?.service_fee_type === "percent" &&
+            this.order_id.preset_id?.service_fee_based_on === "post_discount"
         );
     },
 });
