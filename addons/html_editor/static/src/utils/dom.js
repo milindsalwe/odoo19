@@ -175,6 +175,23 @@ export function removeClass(element, ...classNames) {
 }
 
 /**
+ * Removes the specified style properties from the given element. If the element
+ * has no more inline style properties after removal, the "style" attribute is
+ * removed.
+ *
+ * @param {Element} element
+ * @param {...string} styleProperties
+ */
+export function removeStyle(element, ...styleProperties) {
+    const propsToRemoveSet = new Set(styleProperties);
+    if ([...element.style].every((prop) => propsToRemoveSet.has(prop))) {
+        element.removeAttribute("style");
+    } else {
+        styleProperties.forEach((prop) => element.style.removeProperty(prop));
+    }
+}
+
+/**
  * Add a BR in the given node if its closest ancestor block has nothing to make
  * it visible, and/or add a zero-width space in the given node if it's an empty
  * inline so the cursor can stay in it.
