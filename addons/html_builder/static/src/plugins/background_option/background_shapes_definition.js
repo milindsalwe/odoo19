@@ -61,6 +61,7 @@ export const backgroundShapesDefinition = {
                     "html_builder/Bold/19": { selectLabel: _t("Bold 10") },
                     "html_builder/Bold/23": { selectLabel: _t("Bold 11") },
                     "html_builder/Bold/20": { selectLabel: _t("Bold 12") },
+                    "html_builder/Bold/24": { selectLabel: _t("Bold 13") },
                 },
             },
             angular: {
