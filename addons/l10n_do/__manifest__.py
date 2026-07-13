@@ -72,7 +72,10 @@ en Odoo):
 110101- Caja
 11010101 Caja General
     """,
-    'author': 'Gustavo Valverde - iterativo | Consultores de Odoo (http://iterativo.do)',
+    'author': (
+        'Gustavo Valverde - iterativo | Consultores de Odoo (http://iterativo.do), '
+        'Juliano Henriquez - Grupo de Consultoria Henca (https://www.consultoriahenca.com)'
+    ),
     'website': 'https://www.odoo.com/documentation/17.0/applications/finance/fiscal_localizations.html',
     'depends': [
         'account',
