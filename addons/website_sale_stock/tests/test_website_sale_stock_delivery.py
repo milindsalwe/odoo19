@@ -69,3 +69,20 @@ class TestWebsiteSaleStockDeliveryController(PaymentCommon, WebsiteSaleCommon):
             request.cart = sale_order
             with self.assertRaises(ValidationError):
                 WebsiteSaleController.shop_payment_validate()
+
+    def test_pickup_address_excluded_from_delivery_address_list(self):
+        """Pickup addresses must not appear in the selectable delivery address list."""
+        pickup_address = self.env["res.partner"]._address_from_json(
+            {
+                **self.dummy_partner_address_values,
+                "name": "DHL Locker",
+                "zip_code": self.dummy_partner_address_values["zip"],
+                "country_code": self.country_us.code,
+            },
+            self.partner,
+            pickup_delivery_method_id=self.free_delivery.id,
+        )
+        delivery_addresses = self.env["res.partner"].search(
+            self.partner.commercial_partner_id._get_delivery_address_domain()
+        )
+        self.assertNotIn(pickup_address, delivery_addresses)
