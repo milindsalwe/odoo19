@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="project.ProjectSharingRecipientsInput" t-inherit="mail.RecipientsInput" t-inherit-mode="primary">
+        <xpath expr="//RecipientTag" position="replace">
+            <BadgeTag t-props="{ text: tag.text, tooltip: tag.tooltip, onDelete: tag.onDelete }"/>
+        </xpath>
+    </t>
+</templates>
