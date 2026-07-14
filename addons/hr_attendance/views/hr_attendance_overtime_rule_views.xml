@@ -109,7 +109,7 @@
                 <sheet>
                     <div class="oe_title">
                         <label for="name" string="Ruleset Name"/>
-                        <h1><field name="name" placeholder="e.g. Legal Rules"/></h1>
+                        <h1><field name="name" placeholder="e.g. Legal Rules" readonly="not context.get('can_edit')"/></h1>
                     </div>
                     <div class="oe_button_box" name="button_box" groups='hr.group_hr_user'>
                         <button
@@ -130,21 +130,22 @@
                     </div>
                     <group>
                         <group>
-                            <field name="rate_combination_mode"/>
+                            <field name="rate_combination_mode" readonly="not context.get('can_edit')"/>
                         </group>
                         <group>
-                            <field name="country_id" options="{'no_create': True, 'no_open': True}" readonly="company_id" force_save="1"/>
-                            <field name="company_id" options="{'no_create': True, 'no_open': True}" domain="[('id', 'in', allowed_company_ids)]"/>
+                            <field name="country_id" options="{'no_create': True, 'no_open': True}" readonly="company_id or not context.get('can_edit')" force_save="1" />
+                            <field name="company_id" options="{'no_create': True, 'no_open': True}" readonly="not context.get('can_edit')" domain="[('id', 'in', allowed_company_ids)]"/>
                         </group>
                     </group>
                     <group colspan="4">
                         <field 
                             name="description" colspan="4"
+                            readonly="not context.get('can_edit')"
                             placeholder="Provide a description or sources for this ruleset."/>
                     </group>
                     <notebook colspan="4">
                         <page name="overtime_rules" string="Overtime Rules">
-                            <field name="rule_ids" readonly="not id">
+                            <field name="rule_ids" readonly="not id or not context.get('can_edit')">
                                 <list>
                                     <field name="sequence" widget="handle"/>
                                     <field name="name"/>
@@ -204,6 +205,15 @@
         <field name="view_mode">list,form</field>
     </record>
 
-    <menuitem id="menu_hr_attendance_overtime_rulesets" name="Overtime Rulesets" parent="hr_attendance.menu_hr_attendance_configuration" sequence="300" action="hr_attendance_overtime_ruleset_action" groups="hr_attendance.group_hr_attendance_manager"/>
+    <record id="action_open_overtime_rulesets" model="ir.actions.server">
+        <field name="name">Open Overtime Rulesets</field>
+        <field name="model_id" ref="model_hr_attendance_overtime_ruleset"/>
+        <field name="state">code</field>
+        <field name="code">
+action = env['hr.attendance.overtime.ruleset']._action_open_overtime_rulesets()
+        </field>
+    </record>
+
+    <menuitem id="menu_hr_attendance_overtime_rulesets" name="Overtime Rulesets" parent="hr_attendance.menu_hr_attendance_configuration" sequence="300" action="action_open_overtime_rulesets" groups="hr_attendance.group_hr_attendance_manager"/>
 
 </odoo>
