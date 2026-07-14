@@ -128,6 +128,24 @@ class TestStockValuationLCCommon(TestStockLandedCostsCommon):
         self.days += 1
         return out_move
 
+    def test_out_move_validate_as_stock_user(self):
+        """An Inventory/User (no landed costs access) must be able to validate the delivery
+        of a dropship product with an AVCO costing method."""
+        self.product1.categ_id.property_cost_method = 'average'
+        picking = self.env['stock.picking'].create({
+            'picking_type_id': self.company_data['default_warehouse'].in_type_id.id,
+            'location_id': self.env.ref('stock.stock_location_suppliers').id,
+            'location_dest_id': self.env.ref('stock.stock_location_customers').id,
+            'move_ids': [Command.create({
+                'product_id': self.product1.id,
+                'product_uom': self.env.ref('uom.product_uom_unit').id,
+                'product_uom_qty': 1,
+                'price_unit': 10,
+            })],
+        })
+        # Shoud not raise an Access Error
+        self.assertTrue(picking.with_user(self.res_users_stock_user).button_validate())
+        self.assertEqual(picking.move_ids.state, 'done')
 
 @tagged('-at_install', 'post_install')
 class TestStockValuationLCFIFO(TestStockValuationLCCommon):
