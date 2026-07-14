@@ -32,4 +32,5 @@ class StockForecasted_Product_Product(models.AbstractModel):
         else:
             value = '%s %s' % (currency.symbol, value)
         res['value'] = value
+        res['warehouse_id'] = self._get_warehouse().id
         return res
