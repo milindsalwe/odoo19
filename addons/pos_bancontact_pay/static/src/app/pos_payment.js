@@ -1,13 +1,19 @@
 import { patch } from "@web/core/utils/patch";
 import { PosPayment } from "@point_of_sale/app/models/pos_payment";
+import { formatCurrency } from "@point_of_sale/app/models/utils/currency";
 
 patch(PosPayment.prototype, {
-    getQrPopupProps(customerDisplay = false) {
-        const base = super.getQrPopupProps(...arguments);
+    getQrPopupProps() {
+        const base = super.getQrPopupProps();
+        return { ...base, frameLanguage: this.getCurrentFrameLanguage() };
+    },
+
+    getCurrentFrameLanguage() {
         const lang = this.pos_order_id?.user_id?.lang?.split("_")?.[0];
         const supportedLanguages = ["fr", "nl"];
         const frameLanguage = lang && supportedLanguages.includes(lang) ? lang : "fr";
-        return { ...base, frameLanguage };
+
+        return frameLanguage;
     },
 
     handlePaymentResponse(isPaymentSuccessful) {
@@ -18,7 +24,11 @@ patch(PosPayment.prototype, {
         if (isPaymentSuccessful) {
             this.setPaymentStatus("waitingScan");
             if (this.payment_method_id.bancontact_usage === "display") {
-                this.updateCustomerDisplayQrCode(this.qr_code);
+                this.payment_interface.pos.updateCustomerDisplayQrData(this.qr_code, {
+                    amount: formatCurrency(this.amount, this.pos_order_id.currency),
+                    provider: this.payment_provider,
+                    frameLanguage: this.getCurrentFrameLanguage(),
+                });
             }
         } else {
             this.setPaymentStatus("retry");
@@ -30,7 +40,7 @@ patch(PosPayment.prototype, {
 
     handlePaymentCancelResponse(isCancelSuccessful) {
         if (isCancelSuccessful) {
-            this.updateCustomerDisplayQrCode(null);
+            this.payment_interface.pos.updateCustomerDisplayQrData(null);
         }
         return super.handlePaymentCancelResponse(...arguments);
     },
@@ -39,7 +49,7 @@ patch(PosPayment.prototype, {
         super.forceDone(...arguments);
         if (this.payment_provider === "bancontact_pay") {
             this.qr_code = false;
-            this.updateCustomerDisplayQrCode(null);
+            this.payment_interface.pos.updateCustomerDisplayQrData(null);
         }
     },
 
@@ -48,7 +58,7 @@ patch(PosPayment.prototype, {
         if (this.payment_provider === "bancontact_pay") {
             this.bancontact_id = false;
             this.qr_code = false;
-            this.updateCustomerDisplayQrCode(null);
+            this.payment_interface.pos.updateCustomerDisplayQrData(null);
         }
     },
 });

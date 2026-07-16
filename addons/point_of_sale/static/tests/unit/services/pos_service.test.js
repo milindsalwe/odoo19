@@ -770,4 +770,45 @@ describe("pos_store.js", () => {
         await store.setTip(numberBuffer.getFloat());
         expect(order.tip_amount).toBe(2.5);
     });
+
+    test("updateCustomerDisplayQrData", async () => {
+        const store = await setupPosEnv();
+        const qrCode = "https://example.com/qr-code";
+
+        store.updateCustomerDisplayQrData(qrCode, { amount: 10 });
+        expect(store.customerDisplayQrData).toEqual({ qrCode, amount: 10 });
+
+        store.updateCustomerDisplayQrData(null);
+        expect(store.customerDisplayQrData).toBe(null);
+    });
+
+    test("updateCustomerDisplayQrData: explicit qrCode always wins over a stray qrCode in extra", async () => {
+        const store = await setupPosEnv();
+
+        store.updateCustomerDisplayQrData("correct-qr", { qrCode: "stale-qr", amount: 10 });
+        expect(store.customerDisplayQrData).toEqual({ qrCode: "correct-qr", amount: 10 });
+    });
+
+    test("disableForSelfOrder reflects the current order's isSelfOrder", async () => {
+        const store = await setupPosEnv();
+        const order = store.addNewOrder();
+
+        expect(store.disableForSelfOrder).toBe(false);
+
+        order.source = "mobile";
+        expect(store.disableForSelfOrder).toBe(true);
+
+        order.source = "kiosk";
+        expect(store.disableForSelfOrder).toBe(true);
+
+        order.source = "pos";
+        expect(store.disableForSelfOrder).toBe(false);
+    });
+
+    test("disableForSelfOrder is false when there is no selected order", async () => {
+        const store = await setupPosEnv();
+        store.setOrder(undefined);
+
+        expect(store.disableForSelfOrder).toBe(false);
+    });
 });

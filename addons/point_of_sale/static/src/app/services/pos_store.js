@@ -133,6 +133,7 @@ export class PosStore extends WithLazyGetterTrap {
         this.numpadMode = "quantity";
         this.mobile_pane = "right";
         this.ticket_screen_mobile_pane = "left";
+        this.customerDisplayQrData = null;
 
         this.loadingOrderState = false; // used to prevent orders fetched to be put in the update set during the reactive change
         this.screenState = {
@@ -1843,6 +1844,11 @@ export class PosStore extends WithLazyGetterTrap {
     get selectedOrder() {
         return this.getOrder();
     }
+    // whether the current order is a self-order (customer-facing app), used to disable
+    // controls that would conflict with the customer's own concurrent editing
+    get disableForSelfOrder() {
+        return Boolean(this.getOrder()?.isSelfOrder);
+    }
 
     // change the current order
     setOrder(order) {
@@ -2449,15 +2455,22 @@ export class PosStore extends WithLazyGetterTrap {
                 return false;
             }
         }
-        payment.updateCustomerDisplayQrCode(generateQRCodeDataUrl(qrCodeUrl));
+        this.updateCustomerDisplayQrData(generateQRCodeDataUrl(qrCodeUrl), {
+            title: _t("Scan the QR for payment"),
+            ...payment.getQrPopupProps(),
+        });
         payment.qr_code = generateQRCodeDataUrl(qrCodeUrl, { useThemeQr: true });
         return await ask(this.env.services.dialog, payment.getQrPopupProps(), {}, QRPopup).then(
             (result) => {
-                payment.updateCustomerDisplayQrCode(null);
+                this.updateCustomerDisplayQrData(null);
                 payment.qr_code = false;
                 return result;
             }
         );
+    }
+
+    updateCustomerDisplayQrData(qrCode, extra = {}) {
+        this.customerDisplayQrData = qrCode ? { ...extra, qrCode } : null;
     }
 
     displayQrCode(paymentline) {

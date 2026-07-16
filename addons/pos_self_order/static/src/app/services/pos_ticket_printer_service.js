@@ -8,4 +8,10 @@ patch(PosTicketPrinterService.prototype, {
     async markReceiptAsPrinted(order) {
         return false;
     },
+    async printDynamicQrReceipt({ order, qrCode, url, webFallback = true } = {}) {
+        const generator = this.getGenerator({ models: this.data.models, order });
+        const data = generator.generateDynamicQrData({ qrCode, url });
+        const iframe = await this.generateIframe("pos_self_order.DynamicQrReceipt", data);
+        return await this.printWithFallback({ iframe, webFallback });
+    },
 });

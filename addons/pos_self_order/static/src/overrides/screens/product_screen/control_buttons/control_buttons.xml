@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="pos_self_order.ControlButtons" t-inherit="point_of_sale.ControlButtons" t-inherit-mode="extension">
+        <xpath expr="//t[@t-if='this.props.showRemainingButtons']/div/t[@name='o_pricelist_button']" position="before">
+            <!-- Dynamic QR Button -->
+            <t t-if="this.showDynamicQr" t-call="point_of_sale.controlButton"
+                iconClasses="'fa fa-qrcode'"
+                btnText.translate="Dynamic QR"
+                btnClasses="'btn-secondary '"
+                onClick="() => this.clickDynamicQr()">
+            </t>
+        </xpath>
+    </t>
+</templates>
