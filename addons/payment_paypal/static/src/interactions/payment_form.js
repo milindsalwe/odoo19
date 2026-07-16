@@ -224,8 +224,8 @@ patch(PaymentForm.prototype, {
                     },
                     'venmo': {
                         fundingSource: paypal.FUNDING.VENMO,
-                        label: 'pay',
-                        color: 'default'
+                        label: 'paypal',
+                        color: 'blue'
                     },
                 };
                 const activeConfig = METHOD_CONFIG[paymentMethodCode] || METHOD_CONFIG['paypal'];
