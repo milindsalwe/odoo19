@@ -42,7 +42,7 @@ export const NO_IMAGE_SELECTION = Symbol.for("NoImageSelection");
 
 export class CustomizeWebsitePlugin extends Plugin {
     static id = "customizeWebsite";
-    static dependencies = ["builderActions", "domObserver", "savePlugin", "edit_interaction", "websiteBridge"];
+    static dependencies = ["builderActions", "savePlugin", "edit_interaction", "websiteBridge"];
     static shared = [
         "customizeWebsiteColors",
         "customizeWebsiteVariables",
@@ -87,7 +87,24 @@ export class CustomizeWebsitePlugin extends Plugin {
             }
         }),
         on_ready_to_save_document_handlers: this.onSave.bind(this),
+        pending_history_commit_data_processors: (data) => {
+            if (this.historyStash.length) {
+                data.customizeWebsite = [...this.historyStash];
+                this.historyStash = [];
+            }
+            return data;
+        },
+        on_apply_history_commit_handlers: (commit) => {
+            commit.data.customizeWebsite?.forEach(({ apply }) => apply());
+        },
+        on_revert_history_commit_handlers: (commit) => {
+            commit.data.customizeWebsite?.forEach(({ revert }) => revert());
+        },
     };
+
+    setup() {
+        this.historyStash = [];
+    }
 
     async onSave() {
         if (this.viewsToEnableOnSave.size || this.viewsToDisableOnSave.size) {
@@ -339,7 +356,7 @@ export class CustomizeWebsitePlugin extends Plugin {
                     .finally(() => this.services.ui.unblock());
             };
             await blockedApply(value);
-            this.dependencies.domObserver.stageCustomMutation({
+            this.historyStash.push({
                 apply: () => blockedApply(value),
                 revert: () => blockedApply(oldValue),
             });
@@ -354,7 +371,7 @@ export class CustomizeWebsitePlugin extends Plugin {
                 "ir.ui.view",
                 "render_public_asset",
                 [`${key}`, {}],
-                { context: this.dependencies.websiteBridge.getWebsiteContextLang() },
+                { context: this.dependencies.websiteBridge.getWebsiteContextLang() }
             );
         }
         return this.getTemplateKey(key);
@@ -491,9 +508,29 @@ export class AddLanguageAction extends BuilderAction {
 
 export class ToggleBodyBgImageAction extends BuilderAction {
     static id = "toggleBodyBgImage";
-    static dependencies = ["builderActions", "domObserver", "customizeWebsite", "media"];
+    static dependencies = ["builderActions", "customizeWebsite", "media"];
+    resources = {
+        pending_history_commit_data_processors: (data) => {
+            if (this.historyStash.length) {
+                data.toggleBodyBgImage = [...this.historyStash];
+                this.historyStash = [];
+            }
+            return data;
+        },
+        on_apply_history_commit_handlers: (commit) => {
+            for (const { newConfig } of commit.data.toggleBodyBgImage || []) {
+                this.applyConfigWithLoader(newConfig);
+            }
+        },
+        on_revert_history_commit_handlers: (commit) => {
+            for (const { oldConfig } of commit.data.toggleBodyBgImage || []) {
+                this.applyConfigWithLoader(oldConfig);
+            }
+        },
+    };
     setup() {
         this.canTimeout = false;
+        this.historyStash = [];
     }
     isApplied() {
         return !!this.dependencies.customizeWebsite.getWebsiteVariableValue("body-image");
@@ -531,10 +568,7 @@ export class ToggleBodyBgImageAction extends BuilderAction {
     }
     async applyConfig(oldConfig, newConfig) {
         await this.applyConfigWithLoader(newConfig);
-        this.dependencies.domObserver.stageCustomMutation({
-            apply: () => this.applyConfigWithLoader(newConfig),
-            revert: () => this.applyConfigWithLoader(oldConfig),
-        });
+        this.historyStash.push({ newConfig, oldConfig });
     }
     async apply({ editingElement: el } = {}) {
         await this.dependencies.media.openMediaDialog(
@@ -579,15 +613,26 @@ export class RemoveBodyBgImageAction extends BuilderAction {
 
 export class BodyBgPositionOverlayAction extends BuilderAction {
     static id = "bodyBgPositionOverlay";
-    static dependencies = [
-        "overlayButtons",
-        "domObserver",
-        "backgroundPositionOption",
-        "customizeWebsite",
-    ];
+    static dependencies = ["overlayButtons", "backgroundPositionOption", "customizeWebsite"];
+    resources = {
+        pending_history_commit_data_processors: (data) => {
+            if (this.historyStash.length) {
+                data.bodyBgPositionOverlay = [...this.historyStash];
+                this.historyStash = [];
+            }
+            return data;
+        },
+        on_apply_history_commit_handlers: (commit) => {
+            commit.data.bodyBgPositionOverlay?.forEach(({ apply }) => apply());
+        },
+        on_revert_history_commit_handlers: (commit) => {
+            commit.data.bodyBgPositionOverlay?.forEach(({ revert }) => revert());
+        },
+    };
     setup() {
         this.withLoadingEffect = false;
         this.canTimeout = false;
+        this.historyStash = [];
     }
     async apply({ editingElement }) {
         const imageEl = await loadImage(getBgImageURLFromEl(editingElement));
@@ -625,7 +670,8 @@ export class BodyBgPositionOverlayAction extends BuilderAction {
                 this.dependencies.customizeWebsite.getWebsiteVariableValue(
                     "body-image-background-position"
                 ) || "";
-            this.dependencies.domObserver.applyCustomMutation({
+            setBackgroundPosition(bgPosition);
+            this.historyStash.push({
                 apply: () => setBackgroundPosition(bgPosition),
                 revert: () => setBackgroundPosition(currentPosition),
             });
@@ -819,7 +865,25 @@ export class WebsiteConfigAction extends BuilderAction {
 
 export class PreviewableWebsiteConfigAction extends BuilderAction {
     static id = "previewableWebsiteConfig";
-    static dependencies = ["customizeWebsite", "domObserver"];
+    static dependencies = ["customizeWebsite"];
+    resources = {
+        pending_history_commit_data_processors: (data) => {
+            if (this.historyStash.length) {
+                data.previewableWebsiteConfig = [...this.historyStash];
+                this.historyStash = [];
+            }
+            return data;
+        },
+        on_apply_history_commit_handlers: (commit) => {
+            commit.data.previewableWebsiteConfig?.forEach(({ apply }) => apply());
+        },
+        on_revert_history_commit_handlers: (commit) => {
+            commit.data.previewableWebsiteConfig?.forEach(({ revert }) => revert());
+        },
+    };
+    setup() {
+        this.historyStash = [];
+    }
     getPriority({ params }) {
         return (params.previewClass || "")?.trim().split(/\s+/).filter(Boolean).length || 0;
     }
@@ -835,13 +899,12 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
         }
         if (!isPreviewing) {
             const viewsToApply = params["views"] || [];
-            let undoApplyCallback;
-            this.dependencies.domObserver.applyCustomMutation({
+            const apply = () =>
+                this.dependencies.customizeWebsite.setViewsOnSave(viewsToApply, true);
+            let undoApplyCallback = apply();
+            this.historyStash.push({
                 apply: () => {
-                    undoApplyCallback = this.dependencies.customizeWebsite.setViewsOnSave(
-                        viewsToApply,
-                        true
-                    );
+                    undoApplyCallback = apply();
                 },
                 revert: () => {
                     undoApplyCallback();
@@ -855,13 +918,12 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
         }
         if (!isPreviewing) {
             const viewsToClean = params["views"] || [];
-            let undoCleanCallback;
-            this.dependencies.domObserver.applyCustomMutation({
+            const apply = () =>
+                this.dependencies.customizeWebsite.setViewsOnSave(viewsToClean, false);
+            let undoCleanCallback = apply();
+            this.historyStash.push({
                 apply: () => {
-                    undoCleanCallback = this.dependencies.customizeWebsite.setViewsOnSave(
-                        viewsToClean,
-                        false
-                    );
+                    undoCleanCallback = apply();
                 },
                 revert: () => {
                     undoCleanCallback();

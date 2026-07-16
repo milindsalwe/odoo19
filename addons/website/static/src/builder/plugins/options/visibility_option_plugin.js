@@ -176,7 +176,36 @@ export class ForceVisibleAction extends BuilderAction {
 }
 export class ToggleDeviceVisibilityAction extends BuilderAction {
     static id = "toggleDeviceVisibility";
-    static dependencies = ["visibility", "domObserver"];
+    static dependencies = ["visibility"];
+    resources = {
+        pending_history_commit_data_processors: (data) => {
+            if (this.historyStash.apply.length) {
+                data.toggleDeviceVisibility ??= {};
+                data.toggleDeviceVisibility.apply = [...this.historyStash.apply];
+                this.historyStash.apply = [];
+            }
+            if (this.historyStash.revert.length) {
+                data.toggleDeviceVisibility ??= {};
+                data.toggleDeviceVisibility.revert = [...this.historyStash.revert];
+                this.historyStash.revert = [];
+            }
+            return data;
+        },
+        on_apply_history_commit_handlers: (commit) => {
+            for (const editingElement of commit.data.toggleDeviceVisibility?.apply || []) {
+                editingElement.classList.remove("o_snippet_override_invisible");
+            }
+        },
+        on_revert_history_commit_handlers: (commit) => {
+            for (const editingElement of commit.data.toggleDeviceVisibility?.revert || []) {
+                editingElement.classList.remove("o_snippet_override_invisible");
+            }
+        },
+    };
+
+    setup() {
+        this.historyStash = { apply: [], revert: [] };
+    }
 
     apply({ editingElement, params: { mainParam: visibility } }) {
         // Clean first as the widget is not part of a group
@@ -196,12 +225,7 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
         const isMobile = this.services.website.context.isMobile;
         const show = visibility !== (isMobile ? "no_mobile" : "no_desktop");
         this.dependencies.visibility.onOptionVisibilityUpdate(editingElement, show);
-        this.dependencies.domObserver.applyCustomMutation({
-            apply: () => {},
-            revert: () => {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            },
-        });
+        this.historyStash.revert.push(editingElement);
         this.trigger("on_visibility_toggled_handlers", editingElement);
     }
     clean({ editingElement }) {
@@ -215,12 +239,8 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
         const style = getComputedStyle(editingElement);
         const display = style["display"];
         editingElement.classList.remove(`d-md-${display}`, `d-lg-${display}`);
-        this.dependencies.domObserver.applyCustomMutation({
-            apply: () => {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            },
-            revert: () => {},
-        });
+        editingElement.classList.remove("o_snippet_override_invisible");
+        this.historyStash.apply.push(editingElement);
         this.trigger("on_visibility_toggled_handlers", editingElement);
     }
     isApplied({ editingElement, params: { mainParam: visibilityParam } }) {

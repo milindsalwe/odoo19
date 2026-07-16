@@ -4,7 +4,7 @@ import { BuilderAction } from "@html_builder/core/builder_action";
 
 export class PopupOptionPlugin extends Plugin {
     static id = "PopupOption";
-    static dependencies = ["anchor", "visibility", "domObserver", "popupVisibilityPlugin"];
+    static dependencies = ["anchor", "visibility", "popupVisibilityPlugin"];
 
     /** @type {import("plugins").WebsiteResources} */
     resources = {
@@ -34,9 +34,30 @@ export class PopupOptionPlugin extends Plugin {
         on_cloned_handlers: this.onCloned.bind(this),
         on_snippet_dropped_handlers: this.onSnippetDropped.bind(this),
         on_will_remove_handlers: this.onWillRemove.bind(this),
+        pending_history_commit_data_processors: (data) => {
+            if (this.historyStash.length) {
+                data.PopupOption = [...this.historyStash];
+                this.historyStash = [];
+            }
+            return data;
+        },
+        on_apply_history_commit_handlers: (commit) => {
+            for (const { target, value } of commit.data.PopupOption || []) {
+                this.dependencies.visibility.toggleTargetVisibility(target, value);
+            }
+        },
+        on_revert_history_commit_handlers: (commit) => {
+            for (const { target, value } of commit.data.PopupOption || []) {
+                this.dependencies.visibility.toggleTargetVisibility(target, !value);
+            }
+        },
         no_parent_containers: ".s_popup",
         anchor_excluded_selectors: ".s_popup",
     };
+
+    setup() {
+        this.historyStash = [];
+    }
 
     onCloned({ cloneEl }) {
         if (cloneEl.matches(".s_popup")) {
@@ -47,27 +68,13 @@ export class PopupOptionPlugin extends Plugin {
     onSnippetDropped({ snippetEl }) {
         if (snippetEl.matches(".s_popup")) {
             this.assignUniqueID(snippetEl);
-            this.dependencies.domObserver.stageCustomMutation({
-                apply: () => {
-                    this.dependencies.visibility.toggleTargetVisibility(snippetEl, true);
-                },
-                revert: () => {
-                    this.dependencies.visibility.toggleTargetVisibility(snippetEl, false);
-                },
-            });
+            this.historyStash.push({ target: snippetEl, value: true });
         }
     }
 
     onWillRemove(el) {
         this.dependencies.visibility.toggleTargetVisibility(el, false);
-        this.dependencies.domObserver.stageCustomMutation({
-            apply: () => {
-                this.dependencies.visibility.toggleTargetVisibility(el, false);
-            },
-            revert: () => {
-                this.dependencies.visibility.toggleTargetVisibility(el, true);
-            },
-        });
+        this.historyStash.push({ target: el, value: false });
     }
 
     assignUniqueID(editingElement) {

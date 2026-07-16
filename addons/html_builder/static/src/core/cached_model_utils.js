@@ -5,9 +5,9 @@ export function useCachedModel() {
 }
 
 export class ModelEdit {
-    constructor(domObserver, model, recordId) {
+    constructor(stageChange, model, recordId) {
         this.values = {};
-        this.domObserver = domObserver;
+        this.stageChange = stageChange;
         this.model = model;
         this.recordId = recordId;
     }
@@ -24,7 +24,8 @@ export class ModelEdit {
     set(field, value) {
         const previous = this.values[field].current;
         value = JSON.stringify(value);
-        this.domObserver.applyCustomMutation({
+        this.values[field].current = value;
+        this.stageChange({
             apply: () => {
                 this.values[field].current = value;
             },

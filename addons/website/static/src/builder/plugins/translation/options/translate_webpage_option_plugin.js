@@ -16,10 +16,34 @@ import { uniqueId } from "@web/core/utils/functions";
  */
 export class TranslateToAction extends BuilderAction {
     static id = "translateWebpageAI";
-    static dependencies = ["translateWebpageOption", "translation", "history", "domObserver"];
+    static dependencies = ["translateWebpageOption", "translation", "history"];
+    resources = {
+        pending_history_commit_data_processors: (data) => {
+            if (this.historyStash.length) {
+                data.translateWebpageAI = [...this.historyStash];
+                this.historyStash = [];
+            }
+            return data;
+        },
+        on_apply_history_commit_handlers: (commit) => {
+            for (const mutations of commit.data.translateWebpageAI || []) {
+                for (const mutation of mutations) {
+                    mutation.apply();
+                }
+            }
+        },
+        on_revert_history_commit_handlers: (commit) => {
+            for (const mutations of commit.data.translateWebpageAI || []) {
+                for (let i = mutations.length - 1; i >= 0; i--) {
+                    mutations[i].revert();
+                }
+            }
+        },
+    };
 
     setup() {
         this.canTimeout = false;
+        this.historyStash = [];
     }
 
     async apply() {
@@ -283,18 +307,10 @@ export class TranslateToAction extends BuilderAction {
         }
 
         if (allMutations.length > 0) {
-            this.dependencies.domObserver.applyCustomMutation({
-                apply: () => {
-                    for (const mutation of allMutations) {
-                        mutation.apply();
-                    }
-                },
-                revert: () => {
-                    for (let i = allMutations.length - 1; i >= 0; i--) {
-                        allMutations[i].revert();
-                    }
-                },
-            });
+            for (const mutation of allMutations) {
+                mutation.apply();
+            }
+            this.historyStash.push(allMutations);
             // Single commit for all translations, so that undo/redo is easier
             // to manage for the user.
             this.dependencies.history.commit();
