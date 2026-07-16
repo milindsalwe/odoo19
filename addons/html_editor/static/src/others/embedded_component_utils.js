@@ -1,5 +1,5 @@
-import { onRendered, useComponent, useRef } from "@web/owl2/utils";
-import { effect, onMounted, onPatched, onWillDestroy, toRaw, proxy } from "@odoo/owl";
+import { effect, onMounted, onPatched, onWillDestroy, proxy, toRaw } from "@odoo/owl";
+import { useEnv, useRef } from "@web/owl2/utils";
 
 /**
  * @typedef {HTMLElement} HostElement host element for an embedded component
@@ -110,46 +110,33 @@ export function getEditableDescendants(host) {
  *          `data-embedded-editable` attribute.
  */
 export function useEditableDescendants(host) {
-    const component = useComponent();
-    if (!component.env.getEditableDescendants) {
+    const env = useEnv();
+    if (!env.getEditableDescendants) {
         throw new Error(
             "Missing `getEditableDescendants` function in the `embedding` provided to the `EmbeddedComponentPlugin`."
         );
     }
-    const editableDescendants = Object.freeze(component.env.getEditableDescendants(host));
-    const refs = {};
-    const renders = {};
-    for (const name of Object.keys(editableDescendants)) {
-        refs[name] = useRef(name);
-        renders[name] = () => refs[name].el.replaceChildren(editableDescendants[name]);
-    }
-    let _restoreSelection;
-    const restoreSelection = () => {
-        if (_restoreSelection) {
-            _restoreSelection();
-            _restoreSelection = undefined;
-        }
-    };
-    if (component.env.editorShared?.selection) {
-        onRendered(() => {
-            _restoreSelection = component.env.editorShared.selection.preserveSelection().restore;
-        });
-    }
-    onMounted(() => {
-        for (const render of Object.values(renders)) {
-            render();
-        }
-        restoreSelection();
-    });
-    onPatched(() => {
-        for (const [name, render] of Object.entries(renders)) {
+
+    /**
+     * @param {boolean} checkHost
+     */
+    function applyReplacements(checkHost) {
+        const restoreSelection = env.editorShared?.selection?.preserveSelection().restore;
+        for (const [name, ref] of refs) {
             // Handle partial patch
-            if (!host.contains(editableDescendants[name])) {
-                render();
+            if (!checkHost || !host.contains(editableDescendants[name])) {
+                ref.el.replaceChildren(editableDescendants[name]);
             }
         }
-        restoreSelection();
-    });
+        restoreSelection?.();
+    }
+
+    const editableDescendants = Object.freeze(env.getEditableDescendants(host));
+    const refs = Object.keys(editableDescendants).map((name) => [name, useRef(name)]);
+
+    onMounted(() => applyReplacements(false));
+    onPatched(() => applyReplacements(true));
+
     return editableDescendants;
 }
 
@@ -635,13 +622,13 @@ export class StateChangeManager {
  *                  JSON serializable values.
  */
 export function useEmbeddedState(host) {
-    const component = useComponent();
-    if (!component.env.getStateChangeManager) {
+    const env = useEnv();
+    if (!env.getStateChangeManager) {
         throw new Error(
             "Missing `getStateChangeManager` function in the `embedding` provided to the `EmbeddedComponentPlugin`."
         );
     }
-    const stateChangeManager = component.env.getStateChangeManager(host);
+    const stateChangeManager = env.getStateChangeManager(host);
     onWillDestroy(() => stateChangeManager.setupUnmounted());
     const state = proxy(stateChangeManager.getEmbeddedState());
     return stateChangeManager.constructEmbeddedState(state);
