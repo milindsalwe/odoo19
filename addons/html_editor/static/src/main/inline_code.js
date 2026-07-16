@@ -1,6 +1,7 @@
 import { Plugin } from "@html_editor/plugin";
 import { closestBlock, isBlock } from "@html_editor/utils/blocks";
 import { splitTextNode } from "@html_editor/utils/dom";
+import { isEmpty } from "@html_editor/utils/dom_info";
 import { closestElement, findFurthest, selectElements } from "@html_editor/utils/dom_traversal";
 import { DIRECTIONS } from "@html_editor/utils/position";
 
@@ -57,6 +58,20 @@ export class InlineCodePlugin extends Plugin {
         if (ev.data !== "`" || closestElement(selection.anchorNode, "code")) {
             return;
         }
+        const getInlinesUpToBlock = (node, inlineElement = null) => {
+            if (isBlock(node)) {
+                return inlineElement;
+            }
+            const parent = node.cloneNode(false);
+            if (inlineElement) {
+                parent.append(inlineElement);
+            } else {
+                parent.setAttribute("data-oe-zws-empty-inline", "true");
+                parent.append(document.createTextNode("\u200B"));
+            }
+            return getInlinesUpToBlock(node.parentElement, parent);
+        };
+        const inlineToRestore = getInlinesUpToBlock(closestElement(selection.anchorNode));
         // We just inserted a backtick, check if there was another
         // one in the text.
         let textNode = selection.startContainer;
@@ -128,10 +143,22 @@ export class InlineCodePlugin extends Plugin {
             if (isClosingForward) {
                 // Move selection out of code element.
                 codeElement.after(document.createTextNode("\u200B"));
-                this.dependencies.selection.setSelection({
-                    anchorNode: codeElement.nextSibling,
-                    anchorOffset: 1,
-                });
+                if (
+                    inlineToRestore &&
+                    (!codeElement.nextElementSibling || isEmpty(codeElement.nextElementSibling))
+                ) {
+                    // We restore the inline element after the code block
+                    codeElement.nextSibling.after(inlineToRestore);
+                    this.dependencies.selection.setSelection({
+                        anchorNode: inlineToRestore.querySelector("[data-oe-zws-empty-inline]"),
+                        anchorOffset: 0,
+                    });
+                } else {
+                    this.dependencies.selection.setSelection({
+                        anchorNode: codeElement.nextSibling,
+                        anchorOffset: 1,
+                    });
+                }
             } else {
                 this.dependencies.selection.setSelection({
                     anchorNode: codeElement.firstChild,
