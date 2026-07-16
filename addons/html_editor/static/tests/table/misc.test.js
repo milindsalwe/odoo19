@@ -433,7 +433,7 @@ describe("Table merge/unmerge button visibility", () => {
         await expectElementCount("button[name='mergeCells']", 0);
     });
 
-    test("should show merge button and unmerge button in toolbar when selection includes cells in a single row including a merged cell", async () => {
+    test("should show inactive merge button in toolbar when selection includes cells in a single row including a merged cell", async () => {
         const { el } = await setupEditor(
             unformat(`
                 <table class="table table-bordered o_table">
@@ -480,11 +480,10 @@ describe("Table merge/unmerge button visibility", () => {
         );
 
         await expandToolbar();
-        await expectElementCount("button[name='mergeCells']", 1);
-        await expectElementCount("button[name='unmergeCells']", 1);
+        await expectElementCount("button[name='mergeCells']:not(.active)", 1);
     });
 
-    test("should show merge button and unmerge button in toolbar when selection includes cells in a single column including a merged cell", async () => {
+    test("should show inactive merge button in toolbar when selection includes cells in a single column including a merged cell", async () => {
         const { el } = await setupEditor(
             unformat(`
                 <table class="table table-bordered o_table">
@@ -521,8 +520,85 @@ describe("Table merge/unmerge button visibility", () => {
         );
 
         await expandToolbar();
-        await expectElementCount("button[name='mergeCells']", 1);
-        await expectElementCount("button[name='unmergeCells']", 1);
+        await expectElementCount("button[name='mergeCells']:not(.active)", 1);
+    });
+
+    test("should show active merge button in toolbar when selecting a merged row cell", async () => {
+        const { el } = await setupEditor(
+            unformat(`
+                <table class="table table-bordered o_table">
+                    <tbody>
+                        <tr>
+                            <td class="a o_selected_td" rowspan="2"><p>[]<br></p></td>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                        </tr>
+                        <tr>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                        </tr>
+                    </tbody>
+                </table>`)
+        );
+        expect(getContent(el)).toBe(
+            unformat(`
+                <p data-selection-placeholder=""><br></p>
+                <table class="table table-bordered o_table">
+                    <tbody>
+                        <tr>
+                            <td class="a o_selected_td" rowspan="2"><p o-we-hint-text='Type "/" for commands' class="o-we-hint">[]<br></p></td>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                        </tr>
+                        <tr>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p data-selection-placeholder="" style="margin: -9px 0px 8px;"><br></p>`)
+        );
+
+        await expandToolbar();
+        await expectElementCount("button[name='mergeCells'].active", 1);
+    });
+
+    test("should show active merge button in toolbar when selecting a merged column cell", async () => {
+        const { el } = await setupEditor(
+            unformat(`
+                <table class="table table-bordered o_table">
+                    <tbody>
+                        <tr>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                        </tr>
+                        <tr>
+                            <td class="a o_selected_td" colspan="3"><p>[]<br></p></td>
+                        </tr>
+                    </tbody>
+                </table>`)
+        );
+        expect(getContent(el)).toBe(
+            unformat(`
+                <p data-selection-placeholder=""><br></p>
+                <table class="table table-bordered o_table">
+                    <tbody>
+                        <tr>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                            <td><p><br></p></td>
+                        </tr>
+                        <tr>
+                            <td class="a o_selected_td" colspan="3"><p o-we-hint-text='Type "/" for commands' class="o-we-hint">[]<br></p></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p data-selection-placeholder="" style="margin: -9px 0px 8px;"><br></p>`)
+        );
+
+        await expandToolbar();
+        await expectElementCount("button[name='mergeCells'].active", 1);
     });
 });
 
@@ -837,29 +913,10 @@ describe("unmerge cells option", () => {
                     </tbody>
                 </table>`)
         );
-        expect(getContent(el)).toBe(
-            unformat(`
-                <p data-selection-placeholder=""><br></p>
-                <table class="table table-bordered o_table">
-                    <tbody>
-                        <tr>
-                            <td class="a o_selected_td" rowspan="2"><p o-we-hint-text='Type "/" for commands' class="o-we-hint">[]<br></p></td>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                        </tr>
-                        <tr>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                        </tr>
-                    </tbody>
-                </table>
-                <p data-selection-placeholder="" style="margin: -9px 0px 8px;"><br></p>`)
-        );
 
         await expandToolbar();
-        await expectElementCount("button[name='mergeCells']", 0);
-        await expectElementCount("button[name='unmergeCells']", 1);
-        await click("button[name='unmergeCells']");
+        await expectElementCount("button[name='mergeCells'].active", 1);
+        await click("button[name='mergeCells']");
 
         expect(getContent(el)).toBe(
             unformat(`
@@ -897,28 +954,10 @@ describe("unmerge cells option", () => {
                     </tbody>
                 </table>`)
         );
-        expect(getContent(el)).toBe(
-            unformat(`
-                <p data-selection-placeholder=""><br></p>
-                <table class="table table-bordered o_table">
-                    <tbody>
-                        <tr>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                        </tr>
-                        <tr>
-                            <td class="a o_selected_td" colspan="3"><p o-we-hint-text='Type "/" for commands' class="o-we-hint">[]<br></p></td>
-                        </tr>
-                    </tbody>
-                </table>
-                <p data-selection-placeholder="" style="margin: -9px 0px 8px;"><br></p>`)
-        );
 
         await expandToolbar();
-        await expectElementCount("button[name='mergeCells']", 0);
-        await expectElementCount("button[name='unmergeCells']", 1);
-        await click("button[name='unmergeCells']");
+        await expectElementCount("button[name='mergeCells'].active", 1);
+        await click("button[name='mergeCells']");
 
         expect(getContent(el)).toBe(
             unformat(`
@@ -957,29 +996,10 @@ describe("unmerge cells option", () => {
                     </tbody>
                 </table>`)
         );
-        expect(getContent(el)).toBe(
-            unformat(`
-                <p data-selection-placeholder=""><br></p>
-                <table class="table table-bordered o_table">
-                    <tbody>
-                        <tr>
-                            <td class="a o_selected_td" rowspan="2"><p>a[]</p><p>b</p></td>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                        </tr>
-                        <tr>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                        </tr>
-                    </tbody>
-                </table>
-                <p data-selection-placeholder="" style="margin: -9px 0px 8px;"><br></p>`)
-        );
 
         await expandToolbar();
-        await expectElementCount("button[name='mergeCells']", 0);
-        await expectElementCount("button[name='unmergeCells']", 1);
-        await click("button[name='unmergeCells']");
+        await expectElementCount("button[name='mergeCells'].active", 1);
+        await click("button[name='mergeCells']");
 
         expect(getContent(el)).toBe(
             unformat(`
@@ -1017,28 +1037,10 @@ describe("unmerge cells option", () => {
                     </tbody>
                 </table>`)
         );
-        expect(getContent(el)).toBe(
-            unformat(`
-                <p data-selection-placeholder=""><br></p>
-                <table class="table table-bordered o_table">
-                    <tbody>
-                        <tr>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                            <td><p><br></p></td>
-                        </tr>
-                        <tr>
-                            <td class="a o_selected_td" colspan="3"><p>a[]</p><p>b</p></td>
-                        </tr>
-                    </tbody>
-                </table>
-                <p data-selection-placeholder="" style="margin: -9px 0px 8px;"><br></p>`)
-        );
 
         await expandToolbar();
-        await expectElementCount("button[name='mergeCells']", 0);
-        await expectElementCount("button[name='unmergeCells']", 1);
-        await click("button[name='unmergeCells']");
+        await expectElementCount("button[name='mergeCells'].active", 1);
+        await click("button[name='mergeCells']");
 
         expect(getContent(el)).toBe(
             unformat(`
