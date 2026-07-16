@@ -66,15 +66,6 @@ const enterSelectionPoint = ({ anchorNode: node, anchorOffset: offset }, marker)
     }
     return node;
 };
-/**
- * Helper for { @see insert }. Return true if the empty node should be filled,
- * false otherwise.
- *
- * @param {Node} node
- * @returns {boolean}
- */
-const shouldFillEmpty = (node) =>
-    isBlock(node) && closestElement(node, "[contenteditable]")?.contentEditable !== "false";
 
 /**
  * @typedef {Object} DomShared
@@ -88,12 +79,12 @@ const shouldFillEmpty = (node) =>
  */
 
 /**
- * @typedef {((insertedNodes: Node[]) => void)[]} on_inserted_handlers
  * @typedef {((el: HTMLElement) => void)[]} on_will_set_tag_handlers
  * @typedef {((nodesToInsert: Node[]) => container)[]} on_will_insert_handlers
  *
  * @typedef {((fragment: DocumentFragment) => DocumentFragment)[]} fragment_to_insert_processors
  * @typedef {((element: HTMLElement, isFirst: boolean) => Element)[]} edge_block_to_unwrap_processors
+ * @typedef {((insertedNodes: Node[]) => void)[]} inserted_content_processors
  *
  * @typedef {((parent: HTMLElement, blockToInsert: HTMLElement) => boolean | void)[]} is_parent_compatible_for_insertion_predicates
  * @typedef {((blockToInsert: HTMLElement, referenceBlock: HTMLElement) => boolean | void)[]} should_unwrap_edge_block_to_insert_predicates
@@ -125,12 +116,27 @@ export class DomPlugin extends Plugin {
                 isAvailable: isHtmlContentSupported,
             },
         ],
-        /** Handlers */
+        /** Processors */
+        inserted_content_processors: (insertedContent) => {
+            // Remove trailing line breaks.
+            getConnectedParents(insertedContent).forEach(cleanTrailingBR);
+            insertedContent = insertedContent.filter((node) => node.isConnected);
+            // Empty blocks at the inserted edges must contain a BR so the browser
+            // can place the cursor inside them after insertion.
+            const shouldFillEmpty = (node) =>
+                isBlock(node) &&
+                closestElement(node, "[contenteditable]")?.contentEditable !== "false";
+            [firstLeaf(insertedContent[0]), lastLeaf(insertedContent.at(-1))]
+                .filter(shouldFillEmpty)
+                .forEach(fillEmpty);
+            return insertedContent;
+        },
         clean_for_save_processors: (root) => {
             this.removeEmptyClassAndStyleAttributes(root);
             return root;
         },
         clipboard_content_processors: this.removeEmptyClassAndStyleAttributes.bind(this),
+        /** Predicates */
         is_functional_empty_node_predicates: (node) => {
             if (isSelfClosingElement(node) || isEditorTab(node)) {
                 return true;
@@ -345,32 +351,18 @@ export class DomPlugin extends Plugin {
             }
             isFirst = false;
         }
-
-        this.trigger("on_inserted_handlers", insertedContent);
-
-        // 3. Clean up.
-        // ============
-
-        // Remove the marker we may have inserted to help with insertion.
         marker.remove();
-        // Remove trailing line breaks.
-        getConnectedParents(insertedContent).forEach(cleanTrailingBR);
-        insertedContent = insertedContent.filter((node) => node.isConnected);
-        if (!insertedContent.length) {
-            return [];
-        }
-        // Empty blocks at the inserted edges must contain a BR so the browser
-        // can place the cursor inside them after insertion.
-        const [firstNode, lastNode] = [insertedContent[0], insertedContent.at(-1)];
-        [firstLeaf(firstNode), lastLeaf(lastNode)].filter(shouldFillEmpty).forEach(fillEmpty);
 
-        // 4. Move the selection after the insertion.
+        insertedContent = this.processThrough("inserted_content_processors", insertedContent);
+
+        // 3. Move the selection after the insertion.
         // ==========================================
 
-        const elementToEnter = this.findElementToEnterAfterInsert(lastNode);
+        const lastNode = insertedContent.at(-1);
+        const elementToEnter = lastNode && this.findElementToEnterAfterInsert(lastNode);
         if (elementToEnter) {
             this.dependencies.selection.setCursorEnd(elementToEnter);
-        } else {
+        } else if (lastNode) {
             this.dependencies.selection.setSelectionAfter(lastNode, { normalize: false });
         }
 
