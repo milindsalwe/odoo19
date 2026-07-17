@@ -197,7 +197,7 @@ class CalendarEvent(models.Model):
     )
     show_as = fields.Selection(
         [('free', 'Available'),
-         ('busy', 'Busy')], 'Show as', compute='_compute_show_as', readonly=False, required=True, store=True,
+         ('busy', 'Busy')], 'Show as', compute='_compute_show_as', readonly=False, store=True,
         help="If the time is shown as 'busy', this event will be visible to other people with either the full \
         information or simply 'busy' written depending on its privacy. Use this option to let other people know \
         that you are unavailable during that period of time. \n If the event is shown as 'free', other users know \
@@ -567,6 +567,7 @@ class CalendarEvent(models.Model):
         undesired complexities. Then draft recurrent events are not supported."""
         for event in self:
             if event.is_draft and event.recurrency:
+                print("there will be an error with the new constraint")
                 raise ValidationError(_('A recurring event cannot be a draft.'))
 
     @api.depends('recurrence_id', 'recurrency')
