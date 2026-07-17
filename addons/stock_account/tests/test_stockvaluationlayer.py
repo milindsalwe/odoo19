@@ -505,6 +505,23 @@ class TestStockValuationAVCO(TestStockValuationCommon):
         self.assertAlmostEqual(self.product.total_value, 25.33)
         self.assertEqual(self.product.qty_available, 2)
 
+    def test_revalue_move(self):
+        """ Revaluing a move only brings the difference of its value: its
+        quantity is already part of the standard price """
+        self._make_in_move(self.product, 10, unit_cost=10)
+        move = self._make_in_move(self.product, 10, unit_cost=20)
+        self.assertEqual(self.product.standard_price, 15)
+
+        self.env['product.value'].with_context(
+            std_price_incremental_recompute=True,
+        ).create({
+            'move_id': move.id,
+            'value': 220,
+            'company_id': self.company.id,
+        })
+        self.assertEqual(self.product.standard_price, 16)
+        self.assertEqual(self.product.total_value, 320)
+
 
 class TestStockValuationFIFO(TestStockValuationCommon):
     @classmethod

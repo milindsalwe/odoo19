@@ -663,29 +663,6 @@ class ProductProduct(models.Model):
             if cost_method == 'standard':
                 continue
 
-            if extra_value is not None and extra_quantity is not None:
-                products_with_incremental_recompute = (
-                    self.env['product.product'].concat(*extra_value.keys()) & products
-                ).sudo().with_context(
-                    allowed_company_ids=self.env.company.ids
-                )._with_valuation_context()
-                products_with_incremental_recompute.fetch(['qty_available'])
-                for product in products_with_incremental_recompute:
-                    added_value = extra_value.get(product)
-                    added_qty = extra_quantity.get(product)
-                    previous_qty = product.qty_available - added_qty
-                    if (
-                            product.uom_id.compare(previous_qty, 0) > 0
-                            and product.uom_id.compare(product.qty_available, 0) > 0
-                    ):
-                        new_avg_cost = (previous_qty * product.standard_price + added_value) / product.qty_available
-                    elif not product.uom_id.is_zero(added_qty):
-                        new_avg_cost = added_value / added_qty
-                    else:
-                        continue
-                    product.with_context(disable_auto_revaluation=True).sudo().standard_price = new_avg_cost
-                products = products - products_with_incremental_recompute
-
             if cost_method == 'fifo':
                 for product in products:
                     qty_available = product._with_valuation_context().qty_available
@@ -696,7 +673,32 @@ class ProductProduct(models.Model):
                             product.sudo().with_context(disable_auto_revaluation=True).standard_price = last_in_price_unit
 
             elif cost_method == 'average':
-                new_standard_price_by_product = self._run_average_batch(force_recompute=True)[0]
+                if extra_value is not None and extra_quantity is not None:
+                    products_with_incremental_recompute = (
+                        self.env['product.product'].concat(*extra_value.keys()) & products
+                    ).sudo().with_context(
+                        allowed_company_ids=self.env.company.ids
+                    )._with_valuation_context()
+                    products_with_incremental_recompute.fetch(['qty_available'])
+                    incrementally_recomputed = self.env['product.product']
+                    for product in products_with_incremental_recompute:
+                        added_value = extra_value.get(product)
+                        added_qty = extra_quantity.get(product)
+                        previous_qty = product.qty_available - added_qty
+                        if (
+                                product.uom_id.compare(previous_qty, 0) > 0
+                                and product.uom_id.compare(product.qty_available, 0) > 0
+                        ):
+                            new_avg_cost = (previous_qty * product.standard_price + added_value) / product.qty_available
+                        elif not product.uom_id.is_zero(added_qty):
+                            new_avg_cost = added_value / added_qty
+                        else:
+                            continue
+                        product.with_context(disable_auto_revaluation=True).sudo().standard_price = new_avg_cost
+                        incrementally_recomputed |= product
+                    products = products - incrementally_recomputed
+
+                new_standard_price_by_product = products._run_average_batch(force_recompute=True)[0]
                 for product in products:
                     if product.id in new_standard_price_by_product:
                         product.with_context(disable_auto_revaluation=True).sudo().standard_price = new_standard_price_by_product[product.id]

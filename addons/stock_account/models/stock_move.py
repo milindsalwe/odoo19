@@ -311,11 +311,12 @@ class StockMove(models.Model):
                                 move.product_id.display_name))
                         lots_to_recompute.update(move.move_line_ids.lot_id.ids)
                 if move.is_in:
+                    previous_value = move.value
                     move.value = move.sudo()._get_value()
                     if self.env.context.get('std_price_incremental_recompute') and move.product_id.is_storable:
                         # fast path: add extra_value/extra_qty to standard price (only realtime)
-                        extra_value_by_product[move.product_id] += move.value
-                        extra_qty_by_product[move.product_id] += move._get_valued_qty()
+                        extra_value_by_product[move.product_id] += move.value - previous_value
+                        extra_qty_by_product[move.product_id] += 0 if previous_value else move._get_valued_qty()
                     continue
                 # Outgoing moves
                 if not move._is_out():
