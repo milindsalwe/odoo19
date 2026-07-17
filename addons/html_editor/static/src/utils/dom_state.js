@@ -1,6 +1,6 @@
 import { isBlock } from "./blocks";
 import { CTGROUPS, CTYPES, ctypeToString } from "./content_types";
-import { isInPre, isVisible, isWhitespace, whitespace } from "./dom_info";
+import { isInPre, isNotEditableNode, isVisible, isWhitespace, whitespace } from "./dom_info";
 import {
     PATH_END_REASONS,
     ancestors,
@@ -125,13 +125,13 @@ export function prepareUpdate(...args) {
 
 export const leftLeafOnlyNotBlockPath = createDOMPathGenerator(DIRECTIONS.LEFT, {
     leafOnly: true,
-    stopTraverseFunction: isBlock,
+    stopTraverseFunction: (node) => isNotEditableNode(node) || isBlock(node),
     stopFunction: isBlock,
 });
 
 const rightLeafOnlyNotBlockPath = createDOMPathGenerator(DIRECTIONS.RIGHT, {
     leafOnly: true,
-    stopTraverseFunction: isBlock,
+    stopTraverseFunction: (node) => isNotEditableNode(node) || isBlock(node),
     stopFunction: isBlock,
 });
 
