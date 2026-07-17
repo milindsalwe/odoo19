@@ -332,7 +332,7 @@ class StockMove(models.Model):
                 # methods replaying from the incoming move's date is enough.
                 if product.cost_method != 'fifo':
                     continue
-                oversold_stack = product._run_fifo_get_stack(at_date=move.date - timedelta(seconds=1), allow_negative=True)[0]
+                oversold_stack = product._get_fifo_stack(at_date=move.date - timedelta(seconds=1), allow_negative=True)[0]
                 oversold_moves = self.env['stock.move'].concat(oversold_stack).filtered(lambda m: m.is_out)
                 if oversold_moves:
                     recompute_date = min(recompute_date, *oversold_moves.mapped('date'))
