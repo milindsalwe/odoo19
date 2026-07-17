@@ -29,6 +29,14 @@ class EmployeeBase(models.AbstractModel):
             res = [('id', '=', employee.id), '|', ('company_id', '=', False), ('company_id', '=', employee.company_id.id)]
         return res
 
+    def _get_expense_managers(self):
+        # sudo() to avoid multi-company access issues in employee's hierarchy
+        self_sudo = self.sudo()
+        return (
+            self_sudo.expense_manager_id
+            | self_sudo.parent_id.user_id
+            | self_sudo.department_id.manager_id.user_id
+        )
 
 class Employee(models.Model):
     _inherit = 'hr.employee'
@@ -65,7 +73,6 @@ class Employee(models.Model):
 
     def _get_user_m2o_to_empty_on_archived_employees(self):
         return super()._get_user_m2o_to_empty_on_archived_employees() + ['expense_manager_id']
-
 
 class EmployeePublic(models.Model):
     _inherit = 'hr.employee.public'
