@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-20 07:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_attendance
+#: model:ir.module.module,description:base.module_hr_attendance
+msgid ""
+"\n"
+"This module aims to manage employee's attendances.\n"
+"==================================================\n"
+"\n"
+"Keeps account of the attendances of the employees on the basis of the\n"
+"actions(Check in/Check out) performed by them.\n"
+msgstr ""
+"\n"
+"Este módulo tiene como objetivo gestionar la asistencia de los empleados.\n"
+"==================================================\n"
+"\n"
+"Lleva el número de asistencias de los empleados según las acciones que "
+"realicen (como registrar su entrada o salida).\n"
+
+#. module: hr_attendance
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
+#: model:ir.module.module,shortdesc:base.module_hr_attendance
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
+#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
+msgid "Attendances"
+msgstr "Asistencias"
+
+#. module: hr_attendance
+#: model:ir.module.module,summary:base.module_hr_attendance
+msgid "Track employee attendance"
+msgstr "Seguimiento de la asistencias de los empleados"
 
 #. module: hr_attendance
 #. odoo-python
@@ -459,18 +494,6 @@ msgstr "Asistencia: registrar la salida de los empleados automáticamente"
 #: model:ir.actions.server,name:hr_attendance.hr_attendance_absence_cron_ir_actions_server
 msgid "Attendance: Detect Absences for employees"
 msgstr "Asistencia: detectar empleados ausentes"
-
-#. module: hr_attendance
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
-#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-msgid "Attendances"
-msgstr "Asistencias"
 
 #. module: hr_attendance
 #. odoo-python
@@ -2794,36 +2817,3 @@ msgstr ""
 #: code:addons/hr_attendance/static/src/public_kiosk/public_kiosk_app.xml:0
 msgid "with optional PIN code"
 msgstr "con código PIN opcional"
-
-#~ msgid "e.g. John Doe"
-#~ msgstr "p. ej. John Doe"
-
-#~ msgid "Start"
-#~ msgstr "Iniciar"
-
-#~ msgid "Starting time should be before end time."
-#~ msgstr "La hora de inicio debe ser antes de la hora de finalización."
-
-#~ msgid "Stop"
-#~ msgstr "Detener"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mensajes del sitio web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Historial de comunicación del sitio web"
-
-#~ msgid ""
-#~ "Automatically Check-Out Employees based on their working schedule with an "
-#~ "additional tolerance. Does not apply to employees with a flexible working "
-#~ "schedule."
-#~ msgstr ""
-#~ "Registrar automáticamente la salida de los empleados en función de su "
-#~ "horario de trabajo con una tolerancia adicional. Esto no aplica para "
-#~ "empleados con un horario laboral flexible."
-
-#~ msgid "Check IN"
-#~ msgstr "Entrada"
-
-#~ msgid "Check OUT"
-#~ msgstr "Salida"

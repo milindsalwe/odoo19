@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-18 18:24+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Korean <https://translate.odoo.com/projects/odoo-master/web/"
@@ -27,6 +27,21 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: web
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+
+#. module: web
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -813,12 +828,6 @@ msgstr "전체"
 #: code:addons/web/static/src/webclient/navbar/navbar.xml:0
 msgid "All Apps"
 msgstr "모든 앱"
-
-#. module: web
-#. odoo-javascript
-#: code:addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.js:0
-msgid "All day"
-msgstr "종일"
 
 #. module: web
 #. odoo-javascript
@@ -27322,86 +27331,3 @@ msgstr ""
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "空"
 msgstr ""
-
-#~ msgid "Memory limit (in bytes)"
-#~ msgstr "메모리 제한 (바이트 단위)"
-
-#~ msgid "Memory profile"
-#~ msgstr "메모리 프로파일"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "세무 신고용 등록 번호입니다. 국가별로 지정된 형식을 기준으로 값을 검증합니"
-#~ "다. 협력사가 과세 대상이 아닌 경우에는 '/'를 입력하세요."
-
-#~ msgid "Custom"
-#~ msgstr "사용자 지정"
-
-#~ msgid "Hue"
-#~ msgstr "색조"
-
-#~ msgid "Kanban: no action for type: %(type)s"
-#~ msgstr "칸반: 유형: %(type)s에 대한 작업 없음"
-
-#~ msgid "Model Record Rules"
-#~ msgstr "모델 레코드 규칙"
-
-#~ msgid "Opacity"
-#~ msgstr "불투명"
-
-#~ msgid "Record Rules"
-#~ msgstr "레코드 규칙"
-
-#~ msgid "Reset"
-#~ msgstr "초기화"
-
-#~ msgid "Saturation and brightness color picker."
-#~ msgstr "채도 및 밝기 색상 선택기."
-
-#~ msgid "Saturation: %(saturationLvl)s %. Brightness: %(brightnessLvl)s %"
-#~ msgstr "채도: %(saturationLvl)s%. 밝기: %(brightnessLvl)s%"
-
-#~ msgid "Solid"
-#~ msgstr "고체"
-
-#~ msgid ""
-#~ "Use up and down arrow keys to adapt the brightness. Use left and right "
-#~ "arrow keys to adapt the saturation. Press the Control or Command key at "
-#~ "the same time to have finer control."
-#~ msgstr ""
-#~ "위아래 화살표 키를 이용하여 밝기를 조절하고, 좌우 화살표 키를 사용하여 채"
-#~ "도를 조절할 수 있습니다. Ctrl 키와 Command 키를 동시에 누르면 더욱 정교하"
-#~ "게 조정할 수 있습니다."
-
-#~ msgid "hex"
-#~ msgstr "헥사"
-
-#~ msgid "Autosave"
-#~ msgstr "자동 저장"
-
-#~ msgid ""
-#~ "If checked, the record will be saved immediately when the field is "
-#~ "modified."
-#~ msgstr "이 옵션을 선택하면 필드가 수정될 때 기록이 즉시 저장됩니다."
-
-#~ msgid "Invalid data"
-#~ msgstr "잘못된 데이터"
-
-#~ msgid "No settings found"
-#~ msgstr "설정 없음"
-
-#~ msgid ""
-#~ "Pie chart cannot mix positive and negative numbers. Try to change your "
-#~ "domain to only display positive results"
-#~ msgstr ""
-#~ "원형 차트는 양수와 음수를 혼합할 수 없습니다. 긍정적인 결과만 표시하도록 "
-#~ "도메인을 변경하십시오."
-
-#~ msgid "Try searching for another keyword"
-#~ msgstr "다른 키워드로 검색해 보세요"
-
-#~ msgid "props.placeholder"
-#~ msgstr "props.placeholder"

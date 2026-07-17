@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:30+0000\n"
 "PO-Revision-Date: 2026-06-21 15:11+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -21,6 +21,16 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: payment_paypal
+#: model:ir.module.module,summary:base.module_payment_paypal
+msgid "An American payment provider for online payments all over the world."
+msgstr "美國支付服務提供商，提供全球在線支付服務。"
+
+#. module: payment_paypal
+#: model:ir.module.module,shortdesc:base.module_payment_paypal
+msgid "Payment Provider: Paypal"
+msgstr "付款服務商：PayPal"
 
 #. module: payment_paypal
 #: model_terms:ir.ui.view,arch_db:payment_paypal.payment_provider_form
@@ -109,6 +119,7 @@ msgstr ""
 
 #. module: payment_paypal
 #: model:ir.model.fields,field_description:payment_paypal.field_payment_transaction__paypal_type
+#: model_terms:ir.ui.view,arch_db:payment_paypal.payment_transaction_form
 msgid "PayPal Transaction Type"
 msgstr "PayPal 交易類型"
 
@@ -187,6 +198,3 @@ msgstr "網絡鈎子識別碼"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "必須使用 HTTPS 連線，才可產生網絡鈎子。"
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "如何設定您的Paypal帳戶？"

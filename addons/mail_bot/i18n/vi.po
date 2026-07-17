@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-21 14:56+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-master/"
@@ -22,6 +22,16 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mail_bot
+#: model:ir.module.module,summary:base.module_mail_bot
+msgid "Add OdooBot in discussions"
+msgstr "Thêm OdooBot trong các cuộc thảo luận"
+
+#. module: mail_bot
+#: model:ir.module.module,shortdesc:base.module_mail_bot
+msgid "OdooBot"
+msgstr "OdooBot"
 
 #. module: mail_bot
 #. odoo-python
@@ -96,8 +106,8 @@ msgid ""
 "ask: %(command_start)sstart the tour%(command_end)s."
 msgstr ""
 "Tôi không có đủ trí thông minh để trả lời câu hỏi của bạn.%(new_line)sĐể làm "
-"theo hướng dẫn của tôi, hãy hỏi: %(command_start)sbắt đầu tour%(command_end)"
-"s."
+"theo hướng dẫn của tôi, hãy hỏi: %(command_start)sbắt đầu tour%"
+"(command_end)s."
 
 #. module: mail_bot
 #: model:ir.model.fields,field_description:mail_bot.field_discuss_channel__id
@@ -219,9 +229,9 @@ msgid ""
 "him%(bold_end)s. Write %(command_start)s@OdooBot%(command_end)s and select "
 "me."
 msgstr ""
-"Xin lỗi tôi không để ý. Để thu hút sự chú ý của ai đó, hãy %(bold_start)"
-"sping người đó%(bold_end)s. Viết %(command_start)s@OdooBot%(command_end)s và "
-"chọn tôi."
+"Xin lỗi tôi không để ý. Để thu hút sự chú ý của ai đó, hãy %"
+"(bold_start)sping người đó%(bold_end)s. Viết %(command_start)s@OdooBot%"
+"(command_end)s và chọn tôi."
 
 #. module: mail_bot
 #. odoo-python
@@ -256,14 +266,6 @@ msgstr ""
 #. module: mail_bot
 #. odoo-python
 #: code:addons/mail_bot/models/mail_bot.py:0
-msgid "This is a temporary canned response to see how canned responses work."
-msgstr ""
-"Đây là câu trả lời soạn sẵn tạm thời để xem cách hoạt động của các câu trả "
-"lời soạn sẵn."
-
-#. module: mail_bot
-#. odoo-python
-#: code:addons/mail_bot/models/mail_bot.py:0
 msgid ""
 "To %(bold_start)ssend an attachment%(bold_end)s, click on the %"
 "(paperclip_icon)s icon and select a file."
@@ -294,8 +296,8 @@ msgid ""
 msgstr ""
 "Rất tiếc, tôi chỉ là bot 😞, nên hiểu biết còn hạn chế! Nếu bạn muốn được "
 "trợ giúp khám phá sản phẩm của chúng tôi, vui lòng tham khảo %"
-"(document_link_start)stài liệu%(document_link_end)s hoặc %(slides_link_start)"
-"svideo%(slides_link_end)s."
+"(document_link_start)stài liệu%(document_link_end)s hoặc %"
+"(slides_link_start)svideo%(slides_link_end)s."
 
 #. module: mail_bot
 #: model:ir.model,name:mail_bot.model_res_users

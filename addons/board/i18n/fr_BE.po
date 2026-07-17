@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo 9.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-11 13:55+0000\n"
+"POT-Creation-Date: 2026-07-16 14:20+0000\n"
 "PO-Revision-Date: 2015-09-07 16:41+0000\n"
 "Last-Translator: Martin Trigaux\n"
 "Language-Team: French (Belgium) (http://www.transifex.com/odoo/odoo-9/"
@@ -17,6 +17,26 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: board
+#: model:ir.module.module,description:base.module_board
+msgid ""
+"\n"
+"Lets the user create a custom dashboard.\n"
+"========================================\n"
+"\n"
+"Allows users to create custom dashboard.\n"
+msgstr ""
+
+#. module: board
+#: model:ir.module.module,summary:base.module_board
+msgid "Build your own dashboards"
+msgstr ""
+
+#. module: board
+#: model:ir.module.module,shortdesc:base.module_board
+msgid "Dashboards"
+msgstr ""
 
 #. module: board
 #. odoo-javascript

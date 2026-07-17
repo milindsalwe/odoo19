@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-21 21:19+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -24,6 +24,62 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: lunch
+#: model:ir.module.module,description:base.module_lunch
+msgid ""
+"\n"
+"The base module to manage lunch.\n"
+"================================\n"
+"\n"
+"Many companies order sandwiches, pizzas and other, from usual vendors, for "
+"their employees to offer them more facilities.\n"
+"\n"
+"However lunches management within the company requires proper administration "
+"especially when the number of employees or vendors is important.\n"
+"\n"
+"The “Lunch Order” module has been developed to make this management easier "
+"but also to offer employees more tools and usability.\n"
+"\n"
+"In addition to a full meal and vendor management, this module offers the "
+"possibility to display warning and provides quick order selection based on "
+"employee’s preferences.\n"
+"\n"
+"If you want to save your employees' time and avoid them to always have coins "
+"in their pockets, this module is essential.\n"
+msgstr ""
+"\n"
+"Modul standar untuk mengelola makan siang.\n"
+"================================\n"
+"\n"
+"Banyak perusahaan memesan sandwich, pizza dan lainnya, biasanya dari vendor "
+"yang sama, untuk melengkapi fasilitas perusahaan bagi karyawan mereka.\n"
+"\n"
+"Namun manajemen makan siang perusahaan membutuhkan administrasi yang tepat "
+"terutama bila terdapat banyak jumlah karyawan atau vendor.\n"
+"\n"
+"Modul “Makan Siang” telah dikembangkan agar pengelolaan ini lebih mudah "
+"sambil tetap menawarkan karyawan lebih banyak alat dan kegunaan.\n"
+"\n"
+"Selain manajemen makanan dan vendor, modul ini juga menawarkan pilihan untuk "
+"menampilkan peringatan dan menyediakan pilihan cepat berdasarkan preferensi "
+"karyawan.\n"
+"\n"
+"Bila Anda ingin menghemat waktu karyawan Anda dan membantu mereka agar lebih "
+"cashless, modul ini sangat penting\n"
+
+#. module: lunch
+#: model:ir.module.module,summary:base.module_lunch
+msgid "Handle lunch orders of your employees"
+msgstr "Menangani pemesanan makan siang untuk karyawan Anda"
+
+#. module: lunch
+#: model:ir.module.module,shortdesc:base.module_lunch
+#: model:ir.ui.menu,name:lunch.menu_lunch
+#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
+#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
+msgid "Lunch"
+msgstr "Makan siang"
 
 #. module: lunch
 #: model_terms:lunch.product,description:lunch.product_temaki
@@ -1130,13 +1186,6 @@ msgid "Locations"
 msgstr "Lokasi"
 
 #. module: lunch
-#: model:ir.ui.menu,name:lunch.menu_lunch
-#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
-#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
-msgid "Lunch"
-msgstr "Makan siang"
-
-#. module: lunch
 #: model:ir.model,name:lunch.model_lunch_alert
 msgid "Lunch Alert"
 msgstr "Makan Siang Alert"
@@ -1254,32 +1303,32 @@ msgid "Lunch: Supplier Order"
 msgstr "Makan Siang: Pesanan Pemasok"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_alert_cron_sa_241
+#: model:ir.actions.server,name:lunch.lunch_alert_cron_sa_239
 msgid "Lunch: alert chat notification (Alert for Office 3)"
 msgstr "Makan Siang: notifikasi chat pengingat (Pengingat untuk Kantor 3)"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_242
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_240
 msgid "Lunch: send automatic email to Coin gourmand"
 msgstr "Makan Siang: kirim email otomatis ke Coin gourmand"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_237
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_235
 msgid "Lunch: send automatic email to Lunch Supplier"
 msgstr "Makan Siang: kirim email otomatis ke Pemasok Makan Siang"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_243
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_241
 msgid "Lunch: send automatic email to Pizza Inn"
 msgstr "Makan Siang: kirim email otomatis ke Pizza Inn"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_245
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_243
 msgid "Lunch: send automatic email to Sushi Shop"
 msgstr "Makan Siang: kirim email otomatis ke Toko Sushi"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_244
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_242
 msgid "Lunch: send automatic email to The Corner"
 msgstr "Makan Siang: kirim email otomatis ke The Corner"
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-20 06:24+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -20,6 +20,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mail_group
+#: model:ir.module.module,description:base.module_mail_group
+msgid ""
+"\n"
+"Manage your mailing lists from Odoo.\n"
+msgstr ""
+"\n"
+"Kelola mailing list dari Odoo.\n"
+
+#. module: mail_group
+#: model:ir.model,name:mail_group.model_mail_group
+#: model:ir.module.module,shortdesc:base.module_mail_group
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
+msgid "Mail Group"
+msgstr "Kelompok Email"
+
+#. module: mail_group
+#: model:ir.module.module,summary:base.module_mail_group
+msgid "Manage your mailing lists"
+msgstr "Kelola mailing list Anda"
 
 #. module: mail_group
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_list
@@ -816,12 +837,6 @@ msgid "Local-part based incoming detection"
 msgstr "Local-part based incoming detection"
 
 #. module: mail_group
-#: model:ir.model,name:mail_group.model_mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
-msgid "Mail Group"
-msgstr "Kelompok Email"
-
-#. module: mail_group
 #: model:res.groups,name:mail_group.group_mail_group_manager
 msgid "Mail Group Administrator"
 msgstr "Administrator Kelompok Email"
@@ -1110,7 +1125,8 @@ msgstr "Hanya anggota yang dapat mengirimkan email ke mailing list."
 #. odoo-python
 #: code:addons/mail_group/models/mail_group.py:0
 msgid "Only selected groups of users can send email to the mailing list."
-msgstr "Hanya kelompok user terpilih yang dapat mengirim email ke mailing list."
+msgstr ""
+"Hanya kelompok user terpilih yang dapat mengirim email ke mailing list."
 
 #. module: mail_group
 #: model_terms:ir.ui.view,arch_db:mail_group.messages_short
@@ -1526,7 +1542,8 @@ msgstr "Batalkan Langganan:"
 #: model_terms:ir.actions.act_window,help:mail_group.mail_group_message_action
 msgid ""
 "When people send an email to the alias of the list, they will appear here."
-msgstr "Saat orang mengirimkan email ke alias list, mereka akan muncul di sini."
+msgstr ""
+"Saat orang mengirimkan email ke alias list, mereka akan muncul di sini."
 
 #. module: mail_group
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_message_view_form

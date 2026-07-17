@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-20 08:24+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -29,6 +29,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "在庫"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4586,21 +4607,6 @@ msgstr "ルールの設定が無効です。以下のルールは無限ループ
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "棚卸資産数量"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "在庫"
 
 #. module: stock
 #. odoo-python
@@ -11712,256 +11718,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} 出荷オーダ (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "日付を選択"
-
-#~ msgid "Location Barcode"
-#~ msgstr "ロケーションバーコード"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "プロダクトカテゴリMixin"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "在庫数量履歴"
-
-#~ msgid "Andrwep"
-#~ msgstr "アントワープ"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "デモ表示名"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "発送管理システム"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "配送予定"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "このチェックボックスにチェックを入れると、Odooは検証時に自動的に受付レポー"
-#~ "トを表示します(割り当てる移動がある場合)"
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%sが選択されていないか、または出荷オーダが選択されています。"
-
-#~ msgid "Print Label"
-#~ msgstr "ラベル印刷"
-
-#~ msgid "Reason"
-#~ msgstr "理由"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "検証時に入荷レポートを表示"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "在庫入荷レポート"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "このレポートは同時に完了および未完了%s用に使用することはできません。"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr "運送管理: 車両や配送業者で梱包を管理します。"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "入荷レポートを使用"
-
-#~ msgid "View and allocate received quantities"
-#~ msgstr "入荷数量を参照して割当"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>1すべての商品を引当できませんでし"
-#~ "た。 '在庫を確認' ボタンをクリックして、プロダクトの引当を試みてください。"
-
-#~ msgid "Check Availability"
-#~ msgstr "在庫を確認"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "クリックまたはエンターキーを押して説明を追加します。"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "DHLで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "DHLで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Easypostで配送費用計算し出荷"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Envia.comで送料を計算し、発送する"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "FedExで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "FedExで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Sendcloudで配送費用計算し出荷"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "配送コストを計算し、Shiprocketで配送します。"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "送料を計算し、Starshipitで発送します。"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "UPSで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "UPSで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "USPSで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "USPSで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "bpostで配送費用を計算し発送します"
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHLコネクタ"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Expressコネクター"
-
-#~ msgid "Default Return Name"
-#~ msgstr "デフォルト返品名"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "デモ住所および名前"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypostコネクター"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com コネクタ"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedExコネクター"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "シリアル/ロットを生成する"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "シリアル/ロットをインポートする"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "在庫状況をチェックするものはありません。"
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "このドキュメントを返送小包の中に入れてください。<br/>\n"
-#~ "　　　　　　　　小包は以下の住所にお送り下さい："
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloudコネクター"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "配送コネクター"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocketコネクタ"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipitコネクタ"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "\"在庫を確認\"  ボタンを表示するかどうかを計算するために使用される技術"
-#~ "フィールド。"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPSコネクター"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPSコネクター"
-
-#~ msgid "Website Messages"
-#~ msgstr "ウェブサイトメッセージ"
-
-#~ msgid "Website communication history"
-#~ msgstr "ウェブサイト通信履歴"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpostコネクター"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "デモロット/シリアル番号"
-
-#~ msgid "Demo Product"
-#~ msgstr "デモプロダクト"
-
-#~ msgid "Final Location"
-#~ msgstr "最終ロケーション"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "この処理は、中間ロケーションにプロダクトを運びます。しかし、この処理は、移"
-#~ "動先ロケーションをターゲットとした処理の連鎖の一部です。"
-
-#~ msgid "On hand:"
-#~ msgstr "手持在庫:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "実際数量"

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:20+0000\n"
 "PO-Revision-Date: 2026-06-21 14:05+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -24,6 +24,45 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: calendar
+#: model:ir.module.module,description:base.module_calendar
+msgid ""
+"\n"
+"This is a full-featured calendar system.\n"
+"========================================\n"
+"\n"
+"It supports:\n"
+"------------\n"
+"    - Calendar of events\n"
+"    - Recurring events\n"
+"\n"
+"If you need to manage your meetings, you should install the CRM module.\n"
+msgstr ""
+"\n"
+"這是功能完整的日程表系統\n"
+"========================================\n"
+"\n"
+"支援:\n"
+"------------\n"
+"    - 約會排程\n"
+"    - 重複性事件\n"
+"\n"
+"如果您需要管理您的會議，您應該安裝 CRM 模組.\n"
+
+#. module: calendar
+#: model:ir.module.module,shortdesc:base.module_calendar
+#: model:ir.ui.menu,name:calendar.calendar_event_menu
+#: model:ir.ui.menu,name:calendar.mail_menu_calendar
+#: model:ir.ui.menu,name:calendar.menu_calendar_configuration
+#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
+msgid "Calendar"
+msgstr "日曆"
+
+#. module: calendar
+#: model:ir.module.module,summary:base.module_calendar
+msgid "Schedule employees' meetings"
+msgstr "安排員工會議"
 
 #. module: calendar
 #: model:ir.model.fields,field_description:calendar.field_res_partner__meeting_count
@@ -1184,14 +1223,6 @@ msgstr "按天"
 #: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_model.js:0
 msgid "Bye-bye, record!"
 msgstr "永別了，記錄！"
-
-#. module: calendar
-#: model:ir.ui.menu,name:calendar.calendar_event_menu
-#: model:ir.ui.menu,name:calendar.mail_menu_calendar
-#: model:ir.ui.menu,name:calendar.menu_calendar_configuration
-#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
-msgid "Calendar"
-msgstr "日曆"
 
 #. module: calendar
 #: model:ir.actions.act_window,name:calendar.action_calendar_alarm
@@ -2949,12 +2980,6 @@ msgstr "星期日"
 #. module: calendar
 #. odoo-javascript
 #: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
-msgid "Sync in progress..."
-msgstr ""
-
-#. module: calendar
-#. odoo-javascript
-#: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
 msgid "Sync is paused"
 msgstr ""
 
@@ -2981,6 +3006,12 @@ msgstr "將你的日曆與 Google 日曆同步"
 #: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 msgid "Synchronize your calendar with Outlook"
 msgstr "將你的日曆與 Outlook 同步"
+
+#. module: calendar
+#. odoo-javascript
+#: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
+msgid "Syncing"
+msgstr ""
 
 #. module: calendar
 #: model:ir.model.constraint,message:calendar.constraint_calendar_event_type_name_uniq
@@ -3091,12 +3122,6 @@ msgstr "此活動和以下活動"
 #: model:ir.model.fields.selection,name:calendar.selection__calendar_event__recurrence_update__self_only
 msgid "This event"
 msgstr "此活動"
-
-#. module: calendar
-#. odoo-javascript
-#: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
-msgid "This may take some time"
-msgstr ""
 
 #. module: calendar
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__thu
@@ -3437,179 +3462,3 @@ msgstr "{{ object.event_id.name }}：更新日期"
 #: model:mail.template,subject:calendar.calendar_template_meeting_update
 msgid "{{object.name}}: Event update"
 msgstr "{{object.name}}：活動更新"
-
-#~ msgid ""
-#~ "<div style=\"font-size: 13px; color: #374151;\">\n"
-#~ "    <t t-set=\"mail_tz\" t-value=\"object._get_mail_tz() or "
-#~ "ctx.get('mail_tz')\"/>\n"
-#~ "    <t t-set=\"event_name\" t-value=\"object.name or ''\"/>\n"
-#~ "    <t t-set=\"event_organizer\" t-value=\"object.user_id.name or ''\"/>\n"
-#~ "    <h1 style=\"font-size: 18px; font-weight: bold; color: #374151; "
-#~ "margin-bottom: 28px;\">\n"
-#~ "        Event canceled\n"
-#~ "        <img src=\"/calendar/static/src/img/times-circle.png\" "
-#~ "style=\"border:0; width: 24px; height: 24px; margin-left: 10px; text-"
-#~ "decoration:none; vertical-align: bottom;\"/>\n"
-#~ "    </h1>\n"
-#~ "    <p style=\"margin: 0;\">\n"
-#~ "        Hello,<br/>\n"
-#~ "        <span style=\"display: block; margin-top: 8px;\">\n"
-#~ "            This is to inform you that the event <strong t-"
-#~ "out=\"event_name or ''\">Follow-up for Project proposal</strong> <t t-"
-#~ "if=\"event_organizer\">organized by </t><t t-out=\"event_organizer or "
-#~ "''\">Colleen Diaz</t> has been canceled and removed from your calendar.\n"
-#~ "        </span>\n"
-#~ "    </p>\n"
-#~ "    <div style=\"margin: 32px 0 0;\">\n"
-#~ "        <h2 t-attf-style=\"margin-bottom: 12px; font-size: 14px; font-"
-#~ "weight: bold; color: {{user.company_id.email_secondary_color or "
-#~ "'#875A7B'}};\">Details</h2>\n"
-#~ "        <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" "
-#~ "style=\"font-size: 13px; color: #374151;\">\n"
-#~ "            <tr>\n"
-#~ "                <td style=\"width: 100px; color: #676F7B;\">Date &amp; "
-#~ "Time</td>\n"
-#~ "                <td style=\"font-weight: bold;\">\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='EEEE', "
-#~ "lang_code=object.env.lang)\">Tuesday</t>\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='d', "
-#~ "lang_code=object.env.lang)\">4</t>\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='MMMM y', "
-#~ "lang_code=object.env.lang)\">May 2021</t>\n"
-#~ "                    <t t-if=\"not object.allday\">\n"
-#~ "                        <t t-out=\"format_time(time=object.start, "
-#~ "tz=mail_tz, time_format='short', lang_code=object.env.lang)\">11:00 AM</"
-#~ "t>\n"
-#~ "                        <t t-if=\"mail_tz\">\n"
-#~ "                            <span style=\"font-size: 11px; font-weight: "
-#~ "normal;\">\n"
-#~ "                                (<t t-out=\"mail_tz or ''\">Europe/"
-#~ "Brussels</t>)\n"
-#~ "                            </span>\n"
-#~ "                        </t>\n"
-#~ "                    </t>\n"
-#~ "                </td>\n"
-#~ "            </tr>\n"
-#~ "            <tr t-if=\"not object.allday and object.duration\">\n"
-#~ "                <td style=\"width: 100px; padding-top: 6px; color: "
-#~ "#676F7B;\">Duration</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-out=\"('%dH%02d' % "
-#~ "(object.duration,round(object.duration*60)%60))\">0H30</t></td>\n"
-#~ "            </tr>\n"
-#~ "            <tr t-if=\"object.location\">\n"
-#~ "                <td style=\"width: 100px; padding-top: 6px; color: "
-#~ "#676F7B;\">Location</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-"
-#~ "out=\"object.location or ''\">Bruxelles</t></td>\n"
-#~ "            </tr>\n"
-#~ "        </table>\n"
-#~ "    </div>\n"
-#~ "    <p style=\"margin: 32px 0 0;\">\n"
-#~ "        If you have any questions or concerns, please feel free to "
-#~ "contact us. <br/>\n"
-#~ "        Best regards,\n"
-#~ "        <span style=\"display: block; margin-top: 8px;\">The Calendar "
-#~ "Team</span>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"font-size: 13px; color: #374151;\">\n"
-#~ "    <t t-set=\"mail_tz\" t-value=\"object._get_mail_tz() or "
-#~ "ctx.get('mail_tz')\"/>\n"
-#~ "    <t t-set=\"event_name\" t-value=\"object.name or ''\"/>\n"
-#~ "    <t t-set=\"event_organizer\" t-value=\"object.user_id.name or ''\"/>\n"
-#~ "    <h1 style=\"font-size: 18px; font-weight: bold; color: #374151; "
-#~ "margin-bottom: 28px;\">\n"
-#~ "        活動取消\n"
-#~ "        <img src=\"/calendar/static/src/img/times-circle.png\" "
-#~ "style=\"border:0; width: 24px; height: 24px; margin-left: 10px; text-"
-#~ "decoration:none; vertical-align: bottom;\"/>\n"
-#~ "    </h1>\n"
-#~ "    <p style=\"margin: 0;\">\n"
-#~ "        你好，<br/>\n"
-#~ "        <span style=\"display: block; margin-top: 8px;\">\n"
-#~ "            謹此通知你，「<strong t-out=\"event_name or ''\">專案項目提案"
-#~ "跟進</strong>」活動<t t-if=\"event_organizer\">（由 </t><t t-"
-#~ "out=\"event_organizer or ''\">Colleen Diaz</t><t t-"
-#~ "if=\"event_organizer\"> 安排）</t>已取消，並已從你的日曆移除。\n"
-#~ "        </span>\n"
-#~ "    </p>\n"
-#~ "    <div style=\"margin: 32px 0 0;\">\n"
-#~ "        <h2 t-attf-style=\"margin-bottom: 12px; font-size: 14px; font-"
-#~ "weight: bold; color: {{user.company_id.email_secondary_color or "
-#~ "'#875A7B'}};\">活動詳情</h2>\n"
-#~ "        <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" "
-#~ "style=\"font-size: 13px; color: #374151;\">\n"
-#~ "            <tr>\n"
-#~ "                <td style=\"width: 100px; color: #676F7B;\">日期及時間</"
-#~ "td>\n"
-#~ "                <td style=\"font-weight: bold;\">\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='MMMM y', "
-#~ "lang_code=object.env.lang)\">2021 年 5 月</t> \n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='d', "
-#~ "lang_code=object.env.lang)\">4 日</t>\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='EEEE', "
-#~ "lang_code=object.env.lang)\">星期二</t>\n"
-#~ "                    <t t-if=\"not object.allday\">\n"
-#~ "                        <t t-out=\"format_time(time=object.start, "
-#~ "tz=mail_tz, time_format='short', lang_code=object.env.lang)\">11:00 AM</"
-#~ "t>\n"
-#~ "                        <t t-if=\"mail_tz\">\n"
-#~ "                            <span style=\"font-size: 11px; font-weight: "
-#~ "normal;\">\n"
-#~ "                                (<t t-out=\"mail_tz or ''\">Europe/"
-#~ "Brussels</t>)\n"
-#~ "                            </span>\n"
-#~ "                        </t>\n"
-#~ "                    </t>\n"
-#~ "                </td>\n"
-#~ "            </tr>\n"
-#~ "            <tr t-if=\"not object.allday and object.duration\">\n"
-#~ "                <td style=\"width: 100px; padding-top: 6px; color: "
-#~ "#676F7B;\">時長</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-out=\"('%d 小時 %02d "
-#~ "分鐘' % (object.duration,round(object.duration*60)%60))\">0 小時 30 分鐘</"
-#~ "t></td>\n"
-#~ "            </tr>\n"
-#~ "            <tr t-if=\"object.location\">\n"
-#~ "                <td style=\"width: 100px; padding-top: 6px; color: "
-#~ "#676F7B;\">地點</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-"
-#~ "out=\"object.location or ''\">布魯塞爾</t></td>\n"
-#~ "            </tr>\n"
-#~ "        </table>\n"
-#~ "    </div>\n"
-#~ "    <p style=\"margin: 32px 0 0;\">\n"
-#~ "        如有任何疑問或顧慮，歡迎聯絡我們。<br/>\n"
-#~ "        順祝  安康\n"
-#~ "        <span style=\"display: block; margin-top: 8px;\">日曆程式團隊</"
-#~ "span>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<i class=\"fa fa-9x fa-calendar p-3\" title=\"Calendar\" aria-"
-#~ "hidden=\"true\"/>"
-#~ msgstr ""
-#~ "<i class=\"fa fa-9x fa-calendar p-3\" title=\"日曆\" aria-hidden=\"true\"/"
-#~ ">"
-
-#~ msgid "Schedule a meeting in your calendar"
-#~ msgstr "在你的日曆中安排會議"
-
-#~ msgid "Stop synchro"
-#~ msgstr "停止同步"
-
-#~ msgid "Synchro is paused"
-#~ msgstr "同步已暫停"
-
-#~ msgid "Today's Meetings"
-#~ msgstr "今天的會議"

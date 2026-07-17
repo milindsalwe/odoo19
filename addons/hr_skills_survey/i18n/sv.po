@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:25+0000\n"
 "PO-Revision-Date: 2026-06-20 07:37+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Swedish <https://translate.odoo.com/projects/odoo-master/"
@@ -20,6 +20,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_skills_survey
+#: model:ir.module.module,description:base.module_hr_skills_survey
+msgid ""
+"\n"
+"Certification and Skills for HR\n"
+"===============================\n"
+"\n"
+"This module adds certification to resume for employees.\n"
+msgstr ""
+"\n"
+"Certifiering och kompetens för HR\n"
+"===============================\n"
+"\n"
+"Denna modul lägger till certifiering till CV för anställda.\n"
+
+#. module: hr_skills_survey
+#: model:ir.module.module,summary:base.module_hr_skills_survey
+msgid "Add certification to resume of your employees"
+msgstr "Lägg till certifiering i dina anställdas meritförteckning"
+
+#. module: hr_skills_survey
+#: model:ir.module.module,shortdesc:base.module_hr_skills_survey
+msgid "Skills Certification"
+msgstr "Kompetenscertifiering"
 
 #. module: hr_skills_survey
 #. odoo-python

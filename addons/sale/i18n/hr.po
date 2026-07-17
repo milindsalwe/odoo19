@@ -34,7 +34,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-21 02:23+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Croatian <https://translate.odoo.com/projects/odoo-master/"
@@ -46,6 +46,31 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Prodaja"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1741,11 +1766,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "Povežite se sa svojim softverom!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr "Povežite svoj softver"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4464,17 +4484,6 @@ msgid "Sale orders to cancel"
 msgstr "Nalozi za prodaju za otkazivanje"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Prodaja"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Račun za predujam"
@@ -6083,11 +6092,6 @@ msgid "sale order"
 msgstr "Prodajni nalog"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr "za automatsko kreiranje ponuda."
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr "naučiti sve načine povezivanja vašeg softvera s"
@@ -6096,11 +6100,6 @@ msgstr "naučiti sve načine povezivanja vašeg softvera s"
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "jedinice"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "s"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6140,172 +6139,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Vidljivost prodaje</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Omogućuje vam dijeljenje dokumenta s vašim kupcima unutar prodaje.\n"
-#~ "Ostavite prazno ako ne želite dijeliti ovaj dokument s prodajnim kupcem.\n"
-#~ "Na ponudu: dokument će biti poslan kupcima i bit će im dostupan u bilo "
-#~ "kojem trenutku.\n"
-#~ "npr. ova opcija može biti korisna za dijeljenje datoteka s opisom "
-#~ "proizvoda.\n"
-#~ "Na potvrdi narudžbe: dokument će biti poslan kupcima i bit će im "
-#~ "dostupan.\n"
-#~ "npr. ova opcija može biti korisna za dijeljenje korisničkog priručnika "
-#~ "ili digitalnog sadržaja kupljenog u e-trgovini.\n"
-#~ "Unutar ponude: Dokument će biti uključen u PDF ponude i narudžbenice "
-#~ "između zaglavlja stranica i tablice ponude. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Je li promijenjen cjenik"
-
-#~ msgid "Hidden"
-#~ msgstr "Skriveno"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr "Ako promijenite cjenik, to će utjecati samo na novo dodane stavke."
-
-#~ msgid "On confirmed order"
-#~ msgstr "Na potvrđivanje narudžbe"
-
-#~ msgid "On quote"
-#~ msgstr "Na ponudu"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "Cijene proizvoda su preračunate prema cjeniku %s."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "Cijene proizvoda su ponovno izračunate."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Preračunaj sve cjene bazirano na ovom cjeniku"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Prodaja: Vidljivo na"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "Ovim će se ažurirati jedinična cijena svih proizvoda na temelju novog "
-#~ "cjenika."
-
-#~ msgid "Update Prices"
-#~ msgstr "Ažurirajte cijene"
-
-#~ msgid "Online payment"
-#~ msgstr "Online plaćanje"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Postotak plaćanja unaprijed"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Zatražite online plaćanje od kupca kako biste potvrdili narudžbu."
-
-#~ msgid "Add a note"
-#~ msgstr "Dodaj bilješku"
-
-#~ msgid "Add a product"
-#~ msgstr "Dodaj proizvod"
-
-#~ msgid "Add a section"
-#~ msgstr "Dodaj odlomak"
-
-#~ msgid "Add note"
-#~ msgstr "Dodaj bilješku"
-
-#~ msgid "Add product"
-#~ msgstr "Dodaj proizvod"
-
-#~ msgid "Add section"
-#~ msgstr "Dodaj sekciju"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Automatski račun"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Zaračunaj dostavljeno"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Zaračunaj naručeno"
-
-#~ msgid "Online Payments"
-#~ msgstr "Online plaćanja"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Načini plaćanja"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Pružatelj usluge naplate"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Tokeni plaćanja"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Transakcije plaćanja"
-
-#~ msgid "Product Tags"
-#~ msgstr "Oznake proizvoda"
-
-#~ msgid ""
-#~ "Some order lines are missing a product, you need to correct them before "
-#~ "going further."
-#~ msgstr ""
-#~ "U nekim narudžbama nedostaje proizvod, morate ih ispraviti prije nego što "
-#~ "nastavite dalje."
-
-#~ msgid "Website Messages"
-#~ msgstr "Poruke webstranica"
-
-#~ msgid "Website communication history"
-#~ msgstr "Povijest komunikacije Web stranice"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Ima promijenjenu fiskalnu poziciju"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr ""
-#~ "Porezi na proizvode su ponovno izračunati prema fiskalnoj poziciji %s."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Preračunaj sve poreze temeljno na ovoj fiskalnoj poziciji"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Ovo će ažurirati sve poreze temeljem postavki izabrane fiskalne pozicije."
-
-#~ msgid "Update Taxes"
-#~ msgstr "Ažuriraj poreze"
-
-#~ msgid "Communication history"
-#~ msgstr "Povijest komunikacije"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Generiraj link za plaćanje"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Označi ponudu kao poslanu"
-
-#~ msgid "Print"
-#~ msgstr "Ispis"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Dnevnik fakturiranja"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo 9.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-04 18:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:39+0000\n"
 "PO-Revision-Date: 2015-11-18 13:40+0000\n"
 "Last-Translator: Martin Trigaux\n"
 "Language-Team: French (Belgium) (http://www.transifex.com/odoo/odoo-9/"
@@ -17,6 +17,25 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: sale_mrp
+#: model:ir.module.module,description:base.module_sale_mrp
+msgid ""
+"\n"
+"This module provides facility to the user to install mrp and sales modulesat "
+"a time.\n"
+"====================================================================================\n"
+"\n"
+"It is basically used when we want to keep track of production orders "
+"generated\n"
+"from sales order. It adds sales name and sales Reference on production "
+"order.\n"
+msgstr ""
+
+#. module: sale_mrp
+#: model:ir.module.module,shortdesc:base.module_sale_mrp
+msgid "Sales and MRP Management"
+msgstr ""
 
 #. module: sale_mrp
 #: model_terms:ir.ui.view,arch_db:sale_mrp.sale_order_portal_content_inherit_sale_mrp
@@ -84,7 +103,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_mrp.field_sale_order__display_name
 #: model:ir.model.fields,field_description:sale_mrp.field_sale_order_line__display_name
 #: model:ir.model.fields,field_description:sale_mrp.field_stock_move__display_name
-#: model:ir.model.fields,field_description:sale_mrp.field_stock_move_line__display_name
 #: model:ir.model.fields,field_description:sale_mrp.field_stock_rule__display_name
 msgid "Display Name"
 msgstr ""
@@ -96,7 +114,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_mrp.field_sale_order__id
 #: model:ir.model.fields,field_description:sale_mrp.field_sale_order_line__id
 #: model:ir.model.fields,field_description:sale_mrp.field_stock_move__id
-#: model:ir.model.fields,field_description:sale_mrp.field_stock_move_line__id
 #: model:ir.model.fields,field_description:sale_mrp.field_stock_rule__id
 msgid "ID"
 msgstr ""
@@ -130,11 +147,6 @@ msgstr ""
 #. module: sale_mrp
 #: model:ir.model.fields,field_description:sale_mrp.field_mrp_production__sale_line_id
 msgid "Origin sale order line"
-msgstr ""
-
-#. module: sale_mrp
-#: model:ir.model,name:sale_mrp.model_stock_move_line
-msgid "Product Moves (Stock Move Line)"
 msgstr ""
 
 #. module: sale_mrp

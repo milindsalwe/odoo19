@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-22 00:04+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Romanian <https://translate.odoo.com/projects/odoo-master/web/"
@@ -32,6 +32,21 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: web
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+
+#. module: web
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -813,12 +828,6 @@ msgstr "Tot"
 #: code:addons/web/static/src/webclient/navbar/navbar.xml:0
 msgid "All Apps"
 msgstr "Toate aplicațiile"
-
-#. module: web
-#. odoo-javascript
-#: code:addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.js:0
-msgid "All day"
-msgstr "Toată ziua"
 
 #. module: web
 #. odoo-javascript
@@ -27393,89 +27402,3 @@ msgstr ""
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "空"
 msgstr ""
-
-#~ msgid "Memory limit (in bytes)"
-#~ msgstr "Limită de memorie (în octeți)"
-
-#~ msgid "Memory profile"
-#~ msgstr "Profilul memoriei"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Numărul de identificare fiscală. Valorile aici vor fi validate în funcție "
-#~ "de formatul țării. Puteți folosi „/” pentru a indica că partenerul nu "
-#~ "este plătitor de TVA."
-
-#~ msgid "Custom"
-#~ msgstr "Personalizat"
-
-#~ msgid "Hue"
-#~ msgstr "Nuanță"
-
-#~ msgid "Kanban: no action for type: %(type)s"
-#~ msgstr "Kanban: nicio acțiune pentru tipul: %(type)s"
-
-#~ msgid "Model Record Rules"
-#~ msgstr "Reguli Înregistrare Model"
-
-#~ msgid "Opacity"
-#~ msgstr "Opacitate"
-
-#~ msgid "Record Rules"
-#~ msgstr "Reguli Înregistrare"
-
-#~ msgid "Reset"
-#~ msgstr "Resetează"
-
-#~ msgid "Saturation and brightness color picker."
-#~ msgstr "Selector de culoare pentru saturație și luminozitate."
-
-#~ msgid "Saturation: %(saturationLvl)s %. Brightness: %(brightnessLvl)s %"
-#~ msgstr "Saturație: %(saturationLvl)s %. Luminozitate: %(brightnessLvl)s %"
-
-#~ msgid "Solid"
-#~ msgstr "Solid"
-
-#~ msgid ""
-#~ "Use up and down arrow keys to adapt the brightness. Use left and right "
-#~ "arrow keys to adapt the saturation. Press the Control or Command key at "
-#~ "the same time to have finer control."
-#~ msgstr ""
-#~ "Utilizați tastele săgeată sus și jos pentru a regla luminozitatea. "
-#~ "Utilizați tastele săgeată stânga și dreapta pentru a regla saturația. "
-#~ "Apăsați simultan tasta Control sau Command pentru un control mai precis."
-
-#~ msgid "hex"
-#~ msgstr "hex"
-
-#~ msgid "Autosave"
-#~ msgstr "Salvare automată"
-
-#~ msgid ""
-#~ "If checked, the record will be saved immediately when the field is "
-#~ "modified."
-#~ msgstr ""
-#~ "Dacă este bifat, înregistrarea va fi salvată imediat când câmpul este "
-#~ "modificat."
-
-#~ msgid "Invalid data"
-#~ msgstr "Date invalide"
-
-#~ msgid "No settings found"
-#~ msgstr "Nu s-au găsit setări"
-
-#~ msgid ""
-#~ "Pie chart cannot mix positive and negative numbers. Try to change your "
-#~ "domain to only display positive results"
-#~ msgstr ""
-#~ "Graficul pie nu poate mixa valori pozitive și negative. Încearcă să "
-#~ "afișezi doar rezultate pozitive."
-
-#~ msgid "Try searching for another keyword"
-#~ msgstr "Încercați să căutați un alt cuvânt cheie"
-
-#~ msgid "props.placeholder"
-#~ msgstr "placeholder"

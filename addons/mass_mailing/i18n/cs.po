@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:27+0000\n"
 "PO-Revision-Date: 2026-06-21 14:56+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Czech <https://translate.odoo.com/projects/odoo-master/"
@@ -32,6 +32,264 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n "
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mass_mailing
+#: model:ir.module.module,summary:base.module_mass_mailing
+msgid "Design, send and track emails"
+msgstr "Navrhnout, poslat a sledovat e-maily"
+
+#. module: mass_mailing
+#. odoo-python
+#: code:addons/mass_mailing/models/res_users.py:0
+#: model:ir.module.module,shortdesc:base.module_mass_mailing
+#: model:ir.ui.menu,name:mass_mailing.mass_mailing_menu_root
+#: model:res.groups.privilege,name:mass_mailing.res_groups_privilege_email_marketing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.res_config_settings_view_form
+msgid "Email Marketing"
+msgstr "Emailový marketing"
+
+#. module: mass_mailing
+#: model:ir.module.module,description:base.module_mass_mailing
+msgid ""
+"Odoo Mass Mailing\n"
+"-----------------\n"
+"\n"
+"Easily send mass mailing to your leads, opportunities or customers\n"
+"with Odoo <a href=\"https://www.odoo.com/app/email-marketing\">Email "
+"Marketing</a>. Track\n"
+"marketing campaigns performance to improve conversion rates. Design\n"
+"professional emails and reuse templates in a few clicks.\n"
+"\n"
+"Send Professional Emails\n"
+"------------------------\n"
+"\n"
+"Import database of prospects or filter on existing leads, opportunities and\n"
+"customers in just a few clicks.\n"
+"\n"
+"Define email templates to reuse content or specific design for your "
+"newsletter.\n"
+"Setup several email servers with their own IP/domain to optimise opening "
+"rates.\n"
+"\n"
+"Organize Marketing Campaigns\n"
+"----------------------------\n"
+"\n"
+"Design, Send, Track by Campaigns with our <a href=\"https://www.odoo.com/app/"
+"email-marketing\">Lead Automation</a> app.\n"
+"\n"
+"Get real time statistics on campaigns performance to improve your "
+"conversion\n"
+"rate. Track mails sent, received, opened and answered.\n"
+"\n"
+"Easily manage your marketing campaigns, discussion groups, leads and\n"
+"opportunities in one simple and powerful platform.\n"
+"\n"
+"Integrated with Odoo Apps\n"
+"-------------------------\n"
+"\n"
+"Get access to mass mailing features from every Odoo app to improve the way "
+"your\n"
+"users communicate.\n"
+"\n"
+"Send template of emails from Odoo <a href=\"https://www.odoo.com/app/email-"
+"marketing\">CRM opportunities</a>, select leads based\n"
+"on marketing segments, send <a href=\"https://www.odoo.com/app/"
+"recruitment\">job offers</a> and automate\n"
+"answers to applicants, reuse email template in the lead automation "
+"marketing\n"
+"campaigns.\n"
+"\n"
+"Answers to your emails appears automatically in the history of every "
+"document\n"
+"with the social network module.\n"
+"\n"
+"Clean Your Lead Database\n"
+"------------------------\n"
+"\n"
+"Get a clean lead database that improves over the time using the performance "
+"of\n"
+"your mails. Odoo handle bounce mails efficiently, flag erroneous leads\n"
+"accordingly and gives you statistics on the quality of your leads.\n"
+"\n"
+"One click emails send\n"
+"---------------------\n"
+"\n"
+"The marketing department will love working on campaigns. But you can also "
+"give\n"
+"a one click mass mailing facility to all others users on their own prospects "
+"or\n"
+"documents.\n"
+"\n"
+"Select a few documents (e.g. leads, support tickets, suppliers, applicants,\n"
+"...) and send emails to their contacts in one click, reusing existing "
+"emails\n"
+"templates.\n"
+"\n"
+"Follow-up On Answers\n"
+"--------------------\n"
+"\n"
+"The chatter feature enables you to communicate faster and more efficiently "
+"with\n"
+"your customer. Get documents created automatically (leads, opportunities,\n"
+"tasks, ...) based on answers to your mass mailing campaigns Follow the\n"
+"discussion directly on the business documents within Odoo or via email.\n"
+"\n"
+"Get all the negotiations and discussions attached to the right document and\n"
+"relevent managers notified on specific events.\n"
+"\n"
+"Campaigns Dashboard\n"
+"-------------------\n"
+"\n"
+"Get the insights you need to make smarter marketing campaign. Track "
+"statistics\n"
+"per campaign: bounce rates, sent mails, best content, etc. The clear "
+"dashboards\n"
+"gives you a direct overview of your campaign performance.\n"
+"\n"
+"Fully Integrated With Others Apps\n"
+"---------------------------------\n"
+"\n"
+"Define automation rules (e.g. ask a salesperson to call, send an "
+"email, ...)\n"
+"based on triggers (no activity since 20 days, answered a promotional email,\n"
+"etc.)\n"
+"\n"
+"Optimize campaigns from lead to close, on every channel. Make smarter "
+"decisions\n"
+"about where to invest and show the impact of your marketing activities on "
+"your\n"
+"company's bottom line.\n"
+"\n"
+"Integrate a contact form in your website easily. Forms submissions create "
+"leads\n"
+"automatically in Odoo CRM. Leads can be used in marketing campaigns.\n"
+"\n"
+"Manage your <a href=\"https://www.odoo.com/app/crm\">sales funnel</a> with "
+"no\n"
+"effort. Attract leads, follow-up on phone calls and meetings. Analyse the\n"
+"quality of your leads to make informed decisions and save time by "
+"integrating\n"
+"emails directly into the application.\n"
+"\n"
+msgstr ""
+"Hromadná pošta Odoo\n"
+"-----------------\n"
+"\n"
+"Posílejte snadno hromadnou poštu svým potenciálním zákazníkům,\n"
+"příležitostem nebo zákazníkům s <a href=\"https://www.odoo.com/app/email-"
+"marketing\">Hromadnou poštou</a> v Odoo. Sledování\n"
+"výkonu marketingových kampaní vede ke zlepšení míry konverze. Připravujte\n"
+"profesionální e-maily a šablony pro znovupoužití na pár kliknutí.\n"
+"\n"
+"Posílejte profesionální e-maily\n"
+"------------------------\n"
+"\n"
+"Importujte databázi prospektů nebo použijte filtry na stávající prospekty, "
+"příležitosti\n"
+"a zákazníky na pár kliknutí.\n"
+"\n"
+"Definujte šablony e-mailů pro znovupoužití obsahu nebo designu pro "
+"zpravodaj.\n"
+"Nastavte e-mailové servery s vlastní IP/doménou pro optimalizaci míry "
+"otevření.\n"
+"\n"
+"Organizujte marketingové kampaně\n"
+"----------------------------\n"
+"\n"
+"Navrhujte, odesílejte, sledujte kampaně v naší aplikaci <a href=\"https://"
+"www.odoo.com/app/email-marketing\">automatizace potenciálních zákazníků</"
+"a>.\n"
+"\n"
+"Získejte statistiky výkonu kampaní v reálném čase pro zlepšení konverzního\n"
+"poměru. Sledujte e-maily odeslané, přijaté, otevřené a odpovězené.\n"
+"\n"
+"Spravujte snadno své marketingové kampaně, diskusní skupiny, prospekty\n"
+"a příležitosti v jedné jednoduché a výkonné platformě.\n"
+"\n"
+"Integrace s aplikacemi Odoo\n"
+"-------------------------\n"
+"\n"
+"Získejte přístup k funkcím hromadného mailování z každé aplikace Odoo a\n"
+"vylepšete tak způsob komunikace uživatelů.\n"
+"\n"
+"Pošlete šablonu e-mailů z <a href=\"https://www.odoo.com/app/email-"
+"marketing\">CRM příležitostí</a> Odoo, vyberte prospekty\n"
+"v marketingových segmentech, zasílejte<a href=\"https://www.odoo.com/app/"
+"recruitment\">pracovní nabídky</a> a\n"
+"automatizujte odpovědi žadatelům, znovu používejte šablony e-mailů v "
+"hlavním\n"
+"automatizovaném marketingu kampaně.\n"
+"\n"
+"Odpovědi na vaše e-maily se automaticky objeví v historii každého\n"
+"dokumentu s modulem sociální sítě.\n"
+"\n"
+"Vyčistěte databázi potenciálních zákazníků\n"
+"------------------------\n"
+"\n"
+"Získejte čistou databázi zájemců, která se časem vylepšuje pomocí výkonu\n"
+"vašich e-mailů. Odoo efektivně zpracovává nepřesvědčené e-maily, podle toho\n"
+"označuje chybné prospekty a poskytuje vám statistiky o kvalitě vašich "
+"potenciálů.\n"
+"\n"
+"E-maily odeslané jedním kliknutím\n"
+"---------------------\n"
+"\n"
+"Marketingové oddělení si zamiluje práci na kampaních. Ale můžete také\n"
+"rozesílat hromadnou poštu jedním kliknutím za všechny uživatelele\n"
+"na jejich prospekty a dokumenty.\n"
+"\n"
+"Vyberte několik dokumentů (např. Potenciální zákazníci, vstupenky na\n"
+"podporu, dodavatelé, žadatelé, ...) a odešlete e-maily svým kontaktům na\n"
+"jedno kliknutí a znovu použijte stávající šablony e-mailů.\n"
+"\n"
+"Následné reakce na odpovědi\n"
+"--------------------\n"
+"\n"
+"Funkce chatování vám umožňuje rychleji a efektivněji komunikovat se\n"
+"zákazníkem. Získejte dokumenty vytvářené automaticky (zájemci, "
+"příležitosti,\n"
+"úkoly, ...) na základě odpovědí na vaše hromadné e-mailové kampaně. "
+"Sledujte\n"
+"diskusi přímo o obchodních dokumentech v Odoo nebo prostřednictvím e-mailu.\n"
+"\n"
+"Nechte si všechna jednání a diskuse připojit ke správnému dokumentu a\n"
+"upozorněte příslušné manažery na konkrétní události.\n"
+"\n"
+"Hlavní panel kampaní\n"
+"-------------------\n"
+"\n"
+"Získejte informace, které potřebujete k vytvoření chytřejší marketingové "
+"kampaně.\n"
+"Sledujte statistiky kampaně: míra okamžitého opuštění, odeslané e-maily, "
+"nejlepší\n"
+"obsah atd. Jasné pracovní tabulky poskytují přímý přehled o výkonu vaší "
+"kampaně.\n"
+"\n"
+"Plně integrovaný s ostatními aplikacemi\n"
+"---------------------------------\n"
+"\n"
+"Definujte automatické akce (např. výzva prodejce, aby zavolal, poslal e-"
+"mail, ...)\n"
+"na základě spouštěčů (žádná aktivita po dobu 20 dnů, odpověď na\n"
+"propagační e-mail, atd.)\n"
+"\n"
+"Optimalizujte kampaně od začátku do konce na každém kanálu. Chytřeji\n"
+"rozhodujte o tom, kam investovat a ukažte dopad vašich marketingových\n"
+"aktivit na zisk společnosti.\n"
+"\n"
+"Snadno integrujte kontaktní formulář do svého webu. Odeslání formulářů "
+"vytváří\n"
+"prospekty automaticky v aplikaci Odoo CRM. Potenciálové\n"
+"mohou být použiti\n"
+"v marketingových kampaních.\n"
+"\n"
+"Spravujte <a href=\"https://www.odoo.com/app/crm\">prodejní cestu</a> bez "
+"námahy.\n"
+"Přilákejte prospekty, sledujte telefonní hovory a schůzky. Analyzujte\n"
+"kvalitu vašich příležitostí k přijímání informovaných rozhodnutí a šetřete "
+"čas\n"
+"integrací e-mailů přímo do aplikace.\n"
+"\n"
 
 #. module: mass_mailing
 #. odoo-python
@@ -667,103 +925,6 @@ msgid ""
 msgstr ""
 
 #. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Curated Industry "
-"Insights"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Expert Tips &amp; "
-"How-Tos"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guides &amp; "
-"Resources"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Access all modules"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/> Přístup ke všem "
-"modulům"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Account management"
-msgstr "<span class=\"fa fa-check text-success\" role=\"img\"/> Správa účtu"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Complete CRM for "
-"any team"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/> Kompletní CRM pro "
-"jakýkoli tým"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid "<span class=\"fa fa-check text-success\" role=\"img\"/>  Email support"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/> Podpora "
-"prostřednictvím e-mailu"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Limited "
-"customization"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/> Omezené možnosti "
-"přizpůsobení"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Sales &amp; "
-"marketing for 2"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/> Prodej a marketing "
-"pro 2"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_badge
-msgid "<span class=\"fa fa-fw fa-folder\"/>Category"
-msgstr "<span class=\"fa fa-fw fa-folder\"/>Kategorie"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
-msgid ""
-"<span class=\"fa fa-fw fa-info-circle\" role=\"img\"/>  What do you want to "
-"promote&amp;nbsp;?"
-msgstr ""
-"<span class=\"fa fa-fw fa-info-circle\" role=\"img\"/>  Co chcete "
-"propagovat&amp;nbsp;?"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_centered_cta_badge
-msgid ""
-"<span class=\"fa fa-fw fa-shopping-cart\" contenteditable=\"false\"/>  Huge "
-"holiday sale savings. Don't miss out."
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_special_offer_cta
-msgid ""
-"<span class=\"fa fa-fw fa-tag\" contenteditable=\"false\"/>  <strong>Special "
-"Offers</strong>. Complimentary care packs included with every sofa."
-msgstr ""
-
-#. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_kanban
 msgid ""
 "<span class=\"fa fa-hourglass-half me-2 small my-auto\" aria-"
@@ -791,26 +952,6 @@ msgid ""
 msgstr ""
 "<span class=\"fa fa-paper-plane me-2 small my-auto\" aria-label=\"Datum "
 "odeslání\"/>"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-times text-danger\" role=\"img\"/>  No customization"
-msgstr ""
-"<span class=\"fa fa-times text-danger\" role=\"img\"/> Žádné přizpůsobení"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid "<span class=\"fa fa-times text-danger\" role=\"img\"/>  No support"
-msgstr "<span class=\"fa fa-times text-danger\" role=\"img\"/> Žádná podpora"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_logo_and_button
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_name_and_button
-msgid ""
-"<span class=\"fa fa-user me-2\" contenteditable=\"false\"/>My Account<span "
-"class=\"fa fa-chevron-right ms-2\" contenteditable=\"false\"/>"
-msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
@@ -897,6 +1038,118 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mass_mailing.mailing_trace_view_form
 msgid "<span class=\"o_stat_text\">Open Recipient</span>"
 msgstr "<span class=\"o_stat_text\">Otevřít příjemce</span>"
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_logo_and_button
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_name_and_button
+msgid ""
+"<span class=\"oi oi-filled me-2\" data-icon=\"person\" "
+"contenteditable=\"false\"/>My Account<span class=\"oi ms-2\" data-"
+"icon=\"chevron_right\" contenteditable=\"false\"/>"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_badge
+msgid "<span class=\"oi oi-fw oi-filled\" data-icon=\"folder\"/>Category"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"info\" role=\"img\"/>  What do you want "
+"to promote&amp;nbsp;?"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_special_offer_cta
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"label\" contenteditable=\"false\"/"
+">  <strong>Special Offers</strong>. Complimentary care packs included with "
+"every sofa."
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_centered_cta_badge
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"shopping_cart\" "
+"contenteditable=\"false\"/>  Huge holiday sale savings. Don't miss out."
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No "
+"customization"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No support"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/"
+">  Curated Industry Insights"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Expert "
+"Tips &amp; How-Tos"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Guides "
+"&amp; Resources"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Access "
+"all modules"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Account "
+"management"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Complete "
+"CRM for any team"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Email "
+"support"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Limited "
+"customization"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Sales "
+"&amp; marketing for 2"
+msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.mailing_contact_view_form_split_name
@@ -2475,10 +2728,8 @@ msgstr ""
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_media_list
 msgid ""
-"Continue reading <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+"Continue reading <span class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
-"Pokračovat ve čtení <span class=\"fa fa-long-arrow-right align-middle ms-1\"/"
-">"
 
 #. module: mass_mailing
 #. odoo-python
@@ -2803,10 +3054,8 @@ msgstr "Objevte všechny funkce"
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_media_list
-msgid ""
-"Discover more <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Discover more <span class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
-"Objevte více <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_content_card_4
@@ -3032,15 +3281,6 @@ msgstr "Email"
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_form
 msgid "Email Content"
 msgstr "Obsah e-mailu"
-
-#. module: mass_mailing
-#. odoo-python
-#: code:addons/mass_mailing/models/res_users.py:0
-#: model:ir.ui.menu,name:mass_mailing.mass_mailing_menu_root
-#: model:res.groups.privilege,name:mass_mailing.res_groups_privilege_email_marketing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.res_config_settings_view_form
-msgid "Email Marketing"
-msgstr "Emailový marketing"
 
 #. module: mass_mailing
 #. odoo-python
@@ -5632,8 +5872,8 @@ msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
-msgid "See more <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
-msgstr "Více informací <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "See more <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
+msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_form
@@ -7302,143 +7542,3 @@ msgstr "✽ Těstoviny"
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_pricelist_boxed
 msgid "✽  Pizzas"
 msgstr "✽ Pizzy"
-
-#~ msgid "# Favorite Filters"
-#~ msgstr "# oblíbených filtrů"
-
-#~ msgid "<span name=\"process_text\">emails are being processed.</span>"
-#~ msgstr "<span name=\"process_text\">e-maily jsou zpracovávány.</span>"
-
-#~ msgid ""
-#~ "<span name=\"scheduled_text\">emails are in queue and will be sent soon.</"
-#~ "span>"
-#~ msgstr ""
-#~ "<span name=\"scheduled_text\">e-maily jsou ve frontě a budou brzy "
-#~ "odeslány.</span>"
-
-#~ msgid "<span name=\"sent\">emails have been sent.</span>"
-#~ msgstr "<span name=\"sent\">e-maily byly odeslány.</span>"
-
-#~ msgid ""
-#~ "<strong class=\"d-block\" invisible=\"mailing_type == 'mail' or not "
-#~ "ab_testing_enabled or state != 'done' or sent != 0 or failed != 0 or "
-#~ "canceled != 0\">\n"
-#~ "                                <span name=\"ab_test_text\">There wasn't "
-#~ "enough recipients given to this mailing. </span>\n"
-#~ "                            </strong>"
-#~ msgstr ""
-#~ "<strong class=\"d-block\" invisible=\"mailing_type == 'mail' or not "
-#~ "ab_testing_enabled or state != 'done' or sent != 0 or failed != 0 or "
-#~ "canceled != 0\">\n"
-#~ "                                <span name=\"ab_test_text\">Tento e-mail "
-#~ "nebyl zaslán dostatečnému počtu příjemců. </span>\n"
-#~ "                            </strong>"
-
-#~ msgid "Domain field"
-#~ msgstr "Oblast domény"
-
-#~ msgid "Favorite Filter"
-#~ msgstr "Oblíbený filtr"
-
-#~ msgid "Favorite Filters"
-#~ msgstr "Oblíbené filtry"
-
-#~ msgid "Favorite filter domain"
-#~ msgstr "Oblíbený filtr domény"
-
-#~ msgid "Filter Name"
-#~ msgstr "Název filtru"
-
-#~ msgid "Filters saved by me"
-#~ msgstr "Filtry uložené mnou"
-
-#~ msgid "Fullscreen"
-#~ msgstr "Celá obrazovka"
-
-#~ msgid "Mailing Favorite Filter"
-#~ msgstr "Odesílání oblíbeného filtru"
-
-#~ msgid "Mailing List Contacts"
-#~ msgstr "Kontakty emailových seznamů"
-
-#~ msgid "Model field"
-#~ msgstr "Modelové pole"
-
-#~ msgid "My Filters"
-#~ msgstr "Moje Filtry"
-
-#~ msgid "No saved filter yet!"
-#~ msgstr "Zatím žádný uložený filtr!"
-
-#~ msgid "Open Recipient"
-#~ msgstr "Otevřít příjemce"
-
-#~ msgid "Please provide a name for the filter"
-#~ msgstr "Zadejte název filtru"
-
-#~ msgid "Reload a favorite filter"
-#~ msgstr "Načíst oblíbený filtr znovu"
-
-#~ msgid "Remove from Favorites"
-#~ msgstr "Odstranit z Oblíbených"
-
-#~ msgid "Save as Favorite Filter"
-#~ msgstr "Uložit jako oblíbený filtr"
-
-#~ msgid "Save as favorite"
-#~ msgstr "Uložit jako oblíbené"
-
-#~ msgid ""
-#~ "The saved filter targets different recipients and is incompatible with "
-#~ "this mailing."
-#~ msgstr ""
-#~ "Uložený filtr je určen pro různé příjemce a není kompatibilní s touto "
-#~ "zásilkou."
-
-#~ msgid ""
-#~ "While designing the mailing, you can define the rules to filter "
-#~ "recipients.\n"
-#~ "                To save the same criteria for future use, you can add it "
-#~ "to the favorite list\n"
-#~ "                by clicking on <i class=\"fa fa-floppy-o text-warning\"></"
-#~ "i> icon next to \"Recipients\"."
-#~ msgstr ""
-#~ "Při navrhování mailingu můžete definovat pravidla pro filtrování "
-#~ "příjemců.\n"
-#~ "                Chcete-li uložit stejná kritéria pro budoucí použití, "
-#~ "můžete je přidat do seznamu oblíbených položek\n"
-#~ "                kliknutím na ikonu <i class=\"fa fa-floppy-o text-"
-#~ "warning\"></i> vedle položky „Příjemci“."
-
-#~ msgid "e.g. \"VIP Customers\""
-#~ msgstr "např. „VIP zákazníci“"
-
-#~ msgid "Add Contacts to Mailing List"
-#~ msgstr "Přidání kontaktů do emailového seznamu"
-
-#~ msgid "Add Contacts to a Mailing List"
-#~ msgstr "Přidání kontaktů do seznamu adresátů"
-
-#~ msgid "Select a list..."
-#~ msgstr "Vyberte seznam..."
-
-#~ msgid "Website Messages"
-#~ msgstr "Webové zprávy"
-
-#~ msgid "Website communication history"
-#~ msgstr "Webová historie komunikace"
-
-#~ msgid "Heading 1"
-#~ msgstr "Nadpis 1"
-
-#~ msgid "Heading 2"
-#~ msgstr "Nadpis 2"
-
-#~ msgid "Heading 3"
-#~ msgstr "Nadpis 3"
-
-#~ msgid "Primary Button"
-#~ msgstr "Primární tlačítko"
-
-#~ msgid "Secondary Button"
-#~ msgstr "Sekundární tlačítko"

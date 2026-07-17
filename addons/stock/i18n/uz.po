@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-19 16:32+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -25,6 +25,28 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+#, fuzzy
+msgid "Inventory"
+msgstr "Inventarizatsiya"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -5174,22 +5196,6 @@ msgstr ""
 #, fuzzy
 msgid "Inventoried Quantity"
 msgstr "Hisobga olingan miqdor"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-#, fuzzy
-msgid "Inventory"
-msgstr "Inventarizatsiya"
 
 #. module: stock
 #. odoo-python
@@ -13403,331 +13409,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Yetkazib berish buyurtmasi (Havola "
 "{{ object.name or 'mavjud emas' }})"
-
-#, fuzzy
-#~ msgid "Choose your date"
-#~ msgstr "Sanani tanlang"
-
-#, fuzzy
-#~ msgid "Location Barcode"
-#~ msgstr "Joylashuv shtrix-kodi"
-
-#, fuzzy
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mahsulot katalogi aralashmasi"
-
-#, fuzzy
-#~ msgid "Stock Quantity History"
-#~ msgstr "Zaxira miqdori tarixi"
-
-#, fuzzy
-#~ msgid "Andrwep"
-#~ msgstr "Antverpen"
-
-#, fuzzy
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#, fuzzy
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#, fuzzy
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_SHERIK_NOMI"
-
-#, fuzzy
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#, fuzzy
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_MIQDORI"
-
-#, fuzzy
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#, fuzzy
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#, fuzzy
-#~ msgid "Demo Display Name"
-#~ msgstr "Namoyish ko‘rsatish nomi"
-
-#, fuzzy
-#~ msgid "Dispatch Management System"
-#~ msgstr "Jo‘natmalarni boshqarish tizimi"
-
-#, fuzzy
-#~ msgid "Expected Delivery:"
-#~ msgstr "Kutilayotgan yetkazib berish:"
-
-#, fuzzy
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Agar ushbu katakcha belgilangan bo‘lsa, Odoo tasdiqlash paytida qabul "
-#~ "qilish hisobotini (agar taqsimlanadigan harakatlar mavjud bo‘lsa) "
-#~ "avtomatik ravishda ko‘rsatadi."
-
-#, fuzzy
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%s tanlanmagan yoki yetkazib berish buyurtmasi tanlanmagan"
-
-#, fuzzy
-#~ msgid "Print Label"
-#~ msgstr "Yorliq chop etish"
-
-#, fuzzy
-#~ msgid "Reason"
-#~ msgstr "Sabab"
-
-#, fuzzy
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Tasdiqlashda qabul qilish hisobotini ko‘rsatish"
-
-#, fuzzy
-#~ msgid "Stock Reception Report"
-#~ msgstr "Zaxirani qabul qilish hisoboti"
-
-#, fuzzy
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Bu hisobotdan bir vaqtning o‘zida bajarilgan va bajarilmagan %s uchun "
-#~ "foydalanib bo‘lmaydi"
-
-#, fuzzy
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Transport boshqaruvi: transport vositalaringiz yoki tashuvchilardagi "
-#~ "paketlarni tashkil eting."
-
-#, fuzzy
-#~ msgid "Use Reception Report"
-#~ msgstr "Qabul qilish hisobotidan foydalanish"
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/> Hamma mahsulotlarni band qilib "
-#~ "bo‘lmadi. Mahsulotlarni band qilishga qayta urinish uchun \"Mavjudligini "
-#~ "tekshirish\" tugmasini bosing."
-
-#, fuzzy
-#~ msgid "Check Availability"
-#~ msgstr "Mavjudligini tekshirish"
-
-#, fuzzy
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Tavsif qo‘shish uchun bosing yoki Enter tugmasini bosing"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va DHL orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va DHL orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Easypost orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Envia.com orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va FedEx orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va FedEx orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Sendcloud orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Shiprocket orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Starshipit orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va UPS orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va UPS orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va USPS orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va USPS orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va bpost orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "DHL Connector"
-#~ msgstr "DHL ulagichi"
-
-#, fuzzy
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL tezkor ulagichi"
-
-#, fuzzy
-#~ msgid "Default Return Name"
-#~ msgstr "Standart qaytarish nomi"
-
-#, fuzzy
-#~ msgid "Demo Address and Name"
-#~ msgstr "Namoyish manzili va nomi"
-
-#, fuzzy
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost ulagichi"
-
-#, fuzzy
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com ulagichi"
-
-#, fuzzy
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx ulagichi"
-
-#, fuzzy
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Seriyalar/partiyalar yaratish"
-
-#, fuzzy
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Seriya raqamlari/Partiyalarni import qilish"
-
-#, fuzzy
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Mavjudligini tekshirish uchun hech narsa yo‘q."
-
-#, fuzzy
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Iltimos, bu hujjatni qaytarish paketingiz ichiga joylang.<br/> Paketingiz "
-#~ "quyidagi manzilga yuborilishi shart:"
-
-#, fuzzy
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud ulagichi"
-
-#, fuzzy
-#~ msgid "Shipping Connectors"
-#~ msgstr "Yuk tashish ulagichlari"
-
-#, fuzzy
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket ulagichi"
-
-#, fuzzy
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit ulagichi"
-
-#, fuzzy
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "\"Mavjudligini tekshirish\" tugmasi ko‘rsatilishi kerakligini hisoblash "
-#~ "uchun ishlatiladigan texnik maydon."
-
-#, fuzzy
-#~ msgid "UPS Connector"
-#~ msgstr "UPS ulagichi"
-
-#, fuzzy
-#~ msgid "USPS Connector"
-#~ msgstr "USPS ulagichi"
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "Veb-sayt xabarlari"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "Veb-sayt muloqot tarixi"
-
-#, fuzzy
-#~ msgid "bpost Connector"
-#~ msgstr "bpost ulanishi"
-
-#, fuzzy
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Namoyish partiya/seriya raqami"
-
-#, fuzzy
-#~ msgid "Demo Product"
-#~ msgstr "Namoyish mahsulot"
-
-#, fuzzy
-#~ msgid "Final Location"
-#~ msgstr "Yakuniy joy"
-
-#, fuzzy
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Bu operatsiya mahsulotlarni oraliq joyga olib keladi. Ammo bu operatsiya "
-#~ "yakuniy joyga yo‘naltirilgan operatsiyalar zanjirining bir qismidir."
-
-#, fuzzy
-#~ msgid "On hand:"
-#~ msgstr "Mavjud:"
-
-#, fuzzy
-#~ msgid "Real Quantity"
-#~ msgstr "Haqiqiy miqdor"

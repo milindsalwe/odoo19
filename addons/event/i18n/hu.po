@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-19 06:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Hungarian <https://translate.odoo.com/projects/odoo-master/"
@@ -30,6 +30,47 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: event
+#: model:ir.module.module,description:base.module_event
+msgid ""
+"\n"
+"Organization and management of Events.\n"
+"======================================\n"
+"\n"
+"The event module allows you to efficiently organize events and all related "
+"tasks: planning, registration tracking,\n"
+"attendances, etc.\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Manage your Events and Registrations\n"
+"* Use emails to automatically confirm and send acknowledgments for any event "
+"registration\n"
+msgstr ""
+"\n"
+"Az események szervezése és menedzselése.\n"
+"======================================\n"
+"\n"
+"Ezzel a modullal hatékonyan átütemezést készíthet az eseményekhez és hozzá "
+"kapcsolódó munkákhoz: tervezés, regisztráció nyomkövetése, részvételek, "
+"stb.\n"
+"\n"
+"Fő jellemvonások\n"
+"------------\n"
+"* Események és jelentkezések szervezése\n"
+"* E-mail használata az automata visszaigazoláshoz és bármely eseményre való "
+"jelentkezés nyugtázására\n"
+
+#. module: event
+#: model:ir.module.module,shortdesc:base.module_event
+msgid "Events Organization"
+msgstr "Rendezvényszervezés"
+
+#. module: event
+#: model:ir.module.module,summary:base.module_event
+msgid "Trainings, Conferences, Meetings, Exhibitions, Registrations"
+msgstr "Képzések, konferenciák, találkozók, kiállítások, regisztrációk"
 
 #. module: event
 #: model:ir.model.fields,field_description:event.field_event_question__event_count
@@ -5257,15 +5298,3 @@ msgstr "holnap"
 #: model:mail.template,subject:event.event_reminder
 msgid "{{ object.event_id.name }}: {{ object.event_date_range }}"
 msgstr ""
-
-#~ msgid "Continue"
-#~ msgstr "Folytatás"
-
-#~ msgid "Edit"
-#~ msgstr "Szerkesztés"
-
-#~ msgid "Website Messages"
-#~ msgstr "Weboldal üzenetek"
-
-#~ msgid "Website communication history"
-#~ msgstr "Weboldal kommunikációs előzmények"

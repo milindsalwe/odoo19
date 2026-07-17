@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-22 17:45+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-20 06:18+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Finnish <https://translate.odoo.com/projects/odoo-master/"
@@ -43,6 +43,59 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: fleet
+#: model:ir.module.module,description:base.module_fleet
+msgid ""
+"\n"
+"Vehicle, leasing, insurances, cost\n"
+"==================================\n"
+"With this module, Odoo helps you managing all your vehicles, the\n"
+"contracts associated to those vehicle as well as services, costs\n"
+"and many other features necessary to the management of your fleet\n"
+"of vehicle(s)\n"
+"\n"
+"Main Features\n"
+"-------------\n"
+"* Add vehicles to your fleet\n"
+"* Manage contracts for vehicles\n"
+"* Reminder when a contract reach its expiration date\n"
+"* Add services, odometer values for all vehicles\n"
+"* Show all costs associated to a vehicle or to a type of service\n"
+"* Analysis graph for costs\n"
+msgstr ""
+"\n"
+"Kulkuneuvot, leasing, vakuutukset, kustannukset\n"
+"==================================\n"
+"Tämän moduulin avulla Odoo auttaa sinua hallinnoimaan kaikkia "
+"kulkuneuvojasi, \n"
+"ajoneuvoihin liittyviä sopimuksia sekä palveluita, kustannuksia\n"
+"ja monia muita ominaisuuksia, jotka ovat välttämättömiä hallitaksesi\n"
+"ajokalustoasi\n"
+"\n"
+"Keskeisimmät ominaisuudet\n"
+"-------------\n"
+"* Ajoneuvojen lisääminen ajoneuvokantaan\n"
+"* Ajoneuvojen sopimusten hallinta\n"
+"* Muistutus, kun sopimus saavuttaa päättymispäivämääränsä\n"
+"* Lisää palveluita, matkamittarin arvot kaikille ajoneuvoille\n"
+"* Näytä kaikki ajoneuvoon tai palvelutyyppiin liittyvät kustannukset\n"
+"* Kustannusten analyysikaavio\n"
+
+#. module: fleet
+#: model:ir.module.module,shortdesc:base.module_fleet
+#: model:ir.ui.menu,name:fleet.fleet_vehicle_menu
+#: model:ir.ui.menu,name:fleet.fleet_vehicles
+#: model:ir.ui.menu,name:fleet.menu_root
+#: model:res.groups.privilege,name:fleet.res_groups_privilege_fleet
+#: model_terms:ir.ui.view,arch_db:fleet.res_config_settings_view_form
+msgid "Fleet"
+msgstr "Ajokalusto"
+
+#. module: fleet
+#: model:ir.module.module,summary:base.module_fleet
+msgid "Manage your fleet and track car costs"
+msgstr "Hallitse ajokalustoasi ja seuraa autojen kustannuksia"
 
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
@@ -893,6 +946,7 @@ msgstr "Arvon aleneminen ja korot"
 
 #. module: fleet
 #: model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__description
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
 msgid "Description"
 msgstr "Kuvaus"
 
@@ -1029,8 +1083,8 @@ msgid ""
 "Emission Standard specifies the regulatory test procedure or             "
 "guideline under which a vehicle's emissions are measured."
 msgstr ""
-"Päästöstandardi määrittelee sääntelyyn perustuvan testimenettelyn tai"
-"             ohjeistuksen, jonka mukaisesti ajoneuvon päästöt mitataan."
+"Päästöstandardi määrittelee sääntelyyn perustuvan testimenettelyn "
+"tai             ohjeistuksen, jonka mukaisesti ajoneuvon päästöt mitataan."
 
 #. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_service_16
@@ -1125,15 +1179,6 @@ msgstr "Ensimmäinen sopimuspäivä"
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
 msgid "Fiscality"
 msgstr "Verotus"
-
-#. module: fleet
-#: model:ir.ui.menu,name:fleet.fleet_vehicle_menu
-#: model:ir.ui.menu,name:fleet.fleet_vehicles
-#: model:ir.ui.menu,name:fleet.menu_root
-#: model:res.groups.privilege,name:fleet.res_groups_privilege_fleet
-#: model_terms:ir.ui.view,arch_db:fleet.res_config_settings_view_form
-msgid "Fleet"
-msgstr "Ajokalusto"
 
 #. module: fleet
 #: model:ir.model,name:fleet.model_fleet_vehicle_cost_report
@@ -1832,20 +1877,9 @@ msgid "No data for odometer analysis"
 msgstr "Ei tietoja matkamittarianalyysia varten"
 
 #. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "No plate"
-msgstr "Ei rekisterikilpeä"
-
-#. module: fleet
 #: model:ir.model.fields.selection,name:fleet.selection__fleet_vehicle__service_activity__none
 msgid "None"
 msgstr "Ei mitään"
-
-#. module: fleet
-#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
-msgid "Note"
-msgstr "Muistiinpano"
 
 #. module: fleet
 #: model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__notes
@@ -2228,18 +2262,6 @@ msgid "Resurface Rotors"
 msgstr "Roottoreiden uudelleenpinnoitus"
 
 #. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "Review driver change"
-msgstr ""
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "Review driver change of %s and specify End date"
-msgstr ""
-
-#. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_39
 msgid "Rotate Tires"
 msgstr "Kierrätä renkaita"
@@ -2276,12 +2298,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_send_mail_view_form
 msgid "Send"
 msgstr "Lähetä"
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "Send Email"
-msgstr "Lähetä sähköposti"
 
 #. module: fleet
 #: model:ir.model,name:fleet.model_fleet_vehicle_send_mail
@@ -2522,12 +2538,6 @@ msgstr "Seuraavilta ajoneuvon kuljettajilta puuttuu sähköpostiosoite: %s."
 #: model:ir.model.constraint,message:fleet.constraint_fleet_vehicle_unique_license_plate
 msgid "The license plate must be unique"
 msgstr ""
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "The odometer value cannot be lower than the previous one."
-msgstr "Matkamittarin arvo ei voi olla pienempi kuin edellinen."
 
 #. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_43
@@ -2854,8 +2864,10 @@ msgstr "Kirjoita tähän kaikki muut suoritettuun palveluun liittyvät tiedot."
 
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
-msgid "Write here any other information related to this vehicle"
-msgstr "Kirjoita tähän kaikki muut tähän ajoneuvoon liittyvät tiedot"
+msgid ""
+"Write here any other information related to this vehicle to show in salary "
+"configurator"
+msgstr ""
 
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_send_mail_view_form
@@ -2961,17 +2973,3 @@ msgstr "näytä ajoneuvon matkamittarin lokitiedot"
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
 msgid "show the services logs for this vehicle"
 msgstr "näytä ajoneuvon huoltolokit"
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "user_id"
-msgstr ""
-
-#~ msgid ""
-#~ "A trailer hitch is a device attached to a vehicle's chassis for towing "
-#~ "purposes,            such as pulling trailers, boats, or other vehicles."
-#~ msgstr ""
-#~ "Peräkoukku on ajoneuvon runkoon kiinnitettävä laite "
-#~ "vetotarkoituksiin,              kuten perävaunujen, veneiden tai muiden "
-#~ "ajoneuvojen vetämiseen."

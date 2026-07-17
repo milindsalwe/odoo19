@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:41+0000\n"
 "PO-Revision-Date: 2026-06-20 01:31+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Danish <https://translate.odoo.com/projects/odoo-master/"
@@ -20,6 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: spreadsheet
+#: model:ir.module.module,shortdesc:base.module_spreadsheet
+msgid "Spreadsheet"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -5296,6 +5301,36 @@ msgstr ""
 #, fuzzy
 msgid "Go to %(label)s"
 msgstr "Gå til %(label)s"
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to link"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13428,6 +13463,12 @@ msgstr "Arkets navn må ikke være tomt."
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
+msgid "The sheet on which the range is defined is hidden."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "The single period within life for which to calculate depreciation."
 msgstr "Den eneste periode i aktivets levetid, hvor der beregnes afskrivning."
@@ -16670,30 +16711,3 @@ msgstr "i morgen"
 #, fuzzy
 msgid "yesterday"
 msgstr "i går"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s træffere i %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s træffere i området %(range)s på %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s matcher i alle ark"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "Skift farve"
-
-#~ msgid "Filters"
-#~ msgstr "Filtre"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "Første dag i måneden før en dato."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "Sidste dag i måneden efter en dato."

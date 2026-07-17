@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:46+0000\n"
 "PO-Revision-Date: 2026-06-21 10:33+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Czech <https://translate.odoo.com/projects/odoo-master/"
@@ -18,6 +18,19 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: website_sale_collect
+#: model:ir.module.module,description:base.module_website_sale_collect
+msgid ""
+"\n"
+"Allows customers to check in-store stock, pay on site, and pick up their "
+"orders at the shop.\n"
+msgstr ""
+
+#. module: website_sale_collect
+#: model:ir.module.module,shortdesc:base.module_website_sale_collect
+msgid "Click & Collect"
+msgstr ""
 
 #. module: website_sale_collect
 #. odoo-python
@@ -347,9 +360,3 @@ msgstr ""
 #: code:addons/website_sale_collect/static/src/js/location_selector/location/location.xml:0
 msgid "in stock"
 msgstr ""
-
-#~ msgid "Sorry, we are unable to ship your order."
-#~ msgstr "Je nám líto, ale vaši objednávku nemůžeme odeslat."
-
-#~ msgid "Your payment has been processed."
-#~ msgstr "Vaše platba byla zpracována."

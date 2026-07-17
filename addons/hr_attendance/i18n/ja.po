@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-20 06:59+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -24,6 +24,41 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_attendance
+#: model:ir.module.module,description:base.module_hr_attendance
+msgid ""
+"\n"
+"This module aims to manage employee's attendances.\n"
+"==================================================\n"
+"\n"
+"Keeps account of the attendances of the employees on the basis of the\n"
+"actions(Check in/Check out) performed by them.\n"
+msgstr ""
+"\n"
+"このモジュールは従業員の勤怠管理を目的としています。\n"
+"==========================================\n"
+"\n"
+"従業員のアクション(出勤/退勤)に基づいて従業員の勤怠\n"
+"を確認します。\n"
+
+#. module: hr_attendance
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
+#: model:ir.module.module,shortdesc:base.module_hr_attendance
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
+#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
+msgid "Attendances"
+msgstr "勤怠"
+
+#. module: hr_attendance
+#: model:ir.module.module,summary:base.module_hr_attendance
+msgid "Track employee attendance"
+msgstr "従業員の勤怠を記録・管理"
 
 #. module: hr_attendance
 #. odoo-python
@@ -465,18 +500,6 @@ msgstr "勤怠: 従業員を自動退勤させる"
 #: model:ir.actions.server,name:hr_attendance.hr_attendance_absence_cron_ir_actions_server
 msgid "Attendance: Detect Absences for employees"
 msgstr "勤怠:  従業員の欠勤を検出する"
-
-#. module: hr_attendance
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
-#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-msgid "Attendances"
-msgstr "勤怠"
 
 #. module: hr_attendance
 #. odoo-python
@@ -2806,47 +2829,3 @@ msgstr "以下の割合で："
 #: code:addons/hr_attendance/static/src/public_kiosk/public_kiosk_app.xml:0
 msgid "with optional PIN code"
 msgstr "オプションPINコードで"
-
-#~ msgid "Create the name of the new employee below"
-#~ msgstr "下記に新しい従業員の名前を作成してください"
-
-#~ msgid "Enter Badge Number"
-#~ msgstr "バッジ番号を入力"
-
-#~ msgid "Select Employee Without Badge"
-#~ msgstr "バッジのない従業員を選択"
-
-#~ msgid "Set-up"
-#~ msgstr "セットアップ"
-
-#~ msgid "e.g. John Doe"
-#~ msgstr "例: 鈴木 一郎"
-
-#~ msgid "Start"
-#~ msgstr "開始"
-
-#~ msgid "Starting time should be before end time."
-#~ msgstr "開始時間は終了時間より前にして下さい。"
-
-#~ msgid "Stop"
-#~ msgstr "停止"
-
-#~ msgid "Website Messages"
-#~ msgstr "ウェブサイトメッセージ"
-
-#~ msgid "Website communication history"
-#~ msgstr "ウェブサイト通信履歴"
-
-#~ msgid ""
-#~ "Automatically Check-Out Employees based on their working schedule with an "
-#~ "additional tolerance. Does not apply to employees with a flexible working "
-#~ "schedule."
-#~ msgstr ""
-#~ "従業員の勤務スケジュールに基づく自動退勤。フレックスタイム制の従業員には適"
-#~ "用されません。"
-
-#~ msgid "Check IN"
-#~ msgstr "チェックイン"
-
-#~ msgid "Check OUT"
-#~ msgstr "チェックアウト"

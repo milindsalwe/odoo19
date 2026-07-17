@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:27+0000\n"
 "PO-Revision-Date: 2026-06-21 12:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -24,6 +24,248 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mass_mailing
+#: model:ir.module.module,summary:base.module_mass_mailing
+msgid "Design, send and track emails"
+msgstr "建立、發送和追蹤電子郵件"
+
+#. module: mass_mailing
+#. odoo-python
+#: code:addons/mass_mailing/models/res_users.py:0
+#: model:ir.module.module,shortdesc:base.module_mass_mailing
+#: model:ir.ui.menu,name:mass_mailing.mass_mailing_menu_root
+#: model:res.groups.privilege,name:mass_mailing.res_groups_privilege_email_marketing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.res_config_settings_view_form
+msgid "Email Marketing"
+msgstr "電郵推廣"
+
+#. module: mass_mailing
+#: model:ir.module.module,description:base.module_mass_mailing
+msgid ""
+"Odoo Mass Mailing\n"
+"-----------------\n"
+"\n"
+"Easily send mass mailing to your leads, opportunities or customers\n"
+"with Odoo <a href=\"https://www.odoo.com/app/email-marketing\">Email "
+"Marketing</a>. Track\n"
+"marketing campaigns performance to improve conversion rates. Design\n"
+"professional emails and reuse templates in a few clicks.\n"
+"\n"
+"Send Professional Emails\n"
+"------------------------\n"
+"\n"
+"Import database of prospects or filter on existing leads, opportunities and\n"
+"customers in just a few clicks.\n"
+"\n"
+"Define email templates to reuse content or specific design for your "
+"newsletter.\n"
+"Setup several email servers with their own IP/domain to optimise opening "
+"rates.\n"
+"\n"
+"Organize Marketing Campaigns\n"
+"----------------------------\n"
+"\n"
+"Design, Send, Track by Campaigns with our <a href=\"https://www.odoo.com/app/"
+"email-marketing\">Lead Automation</a> app.\n"
+"\n"
+"Get real time statistics on campaigns performance to improve your "
+"conversion\n"
+"rate. Track mails sent, received, opened and answered.\n"
+"\n"
+"Easily manage your marketing campaigns, discussion groups, leads and\n"
+"opportunities in one simple and powerful platform.\n"
+"\n"
+"Integrated with Odoo Apps\n"
+"-------------------------\n"
+"\n"
+"Get access to mass mailing features from every Odoo app to improve the way "
+"your\n"
+"users communicate.\n"
+"\n"
+"Send template of emails from Odoo <a href=\"https://www.odoo.com/app/email-"
+"marketing\">CRM opportunities</a>, select leads based\n"
+"on marketing segments, send <a href=\"https://www.odoo.com/app/"
+"recruitment\">job offers</a> and automate\n"
+"answers to applicants, reuse email template in the lead automation "
+"marketing\n"
+"campaigns.\n"
+"\n"
+"Answers to your emails appears automatically in the history of every "
+"document\n"
+"with the social network module.\n"
+"\n"
+"Clean Your Lead Database\n"
+"------------------------\n"
+"\n"
+"Get a clean lead database that improves over the time using the performance "
+"of\n"
+"your mails. Odoo handle bounce mails efficiently, flag erroneous leads\n"
+"accordingly and gives you statistics on the quality of your leads.\n"
+"\n"
+"One click emails send\n"
+"---------------------\n"
+"\n"
+"The marketing department will love working on campaigns. But you can also "
+"give\n"
+"a one click mass mailing facility to all others users on their own prospects "
+"or\n"
+"documents.\n"
+"\n"
+"Select a few documents (e.g. leads, support tickets, suppliers, applicants,\n"
+"...) and send emails to their contacts in one click, reusing existing "
+"emails\n"
+"templates.\n"
+"\n"
+"Follow-up On Answers\n"
+"--------------------\n"
+"\n"
+"The chatter feature enables you to communicate faster and more efficiently "
+"with\n"
+"your customer. Get documents created automatically (leads, opportunities,\n"
+"tasks, ...) based on answers to your mass mailing campaigns Follow the\n"
+"discussion directly on the business documents within Odoo or via email.\n"
+"\n"
+"Get all the negotiations and discussions attached to the right document and\n"
+"relevent managers notified on specific events.\n"
+"\n"
+"Campaigns Dashboard\n"
+"-------------------\n"
+"\n"
+"Get the insights you need to make smarter marketing campaign. Track "
+"statistics\n"
+"per campaign: bounce rates, sent mails, best content, etc. The clear "
+"dashboards\n"
+"gives you a direct overview of your campaign performance.\n"
+"\n"
+"Fully Integrated With Others Apps\n"
+"---------------------------------\n"
+"\n"
+"Define automation rules (e.g. ask a salesperson to call, send an "
+"email, ...)\n"
+"based on triggers (no activity since 20 days, answered a promotional email,\n"
+"etc.)\n"
+"\n"
+"Optimize campaigns from lead to close, on every channel. Make smarter "
+"decisions\n"
+"about where to invest and show the impact of your marketing activities on "
+"your\n"
+"company's bottom line.\n"
+"\n"
+"Integrate a contact form in your website easily. Forms submissions create "
+"leads\n"
+"automatically in Odoo CRM. Leads can be used in marketing campaigns.\n"
+"\n"
+"Manage your <a href=\"https://www.odoo.com/app/crm\">sales funnel</a> with "
+"no\n"
+"effort. Attract leads, follow-up on phone calls and meetings. Analyse the\n"
+"quality of your leads to make informed decisions and save time by "
+"integrating\n"
+"emails directly into the application.\n"
+"\n"
+msgstr ""
+"Odoo 群發郵件\n"
+"-----\n"
+"\n"
+"輕鬆向您的潛在客戶、商機或客戶發送群發郵件\n"
+"使用 Odoo <a href=\"https://www.odoo.com/app/email-marketing\">電子郵件營銷</"
+"a>. 追踪\n"
+"提高轉化率的營銷活動效果. 設計\n"
+"只需點擊幾下，即可獲得專業的電子郵件和重複使用模板.\n"
+"\n"
+"發送專業電子郵件\n"
+"------------\n"
+"\n"
+"導入潛在客戶資料庫或篩選現有潛在商機、商機和\n"
+"只需點擊幾下即可獲得客戶.\n"
+"\n"
+"定義電子郵件模板以重複使用您的時事通訊的內容或特定設計.\n"
+"使用自己的 IP/域設定多個電子郵件伺服器以提升點閱率.\n"
+"\n"
+"組織營銷活動\n"
+"----------------\n"
+"\n"
+"使用我們的 <a href=\"https://www.odoo.com/app/email-marketing\">Lead "
+"Automation</a> 應用程式設計、發送、追踪活動.\n"
+"\n"
+"獲取有關廣告系列效果的即時統計訊息，以提高您的轉化率\n"
+"rate. 追踪發送、接收、打開和回覆的郵件.\n"
+"\n"
+"輕鬆管理您的營銷活動、討論組、潛在客戶和\n"
+"一個簡單而強大的平台中的機會.\n"
+"\n"
+"與 Odoo 應用程式整合\n"
+"-------------------------\n"
+"\n"
+"從每個 Odoo 應用程式中存取群發郵件功能，以改善您的方式\n"
+"使用者交流.\n"
+"\n"
+"從 Odoo <a href=\"https://www.odoo.com/app/email-marketing\">CRM 機會</a> 發"
+"送電子郵件模板，選擇基於潛在客戶\n"
+"在營銷領域，發送 <a href=\"https://www.odoo.com/app/recruitment\">工作機會</"
+"a> 並自動化\n"
+"答複申請人，在潛在客戶自動化營銷中重複使用電子郵件模板\n"
+"活動.\n"
+"\n"
+"對你的電子郵件的答復會自動出現在每個文件的歷史記錄中\n"
+"使用社群網路模組.\n"
+"\n"
+"清理您的潛在客戶資料庫\n"
+"------------\n"
+"\n"
+"獲得一個乾淨的潛在客戶資料據庫，該資料庫使用\n"
+"的性能隨著時間的推移而改進你的郵件. Odoo 有效地處理退回郵件，標記錯誤的潛在商"
+"機\n"
+"相應地，並為您提供有關潛在客戶品質的統計訊息.\n"
+"\n"
+"一鍵發送電子郵件\n"
+"---------\n"
+"\n"
+"營銷部門會喜歡開展活動. 但你也可以給予\n"
+"一鍵向所有其他使用者發送郵件，發送給他們自己的潛在客戶或\n"
+"文件.\n"
+"\n"
+"選擇一些文件(例如潛在商機、支持票、供應商、申請人，\n"
+"...) 並一鍵發送電子郵件給他們的聯繫人，重複使用現有的電子郵件\n"
+"模板.\n"
+"\n"
+"跟進答案\n"
+"--------\n"
+"\n"
+"聊天功能使您能夠更快、更有效地與\n"
+"進行交流您的客戶. 獲取自動建立的文件(潛在客戶、機會，\n"
+"任務，...) 基於對您的群發郵件活動的回答 訂閱\n"
+"直接在 Odoo 中或通過電子郵件討論業務文件.\n"
+"\n"
+"將所有談判和討論附加到正確的文件中，然後\n"
+"通知特定事件的相關經理.\n"
+"\n"
+"活動儀表板\n"
+"--------\n"
+"\n"
+"獲取您需要的洞察力，以開展更明智的營銷活動. 追踪統計資料\n"
+"每個廣告系列: 跳出率、已發送郵件、最佳內容等. 清晰的儀表板\n"
+"讓您直接了解您的廣告系列效果.\n"
+"\n"
+"與其他應用程式完全整合\n"
+"---------------------\n"
+"\n"
+"定義自動化規則 (例如，讓銷售人員打電話、發送電子郵件……)\n"
+"基於觸發器(自 20 天以來沒有任何活動，回復了促銷電子郵件，\n"
+"等等)\n"
+"\n"
+"在每個渠道上優化從潛在客戶到結束的營銷活動. 做出更明智的決策\n"
+"關於在哪裡投資並展示您的營銷活動對您的影響\n"
+"公司的底線.\n"
+"\n"
+"在您的網站中輕鬆整合聯繫表單. 表單提交建立潛在客戶\n"
+"自動在 Odoo CRM 中. 潛在商機可用於營銷活動.\n"
+"\n"
+"管理您的<a href=\"https://www.odoo.com/app/crm\">銷售漏斗</a>，沒有\n"
+"努力. 吸引潛在客戶，跟進電話和會議. 分析\n"
+"您的潛在客戶的品質可以通過整合做出明智的決定並節省時間\n"
+"直接向應用程式發送電子郵件.\n"
+"\n"
 
 #. module: mass_mailing
 #. odoo-python
@@ -619,91 +861,6 @@ msgid ""
 msgstr ""
 
 #. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Curated Industry "
-"Insights"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Expert Tips &amp; "
-"How-Tos"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guides &amp; "
-"Resources"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Access all modules"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Account management"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Complete CRM for "
-"any team"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid "<span class=\"fa fa-check text-success\" role=\"img\"/>  Email support"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Limited "
-"customization"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Sales &amp; "
-"marketing for 2"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_badge
-msgid "<span class=\"fa fa-fw fa-folder\"/>Category"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
-msgid ""
-"<span class=\"fa fa-fw fa-info-circle\" role=\"img\"/>  What do you want to "
-"promote&amp;nbsp;?"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_centered_cta_badge
-msgid ""
-"<span class=\"fa fa-fw fa-shopping-cart\" contenteditable=\"false\"/>  Huge "
-"holiday sale savings. Don't miss out."
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_special_offer_cta
-msgid ""
-"<span class=\"fa fa-fw fa-tag\" contenteditable=\"false\"/>  <strong>Special "
-"Offers</strong>. Complimentary care packs included with every sofa."
-msgstr ""
-
-#. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_kanban
 msgid ""
 "<span class=\"fa fa-hourglass-half me-2 small my-auto\" aria-"
@@ -731,25 +888,6 @@ msgid ""
 msgstr ""
 "<span class=\"fa fa-paper-plane me-2 small my-auto\" aria-label=\"傳送日期\"/"
 ">"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-times text-danger\" role=\"img\"/>  No customization"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid "<span class=\"fa fa-times text-danger\" role=\"img\"/>  No support"
-msgstr ""
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_logo_and_button
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_name_and_button
-msgid ""
-"<span class=\"fa fa-user me-2\" contenteditable=\"false\"/>My Account<span "
-"class=\"fa fa-chevron-right ms-2\" contenteditable=\"false\"/>"
-msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
@@ -834,6 +972,118 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mass_mailing.mailing_trace_view_form
 msgid "<span class=\"o_stat_text\">Open Recipient</span>"
 msgstr "<span class=\"o_stat_text\">開放收件人</span>"
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_logo_and_button
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_name_and_button
+msgid ""
+"<span class=\"oi oi-filled me-2\" data-icon=\"person\" "
+"contenteditable=\"false\"/>My Account<span class=\"oi ms-2\" data-"
+"icon=\"chevron_right\" contenteditable=\"false\"/>"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_badge
+msgid "<span class=\"oi oi-fw oi-filled\" data-icon=\"folder\"/>Category"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"info\" role=\"img\"/>  What do you want "
+"to promote&amp;nbsp;?"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_special_offer_cta
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"label\" contenteditable=\"false\"/"
+">  <strong>Special Offers</strong>. Complimentary care packs included with "
+"every sofa."
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_centered_cta_badge
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"shopping_cart\" "
+"contenteditable=\"false\"/>  Huge holiday sale savings. Don't miss out."
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No "
+"customization"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No support"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/"
+">  Curated Industry Insights"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Expert "
+"Tips &amp; How-Tos"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Guides "
+"&amp; Resources"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Access "
+"all modules"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Account "
+"management"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Complete "
+"CRM for any team"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Email "
+"support"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Limited "
+"customization"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Sales "
+"&amp; marketing for 2"
+msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.mailing_contact_view_form_split_name
@@ -2368,7 +2618,7 @@ msgstr ""
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_media_list
 msgid ""
-"Continue reading <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+"Continue reading <span class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
 
 #. module: mass_mailing
@@ -2693,8 +2943,7 @@ msgstr "發掘更多功能"
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_media_list
-msgid ""
-"Discover more <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Discover more <span class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
 
 #. module: mass_mailing
@@ -2920,15 +3169,6 @@ msgstr "電郵"
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_form
 msgid "Email Content"
 msgstr "電郵內容"
-
-#. module: mass_mailing
-#. odoo-python
-#: code:addons/mass_mailing/models/res_users.py:0
-#: model:ir.ui.menu,name:mass_mailing.mass_mailing_menu_root
-#: model:res.groups.privilege,name:mass_mailing.res_groups_privilege_email_marketing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.res_config_settings_view_form
-msgid "Email Marketing"
-msgstr "電郵推廣"
 
 #. module: mass_mailing
 #. odoo-python
@@ -5471,7 +5711,7 @@ msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
-msgid "See more <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "See more <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: mass_mailing
@@ -7093,120 +7333,3 @@ msgstr "✽ 意粉"
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_pricelist_boxed
 msgid "✽  Pizzas"
 msgstr "✽ 披薩/薄餅"
-
-#~ msgid "# Favorite Filters"
-#~ msgstr "最愛篩選器數目"
-
-#~ msgid "<span name=\"process_text\">emails are being processed.</span>"
-#~ msgstr "<span name=\"process_text\">電子郵件正在處理中。</span>"
-
-#~ msgid ""
-#~ "<span name=\"scheduled_text\">emails are in queue and will be sent soon.</"
-#~ "span>"
-#~ msgstr ""
-#~ "<span name=\"scheduled_text\">封電子郵件已進入隊列，很快就會發送。</span>"
-
-#~ msgid "<span name=\"sent\">emails have been sent.</span>"
-#~ msgstr "<span name=\"sent\">封電子郵件已發送。</span>"
-
-#~ msgid ""
-#~ "<strong class=\"d-block\" invisible=\"mailing_type == 'mail' or not "
-#~ "ab_testing_enabled or state != 'done' or sent != 0 or failed != 0 or "
-#~ "canceled != 0\">\n"
-#~ "                                <span name=\"ab_test_text\">There wasn't "
-#~ "enough recipients given to this mailing. </span>\n"
-#~ "                            </strong>"
-#~ msgstr ""
-#~ "<strong class=\"d-block\" invisible=\"mailing_type == 'mail' or not "
-#~ "ab_testing_enabled or state != 'done' or sent != 0 or failed != 0 or "
-#~ "canceled != 0\">\n"
-#~ "                                <span name=\"ab_test_text\">此郵寄沒有足夠"
-#~ "的收件人. </span>\n"
-#~ "                            </strong>"
-
-#~ msgid "Domain field"
-#~ msgstr "域欄位"
-
-#~ msgid "Favorite Filter"
-#~ msgstr "最愛篩選器"
-
-#~ msgid "Favorite Filters"
-#~ msgstr "最愛篩選器"
-
-#~ msgid "Favorite filter domain"
-#~ msgstr "最愛篩選範圍"
-
-#~ msgid "Filter Name"
-#~ msgstr "篩選名稱"
-
-#~ msgid "Filters saved by me"
-#~ msgstr "由我儲存的篩選器"
-
-#~ msgid "Fullscreen"
-#~ msgstr "全螢幕"
-
-#~ msgid "Mailing List Contacts"
-#~ msgstr "郵寄清單聯絡人"
-
-#~ msgid "Model field"
-#~ msgstr "模型欄位"
-
-#~ msgid "My Filters"
-#~ msgstr "我的篩選器"
-
-#~ msgid "No saved filter yet!"
-#~ msgstr "未有已儲存篩選器。"
-
-#~ msgid "Open Recipient"
-#~ msgstr "開放收件人"
-
-#~ msgid "Please provide a name for the filter"
-#~ msgstr "請提供篩選器名稱"
-
-#~ msgid "Reload a favorite filter"
-#~ msgstr "重新載入最愛篩選器"
-
-#~ msgid "Remove from Favorites"
-#~ msgstr "從最愛移除"
-
-#~ msgid "Save as Favorite Filter"
-#~ msgstr "儲存為最愛篩選器"
-
-#~ msgid ""
-#~ "The saved filter targets different recipients and is incompatible with "
-#~ "this mailing."
-#~ msgstr "已儲存的篩選器針對不同的收件人，並與此郵件不相容。"
-
-#~ msgid ""
-#~ "While designing the mailing, you can define the rules to filter "
-#~ "recipients.\n"
-#~ "                To save the same criteria for future use, you can add it "
-#~ "to the favorite list\n"
-#~ "                by clicking on <i class=\"fa fa-floppy-o text-warning\"></"
-#~ "i> icon next to \"Recipients\"."
-#~ msgstr ""
-#~ "設計郵件時，你可以定義篩選收件人的規則。\n"
-#~ "                若要儲存相同的條件以供將來使用，\n"
-#~ "                可按「收件者」旁的 <i class=\"fa fa-floppy-o text-"
-#~ "warning\"></i> 圖示，將其新增至最愛清單。"
-
-#~ msgid "e.g. \"VIP Customers\""
-#~ msgstr "例：VIP 尊貴客戶"
-
-#~ msgid "Add Contacts to Mailing List"
-#~ msgstr "將聯絡人新增至郵寄清單"
-
-#~ msgid "Website Messages"
-#~ msgstr "網站資訊"
-
-#~ msgid "Website communication history"
-#~ msgstr "網站溝通記錄"
-
-#~ msgid "Heading 1"
-#~ msgstr "標題 1"
-
-#~ msgid "Heading 2"
-#~ msgstr "標題 2"
-
-#~ msgid "Heading 3"
-#~ msgstr "標題 3"

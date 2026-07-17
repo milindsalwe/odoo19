@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-21 19:35+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -30,6 +30,48 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"支払・請求業務\n"
+"====================\n"
+"Odoo の特化された使いやすい請求システムを使えば、会計の専門知識がなくても経理"
+"を管理できます。取引先(仕入先・顧客)とのやり取りを簡単にフォローアップするこ"
+"とが可能です。\n"
+"\n"
+"会計業務を（外部の）会計士に依頼している場合でも、この簡易会計機能を使用して"
+"支払い状況を把握することができます。また本モジュールでは、複雑な仕訳を入力せ"
+"ずに、支払いの登録が簡単に行える機能も備わっています。\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "請求書・支払管理"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "請求"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4478,12 +4520,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "残高"
@@ -8338,6 +8374,11 @@ msgid "Electronic Data Interchange"
 msgstr "電子データ交換"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "電子フォーマット"
@@ -11150,16 +11191,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "顧客請求書/仕入先請求書/委任状"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "請求"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -13887,11 +13918,6 @@ msgstr "PDFファイル"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "支払なしPDF"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "PEPPOL電子請求"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18535,8 +18561,7 @@ msgid ""
 msgstr "配送先は会計ポジションの計算に使われます。"
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22450,708 +22475,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Self-billing請求書 (参照番号 {{ object.name or "
 "'n/a' }})"
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, または / 該当しない場合"
-
-#~ msgid "%s, or not applicable"
-#~ msgstr "%sまたは該当しない"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ 該当しない場合"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "請求書総額を文字で表示"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "登録番号。ここの値は国の形式に基づいて検証されます。仕入先が課税対象でない"
-#~ "ことを示すには '/'を使用できます。"
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "請求書総額の文字表記"
-
-#~ msgid "not applicable"
-#~ msgstr "適用不可"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "消込勘定"
-
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "顧客請求書をすでに発行している会社では、価格税計算方法を変更できません。"
-
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr "この設定は、仕訳が作成されるとロックされます。"
-
-#~ msgid ""
-#~ "\n"
-#~ "Example: %(example)s"
-#~ msgstr ""
-#~ "\n"
-#~ "例：%(example)s"
-
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 または 101850043"
-
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY または 20XXXXXXXXY または 15XXXXXXXXY または 16XXXXXXXXY また"
-#~ "は 17XXXXXXXXY"
-
-#~ msgid "11111111111 (NIN) or 2222222222 (VKN)"
-#~ msgstr "11111111111 (NIN) または 2222222222 (VKN)"
-
-#~ msgid "123-45-67890 or 1234567890"
-#~ msgstr "123-45-67890 または 1234567890"
-
-#~ msgid ""
-#~ "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
-#~ msgstr ""
-#~ "12345678 または UA12345678 (EDRPOU)、 1234567890 (RNOPP) または "
-#~ "123456789012 (IPN)"
-
-#~ msgid "12345678-1-11 or 8071592153"
-#~ msgstr "12345678-1-11 または 8071592153"
-
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 または 1792060346"
-
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr "310175397400003 [15桁、最初と最後の数字は \"3\"にして下さい]"
-
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 または 49098576"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            invoice <span style=\"font-weight:bold;\" t-out=\"object.name "
-#~ "or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This invoice is already paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            Please remit payment at your earliest convenience.\n"
-#~ "            <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/><br/>\n"
-#~ "                Please use the following communication for your payment: "
-#~ "<strong t-out=\"object.payment_reference or ''\">INV/2021/05/0005</"
-#~ "strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    on the account <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                .\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        \n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</t>)"
-#~ "様\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>様\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</t>"
-#~ "様\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        お世話になっております。請求書をお送りさせていただきます。\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            請求書：<span style=\"font-weight:bold;\" t-out=\"object.name "
-#~ "or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            請求書\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (参照番号: <t t-out=\"object.invoice_origin or ''\">SUB003</"
-#~ "t>)\n"
-#~ "        </t>\n"
-#~ "        金額<span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        請求元<t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            この請求書はすでにお支払い済みです。\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            お手数ですが、お支払いのお手続きをお願いいたします。\n"
-#~ "            <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/><br/>\n"
-#~ "                お手続き・お問い合わせの際には、請求書番号をご使用くださ"
-#~ "い: <strong t-out=\"object.payment_reference or ''\">INV/2021/05/0005</"
-#~ "strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    口座番号： <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                .\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            備考：タイムシートは<a t-att-href=\"'/my/timesheets?"
-#~ "search_in=invoice&amp;search=%s' % object.name\">ポータルよりご確認いただ"
-#~ "けます。</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        ご不明な点がございましたら、お気軽にお問い合わせください。何卒よろ"
-#~ "しくお願いいたします。\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            self-billing invoice <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            self-billing invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This self-billing invoice has already been paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\"><div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</t>)"
-#~ "様\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>様\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</t>"
-#~ "様\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        いつもお世話になっております。以下のとおり、self-billing 請求書を"
-#~ "お送りさせていただきます。\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            self-billing 請求書 <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            self-billing 請求書\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (参照番号: <t t-out=\"object.invoice_origin or ''\">SUB003</"
-#~ "t>)\n"
-#~ "        </t>\n"
-#~ "        金額: <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        発行元: <t t-out=\"object.company_id.name or ''\">YourCompany</"
-#~ "t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            この self-billing請求書はすでにお支払済みです。\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            追記: ポータルからタイムシート<a t-att-href=\"'/my/timesheets?"
-#~ "search_in=invoice&amp;search=%s' % object.name\">をご確認いただけます。</"
-#~ "a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        ご不明な点がございましたら、お気軽にお問い合わせください。何卒よろ"
-#~ "しくお願いいたします。\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<span class=\"me-1\">One or more Bank Accounts set on this partner are "
-#~ "also used by others:</span>"
-#~ msgstr ""
-#~ "<span class=\"me-1\">この取引先に設定されている銀行口座のうち、1つ以上が他"
-#~ "の取引先でも使用されています:</span>"
-
-#~ msgid "ACN"
-#~ msgstr "ACN"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr "勘定は %s 買掛タイプですが、販売処理で使用されています。"
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr "勘定 %s は売掛タイプですが、購買処理で使用されています。"
-
-#~ msgid "Account Properties"
-#~ msgstr "勘定属性"
-
-#~ msgid "Additional Identifiers"
-#~ msgstr "追加の識別子"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr "買掛金勘定での仕訳明細は支払期限が必要、その逆も同様です。"
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr "売掛金勘定での仕訳明細は支払期限が必要、その逆も同様です。"
-
-#~ msgid "Australian Company Number."
-#~ msgstr "オーストラリアの会社番号。"
-
-#~ msgid "Austrian company registry number (UID)."
-#~ msgstr "オーストリアの企業登録番号(UID)。"
-
-#, fuzzy
-#~ msgid "Available Additional Identifiers Metadata"
-#~ msgstr "対応可能な追加識別子メタデータ"
-
-#~ msgid "BCE/KBO"
-#~ msgstr "BCE/KBO"
-
-#~ msgid "Belgian Crossroads Bank for Enterprises number."
-#~ msgstr "ベルギー企業向けクロスロード銀行の番号。"
-
-#~ msgid "Belgian national identification number."
-#~ msgstr "ベルギーの国民識別番号。"
-
-#, fuzzy
-#~ msgid "Branch Code"
-#~ msgstr "支店コード"
-
-#~ msgid "Brazilian company identification number. 14 digits."
-#~ msgstr "ブラジルの法人識別番号。14桁。"
-
-#~ msgid "Brazilian individual identification number."
-#~ msgstr "ブラジルの個人識別番号。"
-
-#~ msgid "Brønnøysund nr"
-#~ msgstr "Brønnøysund番号"
-
-#~ msgid "Business ID"
-#~ msgstr "事業者ID"
-
-#~ msgid "Business ID (Y-tunnus)."
-#~ msgstr "事業者ID (Y-tunnus)。"
-
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr ""
-#~ "CHE-123.456.788 TVA または CHE-123.456.788 MWST または CHE-123.456.788 IVA"
-
-#~ msgid "CPF"
-#~ msgstr "CPF"
-
-#~ msgid "CVR"
-#~ msgstr "CVR"
-
-#~ msgid "Citizen Identification"
-#~ msgstr "市民識別番号"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "プロダクトに説明を追加するには、こちらをクリックして下さい。"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "クリックまたはエンターキーを押して説明を追加します。"
-
-#~ msgid "Company Registry"
-#~ msgstr "会社登記"
-
-#~ msgid "Company registry"
-#~ msgstr "会社登記"
-
-#~ msgid "Croatian company registry number."
-#~ msgstr "クロアチアの会社登録番号。"
-
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 または 12/345/67890"
-
-#~ msgid "DUNS"
-#~ msgstr "DUNS"
-
-#~ msgid "Danish Central Business Register number."
-#~ msgstr "デンマーク中央企業登録番号。"
-
-#~ msgid "Danish tax entity number (SE-nummer)."
-#~ msgstr "デンマークの税務番号（SE-nummer）。"
-
-#~ msgid "Dun & Bradstreet unique 9-digit business identifier."
-#~ msgstr "Dun & Bradstreet社が発行する独自の9桁の企業識別番号(D-U-N-S番号)。"
-
-#~ msgid "Dutch Chamber of Commerce registration number."
-#~ msgstr "オランダ商工会議所の登録番号。"
-
-#~ msgid "Dutch government Organisation Identification Number."
-#~ msgstr "オランダ政府の組織識別番号。"
-
-#~ msgid "EAN/GLN"
-#~ msgstr "EAN/GLN"
-
-#~ msgid "Electronic address for French e-invoicing platforms (PDP/PPF)."
-#~ msgstr ""
-#~ "フランスの電子請求書プラットフォーム(PDP/PPF)向けの電子メールアドレス。"
-
-#~ msgid "Estonian business registry code."
-#~ msgstr "エストニアの企業登録番号。"
-
-#~ msgid "Export ZIP"
-#~ msgstr "ZIPをエクスポート"
-
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "フランス FRCTC 電子アドレス"
-
-#~ msgid "France Register of legal persons"
-#~ msgstr "フランス法人登記簿"
-
-#~ msgid "French 14-digit establishment identification number (SIREN + NIC)."
-#~ msgstr "フランスの14桁の事業所識別番号 (SIREN + NIC)。"
-
-#~ msgid "French 9-digit business identification number."
-#~ msgstr "フランスの9桁の事業者登録番号。"
-
-#~ msgid "French national identification number (NIR)."
-#~ msgstr "フランスの国民識別番号(NIR)。"
-
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 または XI123456782"
-
-#~ msgid "GEBA"
-#~ msgstr "GEBA"
-
-#~ msgid "GS1 identification keys"
-#~ msgstr "GS1 識別キー"
-
-#~ msgid "GS1 identification keys for supply chain management."
-#~ msgstr "サプライチェーン管理のためのGS1識別キー。"
-
-#~ msgid "German Electronic Business Address."
-#~ msgstr "ドイツ電子事業者住所。"
-
-#~ msgid "Global Location Number, used to identify parties and locations."
-#~ msgstr ""
-#~ "グローバル・ロケーション番号：取引先や所在地を識別するために使用されます。"
-
-#~ msgid "Hungarian company registry number."
-#~ msgstr "ハンガリーの会社登録番号。"
-
-#~ msgid "ICE"
-#~ msgstr "ICE"
-
-#~ msgid "IIN"
-#~ msgstr "IIN"
-
-#~ msgid "IVA"
-#~ msgstr "IVA"
-
-#~ msgid "International Bank Account Number, used as an EDI identifier."
-#~ msgstr "国際銀行口座番号(IBAN)：EDI識別子として使用されます。"
-
-#~ msgid "Invalid identifier: %(identifier)s.%(example)s"
-#~ msgstr "無効な識別子:%(identifier)s.%(example)s"
-
-#~ msgid "Japanese corporate number (Specified Subject to Tax)."
-#~ msgstr "日本の法人番号 (適格請求書発行事業者)。"
-
-#~ msgid "KVK"
-#~ msgstr "KVK"
-
-#~ msgid "LEI"
-#~ msgstr "LEI(法人識別子)"
-
-#~ msgid "Latvian unified registration number."
-#~ msgstr "ラトビアの統一登録番号。"
-
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "法人識別子"
-
-#~ msgid "Leitweg-ID"
-#~ msgstr "Leitweg-ID"
-
-#~ msgid "Lithuanian legal entity code (JAK)."
-#~ msgstr "リトアニアの法人コード (JAK)。"
-
-#~ msgid "Luxembourg business registry number."
-#~ msgstr "ルクセンブルクの事業登記番号。"
-
-#~ msgid "Malaysian company registration number."
-#~ msgstr "マレーシアの会社登録番号。"
-
-#~ msgid ""
-#~ "Moroccan joint business identifier (Identifiant Commun de l'Entreprise)."
-#~ msgstr "モロッコ共同企業識別番号（Identifiant Commun de l'Entreprise）。"
-
-#~ msgid "NZBN"
-#~ msgstr "NZBN"
-
-#~ msgid "New Zealand Business Number."
-#~ msgstr "ニュージーランドの事業者登録番号。"
-
-#~ msgid "Norwegian Register of Legal Entities (Brønnøysund Register Center)"
-#~ msgstr "ノルウェー法人登記所（Brønnøysund Register Center）"
-
-#~ msgid "OIN"
-#~ msgstr "OIN"
-
-#~ msgid "Peruvian unique taxpayer registry number (RUC)."
-#~ msgstr "ペルーの固有納税者登録番号 (RUC)。"
-
-#~ msgid "RO1234567897 or 8001011234567 or 9000123456789"
-#~ msgstr "RO1234567897 または 8001011234567 または 9000123456789"
-
-#~ msgid "Registrikood"
-#~ msgstr "登録番号(Registrikood)"
-
-#~ msgid "Routing ID for invoicing German public authorities."
-#~ msgstr "ドイツの公的機関への請求書発行用ルーティングID。"
-
-#~ msgid "SE"
-#~ msgstr "SE"
-
-#~ msgid "SIREN"
-#~ msgstr "SIREN"
-
-#~ msgid "SIRET"
-#~ msgstr "SIRET"
-
-#~ msgid "SST"
-#~ msgstr "SST"
-
-#~ msgid "Singapore Unique Entity Number."
-#~ msgstr "シンガポール固有エンティティ番号。"
-
-#~ msgid "Slovak company identification number (IČO)."
-#~ msgstr "スロバキアの企業識別番号（IČO）。"
-
-#~ msgid "Stock Variation"
-#~ msgstr "在庫変動"
-
-#~ msgid "Swedish organization number (Organisationsnummer)."
-#~ msgstr "スウェーデン語の組織番号（Organisationsnummer）。"
-
-#~ msgid "Swiss company identification number (UIDB)."
-#~ msgstr "スイス企業識別番号 (UIDB)。"
-
-#~ msgid "UEN"
-#~ msgstr "UEN"
-
-#~ msgid "UIDB"
-#~ msgstr "UIDB"
-
-#~ msgid "Website Messages"
-#~ msgstr "ウェブサイトメッセージ"
-
-#~ msgid "Website communication history"
-#~ msgstr "ウェブサイト通信履歴"
-
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr ""
-#~ "XXXXXXXXX [9 桁] でLuhnアルゴリズムのチェックサムにならう必要があります"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "例 GAAP、IFRS、..."
-
-#~ msgid "A fiscal position with a foreign VAT already exists in this country."
-#~ msgstr "国外付加価値税の会計ポジションは、すでにこの国に存在しています。"
-
-#~ msgid "Allow Foreign VAT"
-#~ msgstr "国外VATを許可"
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "取引先がVAT番号を持つ場合のみ、適用されます。"
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "一致条件 (VAT/国)が満たされた場合、自動的に請求書に税・勘定マッピングを適"
-#~ "用します。"
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "会社がVAT番号を取得している国"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "海外VAT対象国"
-
-#~ msgid ""
-#~ "The country of the foreign VAT number could not be detected. Please "
-#~ "assign a country to the fiscal position."
-#~ msgstr ""
-#~ "国外VAT番号の国を検出できませんでした。会計ポジションに国を割り当ててくだ"
-#~ "さい。"
-
-#~ msgid ""
-#~ "This action is irreversible: the credit/debit cannot be modified again "
-#~ "from this screen."
-#~ msgstr ""
-#~ "この操作は取り消せません。この画面からは、以後このクレジット/デビットは再"
-#~ "度変更できなくなります。"
-
-#~ msgid ""
-#~ "This entry has already been reviewed. You need the bookkeeper role to "
-#~ "change it."
-#~ msgstr ""
-#~ "この仕訳はすでに確認済みです。変更するには記帳担当者の権限が必要です。"
-
-#~ msgid "VAT required"
-#~ msgstr "要登録番号"
-
-#~ msgid ""
-#~ "You are attempting to validate opening entries belonging to another "
-#~ "company. Please switch to the correct company."
-#~ msgstr ""
-#~ "別の会社に関連する初期データの確認を試みています。正しい会社に切り替えてく"
-#~ "ださい。"
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "国外VATを持つ会計ポジションは、そのVATにステータスを割り当てなければ、会計"
-#~ "上の国で作成することはできません。"
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "請求書に支払用のQRコードを追加"
-
-#~ msgid "Communication history"
-#~ msgstr "通信履歴"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "顧客は請求書をオンラインで支払えるようにします"
-
-#~ msgid "QR Codes"
-#~ msgstr "QRコード"
-
-#~ msgid ""
-#~ "You cannot switch the type of a document with an existing sequence number."
-#~ msgstr ""
-#~ "既存の連番が割り当てられているドキュメントのタイプを変更することはできませ"
-#~ "ん。"

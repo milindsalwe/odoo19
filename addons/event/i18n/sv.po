@@ -28,7 +28,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-20 01:43+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Swedish <https://translate.odoo.com/projects/odoo-master/"
@@ -39,6 +39,47 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: event
+#: model:ir.module.module,description:base.module_event
+msgid ""
+"\n"
+"Organization and management of Events.\n"
+"======================================\n"
+"\n"
+"The event module allows you to efficiently organize events and all related "
+"tasks: planning, registration tracking,\n"
+"attendances, etc.\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Manage your Events and Registrations\n"
+"* Use emails to automatically confirm and send acknowledgments for any event "
+"registration\n"
+msgstr ""
+"\n"
+"Organisation och förvaltning av evenemang.\n"
+"======================================\n"
+"\n"
+"Med evenemangsmodulen kan du effektivt organisera evenemang och alla "
+"relaterade uppgifter: planering, registrering och spårning av registrering,\n"
+"närvaro osv.\n"
+"\n"
+"Viktiga funktioner\n"
+"------------\n"
+"* Hantera dina evenemang och registreringar\n"
+"* Använd e-postmeddelanden för att automatiskt bekräfta och skicka "
+"bekräftelser för varje registrering av evenemang\n"
+
+#. module: event
+#: model:ir.module.module,shortdesc:base.module_event
+msgid "Events Organization"
+msgstr "Eventorganisation"
+
+#. module: event
+#: model:ir.module.module,summary:base.module_event
+msgid "Trainings, Conferences, Meetings, Exhibitions, Registrations"
+msgstr "Utbildningar, konferenser, möten, utställningar, registreringar"
 
 #. module: event
 #: model:ir.model.fields,field_description:event.field_event_question__event_count
@@ -5495,18 +5536,3 @@ msgstr "imorgon"
 #: model:mail.template,subject:event.event_reminder
 msgid "{{ object.event_id.name }}: {{ object.event_date_range }}"
 msgstr "{{ object.event_id.name }}: {{ object.event_date_range }}"
-
-#~ msgid "Continue"
-#~ msgstr "Fortsätt"
-
-#~ msgid "Edit"
-#~ msgstr "Redigera"
-
-#~ msgid "Ticket already scanned!"
-#~ msgstr "Biljetten är redan skannad!"
-
-#~ msgid "Website Messages"
-#~ msgstr "Webbplatsmeddelanden"
-
-#~ msgid "Website communication history"
-#~ msgstr "Webbplatsens kommunikationshistorik"

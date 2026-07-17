@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-20 23:23+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: German <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,41 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_attendance
+#: model:ir.module.module,description:base.module_hr_attendance
+msgid ""
+"\n"
+"This module aims to manage employee's attendances.\n"
+"==================================================\n"
+"\n"
+"Keeps account of the attendances of the employees on the basis of the\n"
+"actions(Check in/Check out) performed by them.\n"
+msgstr ""
+"\n"
+"Dieses Modul verwaltet die Anwesenheitszeiten von Mitarbeitern.\n"
+"=========================================================\n"
+"\n"
+"Führt Buch über die Anwesenheiten der Mitarbeiter auf Basis deren An- und "
+"Abmeldung.\n"
+
+#. module: hr_attendance
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
+#: model:ir.module.module,shortdesc:base.module_hr_attendance
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
+#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
+msgid "Attendances"
+msgstr "Anwesenheiten"
+
+#. module: hr_attendance
+#: model:ir.module.module,summary:base.module_hr_attendance
+msgid "Track employee attendance"
+msgstr "Anwesenheit Ihrer Mitarbeiter verfolgen"
 
 #. module: hr_attendance
 #. odoo-python
@@ -469,18 +504,6 @@ msgstr "Anwesenheit: Mitarbeiter automatisch abmelden"
 #: model:ir.actions.server,name:hr_attendance.hr_attendance_absence_cron_ir_actions_server
 msgid "Attendance: Detect Absences for employees"
 msgstr "Anwesenheit: Abwesenheiten für Mitarbeiter entdecken"
-
-#. module: hr_attendance
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
-#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-msgid "Attendances"
-msgstr "Anwesenheiten"
 
 #. module: hr_attendance
 #. odoo-python
@@ -2837,73 +2860,3 @@ msgstr "mit einem Satz von"
 #: code:addons/hr_attendance/static/src/public_kiosk/public_kiosk_app.xml:0
 msgid "with optional PIN code"
 msgstr "mit optionalem PIN-Code"
-
-#~ msgid "Create the name of the new employee below"
-#~ msgstr "Erstellen Sie den Namen des unten stehenden neuen Mitarbeiters"
-
-#~ msgid "Enter Badge Number"
-#~ msgstr "Ausweisnummer eingeben"
-
-#~ msgid "Print It"
-#~ msgstr "Drucken!"
-
-#~ msgid "Select Employee Without Badge"
-#~ msgstr "Mitarbeiter ohne Ausweis auswählen"
-
-#~ msgid "Set the Badge"
-#~ msgstr "Ausweis festlegen"
-
-#~ msgid "Set-up"
-#~ msgstr "Einrichten"
-
-#~ msgid "e.g. John Doe"
-#~ msgstr "z. B. Lieschen Müller"
-
-#~ msgid "Start"
-#~ msgstr "Start"
-
-#~ msgid "Starting time should be before end time."
-#~ msgstr "Startzeit sollte vor Endzeit liegen."
-
-#~ msgid "Stop"
-#~ msgstr "Stopp"
-
-#~ msgid "Theoretical Hours"
-#~ msgstr "Theoretische Stunden"
-
-#~ msgid "Website Messages"
-#~ msgstr "Website-Nachrichten"
-
-#~ msgid "Website communication history"
-#~ msgstr "Website-Kommunikationsverlauf"
-
-#~ msgid ""
-#~ "<br/>\n"
-#~ "                                        <span class=\"text-muted\">When "
-#~ "enabled, only the first check-in within the scheduled working hours "
-#~ "(Including tolerance) is recorded. Further check-ins are allowed only "
-#~ "after an automatic check-out.</span>"
-#~ msgstr ""
-#~ "<br/>\n"
-#~ "                                        <span class=\"text-muted\">Wenn "
-#~ "diese Option aktiviert ist, wird nur die erste Anmeldung innerhalb der "
-#~ "geplanten Arbeitszeiten (einschließlich Toleranz) erfasst. Weitere "
-#~ "Anmeldungen sind erst nach einer automatischen Abmeldung zulässig.</span>"
-
-#~ msgid ""
-#~ "Automatically Check-Out Employees based on their working schedule with an "
-#~ "additional tolerance. Does not apply to employees with a flexible working "
-#~ "schedule."
-#~ msgstr ""
-#~ "Melden Sie Mitarbeiter basierend auf ihrem Arbeitsplan mit einer "
-#~ "zusätzlichen Toleranz automatisch ab. Gilt nicht für Mitarbeiter mit "
-#~ "flexiblen Arbeitsplänen."
-
-#~ msgid "There are no employees without an overtime ruleset."
-#~ msgstr "Es gibt keine Mitarbeiter ohne Überstundenregelung."
-
-#~ msgid "Check IN"
-#~ msgstr "Anmelden"
-
-#~ msgid "Check OUT"
-#~ msgstr "Abmelden"

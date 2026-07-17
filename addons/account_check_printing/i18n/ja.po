@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-19 04:47+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -24,6 +24,34 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account_check_printing
+#: model:ir.module.module,description:base.module_account_check_printing
+msgid ""
+"\n"
+"This module offers the basic functionalities to make payments by printing "
+"checks.\n"
+"It must be used as a dependency for modules that provide country-specific "
+"check templates.\n"
+"The check settings are located in the accounting journals configuration "
+"page.\n"
+msgstr ""
+"\n"
+"このモジュールは、小切手を印刷して支払いを行うための基本的な機能を提供しま"
+"す\n"
+"国固有のチェックテンプレートを提供するモジュールの依存関係として使用する必要"
+"があります。\n"
+"チェック設定は、会計仕訳帳設定ページにあります。\n"
+
+#. module: account_check_printing
+#: model:ir.module.module,shortdesc:base.module_account_check_printing
+msgid "Check Printing Base"
+msgstr "印刷のベースをチェック"
+
+#. module: account_check_printing
+#: model:ir.module.module,summary:base.module_account_check_printing
+msgid "Check printing basic features"
+msgstr "印刷の基本機能を確認します。"
 
 #. module: account_check_printing
 #. odoo-python
@@ -391,8 +419,8 @@ msgid ""
 "Something went wrong with Check Layout, please select another layout in "
 "Invoicing/Accounting Settings and try again."
 msgstr ""
-"チェックレイアウトにて何か問題が起きました、請求書発行/会計設定で別の"
-"レイアウトを選択して、もう一度お試しください。"
+"チェックレイアウトにて何か問題が起きました、請求書発行/会計設定で別のレイアウ"
+"トを選択して、もう一度お試しください。"
 
 #. module: account_check_printing
 #. odoo-python
@@ -478,8 +506,8 @@ msgid ""
 "You have to choose a check layout. For this, go in Invoicing/Accounting "
 "Settings, search for 'Checks layout' and set one."
 msgstr ""
-"あなたが小切手のレイアウトを選択する必要があります。このため、'小切手の"
-"レイアウト'とセット1を検索し、請求書発行/会計セッティングに行きます。"
+"あなたが小切手のレイアウトを選択する必要があります。このため、'小切手のレイア"
+"ウト'とセット1を検索し、請求書発行/会計セッティングに行きます。"
 
 #. module: account_check_printing
 #. odoo-python

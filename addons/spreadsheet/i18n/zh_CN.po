@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:41+0000\n"
 "PO-Revision-Date: 2026-06-19 01:03+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
@@ -20,6 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: spreadsheet
+#: model:ir.module.module,shortdesc:base.module_spreadsheet
+msgid "Spreadsheet"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -5173,6 +5178,36 @@ msgstr "基于指数增长曲线的部分数据，计算最优拟合指数增长
 #, fuzzy
 msgid "Go to %(label)s"
 msgstr "跳转至%(label)s"
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to link"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13107,6 +13142,12 @@ msgstr "工作表名称不能为空。"
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
+msgid "The sheet on which the range is defined is hidden."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "The single period within life for which to calculate depreciation."
 msgstr "用于计算单期折旧的会计期间。"
@@ -16276,33 +16317,3 @@ msgstr "明天"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "昨天"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "在工作表%(sheetName)s内匹配到%(matches)s 项"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "在%(sheetName)s的范围%(range)s内匹配到%(matches)s 项"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "在所有工作表中匹配到%s项"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "更换颜色"
-
-#~ msgid "Filters"
-#~ msgstr "筛选"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "获取指定日期所在月份的上月首日"
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "日期后一个月的最后一天。"
-
-#~ msgid "Show Filters"
-#~ msgstr "显示过滤器"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-19 05:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Persian <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,12 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: google_calendar
+#: model:ir.module.module,shortdesc:base.module_google_calendar
+#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
+msgid "Google Calendar"
+msgstr "تقویم گوگل"
 
 #. module: google_calendar
 #. odoo-python
@@ -224,11 +230,6 @@ msgstr "قانون رویداد تکرار شونده"
 #: code:addons/google_calendar/static/src/views/google_calendar/google_calendar_controller.xml:0
 msgid "Google"
 msgstr "گوگل"
-
-#. module: google_calendar
-#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
-msgid "Google Calendar"
-msgstr "تقویم گوگل"
 
 #. module: google_calendar
 #: model:ir.model,name:google_calendar.model_google_calendar_account_reset
@@ -481,42 +482,3 @@ msgid ""
 "you don't seem to have permission to modify this event on Google Calendar"
 msgstr ""
 "به نظر می‌رسد که شما اجازه ویرایش این رویداد در Google Calendar را ندارید."
-
-#~ msgid "Confirm"
-#~ msgstr "تایید کردن"
-
-#, fuzzy
-#~ msgid "Delete from Odoo"
-#~ msgstr "حذف از Odoo"
-
-#, fuzzy
-#~ msgid "Delete from both"
-#~ msgstr "هر دو را حذف کنید"
-
-#, fuzzy
-#~ msgid "Delete from the current Google Calendar account"
-#~ msgstr "حذف از حساب فعلی تقویم گوگل"
-
-#, fuzzy
-#~ msgid "Leave them untouched"
-#~ msgstr "آن‌ها را بدون تغییر نگه دارید"
-
-#, fuzzy
-#~ msgid "Next Synchronization"
-#~ msgstr "Synchronizations بعدی"
-
-#, fuzzy
-#~ msgid "Reset Google Calendar Account"
-#~ msgstr "بازنشانی حساب تقویم گوگل"
-
-#, fuzzy
-#~ msgid "Synchronize all existing events"
-#~ msgstr "هماهنگ‌سازی تمامی رویدادهای موجود"
-
-#, fuzzy
-#~ msgid "Synchronize only new events"
-#~ msgstr "فقط رویدادهای جدید را همگام‌سازی کنید"
-
-#, fuzzy
-#~ msgid "User's Existing Events"
-#~ msgstr "رویدادهای موجود کاربر"

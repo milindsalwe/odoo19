@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 11.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:41+0000\n"
+"POT-Creation-Date: 2026-07-16 14:31+0000\n"
 "PO-Revision-Date: 2026-06-19 00:25+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,17 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: payment_stripe
+#: model:ir.module.module,summary:base.module_payment_stripe
+msgid "An Irish-American payment provider covering the US and many others."
+msgstr ""
+"Penyedia pembayaran Irlandia-Amerika yang mencakup AS dan banyak lainnya."
+
+#. module: payment_stripe
+#: model:ir.module.module,shortdesc:base.module_payment_stripe
+msgid "Payment Provider: Stripe"
+msgstr "Penyedia Pembayaran: Stripe"
 
 #. module: payment_stripe
 #: model:payment.method,name:payment_stripe.payment_method_ach_direct_debit
@@ -493,20 +504,3 @@ msgstr ""
 #: model:payment.method,name:payment_stripe.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#~ msgid "Connect Stripe"
-#~ msgstr "Hubungkan Stripe"
-
-#~ msgid ""
-#~ "You cannot set the provider state to Enabled until your onboarding to "
-#~ "Stripe is completed."
-#~ msgstr ""
-#~ "Anda tidak dapat menetapkan status penyedia menjadi Diaktifkan sampai "
-#~ "onboarding Anda dengan Stripe selesai."
-
-#~ msgid ""
-#~ "You cannot set the provider to Test Mode while it is linked with your "
-#~ "Stripe account."
-#~ msgstr ""
-#~ "Anda tidak dapat menetapkan penyedia menjadi Mode Test selagi masih "
-#~ "terhubung ke akun Stripe Anda."

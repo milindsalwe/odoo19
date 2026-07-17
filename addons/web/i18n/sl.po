@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-19 19:35+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Slovenian <https://translate.odoo.com/projects/odoo-master/"
@@ -34,6 +34,21 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: web
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+
+#. module: web
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -814,12 +829,6 @@ msgstr "Vse"
 #: code:addons/web/static/src/webclient/navbar/navbar.xml:0
 msgid "All Apps"
 msgstr ""
-
-#. module: web
-#. odoo-javascript
-#: code:addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.js:0
-msgid "All day"
-msgstr "Cel dan"
 
 #. module: web
 #. odoo-javascript
@@ -27255,33 +27264,3 @@ msgstr ""
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "空"
 msgstr ""
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Davčna identifikacijska številka. Vrednosti tukaj bodo potrjene glede na "
-#~ "obliko zapisa države. Z znakom '/' lahko označite, da partner ni davčni "
-#~ "zavezanec."
-
-#~ msgid "Custom"
-#~ msgstr "Prilagojeno"
-
-#~ msgid "Hue"
-#~ msgstr "Odtenek"
-
-#~ msgid "Record Rules"
-#~ msgstr "Pravila zapisov"
-
-#~ msgid "Reset"
-#~ msgstr "Obnovi"
-
-#~ msgid "Solid"
-#~ msgstr "Normalno"
-
-#~ msgid "Invalid data"
-#~ msgstr "Neveljavni podatki"
-
-#~ msgid "props.placeholder"
-#~ msgstr "props.placeholder"

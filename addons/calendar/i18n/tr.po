@@ -35,7 +35,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:20+0000\n"
 "PO-Revision-Date: 2026-06-20 06:58+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Turkish <https://translate.odoo.com/projects/odoo-master/"
@@ -46,6 +46,45 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: calendar
+#: model:ir.module.module,description:base.module_calendar
+msgid ""
+"\n"
+"This is a full-featured calendar system.\n"
+"========================================\n"
+"\n"
+"It supports:\n"
+"------------\n"
+"    - Calendar of events\n"
+"    - Recurring events\n"
+"\n"
+"If you need to manage your meetings, you should install the CRM module.\n"
+msgstr ""
+"\n"
+"Bu, tam özellikli bir takvim sistemidir.\n"
+"========================================\n"
+"\n"
+"Şunları destekler:\n"
+"------------\n"
+"    - Etkinlik takvimi\n"
+"    - Tekrarlayan etkinlikler\n"
+"\n"
+"Toplantılarınızı yönetmeniz gerekiyorsa CRM modülünü yüklemelisiniz.\n"
+
+#. module: calendar
+#: model:ir.module.module,shortdesc:base.module_calendar
+#: model:ir.ui.menu,name:calendar.calendar_event_menu
+#: model:ir.ui.menu,name:calendar.mail_menu_calendar
+#: model:ir.ui.menu,name:calendar.menu_calendar_configuration
+#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
+msgid "Calendar"
+msgstr "Takvim"
+
+#. module: calendar
+#: model:ir.module.module,summary:base.module_calendar
+msgid "Schedule employees' meetings"
+msgstr "Çalışanların toplantılarını planlama"
 
 #. module: calendar
 #: model:ir.model.fields,field_description:calendar.field_res_partner__meeting_count
@@ -1211,14 +1250,6 @@ msgstr "Gündüz"
 #: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_model.js:0
 msgid "Bye-bye, record!"
 msgstr "Güle güle, kayıt!"
-
-#. module: calendar
-#: model:ir.ui.menu,name:calendar.calendar_event_menu
-#: model:ir.ui.menu,name:calendar.mail_menu_calendar
-#: model:ir.ui.menu,name:calendar.menu_calendar_configuration
-#: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
-msgid "Calendar"
-msgstr "Takvim"
 
 #. module: calendar
 #: model:ir.actions.act_window,name:calendar.action_calendar_alarm
@@ -2988,12 +3019,6 @@ msgstr "Pazar"
 #. module: calendar
 #. odoo-javascript
 #: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
-msgid "Sync in progress..."
-msgstr ""
-
-#. module: calendar
-#. odoo-javascript
-#: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
 msgid "Sync is paused"
 msgstr ""
 
@@ -3020,6 +3045,12 @@ msgstr "Kullanıcıların takvimlerini Google Takvimle eşlemesine izin ver"
 #: model_terms:ir.ui.view,arch_db:calendar.res_config_settings_view_form
 msgid "Synchronize your calendar with Outlook"
 msgstr "Takviminizi Outlook ile senkronize edin"
+
+#. module: calendar
+#. odoo-javascript
+#: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
+msgid "Syncing"
+msgstr ""
 
 #. module: calendar
 #: model:ir.model.constraint,message:calendar.constraint_calendar_event_type_name_uniq
@@ -3129,12 +3160,6 @@ msgstr "Bu ve aşağıdaki olaylar"
 #: model:ir.model.fields.selection,name:calendar.selection__calendar_event__recurrence_update__self_only
 msgid "This event"
 msgstr "Bu etkinlik"
-
-#. module: calendar
-#. odoo-javascript
-#: code:addons/calendar/static/src/views/attendee_calendar/attendee_calendar_controller.xml:0
-msgid "This may take some time"
-msgstr ""
 
 #. module: calendar
 #: model:ir.model.fields,field_description:calendar.field_calendar_event__thu
@@ -3481,182 +3506,3 @@ msgstr "{{ object.event_id.name }}: Güncelleme tarihi"
 #: model:mail.template,subject:calendar.calendar_template_meeting_update
 msgid "{{object.name}}: Event update"
 msgstr "{{object.name}}: Etkinlik güncellemesi"
-
-#~ msgid ""
-#~ "<div style=\"font-size: 13px; color: #374151;\">\n"
-#~ "    <t t-set=\"mail_tz\" t-value=\"object._get_mail_tz() or "
-#~ "ctx.get('mail_tz')\"/>\n"
-#~ "    <t t-set=\"event_name\" t-value=\"object.name or ''\"/>\n"
-#~ "    <t t-set=\"event_organizer\" t-value=\"object.user_id.name or ''\"/>\n"
-#~ "    <h1 style=\"font-size: 18px; font-weight: bold; color: #374151; "
-#~ "margin-bottom: 28px;\">\n"
-#~ "        Event canceled\n"
-#~ "        <img src=\"/calendar/static/src/img/times-circle.png\" "
-#~ "style=\"border:0; width: 24px; height: 24px; margin-left: 10px; text-"
-#~ "decoration:none; vertical-align: bottom;\"/>\n"
-#~ "    </h1>\n"
-#~ "    <p style=\"margin: 0;\">\n"
-#~ "        Hello,<br/>\n"
-#~ "        <span style=\"display: block; margin-top: 8px;\">\n"
-#~ "            This is to inform you that the event <strong t-"
-#~ "out=\"event_name or ''\">Follow-up for Project proposal</strong> <t t-"
-#~ "if=\"event_organizer\">organized by </t><t t-out=\"event_organizer or "
-#~ "''\">Colleen Diaz</t> has been canceled and removed from your calendar.\n"
-#~ "        </span>\n"
-#~ "    </p>\n"
-#~ "    <div style=\"margin: 32px 0 0;\">\n"
-#~ "        <h2 t-attf-style=\"margin-bottom: 12px; font-size: 14px; font-"
-#~ "weight: bold; color: {{user.company_id.email_secondary_color or "
-#~ "'#875A7B'}};\">Details</h2>\n"
-#~ "        <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" "
-#~ "style=\"font-size: 13px; color: #374151;\">\n"
-#~ "            <tr>\n"
-#~ "                <td style=\"width: 100px; color: #676F7B;\">Date &amp; "
-#~ "Time</td>\n"
-#~ "                <td style=\"font-weight: bold;\">\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='EEEE', "
-#~ "lang_code=object.env.lang)\">Tuesday</t>\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='d', "
-#~ "lang_code=object.env.lang)\">4</t>\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='MMMM y', "
-#~ "lang_code=object.env.lang)\">May 2021</t>\n"
-#~ "                    <t t-if=\"not object.allday\">\n"
-#~ "                        <t t-out=\"format_time(time=object.start, "
-#~ "tz=mail_tz, time_format='short', lang_code=object.env.lang)\">11:00 AM</"
-#~ "t>\n"
-#~ "                        <t t-if=\"mail_tz\">\n"
-#~ "                            <span style=\"font-size: 11px; font-weight: "
-#~ "normal;\">\n"
-#~ "                                (<t t-out=\"mail_tz or ''\">Europe/"
-#~ "Brussels</t>)\n"
-#~ "                            </span>\n"
-#~ "                        </t>\n"
-#~ "                    </t>\n"
-#~ "                </td>\n"
-#~ "            </tr>\n"
-#~ "            <tr t-if=\"not object.allday and object.duration\">\n"
-#~ "                <td style=\"width: 100px; padding-top: 6px; color: "
-#~ "#676F7B;\">Duration</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-out=\"('%dH%02d' % "
-#~ "(object.duration,round(object.duration*60)%60))\">0H30</t></td>\n"
-#~ "            </tr>\n"
-#~ "            <tr t-if=\"object.location\">\n"
-#~ "                <td style=\"width: 100px; padding-top: 6px; color: "
-#~ "#676F7B;\">Location</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-"
-#~ "out=\"object.location or ''\">Bruxelles</t></td>\n"
-#~ "            </tr>\n"
-#~ "        </table>\n"
-#~ "    </div>\n"
-#~ "    <p style=\"margin: 32px 0 0;\">\n"
-#~ "        If you have any questions or concerns, please feel free to "
-#~ "contact us. <br/>\n"
-#~ "        Best regards,\n"
-#~ "        <span style=\"display: block; margin-top: 8px;\">The Calendar "
-#~ "Team</span>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"font-size: 13px; color: #374151;\">\n"
-#~ "    <t t-set=\"mail_tz\" t-value=\"object._get_mail_tz() or "
-#~ "ctx.get('mail_tz')\"/>\n"
-#~ "   <t t-set=\"event_name\" t-value=\"object.name or ''\"/>\n"
-#~ "    <t t-set=\"event_organizer\" t-value=\"object.user_id.name or ''\"/>\n"
-#~ "   <h1 style=\"font-size: 18px; font-weight: bold; color: #374151; margin-"
-#~ "bottom: 28px;\">\n"
-#~ "        Etkinlik iptal edildi\n"
-#~ "       <img src=\"/calendar/static/src/img/times-circle.png\" "
-#~ "style=\"border:0; width: 24px; height: 24px; margin-left: 10px; text-"
-#~ "decoration:none; vertical-align: bottom;\"/>\n"
-#~ "    </h1>\n"
-#~ "   <p style=\"margin: 0;\">\n"
-#~ "        Merhaba,<br/>\n"
-#~ "        <span style=\"display: block; margin-top: 8px;\">\n"
-#~ "            Bu mail </t><t t-out=\"event_organizer or ''\">Colleen Diaz</"
-#~ "t> tarafından düzenlenen <strong t-out=\"event_name or ''\"> Proje "
-#~ "Yönetimi Teklif Takibi</strong> <t t-if=\"event_organizer\">etkinliğinin "
-#~ "iptal edildiğini ve takviminizden kaldırıldığını bildirmek içindir.\n"
-#~ "       </span>\n"
-#~ "    </p>\n"
-#~ "   <div style=\"margin: 32px 0 0;\">\n"
-#~ "        <h2 t-attf-style=\"margin-bottom: 12px; font-size: 14px; font-"
-#~ "weight: bold; color: {{user.company_id.email_secondary_color or "
-#~ "'#875A7B'}};\">Detaylar</h2>\n"
-#~ "        <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" "
-#~ "style=\"font-size: 13px; color: #374151;\">\n"
-#~ "           <tr>\n"
-#~ "                <td style=\"width: 100px; color: #676F7B;\">Tarih &amp; "
-#~ "Saat</td>\n"
-#~ "                <td style=\"font-weight: bold;\">\n"
-#~ "                   <t t-out=\"format_datetime(dt=object.start, tz=mail_tz "
-#~ "if not object.allday else None, dt_format='EEEE', "
-#~ "lang_code=object.env.lang)\">Salı</t>\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='d', "
-#~ "lang_code=object.env.lang)\">4</t>\n"
-#~ "                    <t t-out=\"format_datetime(dt=object.start, "
-#~ "tz=mail_tz if not object.allday else None, dt_format='MMMM y', "
-#~ "lang_code=object.env.lang)\">Mayıs 2021</t>\n"
-#~ "                    <t t-if=\"not object.allday\">\n"
-#~ "                       <t t-out=\"format_time(time=object.start, "
-#~ "tz=mail_tz, time_format='short', lang_code=object.env.lang)\">11:00 AM</"
-#~ "t>\n"
-#~ "                        <t t-if=\"mail_tz\">\n"
-#~ "                           <span style=\"font-size: 11px; font-weight: "
-#~ "normal;\">\n"
-#~ "                                (<t t-out=\"mail_tz or ''\">Avrupa/"
-#~ "Brüksel</t>)\n"
-#~ "                           </span>\n"
-#~ "                        </t>\n"
-#~ "                   </t>\n"
-#~ "                </td>\n"
-#~ "           </tr>\n"
-#~ "            <tr t-if=\"not object.allday and object.duration\">\n"
-#~ "               <td style=\"width: 100px; padding-top: 6px; color: #676F7B;"
-#~ "\">Süre</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-out=\"('%dH%02d' % "
-#~ "(object.duration,round(object.duration*60)%60))\">30DK</t></td>\n"
-#~ "           </tr>\n"
-#~ "            <tr t-if=\"object.location\">\n"
-#~ "               <td style=\"width: 100px; padding-top: 6px; color: #676F7B;"
-#~ "\">Konum</td>\n"
-#~ "                <td style=\"padding-top: 6px;\"><t t-"
-#~ "out=\"object.location or ''\"> Brüksel</t></td>\n"
-#~ "           </tr>\n"
-#~ "        </table>\n"
-#~ "   </div>\n"
-#~ "    <p style=\"margin: 32px 0 0;\">\n"
-#~ "        Herhangi bir sorunuz veya endişeniz varsa, lütfen bizimle "
-#~ "iletişime geçmekten çekinmeyin. <br/>\n"
-#~ "        Saygılarımla,\n"
-#~ "       <span style=\"display: block; margin-top: 8px;\">Takvim Ekibi</"
-#~ "span>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<i class=\"fa fa-9x fa-calendar p-3\" title=\"Calendar\" aria-"
-#~ "hidden=\"true\"/>"
-#~ msgstr ""
-#~ "<i class=\"fa fa-9x fa-calendar p-3\" title=\"Calendar\" aria-"
-#~ "hidden=\"true\"/>"
-
-#~ msgid "Schedule a meeting in your calendar"
-#~ msgstr "Takviminizde bir toplantı planlayın"
-
-#~ msgid "Stop synchro"
-#~ msgstr "Senkronizasyonu Durdur"
-
-#~ msgid "Synchro is paused"
-#~ msgstr "Senkronizasyon duraklatıldı"
-
-#~ msgid "<span> guests</span>"
-#~ msgstr "<span> misafirler</span>"
-
-#~ msgid "Today's Meetings"
-#~ msgstr "Bugünün Toplantıları"

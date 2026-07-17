@@ -27,7 +27,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-18 23:43+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
@@ -39,6 +39,49 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"Faturamento e pagamentos\n"
+"====================\n"
+"O sistema de faturamento específico e fácil de usar do Odoo permite que você "
+"acompanhe suas finanças, mesmo que não seja um contador. Ele fornece uma "
+"maneira fácil de acompanhar seus fornecedores e clientes.\n"
+"\n"
+"Você pode usar essa contabilidade simplificada caso trabalhe com uma conta "
+"(externa) para manter seus livros e ainda queira acompanhar os pagamentos. "
+"Esse módulo também oferece um método fácil de registrar pagamentos, sem "
+"precisar codificar resumos completos de contas.\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "Faturas e pagamentos"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Faturamento"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4479,12 +4522,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Saldo"
@@ -8414,6 +8451,11 @@ msgid "Electronic Data Interchange"
 msgstr "Intercâmbio Eletrônico de Dados (EDI)"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "Formato eletrônico"
@@ -11292,16 +11334,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "Faturas/Contas/Mandatos"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Faturamento"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -14074,11 +14106,6 @@ msgstr "Arquivo PDF"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "PDF sem pagamento"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "Faturamento eletrônico PEPPOL"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18845,8 +18872,7 @@ msgid ""
 msgstr "O endereço de entrega será usado ao computar a posição fiscal."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22917,764 +22943,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Fatura de autofaturamento (Ref. {{ object.name "
 "or 'n/a' }})"
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, ou/se não for aplicável"
-
-#~ msgid "%s, or not applicable"
-#~ msgstr "%s, ou não aplicável"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/se não aplicável"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Exibir o valor total de uma fatura por extenso"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Número de identificação fiscal (CPF para pessoa física ou CNPJ para "
-#~ "pessoa jurídica). Os valores neste campo serão validados com base no "
-#~ "formato do país. Use \"/\" para indicar que o usuário é isento de "
-#~ "impostos."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Valor total da fatura por extenso"
-
-#~ msgid "not applicable"
-#~ msgstr "não aplicável"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Reconciliar conta"
-
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "Não é possível alterar o método de cálculo do imposto sobre preços em uma "
-#~ "empresa que já tenha iniciado o faturamento."
-
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr ""
-#~ "Essa configuração é bloqueada assim que um lançamento no diário é criado."
-
-#~ msgid ""
-#~ "\n"
-#~ "Example: %(example)s"
-#~ msgstr ""
-#~ "\n"
-#~ "Exemplo: %(example)s"
-
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 ou 101850043"
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY ou 20XXXXXXXXY ou 15XXXXXXXXY ou 16XXXXXXXXY ou 17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid "11111111111 (NIN) or 2222222222 (VKN)"
-#~ msgstr "11111111111 (NIN) ou 2222222222 (VKN)"
-
-#~ msgid "123-45-67890 or 1234567890"
-#~ msgstr "123-45-67890 ou 1234567890"
-
-#~ msgid ""
-#~ "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
-#~ msgstr ""
-#~ "12345678 ou UA12345678 (EDRPOU), 1234567890 (RNOPP) ou 123456789012 (IPN)"
-
-#~ msgid "12345678-1-11 or 8071592153"
-#~ msgstr "12345678-1-11 ou 8071592153"
-
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 ou 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr ""
-#~ "310175397400003 [Quinze dígitos, o primeiro e o último dígitos devem ser "
-#~ "\"3\"]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 ou 49098576"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            invoice <span style=\"font-weight:bold;\" t-out=\"object.name "
-#~ "or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This invoice is already paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            Please remit payment at your earliest convenience.\n"
-#~ "            <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/><br/>\n"
-#~ "                Please use the following communication for your payment: "
-#~ "<strong t-out=\"object.payment_reference or ''\">INV/2021/05/0005</"
-#~ "strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    on the account <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                .\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Prezado(a) <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\"> <t t-"
-#~ "out=\"object.partner_id.name\"> Brandon Freeman</t> (<t t-"
-#~ "out=\"object.partner_id.parent_id.name or ''\">Azure Interior</t>), </t>\n"
-#~ "            <t t-else=\"\"> <t t-out=\"object.partner_id.parent_id.name "
-#~ "or ''\"> Azure Interior</t>, </t>\n"
-#~ "        </t> <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\"> Brandon Freeman</"
-#~ "t>, </t>\n"
-#~ "        <br/><br/> Aqui está sua <t t-if=\"object.name\">fatura <span "
-#~ "style=\"font-weight:bold;\" t-out=\"object.name or ''\">INV/2021/05/0005</"
-#~ "span>\n"
-#~ "        </t> <t t-else=\"\"> \n"
-#~ "       </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\"> \n"
-#~ "            (com referência: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>) </t>no valor de <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143.750,00</span>da <t t-out=\"object.company_id.name or ''\">SuaEmpresa</"
-#~ "t>. <t t-if=\"object.payment_state in ('paid', 'in_payment')\">Esta "
-#~ "fatura já foi paga. </t>\n"
-#~ "        <t t-else=\"\">Efetue o pagamento assim que possível.\n"
-#~ "           <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/> <br/> \n"
-#~ "                Use a seguinte comunicação para o seu pagamento: <strong "
-#~ "t-out=\"object.payment_reference or ''\">INV/2021/05/0005</strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    na conta <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                . </t>\n"
-#~ "        </t> <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/> <br/> \n"
-#~ "PS: você pode revisar suas Planilhas de Horas <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">no portal.</"
-#~ "a>\n"
-#~ "        </t> <br/><br/> \n"
-#~ "Não hesite em entrar em contato conosco se tiver alguma dúvida. <t t-"
-#~ "if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\"> --<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "       </t>\n"
-#~ "    </p> \n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            self-billing invoice <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            self-billing invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This self-billing invoice has already been paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Prezado(a) <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\"> <t t-"
-#~ "out=\"object.partner_id.name\"> Brandon Freeman</t> (<t t-"
-#~ "out=\"object.partner_id.parent_id.name or ''\">Azure Interior</t>), </t>\n"
-#~ "            <t t-else=\"\"> <t t-out=\"object.partner_id.parent_id.name "
-#~ "or ''\"> Azure Interior</t>, </t>\n"
-#~ "        </t> <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\"> Brandon Freeman</"
-#~ "t>, </t>\n"
-#~ "        <br/><br/> Aqui está sua <t t-if=\"object.name\">fatura de débito "
-#~ "automático<span style=\"font-weight:bold;\" t-out=\"object.name or "
-#~ "''\">INV/2021/05/0005</span>\n"
-#~ "        </t> <t t-else=\"\"> fatura de débito automático\n"
-#~ "       </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\"> \n"
-#~ "            (com referência: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>) </t>no valor de <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143.750,00</span>da <t t-out=\"object.company_id.name or ''\">SuaEmpresa</"
-#~ "t>. <t t-if=\"object.payment_state in ('paid', 'in_payment')\">Esta "
-#~ "fatura de auto-faturamento já foi paga. </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\"> <br/><br/> PS: você pode revisar suas planilhas "
-#~ "de horas trabalhadas <a t-att-href=\"'/my/timesheets?"
-#~ "search_in=invoice&amp;search=%s' % object.name\">no portal.</a>\n"
-#~ "        </t> <br/><br/> Não hesite em entrar em contato conosco se tiver "
-#~ "alguma dúvida.\n"
-#~ "       <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/> <br/>\n"
-#~ "            <div data-o-mail-quote=\"1\"> --<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "       </t>\n"
-#~ "    </p> \n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<span class=\"me-1\">One or more Bank Accounts set on this partner are "
-#~ "also used by others:</span>"
-#~ msgstr ""
-#~ "<span class=\"me-1\">Uma ou mais contas bancárias definidas neste "
-#~ "parceiro também são utilizadas por outros:</span>"
-
-#, fuzzy
-#~ msgid "ACN"
-#~ msgstr "ACN"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr ""
-#~ "A conta %s é do tipo a pagar, mas está sendo usada em uma operação de "
-#~ "venda."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr ""
-#~ "A conta %s é do tipo a receber, mas é usada em uma operação de compra."
-
-#~ msgid "Account Properties"
-#~ msgstr "Propriedades da conta"
-
-#, fuzzy
-#~ msgid "Additional Identifiers"
-#~ msgstr "Identificadores adicionais"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Qualquer item de diário em uma conta a pagar deve ter uma data de "
-#~ "vencimento e vice-versa."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Qualquer item de diário em uma conta a receber deve ter uma data de "
-#~ "vencimento e vice-versa."
-
-#, fuzzy
-#~ msgid "Australian Company Number."
-#~ msgstr "Número de empresa australiano."
-
-#, fuzzy
-#~ msgid "Austrian company registry number (UID)."
-#~ msgstr "Número de registro da empresa na Áustria (UID)."
-
-#, fuzzy
-#~ msgid "Available Additional Identifiers Metadata"
-#~ msgstr "Metadados de identificadores adicionais disponíveis"
-
-#, fuzzy
-#~ msgid "BCE/KBO"
-#~ msgstr "BCE/KBO"
-
-#, fuzzy
-#~ msgid "Belgian Crossroads Bank for Enterprises number."
-#~ msgstr "Número do Banco de Encruzilhada Belga para Empresas."
-
-#, fuzzy
-#~ msgid "Belgian national identification number."
-#~ msgstr "Número de identificação nacional belga."
-
-#, fuzzy
-#~ msgid "Branch Code"
-#~ msgstr "Código da Filial"
-
-#, fuzzy
-#~ msgid "Brazilian company identification number. 14 digits."
-#~ msgstr "Número de identificação da empresa brasileira. 14 dígitos."
-
-#, fuzzy
-#~ msgid "Brazilian individual identification number."
-#~ msgstr "Número de identificação individual brasileiro."
-
-#, fuzzy
-#~ msgid "Brønnøysund nr"
-#~ msgstr "Brønnøysund nr"
-
-#, fuzzy
-#~ msgid "Business ID"
-#~ msgstr "ID da empresa"
-
-#, fuzzy
-#~ msgid "Business ID (Y-tunnus)."
-#~ msgstr "Identificação comercial (Y-tunnus)."
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr "CHE-123.456.788 TVA ou CHE-123.456.788 MWST ou CHE-123.456.788 IVA"
-
-#, fuzzy
-#~ msgid "CPF"
-#~ msgstr "CPF"
-
-#, fuzzy
-#~ msgid "CVR"
-#~ msgstr "CVR"
-
-#, fuzzy
-#~ msgid "Citizen Identification"
-#~ msgstr "Identificação do cidadão"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "Clique aqui para adicionar uma descrição ao seu produto."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Clique ou pressione Enter para adicionar uma descrição"
-
-#, fuzzy
-#~ msgid "Company Registry"
-#~ msgstr "Registro de Empresas"
-
-#, fuzzy
-#~ msgid "Company registry"
-#~ msgstr "Registro de Empresas"
-
-#, fuzzy
-#~ msgid "Croatian company registry number."
-#~ msgstr "Número de registro da empresa croata."
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 ou 12/345/67890"
-
-#, fuzzy
-#~ msgid "DUNS"
-#~ msgstr "DUNS"
-
-#, fuzzy
-#~ msgid "Danish Central Business Register number."
-#~ msgstr "Número do Registro Central de Empresas da Dinamarca."
-
-#, fuzzy
-#~ msgid "Danish tax entity number (SE-nummer)."
-#~ msgstr "Número de identificação fiscal dinamarquês (SE-nummer)."
-
-#, fuzzy
-#~ msgid "Dun & Bradstreet unique 9-digit business identifier."
-#~ msgstr "Identificador comercial exclusivo de 9 dígitos da Dun & Bradstreet."
-
-#, fuzzy
-#~ msgid "Dutch Chamber of Commerce registration number."
-#~ msgstr "Número de registro na Câmara de Comércio Holandesa."
-
-#, fuzzy
-#~ msgid "Dutch government Organisation Identification Number."
-#~ msgstr "Número de identificação da organização do governo holandês."
-
-#, fuzzy
-#~ msgid "EAN/GLN"
-#~ msgstr "EAN/GLN"
-
-#, fuzzy
-#~ msgid "Electronic address for French e-invoicing platforms (PDP/PPF)."
-#~ msgstr ""
-#~ "Endereço eletrônico para plataformas de faturamento eletrônico francesas "
-#~ "(PDP/PPF)."
-
-#, fuzzy
-#~ msgid "Estonian business registry code."
-#~ msgstr "Código de registro comercial da Estônia."
-
-#~ msgid "Export ZIP"
-#~ msgstr "Exportar ZIP"
-
-#, fuzzy
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "France FRCTC Electronic Address"
-
-#, fuzzy
-#~ msgid "France Register of legal persons"
-#~ msgstr "France Register of legal persons"
-
-#, fuzzy
-#~ msgid "French 14-digit establishment identification number (SIREN + NIC)."
-#~ msgstr ""
-#~ "Número de identificação de estabelecimento francês de 14 dígitos (SIREN + "
-#~ "NIC)."
-
-#, fuzzy
-#~ msgid "French 9-digit business identification number."
-#~ msgstr "Número de identificação comercial francês de 9 dígitos."
-
-#, fuzzy
-#~ msgid "French national identification number (NIR)."
-#~ msgstr "Número de identificação nacional francês (NIR)."
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 ou XI123456782"
-
-#, fuzzy
-#~ msgid "GEBA"
-#~ msgstr "GEBA"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "Chaves de identificação GS1"
-
-#, fuzzy
-#~ msgid "GS1 identification keys for supply chain management."
-#~ msgstr "Chaves de identificação GS1 para gestão da cadeia de suprimentos."
-
-#, fuzzy
-#~ msgid "German Electronic Business Address."
-#~ msgstr "Endereço comercial eletrônico alemão."
-
-#, fuzzy
-#~ msgid "Global Location Number, used to identify parties and locations."
-#~ msgstr ""
-#~ "Número de localização global, usado para identificar partes e locais."
-
-#, fuzzy
-#~ msgid "Hungarian company registry number."
-#~ msgstr "Número de registro da empresa húngara."
-
-#, fuzzy
-#~ msgid "ICE"
-#~ msgstr "ICE"
-
-#, fuzzy
-#~ msgid "IIN"
-#~ msgstr "IIN"
-
-#, fuzzy
-#~ msgid "IVA"
-#~ msgstr "IVA"
-
-#, fuzzy
-#~ msgid "International Bank Account Number, used as an EDI identifier."
-#~ msgstr ""
-#~ "Número de Conta Bancária Internacional, usado como identificador EDI."
-
-#, fuzzy
-#~ msgid "Invalid identifier: %(identifier)s.%(example)s"
-#~ msgstr "Identificador inválido: %(identifier)s.%(example)s"
-
-#, fuzzy
-#~ msgid "Japanese corporate number (Specified Subject to Tax)."
-#~ msgstr "Número corporativo japonês (sujeito a tributação)."
-
-#, fuzzy
-#~ msgid "KVK"
-#~ msgstr "KVK"
-
-#, fuzzy
-#~ msgid "LEI"
-#~ msgstr "LEI"
-
-#, fuzzy
-#~ msgid "Latvian unified registration number."
-#~ msgstr "Número de registro unificado da Letônia."
-
-#, fuzzy
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "Identificador da entidade jurídica"
-
-#, fuzzy
-#~ msgid "Leitweg-ID"
-#~ msgstr "Leitweg-ID"
-
-#, fuzzy
-#~ msgid "Lithuanian legal entity code (JAK)."
-#~ msgstr "Código de pessoa jurídica lituano (JAK)."
-
-#, fuzzy
-#~ msgid "Luxembourg business registry number."
-#~ msgstr "Número de registro comercial de Luxemburgo."
-
-#, fuzzy
-#~ msgid "Malaysian company registration number."
-#~ msgstr "Número de registro da empresa na Malásia."
-
-#, fuzzy
-#~ msgid ""
-#~ "Moroccan joint business identifier (Identifiant Commun de l'Entreprise)."
-#~ msgstr ""
-#~ "Identificador comum de empresa marroquino (Identifiant Commun de "
-#~ "l'Entreprise)."
-
-#, fuzzy
-#~ msgid "NZBN"
-#~ msgstr "NZBN"
-
-#, fuzzy
-#~ msgid "New Zealand Business Number."
-#~ msgstr "Número comercial da Nova Zelândia."
-
-#, fuzzy
-#~ msgid "Norwegian Register of Legal Entities (Brønnøysund Register Center)"
-#~ msgstr ""
-#~ "Registro Norueguês de Pessoas Jurídicas (Centro de Registro de "
-#~ "Brønnøysund)"
-
-#, fuzzy
-#~ msgid "OIN"
-#~ msgstr "OIN"
-
-#, fuzzy
-#~ msgid "Peruvian unique taxpayer registry number (RUC)."
-#~ msgstr "Número de registro único de contribuinte peruano (RUC)."
-
-#, fuzzy
-#~ msgid "RO1234567897 or 8001011234567 or 9000123456789"
-#~ msgstr "RO1234567897 ou 8001011234567 ou 9000123456789"
-
-#, fuzzy
-#~ msgid "Registrikood"
-#~ msgstr "Código de registro"
-
-#, fuzzy
-#~ msgid "Routing ID for invoicing German public authorities."
-#~ msgstr "ID de roteamento para faturamento a autoridades públicas alemãs."
-
-#, fuzzy
-#~ msgid "SE"
-#~ msgstr "SE"
-
-#, fuzzy
-#~ msgid "SIREN"
-#~ msgstr "SIREN"
-
-#, fuzzy
-#~ msgid "SIRET"
-#~ msgstr "SIRET"
-
-#, fuzzy
-#~ msgid "SST"
-#~ msgstr "SST"
-
-#, fuzzy
-#~ msgid "Singapore Unique Entity Number."
-#~ msgstr "Número de Identificação Único de Cingapura."
-
-#, fuzzy
-#~ msgid "Slovak company identification number (IČO)."
-#~ msgstr "Número de identificação da empresa eslovaca (IČO)."
-
-#~ msgid "Stock Variation"
-#~ msgstr "Variação de estoque"
-
-#, fuzzy
-#~ msgid "Swedish organization number (Organisationsnummer)."
-#~ msgstr "Número de organização sueco (Organisationsnummer)."
-
-#, fuzzy
-#~ msgid "Swiss company identification number (UIDB)."
-#~ msgstr "Número de identificação da empresa suíça (UIDB)."
-
-#, fuzzy
-#~ msgid "UEN"
-#~ msgstr "UEN"
-
-#, fuzzy
-#~ msgid "UIDB"
-#~ msgstr "UIDB"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mensagens do site"
-
-#~ msgid "Website communication history"
-#~ msgstr "Histórico de comunicação do site"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr ""
-#~ "XXXXXXXXXXX [9 dígitos] e deve respeitar a soma de verificação do "
-#~ "algoritmo Luhn"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "ex.: GAAP, IFRS..."
-
-#~ msgid "A fiscal position with a foreign VAT already exists in this country."
-#~ msgstr "Uma posição fiscal com um NIF estrangeiro já existe neste país."
-
-#~ msgid "Allow Foreign VAT"
-#~ msgstr "Permitir NIF estrangeiro"
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Aplicar somente se o usuário tiver um NIF."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Aplique o mapeamento de conta e imposto em faturas automaticamente se os "
-#~ "critérios de correspondência (imposto/país) forem atendidos."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Países para os quais a empresa tem um NIF"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Países com NIF estrangeiro"
-
-#~ msgid ""
-#~ "The country of the foreign VAT number could not be detected. Please "
-#~ "assign a country to the fiscal position."
-#~ msgstr ""
-#~ "O país do número de identificação fiscal estrangeiro não pôde ser "
-#~ "detectado. Atribua um país à posição fiscal."
-
-#~ msgid ""
-#~ "This action is irreversible: the credit/debit cannot be modified again "
-#~ "from this screen."
-#~ msgstr ""
-#~ "Esta ação é irreversível: o crédito/débito não pode ser modificado "
-#~ "novamente nesta tela."
-
-#~ msgid ""
-#~ "This entry has already been reviewed. You need the bookkeeper role to "
-#~ "change it."
-#~ msgstr ""
-#~ "Este lançamento já foi revisado. Você precisa da função de contador para "
-#~ "alterá-lo."
-
-#~ msgid "VAT required"
-#~ msgstr "CPF/CNPJ necessário"
-
-#~ msgid ""
-#~ "You are attempting to validate opening entries belonging to another "
-#~ "company. Please switch to the correct company."
-#~ msgstr ""
-#~ "Você está tentando validar lançamentos de abertura pertencentes a outra "
-#~ "empresa. Troque para a empresa correta."
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Não é possível criar uma posição fiscal com um NIF estrangeiro dentro do "
-#~ "seu país fiscal sem atribuir um estado."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Adicione um código QR de pagamento às suas faturas"
-
-#~ msgid "Communication history"
-#~ msgstr "Histórico de comunicação"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "Permita que seus clientes paguem suas faturas online"
-
-#~ msgid "QR Codes"
-#~ msgstr "Códigos QR"
-
-#~ msgid ""
-#~ "You cannot switch the type of a document with an existing sequence number."
-#~ msgstr ""
-#~ "Não é possível alterar o tipo de um documento com um número de sequência "
-#~ "existente."

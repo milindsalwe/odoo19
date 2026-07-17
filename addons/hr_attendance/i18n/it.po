@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-19 10:19+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Italian <https://translate.odoo.com/projects/odoo-master/"
@@ -24,6 +24,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_attendance
+#: model:ir.module.module,description:base.module_hr_attendance
+msgid ""
+"\n"
+"This module aims to manage employee's attendances.\n"
+"==================================================\n"
+"\n"
+"Keeps account of the attendances of the employees on the basis of the\n"
+"actions(Check in/Check out) performed by them.\n"
+msgstr ""
+"\n"
+"Modulo che ha come scopo la gestione delle presenze dei dipendenti.\n"
+"================================================================\n"
+"\n"
+"Tiene conto delle presenze dei dipendenti sulla base delle loro azioni\n"
+"(Ingresso/Uscita).\n"
+
+#. module: hr_attendance
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
+#: model:ir.module.module,shortdesc:base.module_hr_attendance
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
+#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
+msgid "Attendances"
+msgstr "Presenze"
+
+#. module: hr_attendance
+#: model:ir.module.module,summary:base.module_hr_attendance
+msgid "Track employee attendance"
+msgstr "Gestione delle presenze dei dipendenti"
 
 #. module: hr_attendance
 #. odoo-python
@@ -469,18 +504,6 @@ msgstr "Presenze: check out dipendenti automatico"
 #: model:ir.actions.server,name:hr_attendance.hr_attendance_absence_cron_ir_actions_server
 msgid "Attendance: Detect Absences for employees"
 msgstr "Presenze: rileva le assenze dei dipendenti"
-
-#. module: hr_attendance
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
-#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-msgid "Attendances"
-msgstr "Presenze"
 
 #. module: hr_attendance
 #. odoo-python
@@ -2828,54 +2851,3 @@ msgstr "con un tasso di"
 #: code:addons/hr_attendance/static/src/public_kiosk/public_kiosk_app.xml:0
 msgid "with optional PIN code"
 msgstr "con codice PIN opzionale"
-
-#~ msgid "Create the name of the new employee below"
-#~ msgstr "Crea il nome del nuovo dipendente in basso"
-
-#~ msgid "Enter Badge Number"
-#~ msgstr "Inserisci numero badge"
-
-#~ msgid "Select Employee Without Badge"
-#~ msgstr "Seleziona un dipendente senza badge"
-
-#~ msgid "Set-up"
-#~ msgstr "Configurazione"
-
-#~ msgid "e.g. John Doe"
-#~ msgstr "ad es. John Doe"
-
-#~ msgid "Start"
-#~ msgstr "Inizio"
-
-#~ msgid "Starting time should be before end time."
-#~ msgstr "L'ora di inizio deve precedere l'ora di fine."
-
-#~ msgid "Stop"
-#~ msgstr "Fine"
-
-#~ msgid "Theoretical Hours"
-#~ msgstr "Ore teoriche"
-
-#~ msgid "Website Messages"
-#~ msgstr "Messaggi sito web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Cronologia comunicazioni sito web"
-
-#~ msgid ""
-#~ "Automatically Check-Out Employees based on their working schedule with an "
-#~ "additional tolerance. Does not apply to employees with a flexible working "
-#~ "schedule."
-#~ msgstr ""
-#~ "Esegui il check out dei dipendenti automaticamente in base agli orari di "
-#~ "lavoro con una tolleranza aggiuntiva. Non si applica ai dipendenti con "
-#~ "orari di lavoro flessibili."
-
-#~ msgid "There are no employees without an overtime ruleset."
-#~ msgstr "Non ci sono dipendenti senza un regolamento sugli straordinari."
-
-#~ msgid "Check IN"
-#~ msgstr "INGRESSO"
-
-#~ msgid "Check OUT"
-#~ msgstr "USCITA"

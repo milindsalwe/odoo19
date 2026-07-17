@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:19+0000\n"
 "PO-Revision-Date: 2026-06-20 08:25+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Finnish <https://translate.odoo.com/projects/odoo-master/"
@@ -31,6 +31,22 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: auth_signup
+#: model:ir.module.module,description:base.module_auth_signup
+msgid ""
+"\n"
+"Allow users to sign up and reset their password\n"
+"===============================================\n"
+msgstr ""
+"\n"
+"Anna käyttäjien rekisteröityä ja palauttaa salasanansa\n"
+"===============================================\n"
+
+#. module: auth_signup
+#: model:ir.module.module,shortdesc:base.module_auth_signup
+msgid "Signup"
+msgstr "Rekisteröityminen"
 
 #. module: auth_signup
 #: model_terms:ir.ui.view,arch_db:auth_signup.reset_password_email
@@ -276,6 +292,7 @@ msgstr "Oletko jo rekisteröitynyt?"
 #. module: auth_signup
 #. odoo-python
 #: code:addons/auth_signup/controllers/main.py:0
+#: code:addons/auth_signup/models/res_users.py:0
 msgid "Another user is already registered using this email address."
 msgstr "Toinen käyttäjä on jo rekisteröitynyt tällä sähköpostiosoitteella."
 

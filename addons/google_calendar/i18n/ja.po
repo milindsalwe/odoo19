@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-20 06:55+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,12 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: google_calendar
+#: model:ir.module.module,shortdesc:base.module_google_calendar
+#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
+msgid "Google Calendar"
+msgstr "Googleカレンダ"
 
 #. module: google_calendar
 #. odoo-python
@@ -218,11 +224,6 @@ msgstr "イベント繰返ルール"
 #: code:addons/google_calendar/static/src/views/google_calendar/google_calendar_controller.xml:0
 msgid "Google"
 msgstr "Google"
-
-#. module: google_calendar
-#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
-msgid "Google Calendar"
-msgstr "Googleカレンダ"
 
 #. module: google_calendar
 #: model:ir.model,name:google_calendar.model_google_calendar_account_reset
@@ -446,33 +447,3 @@ msgstr "未定義の時間"
 msgid ""
 "you don't seem to have permission to modify this event on Google Calendar"
 msgstr "Googleカレンダ上でこのイベントを変更する権限がないようです。"
-
-#~ msgid "Confirm"
-#~ msgstr "確定"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Odooから削除"
-
-#~ msgid "Delete from both"
-#~ msgstr "両方から削除"
-
-#~ msgid "Delete from the current Google Calendar account"
-#~ msgstr "現在のGoogleカレンダーアカウントから削除します"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "未編集のままにする"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "次の同期"
-
-#~ msgid "Reset Google Calendar Account"
-#~ msgstr "Googleカレンダーアカウントをリセット"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "すべてのイベントを同期する"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "新しいイベントのみを同期する"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "ユーザーの既存のイベント"

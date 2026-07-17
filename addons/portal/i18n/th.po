@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:39+0000\n"
+"POT-Creation-Date: 2026-07-16 14:31+0000\n"
 "PO-Revision-Date: 2026-06-29 07:16+0000\n"
 "Last-Translator: Nusara Boonma <nuboo@odoo.com>\n"
 "Language-Team: Thai <https://translate.odoo.com/projects/odoo-master/portal/"
@@ -25,6 +25,33 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: portal
+#: model:ir.module.module,description:base.module_portal
+msgid ""
+"\n"
+"This module adds required base code for a fully integrated customer portal.\n"
+"It contains the base controller class and base templates. Business addons\n"
+"will add their specific templates and controllers to extend the customer\n"
+"portal.\n"
+"\n"
+"This module contains most code coming from odoo v10 website_portal. Purpose\n"
+"of this module is to allow the display of a customer portal without having\n"
+"a dependency towards website editing and customization capabilities."
+msgstr ""
+"\n"
+"โมดูลนี้เพิ่มรหัสฐานที่จำเป็นสำหรับพอร์ทัลลูกค้าที่ผสมผสานอย่างสมบูรณ์\n"
+"ซึ่งจะประกอบด้วยคลาสตัวควบคุมฐานและเทมเพลตฐาน Add-on "
+"ของธุรกิจจะเพิ่มเทมเพลตและตัวควบคุมที่เฉพาะเจาะจงของพอร์ทัลลูกค้าเพื่อขยายพอร์ทัลลูกค้า\n"
+"\n"
+"โมดูลนี้ประกอบด้วยรหัสส่วนใหญ่ที่มาจาก odoo v10 website_portal "
+"วัตถุประสงค์ของโมดูลนี้คืออนุญาตให้แสดงพอร์ทัลลูกค้าโดยไม่ต้องมี\n"
+"ความขึ้นอยู่กับความสามารถในการแก้ไขและปรับแต่งเว็บไซต์"
+
+#. module: portal
+#: model:ir.module.module,shortdesc:base.module_portal
+msgid "Customer Portal"
+msgstr "พอร์ทัลลูกค้า"
 
 #. module: portal
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_security
@@ -1483,9 +1510,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:portal.address_form_fields
 msgid "your account details"
 msgstr ""
-
-#~ msgid "Website Messages"
-#~ msgstr "ข้อความเว็บไซต์"
-
-#~ msgid "Website communication history"
-#~ msgstr "ประวัติการสื่อสารของเว็บไซต์"

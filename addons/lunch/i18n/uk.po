@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-21 16:57+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Ukrainian <https://translate.odoo.com/projects/odoo-master/"
@@ -26,6 +26,63 @@ msgstr ""
 "100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
 "(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: lunch
+#: model:ir.module.module,description:base.module_lunch
+msgid ""
+"\n"
+"The base module to manage lunch.\n"
+"================================\n"
+"\n"
+"Many companies order sandwiches, pizzas and other, from usual vendors, for "
+"their employees to offer them more facilities.\n"
+"\n"
+"However lunches management within the company requires proper administration "
+"especially when the number of employees or vendors is important.\n"
+"\n"
+"The “Lunch Order” module has been developed to make this management easier "
+"but also to offer employees more tools and usability.\n"
+"\n"
+"In addition to a full meal and vendor management, this module offers the "
+"possibility to display warning and provides quick order selection based on "
+"employee’s preferences.\n"
+"\n"
+"If you want to save your employees' time and avoid them to always have coins "
+"in their pockets, this module is essential.\n"
+msgstr ""
+"\n"
+"Базовий модуль для управління обідом.\n"
+"=================================\n"
+"\n"
+"Багато компаній замовляють сендвічі, піцу та інше у звичайних продавців для "
+"своїх співробітників, щоб запропонувати їм більше зручностей.\n"
+"\n"
+"Однак управління обідами в компанії вимагає належного адміністрування, "
+"особливо коли важлива кількість працівників або продавців.\n"
+"\n"
+"Модуль «Замовлення на обід» був розроблений, щоб полегшити це управління, а "
+"також запропонувати співробітникам більше інструментів і зручності "
+"використання.\n"
+"\n"
+"На додаток до повного керування стравами та постачальниками, цей модуль "
+"пропонує можливість відображати попередження та забезпечує швидкий вибір "
+"замовлення на основі вподобань співробітника.\n"
+"\n"
+"Якщо ви хочете заощадити час своїх співробітників і уникнути того, щоб у них "
+"завжди були монети в кишенях, цей модуль необхідний.\n"
+
+#. module: lunch
+#: model:ir.module.module,summary:base.module_lunch
+msgid "Handle lunch orders of your employees"
+msgstr "Обробляйте замовлення на обід ваших співробітників"
+
+#. module: lunch
+#: model:ir.module.module,shortdesc:base.module_lunch
+#: model:ir.ui.menu,name:lunch.menu_lunch
+#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
+#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
+msgid "Lunch"
+msgstr "Ланч"
 
 #. module: lunch
 #: model_terms:lunch.product,description:lunch.product_temaki
@@ -1049,13 +1106,6 @@ msgid "Locations"
 msgstr "Розташування"
 
 #. module: lunch
-#: model:ir.ui.menu,name:lunch.menu_lunch
-#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
-#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
-msgid "Lunch"
-msgstr "Ланч"
-
-#. module: lunch
 #: model:ir.model,name:lunch.model_lunch_alert
 msgid "Lunch Alert"
 msgstr "Обіднє сповіщення"
@@ -1173,32 +1223,32 @@ msgid "Lunch: Supplier Order"
 msgstr "Обід: Замовлення постачальника"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_alert_cron_sa_241
+#: model:ir.actions.server,name:lunch.lunch_alert_cron_sa_239
 msgid "Lunch: alert chat notification (Alert for Office 3)"
 msgstr "Обід: сповіщення чату (Сповіщення для офісу 3)"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_242
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_240
 msgid "Lunch: send automatic email to Coin gourmand"
 msgstr "Обід: автоматично надсилати до Coin gourmand"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_237
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_235
 msgid "Lunch: send automatic email to Lunch Supplier"
 msgstr "Обід: автоматично надсилати email до постачальника обіду"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_243
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_241
 msgid "Lunch: send automatic email to Pizza Inn"
 msgstr "Обід: автоматично надсилати email до Pizza Inn"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_245
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_243
 msgid "Lunch: send automatic email to Sushi Shop"
 msgstr "Обід: автоматично надсилати email до Sushi Shop"
 
 #. module: lunch
-#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_244
+#: model:ir.actions.server,name:lunch.lunch_supplier_cron_sa_242
 msgid "Lunch: send automatic email to The Corner"
 msgstr "Обід: автоматично надсилати email до The Corner"
 

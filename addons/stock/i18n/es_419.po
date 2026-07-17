@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-21 23:38+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
@@ -21,6 +21,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Inventario"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4668,21 +4689,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Cantidad en inventario"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Inventario"
 
 #. module: stock
 #. odoo-python
@@ -11930,261 +11936,3 @@ msgid ""
 msgstr ""
 "Orden de entrega de {{ object.company_id.name }} (Ref {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Elija su fecha"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Código de barras de ubicación"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mixin de catálogo de producto"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Historial de cantidad de existencias"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Nombre de la demostración"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sistema de gestión de despacho"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Entrega esperada:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Si selecciona esta casilla, Odoo mostrará de forma automática el reporte "
-#~ "de recepción (si hay movimientos a lo que asignar) al asignar."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "No se seleccionó %s u orden de entrega"
-
-#~ msgid "Print Label"
-#~ msgstr "Imprimir etiqueta"
-
-#~ msgid "Reason"
-#~ msgstr "Motivo"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Mostrar reporte de recepción en la validación"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Reporte de recepción de existencias"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "No se puede usar este reporte para %s hechos y no hechos al mismo tiempo"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Gestión de transporte: Organiza los paquetes en tu flotilla o con los "
-#~ "transportistas."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Utilizar reporte de recepción"
-
-#~ msgid "View and allocate received quantities"
-#~ msgstr "Ver y asignar las cantidades recibidas"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                No se pudieron reservar todos los "
-#~ "productos. Haga clic en el botón \"comprobar disponibilidad\" para "
-#~ "intentar reservar productos."
-
-#~ msgid "Check Availability"
-#~ msgstr "Comprobar disponibilidad"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Haz clic o presiona enter para agregar una descripción"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con DHL"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los gastos de envío y envía con DHL<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con FedEx"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los costos de envío y envía con FedEx<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con UPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los gastos de envío y envía con UPS<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con USPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los gastos de envío y envía con USPS<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con bpost"
-
-#~ msgid "DHL Connector"
-#~ msgstr "Conector de DHL"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "Conector de DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Nombre predeterminado de devolución"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Dirección y nombre de la demostración"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Conector de Easypost"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Conector de Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Conector de FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Generar números de serie o lote"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Importar números de serie o lote"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "No hay nada para lo que comprobar disponibilidad."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Coloque este documento dentro de su paquete de devolución.<br/>\n"
-#~ "                                Debe enviarlo a esta dirección:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Conector de Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Conectores de envío"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Conector de Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Conector de Starshipit"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Campo técnico que se utiliza para calcular si se debe mostrar el botón "
-#~ "\"Verificar disponibilidad\"."
-
-#~ msgid "UPS Connector"
-#~ msgstr "Conector de UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "Conector de USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mensajes del sitio web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Historial de comunicación del sitio web"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Conector de bpost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Número de serie/lote de demostración"
-
-#~ msgid "Demo Product"
-#~ msgstr "Producto de demostración"
-
-#~ msgid "Final Location"
-#~ msgstr "Ubicación final"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "La operación trae los productos a una ubicación intermedia. Esta "
-#~ "operación es parte de una cadena de operaciones cuyo objetivo es la "
-#~ "ubicación final."
-
-#~ msgid "On hand:"
-#~ msgstr "A la mano:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Cantidad real"

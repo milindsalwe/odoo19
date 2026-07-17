@@ -41,7 +41,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-20 06:00+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Turkish <https://translate.odoo.com/projects/odoo-master/"
@@ -52,6 +52,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Stok"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4591,21 +4612,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Stoklanan Miktar"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Stok"
 
 #. module: stock
 #. odoo-python
@@ -11740,254 +11746,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr "{{ object.company_id.name }} Teslimat (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Tarihinizi seçin"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Konum Barkodu"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Ürün Kataloğu Karışımı"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Stok Miktarının Geçmişi"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Demo Görünen Ad"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sevkiyat Yönetim Sistemi"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Öngörülen Teslimat:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Bu onay kutusu işaretlenirse, doğrulama sırasında Odoo alım raporunu "
-#~ "(tahsis edilecek hareketler varsa) otomatik olarak gösterecektir."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%s seçili değil veya bir Teslimat seçili"
-
-#~ msgid "Print Label"
-#~ msgstr "Etiket Yazdır"
-
-#~ msgid "Reason"
-#~ msgstr "Sebep"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Doğrulamada Alım Raporunu Göster"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Stok Alım Raporu"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "Bu rapor, aynı anda yapılan ve yapılmayan %s için kullanılamaz."
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Taşıma yönetimi: Paketleri filonuzda veya taşıyıcılarda organize edin."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Alım Raporunu Kullan"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Tüm ürünler rezerve edilemedi. Ürünleri "
-#~ "rezerve etmeyi denemek için \"Uygunluk Kontrolü\" düğmesine tıklayın."
-
-#~ msgid "Check Availability"
-#~ msgstr "Uygunluk Kontrolü"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Açıklama eklemek için tıklayın veya 'enter' tuşuna basın"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Teslim maliyetlerini hesaplayın ve DHL ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "DHL ile kargo maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana "
-#~ "Sayfa&gt;Uygulamalar'a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve Easypost ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Gönderim maliyetlerini hesaplayın ve Envia.com ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve FedEx ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "FedEx ile kargo maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana "
-#~ "Sayfa&gt;Uygulamalar'a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Gönderim maliyetlerini hesaplayın ve Sendcloud ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Nakliye masraflarını hesaplayın ve Shiprocket ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Starshipit ile kargo maliyetlerini hesapla ve gönder"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve UPS ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "UPS ile kargo maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana "
-#~ "Sayfa&gt;Uygulamalar'a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve USPS ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "USPS ile gönderim maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana Sayfa > "
-#~ "Uygulamalar’a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve bpost ile gönderin"
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHL Bağlayıcısı"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Ekspres Bağlayıcı"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Varsayılan İade Adı"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo Adres ve Ad"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost Bağlantısı"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com Bağlayıcı"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx Bağlantısı"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Seri/Lot Oluştur"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Serileri/Lotları İçe Aktar"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Uygunluğu kontrol edebilecek bir şey yok."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Lütfen bu belgeyi iade paketinizin içine koyun.<br/>\n"
-#~ "                                Paketiniz şu adrese gönderilmelidir:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud Connector"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Sevkiyat Bağlayıcıları"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket Bağlantısı"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit Bağlantısı"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "\"Kullanılabilirlik Kontrolü\" düğmesinin gösterilip gösterilmeyeceğini "
-#~ "hesaplamak için kullanılan teknik alan"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS Bağlantısı"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS Bağlantısı"
-
-#~ msgid "Website Messages"
-#~ msgstr "Websitesi Mesajları"
-
-#~ msgid "Website communication history"
-#~ msgstr "Websitesi iletişim geçmişi"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost Bağlantısı"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo Lot/Seri No"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo Ürün"
-
-#~ msgid "Final Location"
-#~ msgstr "Nihai Konum"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Bu operasyon ürünleri ara konuma taşır. Ancak bu operasyon, nihai konumu "
-#~ "hedefleyen operasyon zincirinin bir parçasıdır."
-
-#~ msgid "On hand:"
-#~ msgstr "Stokta:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Gerçek Miktar"

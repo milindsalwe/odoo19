@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:28+0000\n"
 "PO-Revision-Date: 2026-06-18 22:53+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/"
@@ -19,6 +19,12 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: microsoft_calendar
+#: model:ir.module.module,shortdesc:base.module_microsoft_calendar
+#: model_terms:ir.ui.view,arch_db:microsoft_calendar.view_users_form
+msgid "Outlook Calendar"
+msgstr "Outlook Agenda"
 
 #. module: microsoft_calendar
 #. odoo-python
@@ -362,11 +368,6 @@ msgid "Outlook"
 msgstr "Outlook"
 
 #. module: microsoft_calendar
-#: model_terms:ir.ui.view,arch_db:microsoft_calendar.view_users_form
-msgid "Outlook Calendar"
-msgstr "Outlook Agenda"
-
-#. module: microsoft_calendar
 #: model:ir.model.fields,field_description:microsoft_calendar.field_res_users__microsoft_synchronization_stopped
 #: model:ir.model.fields,field_description:microsoft_calendar.field_res_users_settings__microsoft_synchronization_stopped
 msgid "Outlook Synchronization stopped"
@@ -472,36 +473,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Clientgeheim"
-
-#~ msgid "Confirm"
-#~ msgstr "Bevestigen"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Verwijderen van Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Verwijderen van beide"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Verwijderen uit het huidige Microsoft Agenda-account."
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Laat onaangeraakt"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Volgende synchronisatie"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Reset Outlook Agenda-account"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Synchroniseer alle bestaande afspraken."
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Synchroniseer alleen nieuwe afspraken."
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Bestaande afspraken van de gebruiker."

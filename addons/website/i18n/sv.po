@@ -34,7 +34,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-21 11:43+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Swedish <https://translate.odoo.com/projects/odoo-master/"
@@ -45,6 +45,181 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: website
+#: model:ir.module.module,summary:base.module_website
+msgid "Enterprise website builder"
+msgstr ""
+
+#. module: website
+#: model:ir.module.module,description:base.module_website
+msgid ""
+"Odoo Website Builder\n"
+"--------------------\n"
+"\n"
+"Get an awesome and <a href=\"https://www.odoo.com/app/website\">free "
+"website</a>,\n"
+"easily customizable with the Odoo <a href=\"https://www.odoo.com/app/"
+"website\">website builder</a>.\n"
+"\n"
+"Create enterprise grade website with our super easy builder. Use finely\n"
+"designed building blocks and edit everything inline.\n"
+"\n"
+"Benefit from out-of-the-box business features; e-Commerce, events, blogs, "
+"jobs\n"
+"announces, customer references, call-to-actions, etc.\n"
+"\n"
+"Edit Anything Inline\n"
+"--------------------\n"
+"\n"
+"Create beautiful websites with no technical knowledge. Odoo's unique *'edit\n"
+"inline'* approach makes website creation surprisingly easy. No more complex\n"
+"backend; just click anywhere to change any content.\n"
+"\n"
+"\"Want to change the price of a product? or put it in bold? Want to change "
+"a\n"
+"blog title?\" Just click and change. What you see is what you get. Really.\n"
+"\n"
+"Awesome. Astonishingly Beautiful.\n"
+"---------------------------------\n"
+"\n"
+"Odoo's building blocks allow to design modern websites that are not "
+"possible\n"
+"with traditional WYSIWYG page editors.\n"
+"\n"
+"Whether it's for products descriptions, blogs or static pages, you don't "
+"need\n"
+"to be a professional designer to create clean contents. Just drag and drop "
+"and\n"
+"customize predefined building blocks.\n"
+"\n"
+"Enterprise-Ready, out-of-the-box\n"
+"--------------------------------\n"
+"\n"
+"Activate ready-to-use enterprise features in just a click; e-commerce,\n"
+"call-to-actions, jobs announces, events, customer references, blogs, etc.\n"
+"\n"
+"Traditional eCommerce and CMS have poorly designed backends as it's not "
+"their\n"
+"core focus. With the Odoo integration, you benefit from the best management\n"
+"software to follow-up on your orders, your jobs applicants, your leads, "
+"etc.\n"
+"\n"
+"A Great Mobile Experience\n"
+"-------------------------\n"
+"\n"
+"Get a mobile friendly website thanks to our responsive design based on\n"
+"bootstrap. All your pages adapt automatically to the screen size. (mobile\n"
+"phones, tablets, desktop) You don't have to worry about mobile contents, it\n"
+"works by default.\n"
+"\n"
+"SEO tools at your finger tips\n"
+"-----------------------------\n"
+"\n"
+"The *Promote* tool suggests keywords according to Google most searched "
+"terms.\n"
+"Search Engine Optimization tools are ready to use, with no configuration\n"
+"required.\n"
+"\n"
+"Google Analytics tracks your shopping cart events by default. Sitemap and\n"
+"structured content are created automatically for Google indexation.\n"
+"\n"
+"Multi-Languages Made Easy\n"
+"-------------------------\n"
+"\n"
+"Get your website translated in multiple languages with no effort. Odoo "
+"proposes\n"
+"and propagates translations automatically across pages, following what you "
+"edit\n"
+"on the master page.\n"
+"\n"
+"Designer-Friendly Templates\n"
+"---------------------------\n"
+"\n"
+"Templates are awesome and easy to design. You don't need to develop to "
+"create\n"
+"new pages, themes or building blocks. We use a clean HTML structure, a\n"
+"[bootstrap](http://getbootstrap.com/) CSS.\n"
+"\n"
+"Customize every page on the fly with the integrated template editor. "
+"Distribute\n"
+"your work easily as an Odoo module.\n"
+"\n"
+"Fluid Grid Layouting\n"
+"--------------------\n"
+"\n"
+"Design perfect pages by drag and dropping building blocks. Move and scale "
+"them\n"
+"to fit the layout you are looking for.\n"
+"\n"
+"Building blocks are based on a responsive, mobile friendly fluid grid "
+"system\n"
+"that appropriately scales up to 12 columns as the device or viewport size\n"
+"increases.\n"
+"\n"
+"Professional Themes\n"
+"-------------------\n"
+"\n"
+"Design a custom theme or reuse pre-defined themes to customize the look and\n"
+"feel of your website.\n"
+"\n"
+"Test new color scheme easily; you can change your theme at any time in just "
+"a\n"
+"click.\n"
+"\n"
+"Integrated With Odoo Apps\n"
+"-------------------------\n"
+"\n"
+"### e-Commerce\n"
+"\n"
+"Promote products, sell online, optimize visitors' shopping experience.\n"
+"\n"
+"\n"
+"### Blog\n"
+"\n"
+"Write news, attract new visitors, build customer loyalty.\n"
+"\n"
+"\n"
+"### Online Events\n"
+"\n"
+"Schedule, organize, promote or sell events online; conferences, trainings, "
+"webinars, etc.\n"
+msgstr ""
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
+#: code:addons/website/static/src/components/fields/redirect_field.xml:0
+#: model:ir.actions.act_url,name:website.action_website
+#: model:ir.model,name:website.model_website
+#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
+#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
+#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
+#: model:ir.model.fields,field_description:website.field_product_document__website_id
+#: model:ir.model.fields,field_description:website.field_res_company__website_id
+#: model:ir.model.fields,field_description:website.field_res_partner__website_id
+#: model:ir.model.fields,field_description:website.field_res_users__website_id
+#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_menu__website_id
+#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
+#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
+#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
+#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
+#: model:ir.module.module,shortdesc:base.module_website
+#: model:ir.ui.menu,name:website.menu_website_configuration
+#: model:res.groups.privilege,name:website.res_groups_privilege_website
+#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:website.menu_search
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
+#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
+msgid "Website"
+msgstr "Hemsida"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact
@@ -733,15 +908,15 @@ msgstr ""
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_faq_horizontal
 msgid ""
-"<a class=\"o_translate_inline\" href=\"#\">Read More <i class=\"fa fa-angle-"
-"right\" role=\"img\"/></a>"
+"<a class=\"o_translate_inline\" href=\"#\">Read More <i class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\" role=\"img\"/></a>"
 msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_references
 msgid ""
 "<a class=\"o_translate_inline\" href=\"#\">See our case studies <i "
-"class=\"fa fa-long-arrow-right ms-2\"/></a>"
+"class=\"oi ms-2\" data-icon=\"east\"/></a>"
 msgstr ""
 
 #. module: website
@@ -1044,152 +1219,6 @@ msgid "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"URL\"/>"
 msgstr "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"URL\"/>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  24/7 toll-free support"
-msgstr "<i class=\"fa fa-check text-success\" role=\"img\"/> 24/7 support"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Access all modules"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Tillgång till alla "
-"moduler"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Account management"
-msgstr "<i class=\"fa fa-check text-success\" role=\"img\"/> Kontohantering"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  All modules &amp; "
-"features"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Alla moduler &amp; "
-"funktioner"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Complete CRM for any "
-"team"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Komplett CRM för alla "
-"team"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-check text-success\" role=\"img\"/>  Email support"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Support via e-post"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Limited customization"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Begränsad anpassning"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Sales &amp; marketing "
-"for 2"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Försäljning &amp; "
-"marknadsföring för 2"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Unlimited CRM support"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Obegränsad CRM-support"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Unlimited customization"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/> Obegränsad anpassning"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_default_template
-#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_text_template
-msgid "<i class=\"fa fa-clock-o\"/> Sale ends in"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                        Office"
-msgstr ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                        Kontor"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_website_form_info
-msgid ""
-"<i class=\"fa fa-fw fa-envelope o_not-animable\" role=\"img\"/>\n"
-"                      yourcompany@example.com\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-phone o_not-animable\" "
-"role=\"img\"/>\n"
-"                       +32(0)499 123 456\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-map-marker o_not-animable\" "
-"role=\"img\"/>\n"
-"                      Brussels, Belgium"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_website_form_bold
-msgid ""
-"<i class=\"fa fa-fw fa-envelope\" role=\"img\"/>\n"
-"                          yourcompany@example.com\n"
-"                        <br/>\n"
-"                        <i class=\"fa fa-fw fa-phone\" role=\"img\"/>\n"
-"                          +32(0)499 123 456\n"
-"                        <br/>\n"
-"                        <i class=\"fa fa-fw fa-map-marker\" role=\"img\"/>\n"
-"                          Brussels, Belgium"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                        Email"
-msgstr ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                        E-post"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_cta_badge
-#: model_terms:ir.ui.view,arch_db:website.s_discovery
-#: model_terms:ir.ui.view,arch_db:website.s_empowerment
-msgid ""
-"<i class=\"fa fa-fw fa-info-circle o_not-animable\" role=\"img\"/> What's "
-"new ?"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                        Phone"
-msgstr ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                        Telefon"
-
-#. module: website
 #: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
 msgid ""
 "<i class=\"fa fa-fw o_button_icon fa-circle text-danger\" title=\"Offline\"/>"
@@ -1239,123 +1268,256 @@ msgstr ""
 "                            <span class=\"mt-1\">Fel lösenord</span>"
 
 #. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_cta_badge
+#: model_terms:ir.ui.view,arch_db:website.s_discovery
+#: model_terms:ir.ui.view,arch_db:website.s_empowerment
+msgid ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"info\" role=\"img\"/> "
+"What's new ?"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" "
+"role=\"img\"/>\n"
+"                      yourcompany@example.com\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw oi-filled o_not-animable\" data-"
+"icon=\"phone\" role=\"img\"/>\n"
+"                       +32(0)499 123 456\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw o_not-animable\" data-"
+"icon=\"location_on\" role=\"img\"/>\n"
+"                      Brussels, Belgium"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled\" data-icon=\"phone\" role=\"presentation\"/>\n"
+"                        Phone"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"business\" role=\"presentation\"/>\n"
+"                        Office"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_bold
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"img\"/>\n"
+"                          yourcompany@example.com\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"phone\" "
+"role=\"img\"/>\n"
+"                          +32(0)499 123 456\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"location_on\" "
+"role=\"img\"/>\n"
+"                          Brussels, Belgium"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                        Email"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-times text-danger\" role=\"img\"/>  No customization"
-msgstr "<i class=\"fa fa-times text-danger\" role=\"img\"/> Ingen anpassning"
+msgid ""
+"<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No "
+"customization"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-times text-danger\" role=\"img\"/>  No support"
-msgstr "<i class=\"fa fa-times text-danger\" role=\"img\"/> Ingen support"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-calendar fa-fw me-2\"/>\n"
-"                            <b>Events</b>"
+"<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No support"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-calendar fa-fw me-2\"/>\n"
-"                            <b>Evenemang</b>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-eye fa-fw me-2\"/>\n"
-"                            <b>About us</b>"
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  24/7 toll-"
+"free support"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-eye fa-fw me-2\"/>\n"
-"                            <b>Om oss</b>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-group fa-fw me-2\"/>\n"
-"                            <b>Partners</b>"
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Access all "
+"modules"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-group fa-fw me-2\"/>\n"
-"                            <b>Partner</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Account "
+"management"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  All modules "
+"&amp; features"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Complete "
+"CRM for any team"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Email "
+"support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Limited "
+"customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Sales &amp; "
+"marketing for 2"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited "
+"CRM support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited "
+"customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_default_template
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_text_template
+msgid "<i class=\"oi\" data-icon=\"schedule\"/> Sale ends in"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-handshake-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"handshake\"/>\n"
 "                            <b>Services</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-handshake-o fa-fw me-2\"/>\n"
-"                            <b>Tjänster</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-headphones fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"headphones\"/>\n"
 "                            <b>Help center</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-headphones fa-fw me-2\"/>\n"
-"                            <b>Hjälpcenter</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-map-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"map\"/"
+">\n"
 "                            <b>Guides</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-map-o fa-fw me-2\"/>\n"
-"                            <b>Guider</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-newspaper-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"newspaper\"/>\n"
 "                            <b>Our blog</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-newspaper-o fa-fw me-2\"/>\n"
-"                            <b>Vår blogg</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-star-o fa-fw me-2\"/>\n"
-"                            <b>Customers</b>"
-msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-star-o fa-fw me-2\"/>\n"
-"                            <b>Kunder</b>"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
-msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-tags fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"sell\"/"
+">\n"
 "                            <b>Products</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-tags fa-fw me-2\"/>\n"
-"                            <b>Produkter</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"star\"/"
+">\n"
+"                            <b>Customers</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"visibility\"/>\n"
+"                            <b>About us</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-"
+"icon=\"calendar_today\"/>\n"
+"                            <b>Events</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-"
+"icon=\"group\"/>\n"
+"                            <b>Partners</b>"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-comments me-2\"/> Contact us"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"deployed_code\"/"
+"> Free returns"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-comments me-2\"/> Kontakta oss"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
-msgid "<i class=\"s_mega_menu_thumbnails_icon fa fa-cube me-2\"/> Free returns"
-msgstr "<i class=\"s_mega_menu_thumbnails_icon fa fa-cube me-2\"/> Fri retur"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-shopping-basket me-2\"/> Pickup "
-"in store"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-"
+"icon=\"local_shipping\"/> Express delivery"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-shopping-basket me-2\"/> "
-"Hämtning i butik"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-truck me-2\"/> Express delivery"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-"
+"icon=\"shopping_basket\"/> Pickup in store"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-truck me-2\"/> Expressleverans"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
+msgid ""
+"<i class=\"s_mega_menu_thumbnails_icon oi oi-filled me-2\" data-"
+"icon=\"forum\"/> Contact us"
+msgstr ""
 
 #. module: website
 #. odoo-python
@@ -1714,51 +1876,6 @@ msgstr ""
 "                <br/>Nästa äventyr"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  24/7 Support"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Access all modules"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  All modules &amp; features"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Complete CRM for any team"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Email support"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Limited Customization"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  PaaS Access"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Unlimited CRM support"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Unlimited customization"
-msgstr ""
-
-#. module: website
 #: model_terms:ir.ui.view,arch_db:website.contactus
 msgid "<span class=\"flex-grow-1\">By Bike</span>"
 msgstr ""
@@ -2082,6 +2199,54 @@ msgid "<span class=\"o_stat_text\">Offline</span>"
 msgstr "<span class=\"o_stat_text\">Offline</span>"
 
 #. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  24/7 Support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Access all modules"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  All modules &amp; features"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  Complete CRM for any team"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Email support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Limited Customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  PaaS Access"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited CRM support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited customization"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.cookies_bar
 msgid ""
 "<span class=\"pe-1\">We use cookies to provide you a better user experience "
@@ -2096,13 +2261,10 @@ msgstr ""
 msgid ""
 "<span class=\"s_badge badge text-bg-secondary o_animable\" data-"
 "name=\"Badge\" data-vxml=\"001\">\n"
-"        <i class=\"fa fa-fw fa-folder o_not-animable\"/>Category\n"
+"        <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"folder\"/"
+">Category\n"
 "    </span>"
 msgstr ""
-"<span class=\"s_badge badge text-bg-secondary o_animable\" data-"
-"name=\"Badge\" data-vxml=\"001\">\n"
-"        <i class=\"fa fa-fw fa-folder o_not-animable\"/>Kategori\n"
-"    </span>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_numbers
@@ -5937,9 +6099,8 @@ msgstr "Fortsätt"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_media_list
-msgid ""
-"Continue reading <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
-msgstr "Fortsätt läsa <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Continue reading <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+msgstr ""
 
 #. module: website
 #. odoo-javascript
@@ -6294,6 +6455,7 @@ msgstr "Anpassad kod"
 #. module: website
 #. odoo-javascript
 #: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+#: code:addons/website/static/src/builder/plugins/form/form_option_plugin.js:0
 msgid "Custom Field"
 msgstr "Anpassat fält"
 
@@ -6962,8 +7124,8 @@ msgstr "Upptäck mer"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_media_list
-msgid "Discover more <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
-msgstr "Upptäck mer <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Discover more <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_image_text
@@ -8188,7 +8350,7 @@ msgstr "Utforska vår<br/> nyckelstatistik"
 #: model_terms:ir.ui.view,arch_db:website.s_cta_badge
 #: model_terms:ir.ui.view,arch_db:website.s_discovery
 #: model_terms:ir.ui.view,arch_db:website.s_empowerment
-msgid "Explore <i class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "Explore <i class=\"oi\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -8388,8 +8550,6 @@ msgid "Fetched Elements"
 msgstr "Fetched Elements"
 
 #. module: website
-#. odoo-javascript
-#: code:addons/website/static/src/builder/plugins/form/utils.js:0
 #: model:ir.model,name:website.model_ir_model_fields
 msgid "Field"
 msgstr ""
@@ -9594,6 +9754,12 @@ msgstr "Dölj gränser"
 #: code:addons/website/static/src/builder/plugins/options/popup_option.xml:0
 msgid "Hide For"
 msgstr "Dölj för"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Hide Label"
+msgstr ""
 
 #. module: website
 #. odoo-javascript
@@ -14067,6 +14233,12 @@ msgid "Pay"
 msgstr "Betala"
 
 #. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/social_media_option_plugin.js:0
+msgid "Paypal"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_pricelist_boxed
 msgid "Penne all'Arrabbiata"
 msgstr "Penne all'Arrabbiata"
@@ -15884,7 +16056,7 @@ msgstr "Säkerhetspolicy"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_dynamic_snippet_template
-msgid "See All <i class=\"fa fa-long-arrow-right ms-2\" role=\"img\"/>"
+msgid "See All <i class=\"oi ms-2\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -16901,12 +17073,12 @@ msgstr "Börja nu"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_banner
-msgid "Start Now <span class=\"fa fa-angle-right ms-2\"/>"
+msgid "Start Now <span class=\"oi ms-2\" data-icon=\"keyboard_arrow_right\"/>"
 msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_bento_grid_avatars
-msgid "Start saving  <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "Start saving  <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -19875,40 +20047,6 @@ msgid "Web design"
 msgstr ""
 
 #. module: website
-#. odoo-javascript
-#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
-#: code:addons/website/static/src/components/fields/redirect_field.xml:0
-#: model:ir.actions.act_url,name:website.action_website
-#: model:ir.model,name:website.model_website
-#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
-#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
-#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
-#: model:ir.model.fields,field_description:website.field_product_document__website_id
-#: model:ir.model.fields,field_description:website.field_res_company__website_id
-#: model:ir.model.fields,field_description:website.field_res_partner__website_id
-#: model:ir.model.fields,field_description:website.field_res_users__website_id
-#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_menu__website_id
-#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
-#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
-#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
-#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
-#: model:ir.ui.menu,name:website.menu_website_configuration
-#: model:res.groups.privilege,name:website.res_groups_privilege_website
-#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:website.menu_search
-#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
-#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
-#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
-msgid "Website"
-msgstr "Hemsida"
-
-#. module: website
 #: model:ir.model.fields,field_description:website.field_res_partner__website_absolute_url
 #: model:ir.model.fields,field_description:website.field_res_users__website_absolute_url
 #: model:ir.model.fields,field_description:website.field_website_controller_page__website_absolute_url
@@ -22480,822 +22618,3 @@ msgstr "✽ Pizzor"
 #: model_terms:ir.ui.view,arch_db:website.s_key_benefits
 msgid "✽  What We Offer"
 msgstr "✽ Vad vi erbjuder"
-
-#~ msgid "Donation Button"
-#~ msgstr "Donationsknapp"
-
-#~ msgid "4 steps"
-#~ msgstr "4 steg"
-
-#~ msgid "<b>Add</b> the selected image."
-#~ msgstr "<b>Lägg till</b> den valda bilden."
-
-#~ msgid "<b>Click Edit</b> dropdown"
-#~ msgstr "<b>Klicka på redigera</b> rullgardinsmeny"
-
-#~ msgid "<b>Click Edit</b> to start designing your homepage."
-#~ msgstr "<b>Klicka redigera</b> för att börja bygga din webbplats."
-
-#~ msgid "<b>Click on a snippet</b> to access its options menu."
-#~ msgstr "<b>Klicka på ett utdrag</b> för att öppna dess alternativmeny."
-
-#~ msgid "<b>Click on a text</b> to start editing it."
-#~ msgstr "<b>Klicka på en text </b> för att börja redigera."
-
-#~ msgid "<b>Click</b> on this column to access its options."
-#~ msgstr ""
-#~ "<b>Klicka</b> på denna kolumn för att få tillgång till dess alternativ."
-
-#~ msgid "<b>Click</b> on this header to configure it."
-#~ msgstr "<b>Klicka</b> på denna rubrik för att konfigurera den."
-
-#~ msgid "<b>Click</b> on this option to change the %s of the block."
-#~ msgstr "<b>Klicka</b> på detta alternativ för att ändra %s för blocket."
-
-#~ msgid ""
-#~ "<b>Customize</b> any block through this menu. Try to change the "
-#~ "background color of this block."
-#~ msgstr ""
-#~ "<b>Anpassa</b> valfritt block via denna meny. Försök att ändra "
-#~ "bakgrundsfärgen för detta block."
-
-#~ msgid ""
-#~ "<b>Customize</b> any block through this menu. Try to change the "
-#~ "background image of this block."
-#~ msgstr ""
-#~ "<b>Anpassa</b> valfritt block via denna meny. Försök att ändra "
-#~ "bakgrundsbilden för detta block."
-
-#~ msgid ""
-#~ "<b>Double click on an image</b> to change it with one of your choice."
-#~ msgstr ""
-#~ "<b>Dubbelklicka på en bild</b> för att byta ut den mot en valfri bild."
-
-#~ msgid "<b>Select</b> a %s."
-#~ msgstr "<b>Välj</b> en %s."
-
-#~ msgid "<b>Select</b> a Color Palette."
-#~ msgstr "<b>Välj</b> en färgpalett."
-
-#~ msgid "<b>Slide</b> this button to change the %s padding"
-#~ msgstr "<b>Skjut</b> denna knapp i sidled för att ändra %s utfyllnad"
-
-#~ msgid "<b>Slide</b> this button to change the column size."
-#~ msgstr "<b>Skjut</b> denna knapp i sidled för att ändra kolumnstorleken."
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Nästa</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Nästa</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Nästa</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Previous</"
-#~ "span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Förgående</"
-#~ "span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Förgående</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                    <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                    <span class=\"visually-hidden\">Förgående</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Förgående</span>"
-
-#~ msgid "A PUNCHY HEADLINE"
-#~ msgstr "EN SLAGKRAFTIG RUBRIK"
-
-#~ msgid "About"
-#~ msgstr "Om"
-
-#~ msgid "About Me"
-#~ msgstr "Om mig"
-
-#~ msgid ""
-#~ "Achieve holistic health with personalized nutritional advice that "
-#~ "complements your workouts, promoting overall well-being."
-#~ msgstr ""
-#~ "Uppnå helhetshälsa med personliga kostråd som kompletterar din träning "
-#~ "och främjar det allmänna välbefinnandet."
-
-#~ msgid "Activating the last features."
-#~ msgstr "Aktivering av de sista funktionerna."
-
-#~ msgid "Activating your %s."
-#~ msgstr "Aktivering av din %s."
-
-#~ msgid "Adding features."
-#~ msgstr "Lägga till funktioner."
-
-#~ msgid ""
-#~ "Adjust volume, skip tracks, answer calls, and activate voice assistants "
-#~ "with a simple tap, keeping your hands free and your focus on what matters "
-#~ "most."
-#~ msgstr ""
-#~ "Justera volymen, hoppa över spår, besvara samtal och aktivera "
-#~ "röstassistenter med ett enkelt tryck, så att du har händerna fria och kan "
-#~ "fokusera på det som är viktigast."
-
-#~ msgid "All You Can Eat"
-#~ msgstr "Allt du kan äta"
-
-#~ msgid "All-Day Comfort"
-#~ msgstr "Komfort för hela dagen"
-
-#~ msgid "Amazing Sound Quality"
-#~ msgstr "Fantastisk ljudkvalitet"
-
-#~ msgid "Backend"
-#~ msgstr "Back-end"
-
-#~ msgid "Basic"
-#~ msgstr "Grundläggande"
-
-#~ msgid "Beef Carpaccio, Filet Mignon 8oz and Cheesecake"
-#~ msgstr "Carpaccio av nötkött, Filet Mignon 8 oz och Cheesecake"
-
-#~ msgid "Book your table today"
-#~ msgstr "Boka ditt bord redan idag"
-
-#~ msgid ""
-#~ "By Crafting unique and compelling brand identities that leave a lasting "
-#~ "impact."
-#~ msgstr ""
-#~ "Genom att skapa unika och övertygande varumärkesidentiteter som lämnar "
-#~ "ett bestående intryck."
-
-#~ msgid "Carousel indicator"
-#~ msgstr "Indikator för karusell"
-
-#~ msgid "Choose"
-#~ msgstr "Välj"
-
-#~ msgid "Click here to go back to block tab."
-#~ msgstr "Klicka här för att gå tillbaka till blockfliken."
-
-#~ msgid "Click on the <b>%s</b> building block."
-#~ msgstr "Klicka på byggstenen <b>%s</b>."
-
-#~ msgid "Click on the <b>%s</b> category."
-#~ msgstr "Klicka på kategorin <b>%s</b>."
-
-#~ msgid "Clients"
-#~ msgstr "Kunder"
-
-#~ msgid "Coming Soon"
-#~ msgstr "Kommer snart"
-
-#~ msgid "Configuring your %s."
-#~ msgstr "Konfigurera din %s."
-
-#~ msgid "Consulting"
-#~ msgstr "Konsulting"
-
-#~ msgid ""
-#~ "Contact us today to embark on your path to a healthier, more vibrant you. "
-#~ "Your fitness journey begins here."
-#~ msgstr ""
-#~ "Kontakta oss idag för att påbörja din väg mot ett friskare och mer "
-#~ "livfullt jag. Din träningsresa börjar här."
-
-#~ msgid "Crafting Your Digital Success Story"
-#~ msgstr "Skapa din digitala framgångssaga"
-
-#~ msgid "Crystal Clear Sound"
-#~ msgstr "Kristallklart ljud"
-
-#~ msgid "Designed to provide an immersive audio experience on the go."
-#~ msgstr ""
-#~ "Utformad för att ge en omslutande ljudupplevelse när du är på språng."
-
-#~ msgid "Detect"
-#~ msgstr "Detektera"
-
-#~ msgid "Digital Consulting Expertise"
-#~ msgstr "Expertis inom digital rådgivning"
-
-#~ msgid "Discover New <strong>Opportunities</strong>"
-#~ msgstr "Upptäck nya <strong>möjligheter</strong>"
-
-#~ msgid "Discover Our Univers"
-#~ msgstr "Upptäck vårt universitet"
-
-#~ msgid ""
-#~ "Discover our comprehensive marketing service designed to amplify your "
-#~ "brand's reach and impact."
-#~ msgstr ""
-#~ "Upptäck vår omfattande marknadsföringstjänst som är utformad för att "
-#~ "förstärka ditt varumärkes räckvidd och genomslag."
-
-#~ msgid "Drag the <b>%s</b> block and drop it at the bottom of the page."
-#~ msgstr "Dra blocket <b>%s</b> och släpp det längst ner på sidan."
-
-#~ msgid "EchoTunes Wireless Earbuds"
-#~ msgstr "Trådlösa öronsnäckor EchoTunes"
-
-#~ msgid ""
-#~ "EchoTunes comes with customizable ear tip sizes that provide a secure and "
-#~ "comfortable fit."
-#~ msgstr ""
-#~ "EchoTunes levereras med anpassningsbara öronproppar som ger en säker och "
-#~ "bekväm passform."
-
-#~ msgid "Elevate Your Audio Journey Today"
-#~ msgstr "Förbättra din ljudresa redan idag"
-
-#~ msgid "Elevate Your Brand With Us"
-#~ msgstr "Förbättra ditt varumärke med oss"
-
-#~ msgid ""
-#~ "Embark on a journey through time as we share the story of our humble "
-#~ "beginnings. What started as a simple idea in a garage has evolved into an "
-#~ "innovative force in the industry."
-#~ msgstr ""
-#~ "Följ med på en resa genom tiden när vi berättar om vår blygsamma start. "
-#~ "Det som började som en enkel idé i ett garage har utvecklats till en "
-#~ "innovativ kraft i branschen."
-
-#~ msgid ""
-#~ "Empowering your business through strategic digital insights and expertise."
-#~ msgstr ""
-#~ "Stärker ditt företag genom strategiska digitala insikter och expertis."
-
-#~ msgid "Enabling your %s."
-#~ msgstr "Aktivering av din %s."
-
-#~ msgid "Enhance Your <strong>Experience</strong>"
-#~ msgstr "Förbättra din <strong>upplevelse</strong>"
-
-#~ msgid "Every Friday From 6PM to 7PM !"
-#~ msgstr "Varje fredag från 6PM till 7PM !"
-
-#~ msgid ""
-#~ "Experience a digital transformation like never before with our range of "
-#~ "innovative solutions, designed to illuminate your brand's potential."
-#~ msgstr ""
-#~ "Upplev en digital transformation som aldrig förr med vårt utbud av "
-#~ "innovativa lösningar, utformade för att belysa ditt varumärkes potential."
-
-#~ msgid ""
-#~ "Experience the power of our software without breaking the bank – choose a "
-#~ "plan that suits you best and start unlocking its full potential today."
-#~ msgstr ""
-#~ "Upplev kraften i vår programvara utan att det kostar skjortan - välj en "
-#~ "plan som passar dig bäst och börja utnyttja dess fulla potential redan "
-#~ "idag."
-
-#~ msgid "Experienced fullstack developer."
-#~ msgstr "Erfaren fullstack-utvecklare."
-
-#~ msgid ""
-#~ "Experienced in effective project management, adept at leading cross-"
-#~ "functional teams and delivering successful outcomes with a strategic "
-#~ "approach."
-#~ msgstr ""
-#~ "Erfarenhet av effektiv projektledning, skicklig på att leda "
-#~ "tvärfunktionella team och leverera framgångsrika resultat med ett "
-#~ "strategiskt tillvägagångssätt."
-
-#~ msgid ""
-#~ "Explore our captivating gallery, a visual journey showcasing our finest "
-#~ "work and creative projects. Immerse yourself in a collection of images "
-#~ "that capture the essence of our craftsmanship, innovation, and dedication "
-#~ "to excellence."
-#~ msgstr ""
-#~ "Utforska vårt fängslande galleri, en visuell resa som visar vårt finaste "
-#~ "arbete och kreativa projekt. Fördjupa dig i en samling bilder som fångar "
-#~ "essensen av vårt hantverk, innovation och engagemang för excellens."
-
-#~ msgid ""
-#~ "Founder and chief visionary, Tony is the driving force behind the "
-#~ "company. He loves to keep his hands full by participating in the "
-#~ "development of the software, marketing, and customer experience "
-#~ "strategies."
-#~ msgstr ""
-#~ "Tony är företagets grundare och visionär och den drivande kraften bakom "
-#~ "företaget. Han älskar att ha händerna fulla genom att delta i "
-#~ "utvecklingen av strategier för programvara, marknadsföring och "
-#~ "kundupplevelse."
-
-#~ msgid ""
-#~ "Founder, Tony is the driving force behind the company. He loves to keep "
-#~ "his hands full by participating in the development of the software, "
-#~ "marketing, and UX strategies."
-#~ msgstr ""
-#~ "Grundaren Tony är den drivande kraften bakom företaget. Han älskar att ha "
-#~ "händerna fulla genom att delta i utvecklingen av programvaran, "
-#~ "marknadsföringen och UX-strategierna."
-
-#~ msgid ""
-#~ "Founder, Tony is the driving force behind the company. He loves to keep "
-#~ "his hands full by participating in the development of the software, "
-#~ "marketing, and customer experience."
-#~ msgstr ""
-#~ "Grundaren Tony är den drivande kraften bakom företaget. Han älskar att ha "
-#~ "händerna fulla genom att delta i utvecklingen av programvaran, "
-#~ "marknadsföringen och kundupplevelsen."
-
-#~ msgid ""
-#~ "From SEO to social media, we create campaigns that not only get you "
-#~ "noticed but also drive engagement and conversions."
-#~ msgstr ""
-#~ "Från SEO till sociala medier - vi skapar kampanjer som inte bara får dig "
-#~ "att synas utan också skapar engagemang och konverteringar."
-
-#~ msgid ""
-#~ "From revitalizing your visual identity to realigning your messaging for "
-#~ "the digital landscape, we'll guide you through a strategic process that "
-#~ "ensures your brand remains relevant and resonates with your audience."
-#~ msgstr ""
-#~ "Från att förnya din visuella identitet till att anpassa ditt budskap till "
-#~ "det digitala landskapet - vi guidar dig genom en strategisk process som "
-#~ "säkerställer att ditt varumärke förblir relevant och når fram till din "
-#~ "målgrupp."
-
-#~ msgid "Frontend"
-#~ msgstr "Frontend"
-
-#~ msgid "Go to the Theme tab"
-#~ msgstr "Gå till fliken Tema"
-
-#~ msgid "Good job! It's time to <b>Save</b> your work."
-#~ msgstr "Bra jobbat! Det är dags att <b>spara</b> ditt arbete."
-
-#~ msgid ""
-#~ "Great stories are <b>for everyone</b> even when only written <b>for just "
-#~ "one person</b>. If you try to write with a wide, general audience in "
-#~ "mind, your story will sound fake and lack emotion. No one will be "
-#~ "interested. Write for one person. If it’s genuine for the one, it’s "
-#~ "genuine for the rest."
-#~ msgstr ""
-#~ "Bra berättelser är till <b>för alla</b>, även om de bara är skrivna "
-#~ "<b>för en enda person</b>. Om du försöker skriva med en bred, allmän "
-#~ "publik i åtanke kommer din berättelse att låta falsk och sakna känslor. "
-#~ "Ingen kommer att bli intresserad. Skriv för en person. Om det är äkta för "
-#~ "den personen, är det äkta för resten."
-
-#~ msgid ""
-#~ "Great stories have a <b>personality</b>. Consider telling a great story "
-#~ "that provides personality. Writing a story with personality for potential "
-#~ "clients will assist with making a relationship connection. This shows up "
-#~ "in small quirks like word choices or phrases. Write from your point of "
-#~ "view, not from someone else's experience."
-#~ msgstr ""
-#~ "Bra berättelser har en <b>personlighet</b>. Överväg att berätta en bra "
-#~ "historia som ger personlighet. Att skriva en berättelse med personlighet "
-#~ "för potentiella kunder hjälper till att skapa en relation. Detta visar "
-#~ "sig i små egenheter som ordval eller fraser. Skriv ur din egen synvinkel, "
-#~ "inte ur någon annans erfarenhet."
-
-#~ msgid "Growth Rate"
-#~ msgstr "Tillväxttakt"
-
-#~ msgid "Happy Hour"
-#~ msgstr "Happy Hour"
-
-#~ msgid "Hello, I'm Tony Fred"
-#~ msgstr "Hej, jag heter Tony Fred"
-
-#~ msgid ""
-#~ "I'm a fullstack developer with a background in management. My analytical "
-#~ "skills, coupled with effective communication, enable me to lead cross-"
-#~ "functional teams to success."
-#~ msgstr ""
-#~ "Jag är en fullstack-utvecklare med en bakgrund inom management. Mina "
-#~ "analytiska färdigheter, i kombination med effektiv kommunikation, gör att "
-#~ "jag kan leda tvärfunktionella team till framgång."
-
-#~ msgid "Installing your %s."
-#~ msgstr "Installera din %s."
-
-#~ msgid "Integrating your %s."
-#~ msgstr "Integrera dina %s."
-
-#~ msgid "Intuitive Touch Controls"
-#~ msgstr "Intuitiva pekkontroller"
-
-#~ msgid ""
-#~ "It's time to elevate your fitness journey with coaching that's as unique "
-#~ "as you are. Choose your path, embrace the guidance, and transform your "
-#~ "life."
-#~ msgstr ""
-#~ "Det är dags att lyfta din träningsresa med coaching som är lika unik som "
-#~ "du. Välj din väg, ta till dig vägledningen och förändra ditt liv."
-
-#~ msgid ""
-#~ "Join us for a remarkable dining experience that blends exquisite flavors "
-#~ "with a warm ambiance."
-#~ msgstr ""
-#~ "Följ med oss på en enastående matupplevelse där utsökta smaker blandas "
-#~ "med en varm atmosfär."
-
-#~ msgid "Landing Pages"
-#~ msgstr "Landningssidor"
-
-#~ msgid ""
-#~ "Let's collaborate to create innovative solutions that stand out in the "
-#~ "digital landscape. Reach out today and let's build something "
-#~ "extraordinary together."
-#~ msgstr ""
-#~ "Låt oss samarbeta för att skapa innovativa lösningar som sticker ut i det "
-#~ "digitala landskapet. Kontakta oss idag så bygger vi något extraordinärt "
-#~ "tillsammans."
-
-#~ msgid "Let's do it"
-#~ msgstr "Låt oss sätta igång"
-
-#~ msgid ""
-#~ "Let's turn your vision into reality. Contact us today to set your brand "
-#~ "on the path to digital excellence with us."
-#~ msgstr ""
-#~ "Låt oss förvandla din vision till verklighet. Kontakta oss idag och låt "
-#~ "oss hjälpa ditt varumärke på vägen mot digital excellens."
-
-#~ msgid "Management"
-#~ msgstr "Administration"
-
-#~ msgid "Marketing"
-#~ msgstr "Marknadsföring"
-
-#~ msgid ""
-#~ "Mastering frontend craftsmanship with expertise in HTML, CSS, and "
-#~ "JavaScript to craft captivating and responsive user experiences."
-#~ msgstr ""
-#~ "Behärskar frontend-hantverket med expertis inom HTML, CSS och JavaScript "
-#~ "för att skapa fängslande och responsiva användarupplevelser."
-
-#~ msgid "Mediterranean buffet of starters, main dishes and desserts"
-#~ msgstr "Medelhavsbuffé med förrätter, huvudrätter och desserter"
-
-#~ msgid "Meet The Team"
-#~ msgstr "Möt teamet"
-
-#~ msgid "Menu One"
-#~ msgstr "Meny Ett"
-
-#~ msgid "Menu Two"
-#~ msgstr "Meny två"
-
-#~ msgid ""
-#~ "Mich loves taking on challenges. With his multi-year experience as "
-#~ "Commercial Director in the software industry, Mich has helped the company "
-#~ "to get where it is today."
-#~ msgstr ""
-#~ "Mich älskar att ta sig an utmaningar. Med sin mångåriga erfarenhet som "
-#~ "Commercial Director inom mjukvarubranschen har Mich hjälpt företaget att "
-#~ "nå dit det är idag."
-
-#~ msgid "Multi Website Published Mixin"
-#~ msgstr "Publicerad Multi Webbplats Mixin"
-
-#~ msgid "My Skills"
-#~ msgstr "My Skills"
-
-#~ msgid "Nutritional Guidance"
-#~ msgstr "Vägledning om näringslära"
-
-#~ msgid "OR"
-#~ msgstr "ELLER"
-
-#~ msgid "On-the-Go Charging"
-#~ msgstr "Laddning på språng"
-
-#~ msgid "Our Approach"
-#~ msgstr "Vår strategi"
-
-#~ msgid ""
-#~ "Our Coaching combines personalized fitness plans with mindfulness "
-#~ "practices, ensuring you achieve harmony in your body and peace in your "
-#~ "mind."
-#~ msgstr ""
-#~ "Vår coaching kombinerar personliga träningsplaner med "
-#~ "mindfulnessövningar, så att du uppnår harmoni i din kropp och frid i ditt "
-#~ "sinne."
-
-#~ msgid "Our Goals"
-#~ msgstr "Våra mål"
-
-#~ msgid "Our Menus"
-#~ msgstr "Våra menyer"
-
-#~ msgid "Our Mission"
-#~ msgstr "Vårt uppdrag"
-
-#~ msgid "Our Offer"
-#~ msgstr "Vårt erbjudande"
-
-#~ msgid "Our Offices"
-#~ msgstr "Våra kontor"
-
-#~ msgid "Our Story"
-#~ msgstr "Our Story"
-
-#~ msgid "Our Values"
-#~ msgstr "Våra värderingar"
-
-#~ msgid ""
-#~ "Our experienced fitness coaches design workouts that align with your "
-#~ "goals, fitness level, and preferences."
-#~ msgstr ""
-#~ "Våra erfarna fitnesscoacher utformar träningspass som passar dina mål, "
-#~ "din konditionsnivå och dina preferenser."
-
-#~ msgid ""
-#~ "Our mission is to create transformative experiences and foster growth, "
-#~ "driven by a relentless pursuit of innovation and a commitment to "
-#~ "exceeding expectations."
-#~ msgstr ""
-#~ "Vårt uppdrag är att skapa omvälvande upplevelser och främja tillväxt "
-#~ "genom en obeveklig strävan efter innovation och ett engagemang för att "
-#~ "överträffa förväntningarna."
-
-#~ msgid ""
-#~ "Our seasoned consultants provide tailored guidance, leveraging their deep "
-#~ "industry knowledge to analyze your current strategies, identify "
-#~ "opportunities, and formulate data-driven recommendations."
-#~ msgstr ""
-#~ "Våra erfarna konsulter ger skräddarsydd vägledning och utnyttjar sin "
-#~ "djupa branschkunskap för att analysera era nuvarande strategier, "
-#~ "identifiera möjligheter och formulera datadrivna rekommendationer."
-
-#~ msgid ""
-#~ "Our software plans are designed to cater to a variety of needs, ensuring "
-#~ "that you find the perfect fit for your requirements. From individual "
-#~ "users to businesses of all sizes, we offer pricing options that provide "
-#~ "exceptional value without compromising on features or performance."
-#~ msgstr ""
-#~ "Våra programvaruplaner är utformade för att tillgodose en mängd olika "
-#~ "behov, så att du hittar den perfekta lösningen för dina krav. Från "
-#~ "enskilda användare till företag i alla storlekar erbjuder vi "
-#~ "prisalternativ som ger exceptionellt värde utan att kompromissa med "
-#~ "funktioner eller prestanda."
-
-#~ msgid ""
-#~ "Our values shape our culture, influence our decisions, and guide us in "
-#~ "providing exceptional service. They reflect our dedication to integrity, "
-#~ "collaboration, and client satisfaction."
-#~ msgstr ""
-#~ "Våra värderingar formar vår kultur, påverkar våra beslut och vägleder oss "
-#~ "när vi tillhandahåller exceptionell service. De återspeglar vårt "
-#~ "engagemang för integritet, samarbete och kundnöjdhet."
-
-#~ msgid "Personalized Fitness"
-#~ msgstr "Personligt anpassad fitness"
-
-#~ msgid "Personalized Workouts"
-#~ msgstr "Personligt anpassade träningspass"
-
-#~ msgid "Pricing Plans"
-#~ msgstr "Prissättningsplaner"
-
-#~ msgid ""
-#~ "Proficient in backend development, specializing in Python, Django, and "
-#~ "database management to create efficient and scalable solutions."
-#~ msgstr ""
-#~ "Kunnig inom backend-utveckling, med specialisering på Python, Django och "
-#~ "databashantering för att skapa effektiva och skalbara lösningar."
-
-#~ msgid "Progress Tracking"
-#~ msgstr "Uppföljning av framsteg"
-
-#~ msgid "Public User"
-#~ msgstr "Besökare"
-
-#~ msgid "Questions?"
-#~ msgstr "Några frågor?"
-
-#~ msgid "Ready to Embrace Your Fitness Journey?"
-#~ msgstr "Redo att ta dig an din träningsresa?"
-
-#~ msgid "Ready to bring your digital vision to life?"
-#~ msgstr "Är du redo att förverkliga din digitala vision?"
-
-#~ msgid "Ready to embark on a journey of digital transformation?"
-#~ msgstr "Är ni redo att ge er ut på en digital förändringsresa?"
-
-#~ msgid ""
-#~ "Ready to embark on your auditory adventure? Order your EchoTunes Wireless "
-#~ "Earbuds today and let the symphony begin."
-#~ msgstr ""
-#~ "Är du redo att ge dig ut på ditt auditiva äventyr? Beställ dina EchoTunes "
-#~ "Wireless Earbuds idag och låt symfonin börja."
-
-#~ msgid "Rebranding"
-#~ msgstr "Ny varumärkesprofilering"
-
-#~ msgid "Record Rule"
-#~ msgstr "Regel för registrering av uppgifter"
-
-#~ msgid "Secure and Comfortable Fit"
-#~ msgstr "Säker och bekväm passform"
-
-#~ msgid "Setting up your %s."
-#~ msgstr "Ställ in dina %s."
-
-#~ msgid ""
-#~ "Step into our past and witness the transformation of a simple idea into "
-#~ "an innovative force. Our journey, born in a garage, reflects the power of "
-#~ "passion and hard work."
-#~ msgstr ""
-#~ "Kliv in i vårt förflutna och bevittna hur en enkel idé förvandlas till en "
-#~ "innovativ kraft. Vår resa, som föddes i ett garage, speglar kraften i "
-#~ "passion och hårt arbete."
-
-#~ msgid "Strategic Marketing Solutions"
-#~ msgstr "Strategiska marknadsföringslösningar"
-
-#~ msgid "Strength Training:"
-#~ msgstr "Styrketräning:"
-
-#~ msgid ""
-#~ "The compact charging case offers convenient on-the-go charging with a "
-#~ "battery life that lasts up to 17h, you can enjoy your favorite tunes "
-#~ "without interruption."
-#~ msgstr ""
-#~ "Det kompakta laddningsfodralet ger bekväm laddning när du är på språng "
-#~ "med en batteritid på upp till 17 timmar, så att du kan njuta av dina "
-#~ "favoritlåtar utan avbrott."
-
-#~ msgid ""
-#~ "This coaching program offers specialized strength-focused workouts, "
-#~ "nutrition guidance, and expert coaching. Elevate your fitness level and "
-#~ "achieve feats you never thought possible."
-#~ msgstr ""
-#~ "Detta coachningsprogram erbjuder specialiserade styrkefokuserade "
-#~ "träningspass, kostrådgivning och expertcoachning. Höj din konditionsnivå "
-#~ "och uppnå prestationer som du aldrig trodde var möjliga."
-
-#~ msgid "Transform Your Brand"
-#~ msgstr "Förändra ditt varumärke"
-
-#~ msgid "Vegetable Salad, Beef Burger and Mango Ice Cream"
-#~ msgstr "Grönsallad, biffburgare och mangoglass"
-
-#~ msgid "View more themes"
-#~ msgstr "Visa fler teman"
-
-#~ msgid "We Are Coming Soon"
-#~ msgstr "Vi kommer snart"
-
-#~ msgid "We Are Down for Maintenance"
-#~ msgstr "Vi är nere för underhåll"
-
-#~ msgid ""
-#~ "We believe that every fitness journey is unique. Our approach begins with "
-#~ "understanding your fitness aspirations, your current lifestyle, and any "
-#~ "challenges you face."
-#~ msgstr ""
-#~ "Vi tror att varje träningsresa är unik. Vårt tillvägagångssätt börjar med "
-#~ "att förstå dina träningsambitioner, din nuvarande livsstil och eventuella "
-#~ "utmaningar du står inför."
-
-#~ msgid ""
-#~ "We monitor your progress meticulously, adjusting your plan as needed to "
-#~ "ensure continuous improvement and results."
-#~ msgstr ""
-#~ "Vi följer noggrant upp dina framsteg och justerar din plan efter behov "
-#~ "för att säkerställa kontinuerlig förbättring och resultat."
-
-#~ msgid ""
-#~ "We're driven by the aspiration to redefine industry standards, to exceed "
-#~ "the expectations of our clients, and to foster a culture of continuous "
-#~ "growth."
-#~ msgstr ""
-#~ "Vi drivs av ambitionen att omdefiniera branschstandarder, att överträffa "
-#~ "våra kunders förväntningar och att främja en kultur av kontinuerlig "
-#~ "tillväxt."
-
-#~ msgid "Website Domain should be unique."
-#~ msgstr "Webbplatsens domän måste vara unik."
-
-#~ msgid "Weight Loss Transformation"
-#~ msgstr "Viktminskning Transformation"
-
-#~ msgid ""
-#~ "Welcome to our comprehensive range of Tailored Fitness Coaching Services, "
-#~ "with personalized workouts, customized nutrition plans, and unwavering "
-#~ "support, we're committed to helping you achieve lasting results that "
-#~ "align with your aspirations."
-#~ msgstr ""
-#~ "Välkommen till vårt omfattande utbud av skräddarsydda "
-#~ "fitnesscoachningstjänster, med personliga träningspass, anpassade "
-#~ "kostplaner och orubbligt stöd, vi är fast beslutna att hjälpa dig att "
-#~ "uppnå varaktiga resultat som ligger i linje med dina ambitioner."
-
-#~ msgid "Wellness Coaching"
-#~ msgstr "Coaching för välbefinnande"
-
-#~ msgid "What Makes Me Proud"
-#~ msgstr "Vad som gör mig stolt"
-
-#~ msgid "Wireless Freedom"
-#~ msgstr "Trådlös frihet"
-
-#~ msgid ""
-#~ "With personalized fitness plans, tailored nutrition guidance, and "
-#~ "consistent support, you'll shed unwanted pounds while building healthy "
-#~ "habits that last."
-#~ msgstr ""
-#~ "Med personliga träningsplaner, skräddarsydd kostrådgivning och konsekvent "
-#~ "stöd kommer du att tappa oönskade kilon samtidigt som du skapar "
-#~ "hälsosamma vanor som håller i längden."
-
-#~ msgid ""
-#~ "Your brand is your story. We help you tell it through cohesive visual "
-#~ "identity and messaging that resonates with your audience."
-#~ msgstr ""
-#~ "Ditt varumärke är din berättelse. Vi hjälper dig att berätta den genom en "
-#~ "sammanhängande visuell identitet och ett budskap som når fram till din "
-#~ "målgrupp."
-
-#~ msgid "a new image"
-#~ msgstr "en ny bild"
-
-#~ msgid "blog"
-#~ msgstr "blogg"
-
-#~ msgid "develop the brand"
-#~ msgstr "utveckla varumärket"
-
-#~ msgid "e-learning platform"
-#~ msgstr "Plattform för e-lärande"
-
-#~ msgid "e.g. /my-awesome-page"
-#~ msgstr "t.ex. /min-fantastiska-sida"
-
-#~ msgid "forum"
-#~ msgstr "forum"
-
-#~ msgid "get leads"
-#~ msgstr "få leads"
-
-#~ msgid "inform customers"
-#~ msgstr "informera kunder"
-
-#~ msgid "online appointment system"
-#~ msgstr "online-system för tidsbokning"
-
-#~ msgid "online store"
-#~ msgstr "onlinebutik"
-
-#~ msgid "perfect website?"
-#~ msgstr "perfekt webbplats?"
-
-#~ msgid "recruitment platform"
-#~ msgstr "rekryteringsplattform"
-
-#~ msgid "schedule appointments"
-#~ msgstr "boka möten"
-
-#~ msgid "sell more"
-#~ msgstr "sälja mer"
-
-#~ msgid "The language of the keyword and related keywords."
-#~ msgstr "Nyckelordets språk och relaterade nyckelord."
-
-#~ msgid "Google Analytics"
-#~ msgstr "Google Analytics"
-
-#~ msgid "How to get my Measurement ID"
-#~ msgstr "Hur får jag mitt mätnings-ID"
-
-#~ msgid "UTM Campaign"
-#~ msgstr "UTM kampanj"
-
-#~ msgid "UTM Medium"
-#~ msgstr "UTM Medium"
-
-#~ msgid "UTM Source"
-#~ msgstr "UTM Källa"

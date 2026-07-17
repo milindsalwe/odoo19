@@ -28,7 +28,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-21 22:45+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Persian <https://translate.odoo.com/projects/odoo-master/"
@@ -39,6 +39,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "انبار"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4421,21 +4442,6 @@ msgstr "پیکربندی قانون نامعتبر، قانون زیر باعث 
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "مقدار موجودی"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "انبار"
 
 #. module: stock
 #. odoo-python
@@ -11471,188 +11477,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} سفارش تحویل (مرجع {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "انتخاب تاریخ خود"
-
-#~ msgid "Location Barcode"
-#~ msgstr "بارکد مکان"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "تاریخچه کمیت موجودی"
-
-#~ msgid "Andrwep"
-#~ msgstr "اندروپ"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "تاریخ_دمو"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "نمایش نام منشاء دمویی"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "نام_شریک_آزمایشی"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "نام نمایش محصول دمو"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "نام_نمایش_منبع_دمو"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "دمو_واحدی_اندازه‌گیری"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "نمایش نام دمو"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "تحویل مورد انتظار:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "اگر این چک‌باکس انتخاب شود، اودوو گزارش پذیرش را به‌طور خودکار نمایش خواهد "
-#~ "داد (اگر جابجایی‌هایی برای تخصیص وجود داشته باشد) هنگام تأیید."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "هیچ %s انتخاب نشده و یا یک سفارش تحویل انتخاب شده است"
-
-#~ msgid "Print Label"
-#~ msgstr "چاپ لیبل"
-
-#~ msgid "Reason"
-#~ msgstr "علت"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "نمایش گزارش پذیرش در زمان اعتبارسنجی"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "گزارش دریافت موجودی"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "استفاده از این گزارش برای %s انجام شده و انجام نشده به طور همزمان ممکن "
-#~ "نیست"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "استفاده از گزارش رسیدها"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                 همه محصولات قابل رزرو نیستند. برای رزرو "
-#~ "محصولات روی دکمه \"بررسی در دسترس بودن\" کلیک کنید."
-
-#~ msgid "Check Availability"
-#~ msgstr "بررسی موجود بودن"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "برای افزودن توضیح، کلیک کنید یا اینتر را فشار دهید"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با Easypost"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "محاسبه هزینه های حمل و نقل و ارسال توسط Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "هزینه های حمل و نقل را محاسبه کنید و با Starshipit ارسال کنید"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "کانکتور DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "نام پیش‌فرض بازگشت"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "نام و آدرس نمایشی"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "درگاه ایزی پست"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "درگاه FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "تولید سریال/بچ‌ها"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "ایمپورت سریال‌ها/بچ‌ها"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "چیزی برای بررسی در دسترس بودن وجود ندارد."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "لطفا این سند را داخل بسته‌ی بازگشتی خود قرار دهید.<br/>\n"
-#~ "بسته شما باید به این آدرس ارسال شود:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "کانکتورSendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "کانکتورهای حمل و نقل"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "کانکتور Shiprocket"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "فیلد فنی مورد استفاده برای محاسبه اینکه آیا دکمه \"بررسی در دسترس بودن\" "
-#~ "باید نمایش داده شود یا خیر."
-
-#~ msgid "UPS Connector"
-#~ msgstr "درگاه UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "درگاه USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "پیام های وب سایت"
-
-#~ msgid "Website communication history"
-#~ msgstr "تاریخچه ارتباط با وبسایت"
-
-#~ msgid "bpost Connector"
-#~ msgstr "درگاه bpost"
-
-#~ msgid "Demo Product"
-#~ msgstr "دمو محصول"
-
-#~ msgid "Final Location"
-#~ msgstr "آخرین مکان"
-
-#~ msgid "On hand:"
-#~ msgstr "موجود:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "تعداد واقعی"

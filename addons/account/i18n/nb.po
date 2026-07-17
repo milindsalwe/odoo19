@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-21 15:02+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Norwegian Bokmål <https://translate.odoo.com/projects/odoo-"
@@ -33,6 +33,38 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr ""
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Fakturering"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -3906,12 +3938,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Balanse"
@@ -7751,6 +7777,11 @@ msgid "Electronic Data Interchange"
 msgstr "Electronic Data Interchange"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr ""
@@ -10542,16 +10573,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr ""
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Fakturering"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -13264,11 +13285,6 @@ msgstr "PDF fil"
 #. module: account
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
-msgstr ""
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
 msgstr ""
 
 #. module: account
@@ -17901,8 +17917,7 @@ msgid ""
 msgstr "Leveringsadressen vil bli brukt i beregningen av finansposisjonen."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -21754,87 +21769,3 @@ msgid ""
 "{{ object.company_id.name }} Self-billing invoice (Ref {{ object.name or 'n/"
 "a' }})"
 msgstr ""
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ hvis relevant"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Vis totalbeløpet på en faktura med bokstaver"
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Totalt fakturabeløp i brev"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Kontoavstemming"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr ""
-#~ "Kontoen %s er av type leverandørgjeld, men brukes i en salgsoperasjon."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr ""
-#~ "Kontoen %s er av type kundefordring, men brukes i en kjøpsoperasjon."
-
-#~ msgid "Account Properties"
-#~ msgstr "Kontoegenskaper"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Alle journaloppføringer på en leverandørgjeldskonto må ha en "
-#~ "forfallsdato, og omvendt."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Alle journaloppføringer på en kundefordringskonto må ha en forfallsdato, "
-#~ "og omvendt."
-
-#~ msgid "Website Messages"
-#~ msgstr "Meldinger fra nettsted"
-
-#~ msgid "Website communication history"
-#~ msgstr "Kommunikasjonshistorikk for nettsted"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "e.g. GAAP, IFRS, ..."
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Brukes kun hvis partneren har et MVA-nummer."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Bruk skatte- og kontomappinger på fakturaer automatisk hvis de "
-#~ "samsvarende kriteriene (MVA/land) er oppfylt."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Landene der selskapet har et MVA-nummer."
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Utenlandske MVA-land"
-
-#~ msgid "VAT required"
-#~ msgstr "MVA kreves"
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Du kan ikke opprette en skatteposisjon med en utenlandsk merverdiavgift i "
-#~ "ditt skatteland uten å tildele den en stat."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Legg til en QR-kode for betaling på fakturaene dine"
-
-#~ msgid "Communication history"
-#~ msgstr "Kommunikasjonshistorikk"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "La kundene betale fakturaene sine på nett"
-
-#~ msgid "QR Codes"
-#~ msgstr "QR koder"

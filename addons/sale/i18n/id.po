@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-21 20:05+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -26,6 +26,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Penjualan"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1783,11 +1808,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "Connect with your software!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr "Hubungkan software Anda"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4514,17 +4534,6 @@ msgid "Sale orders to cancel"
 msgstr "Sale order untuk dibatalkan"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Penjualan"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Faktur Pembayaran Penjualan di Muka"
@@ -6146,11 +6155,6 @@ msgid "sale order"
 msgstr "sale order"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr "untuk membuat quote secara otomatis."
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr "untuk mempelajari semua cara untuk terhubung ke software Anda dengan"
@@ -6159,11 +6163,6 @@ msgstr "untuk mempelajari semua cara untuk terhubung ke software Anda dengan"
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "units"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "dengan"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6203,325 +6202,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Visibilitas sales</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Memungkinkan Anda untuk membagikan dokumen dengan pelanggan Anda dalam "
-#~ "sale.\n"
-#~ "Biarkan kosong bila Anda tidak ingin membagikan dokumen ini dengan "
-#~ "pelanggan sales.\n"
-#~ "Pada quote: dokumen akan dikirim ke dan dapat diakses oleh pelanggan "
-#~ "kapanpun juga.\n"
-#~ "Pada konfirmasi pesanan: dokumen akan dikirim ke dan dapat diakses oleh "
-#~ "pelanggan.\n"
-#~ "contoh opsi ini dapat berguna untuk membagikan User Manual atau konten "
-#~ "digital yang dibeli pada ecommerce.\n"
-#~ "Di dalam quote: Dokumen akan dimasukkan dalam pdf quotation \n"
-#~ "dan sales order di antara halaman header dan table quotation. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Apakah Daftar Harga Berubah"
-
-#~ msgid "Hidden"
-#~ msgstr "Tersembunyi"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr ""
-#~ "Bila Anda mengganti daftar harga, hanya baris yang baru ditambahkan akan "
-#~ "terpengaruh."
-
-#~ msgid "On confirmed order"
-#~ msgstr "Pada pesanan yang dikonfirmasi"
-
-#~ msgid "On quote"
-#~ msgstr "Pada quote"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr ""
-#~ "Harga produk hanya dapat dihitung ulang berdasarkan daftar harga %s."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "Harga produk telah dihitung ulang."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Hitung ulang semua harga berdasarkan daftar harga ini"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Sale : Tampak pada"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "Ini akan mengupdate harga unit semua produk berdasarkan daftar harga baru."
-
-#~ msgid "Update Prices"
-#~ msgstr "Update Harga"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Hello,\n"
-#~ "        <br/><br/>\n"
-#~ "        Your <t t-out=\"doc_name or ''\">quotation</t> <span style=\"font-"
-#~ "weight: bold;\" t-out=\"object.name or ''\"/>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (with reference: <t t-out=\"object.origin or ''\">S00052</"
-#~ "t> )\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10.00</span> is ready for review.\n"
-#~ "        <br/>\n"
-#~ "        <t t-set=\"documents\" t-value=\"object._get_product_documents()"
-#~ "\"/>\n"
-#~ "        <t t-if=\"documents\">\n"
-#~ "            <br/>\n"
-#~ "            <t t-if=\"len(documents)&gt;1\">\n"
-#~ "                Here are some additional documents that may interest "
-#~ "you:\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                Here is an additional document that may interest you:\n"
-#~ "            </t>\n"
-#~ "            <ul style=\"margin-bottom: 0;\">\n"
-#~ "                <t t-foreach=\"documents\" t-as=\"document\">\n"
-#~ "                    <li style=\"font-size: 13px;\">\n"
-#~ "                        <a t-out=\"document.ir_attachment_id.name\" t-att-"
-#~ "href=\"object.get_portal_url('/document/' + str(document.id))\" t-att-"
-#~ "target=\"target\"/>\n"
-#~ "                    </li>\n"
-#~ "                </t>\n"
-#~ "            </ul>\n"
-#~ "        </t>\n"
-#~ "        <br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Halo,\n"
-#~ "        <br/><br/>\n"
-#~ "        Surat <t t-out=\"doc_name or ''\">penawaran</t> <span "
-#~ "style=\"font-weight: bold;\" t-out=\"object.name or ''\"/> Anda\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (dengan referensi: <t t-out=\"object.origin or ''\">S00052</"
-#~ "t> )\n"
-#~ "        </t>\n"
-#~ "        sejumlah <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or "
-#~ "''\">$10,00</span> siap ditinjau.\n"
-#~ "        <br/>\n"
-#~ "        <t t-set=\"documents\" t-value=\"object._get_product_documents()"
-#~ "\"/>\n"
-#~ "        <t t-if=\"documents\">\n"
-#~ "            <br/>\n"
-#~ "            <t t-if=\"len(documents)&gt;1\">\n"
-#~ "                Berikut adalah beberapa dokumen tambahan yang mungkin "
-#~ "menarik bagi Anda:\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                Berikut adalah dokumen tambahan yang mungkin menarik bagi "
-#~ "Anda:\n"
-#~ "            </t>\n"
-#~ "            <ul style=\"margin-bottom: 0;\">\n"
-#~ "                <t t-foreach=\"documents\" t-as=\"document\">\n"
-#~ "                    <li style=\"font-size: 13px;\">\n"
-#~ "                        <a t-out=\"document.ir_attachment_id.name\" t-att-"
-#~ "href=\"object.get_portal_url('/document/' + str(document.id))\" t-att-"
-#~ "target=\"target\"/>\n"
-#~ "                    </li>\n"
-#~ "                </t>\n"
-#~ "            </ul>\n"
-#~ "        </t>\n"
-#~ "        <br/>\n"
-#~ "        Jangan sungkan untuk menghubungi kami bila ada yang ingin "
-#~ "ditanyakan.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Hello,\n"
-#~ "        <br/><br/>\n"
-#~ "        Your Pro Forma invoice for <t t-out=\"doc_name or ''\">quotation</"
-#~ "t> <span style=\"font-weight: bold;\" t-out=\"object.name or ''\">S00052</"
-#~ "span>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (with reference: <t t-out=\"object.origin or ''\"/> )\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10.00</span> is available.\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Halo,\n"
-#~ "        <br/><br/>\n"
-#~ "        Faktur Pro Forma Anda untuk <t t-out=\"doc_name or "
-#~ "''\">penawaran</t> <span style=\"font-weight: bold;\" t-out=\"object.name "
-#~ "or ''\">S00052</span>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (dengan referensi: <t t-out=\"object.origin or ''\"/> )\n"
-#~ "        </t>\n"
-#~ "        sejumlah <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or "
-#~ "''\">$10,00</span> sudah tersedia.\n"
-#~ "        <br/><br/>\n"
-#~ "        Silakan hubungi kali jika ada pertanyaan.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid "Online payment"
-#~ msgstr "Pembayaran online"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Persentase pembayaran di muka"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Minta pembayaran online ke pelanggan untuk mengonfirmasi order."
-
-#~ msgid "Add a note"
-#~ msgstr "Tambahkan catatan"
-
-#~ msgid "Add a product"
-#~ msgstr "Tambahkan produk"
-
-#~ msgid "Add a section"
-#~ msgstr "Add a section"
-
-#~ msgid "Add note"
-#~ msgstr "Tambahkan catatan"
-
-#~ msgid "Add product"
-#~ msgstr "Tambahkan produk"
-
-#~ msgid "Add section"
-#~ msgstr "Tambahkan bagian"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Faktur Otomatis"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Fakturkan yang telah selesai dikirim"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Fakturkan yang dipesan"
-
-#~ msgid "Online Payments"
-#~ msgstr "Pembayaran Online"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Metode-Metode Pembayaran"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Penyedia Pembayaran"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Token Pembayaran"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Transaksi Tagihan"
-
-#~ msgid "Product Tags"
-#~ msgstr "Tag-Tag Produk"
-
-#~ msgid "Show Deliver Button"
-#~ msgstr "Tunjukkan Tombol Kirim"
-
-#~ msgid ""
-#~ "Some order lines are missing a product, you need to correct them before "
-#~ "going further."
-#~ msgstr ""
-#~ "Beberapa baris pesanan kurang produk, Anda harus membetulkannya sebelum "
-#~ "melanjutkan."
-
-#~ msgid "Website Messages"
-#~ msgstr "Pesan situs"
-
-#~ msgid "Website communication history"
-#~ msgstr "Sejarah komunikasi situs"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Apakah Posisi Fiskal Berubah"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr "Pajak produk telah dihitung ulang berdasarkan posisi fiskal %s."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Hitung ulang semua pajak berdasarkan posisi fiskal ini"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Ini akan mengupdate semua pajak berdasarkan posisi fiskal yang saat ini "
-#~ "dipilih"
-
-#~ msgid "Update Taxes"
-#~ msgstr "Update Pajak"
-
-#~ msgid "Communication history"
-#~ msgstr "Sejarah komunikasi"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Buat Link Pembayaran"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Tandai Quotation sebagai Terkirim"
-
-#~ msgid "Print"
-#~ msgstr "Cetak"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Jurnal Faktur"

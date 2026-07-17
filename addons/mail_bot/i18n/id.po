@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-21 18:38+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -19,6 +19,16 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mail_bot
+#: model:ir.module.module,summary:base.module_mail_bot
+msgid "Add OdooBot in discussions"
+msgstr "Tambahkan OdooBot di diskusi"
+
+#. module: mail_bot
+#: model:ir.module.module,shortdesc:base.module_mail_bot
+msgid "OdooBot"
+msgstr "OdooBot"
 
 #. module: mail_bot
 #. odoo-python
@@ -54,8 +64,8 @@ msgid ""
 "Great! You can customize %(bold_start)scanned responses%(bold_end)s in the "
 "Discuss app."
 msgstr ""
-"Bagus! Anda dapat mengustomisasi %(bold_start)stanggapan otomatis%(bold_end)"
-"sdi aplikasi Discuss."
+"Bagus! Anda dapat mengustomisasi %(bold_start)stanggapan otomatis%"
+"(bold_end)sdi aplikasi Discuss."
 
 #. module: mail_bot
 #. odoo-python
@@ -138,8 +148,8 @@ msgid ""
 "and press enter."
 msgstr ""
 "Saya tidak yakin apa yang Anda ingin lakukan. Mohon ketik %(command_start)s/%"
-"(command_end)s dan tunggu saran. Pilih %(command_start)sbantuan%(command_end)"
-"s dan pencet enter."
+"(command_end)s dan tunggu saran. Pilih %(command_start)sbantuan%"
+"(command_end)s dan pencet enter."
 
 #. module: mail_bot
 #. odoo-python
@@ -251,14 +261,6 @@ msgstr ""
 "Demikian akhir gambaran umum ini. Anda dapat %(bold_start)smenutup "
 "percakapan ini%(bold_end)s atau ketik %(command_start)smulai tur%"
 "(command_end)s untuk melihatnya lagi. Enjoy exploring Odoo!"
-
-#. module: mail_bot
-#. odoo-python
-#: code:addons/mail_bot/models/mail_bot.py:0
-msgid "This is a temporary canned response to see how canned responses work."
-msgstr ""
-"Ini adalah tanggapan otomatis sementara untuk melihat bagaimana cara kerja "
-"tanggapan otomatis"
 
 #. module: mail_bot
 #. odoo-python

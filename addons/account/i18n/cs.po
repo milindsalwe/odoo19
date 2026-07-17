@@ -30,7 +30,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-21 21:28+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Czech <https://translate.odoo.com/projects/odoo-master/"
@@ -42,6 +42,49 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n "
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"Fakturace a platby\n"
+"=====================\n"
+"Specifický a snadno použitelný fakturační systém v Odoo vám umožňuje "
+"sledovat vaše účetnictví, i když nejste účetní. Poskytuje snadný způsob "
+"sledování vašich dodavatelů a zákazníků.\n"
+"\n"
+"Toto zjednodušené účetnictví byste mohli použít v případě, že účtujete v "
+"(externím) účetním programu, a přesto chcete sledovat platby. Tento modul "
+"také nabízí snadný způsob zaznamenání plateb, aniž byste museli nastavit "
+"kompletní účtovou osnovu.\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "Faktury a platby"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Fakturace"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4426,12 +4469,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Zůstatek"
@@ -8363,6 +8400,11 @@ msgid "Electronic Data Interchange"
 msgstr "Elektronická výměna dat"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "Elektronický formát"
@@ -11301,16 +11343,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "Faktury/účty/příkazy"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Fakturace"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -14132,12 +14164,6 @@ msgstr "PDF soubor"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "PDF bez platby"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#, fuzzy
-msgid "PEPPOL Electronic Invoicing"
-msgstr "Elektronická fakturace PEPPOL"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -19019,8 +19045,7 @@ msgid ""
 msgstr "Pro určení fiskální pozice bude použita země z dodací adresy."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -23087,140 +23112,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Samofakturační faktura (Ref. {{ object.name or "
 "'n/a' }})"
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, nebo / pokud není relevantní"
-
-#~ msgid "%s, or not applicable"
-#~ msgstr "%s, nebo se nevztahuje"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ pokud není relevantní"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Zobrazit celkovou hodnotu faktury slovy"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Daňové identifikační číslo. Hodnoty zde budou ověřeny na základě formátu "
-#~ "země. Pomocí '/' můžete označit, že partner nepodléhá dani."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Celková částka faktury slovy"
-
-#, fuzzy
-#~ msgid "not applicable"
-#~ msgstr "neplatí"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Umožňuje párování s platbami"
-
-#, fuzzy
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "Nelze změnit způsob výpočtu daně z ceny u společnosti, která již zahájila "
-#~ "fakturaci."
-
-#, fuzzy
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr "Toto nastavení se uzamkne, jakmile je vytvořen záznam v deníku."
-
-#, fuzzy
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 nebo 101850043"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr "Účet %s je typu závazek, ale používá se při prodejní operaci."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr "Účet %s je typu pohledávky, ale používá se v nákupní operaci."
-
-#~ msgid "Account Properties"
-#~ msgstr "Vlastnosti účtu"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Jakákoliv účetní položka se závazkovým účtem musí obsahovat datum "
-#~ "splatnosti a vice versa."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Jakákoliv účetní položka s pohledávkovým účtem musí obsahovat datum "
-#~ "splatnosti a vice versa."
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "Kliknutím sem přidáte popis svého produktu."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Kliknutím nebo stisknutím klávesy enter přidáte popis"
-
-#, fuzzy
-#~ msgid "LEI"
-#~ msgstr "LEI (identifikátor právního subjektu)"
-
-#, fuzzy
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "Identifikátor právního subjektu"
-
-#, fuzzy
-#~ msgid "Stock Variation"
-#~ msgstr "Variace zásob"
-
-#~ msgid "Website Messages"
-#~ msgstr "Webové zprávy"
-
-#~ msgid "Website communication history"
-#~ msgstr "Webová historie komunikace"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "např. GAAP, IFRS, ..."
-
-#~ msgid "A fiscal position with a foreign VAT already exists in this country."
-#~ msgstr "Fiskální pozice se zahraničním DPH pro tuto zemi už existuje."
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Použít pouze v případě, že partner má DIČ."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Použít mapování daní a účtů na fakturu automaticky, ve chvíli kdy se "
-#~ "splní kritéria shody (DIČ/země)."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Země, pro které má společnost DIČ"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Zahraniční země s DPH"
-
-#~ msgid "VAT required"
-#~ msgstr "Povinné DIČ"
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Nemůžete vytvořit fiskální pozici se zahraniční DPH ve vaší fiskální "
-#~ "zemi, aniž byste jí přiřadili stát."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Přidejte na své faktury platební QR kód"
-
-#~ msgid "Communication history"
-#~ msgstr "Historie komunikace"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "Nechte vaše zákazníky platit své faktury online"
-
-#~ msgid "QR Codes"
-#~ msgstr "QR kódy"

@@ -26,7 +26,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-21 14:51+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Hungarian <https://translate.odoo.com/projects/odoo-master/"
@@ -37,6 +37,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Értékesítés"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1730,11 +1755,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "Kapcsolja össze saját szoftverével!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr ""
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4456,17 +4476,6 @@ msgid "Sale orders to cancel"
 msgstr "Visszavonandó vevői rendelések"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Értékesítés"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Vevői előlegszámla"
@@ -6080,11 +6089,6 @@ msgid "sale order"
 msgstr "vevői rendelés"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr ""
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr ", hogy megtanulja, hogyan tud összekapcsolódni a szoftvere és az"
@@ -6093,11 +6097,6 @@ msgstr ", hogy megtanulja, hogyan tud összekapcsolódni a szoftvere és az"
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "egység"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "ezzel"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6137,164 +6136,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Értékesítés láthatóság</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Lehetővé teszi dokumentumok megosztását a vevőkkel az értékesítés során.\n"
-#~ "Ajánlatadás során: a dokumentum elküldésre kerül és elérhetővé válik a "
-#~ "vevő számára is.\n"
-#~ "pld: hasznos lehet terméket bemutató fájlok megosztására.\n"
-#~ "Rendelés megerősítésekor: a dokumentum elküldésre kerül és elérhetővé "
-#~ "válik a vevő számára is.\n"
-#~ "pld: hasznos lehet kézikönyvek vagy webshopban vásárolt digitális "
-#~ "tartalmak megosztására. \n"
-#~ "Ajánlaton belül: a dokumentum az ajánlati pdf fejléce és az ajánlati "
-#~ "táblázat közé kerül beszúrásra. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Megváltozott árlista"
-
-#~ msgid "Hidden"
-#~ msgstr "Rejtett"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr ""
-#~ "Ha másik árlistát választ, akkor annak csak az újonnan rögzített "
-#~ "tételsorokra lesz hatása."
-
-#~ msgid "On confirmed order"
-#~ msgstr "Megerősített rendeléshez"
-
-#~ msgid "On quote"
-#~ msgstr "Ajánlathoz"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "A termékárak újra lettek számítva a(z) %s árlista alapján."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "A termékek árai újraszámításra kerültek."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Árak újraszámítása az árlista alapján"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Értékesítés : Megtekinthető"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr "Az összes termék egységára frissítésre kerül az új árlista alapján."
-
-#~ msgid "Update Prices"
-#~ msgstr "Árak frissítése"
-
-#~ msgid "Online payment"
-#~ msgstr "Online fizetés"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Előrefizetés százalék"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Kérjen online fizetést a vevőtől a rendelés megerősítéséhez."
-
-#~ msgid "Add a note"
-#~ msgstr "Megjegyzés hozzáadása"
-
-#~ msgid "Add a product"
-#~ msgstr "Termék hozzáadása"
-
-#~ msgid "Add a section"
-#~ msgstr "Szakasz hozzáadása"
-
-#~ msgid "Add note"
-#~ msgstr "Megjegyzés hozzáadása"
-
-#~ msgid "Add product"
-#~ msgstr "Termék hozzáadása"
-
-#~ msgid "Add section"
-#~ msgstr "Szakasz hozzáadása"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Automatikus számla"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Szállított mennyiség számlázása"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Rendelt mennyiség számlázása"
-
-#~ msgid "Online Payments"
-#~ msgstr "Online fizetések"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Fizetési módok"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Fizetési szolgáltatók"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Fizetési tokenek"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Fizetési tranzakciók"
-
-#~ msgid "Product Tags"
-#~ msgstr "Termék címkék"
-
-#~ msgid "Website Messages"
-#~ msgstr "Weboldal üzenetek"
-
-#~ msgid "Website communication history"
-#~ msgstr "Weboldal kommunikációs előzmények"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Megváltozott pénzügyi pozíció"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr ""
-#~ "A kalkulált adó újra lett számítva a(z) %s pénzügyi pozíciónak "
-#~ "megfelelően."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Adók újraszámítása a pénzügyi pozíció alapján"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Az adó értékek frissítésre kerülnek a pénzügyi pozíciónak megfelelően."
-
-#~ msgid "Update Taxes"
-#~ msgstr "Adók frissítése"
-
-#~ msgid "Communication history"
-#~ msgstr "Kommunikációs előzmények"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Fizetési link létrehozása"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Ajánlat elküldöttnek jelölése"
-
-#~ msgid "Print"
-#~ msgstr "Nyomtatás"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Számlázási napló"

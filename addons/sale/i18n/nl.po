@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-21 13:31+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/sale/"
@@ -24,6 +24,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Verkoop"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1802,11 +1827,6 @@ msgstr "Verbinden met Stripe"
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "Maak verbinding met je software!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr "Verbind je software"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4548,17 +4568,6 @@ msgid "Sale orders to cancel"
 msgstr "Te annuleren verkooporders"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Verkoop"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Verkoop vooruibetaling factuur"
@@ -6198,11 +6207,6 @@ msgid "sale order"
 msgstr "verkooporder"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr "om automatisch offertes aan te maken."
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr "om alle manieren te leren om je software te verbinden met"
@@ -6211,11 +6215,6 @@ msgstr "om alle manieren te leren om je software te verbinden met"
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "eenheden"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "met"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6257,355 +6256,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Zichtbaarheid</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Hiermee kun je het document delen met je klanten binnen een verkoop.\n"
-#~ "Laat leeg als je dit document niet wilt delen met de verkoopklant.\n"
-#~ "Bij offerte: het document wordt verzonden naar en is op elk moment "
-#~ "toegankelijk voor klanten.\n"
-#~ "deze optie kan bijvoorbeeld handig zijn om productbeschrijvingsbestanden "
-#~ "te delen.\n"
-#~ "Bij orderbevestiging: het document wordt verzonden naar en is "
-#~ "toegankelijk voor klanten.\n"
-#~ "deze optie kan bijvoorbeeld handig zijn voor het delen van "
-#~ "gebruikershandleidingen of digitale content die via e-commerce is "
-#~ "gekocht.\n"
-#~ "Binnen offerte: Het document wordt opgenomen in de pdf van de offerte en "
-#~ "verkooporder tussen de voorbladen en de offertetabel. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Heeft gewijzigde prijslijst"
-
-#~ msgid "Hidden"
-#~ msgstr "Verborgen"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr ""
-#~ "Als je de prijslijst wijzigt, heeft dit alleen effect op nieuw "
-#~ "toegevoegde regels."
-
-#~ msgid "On confirmed order"
-#~ msgstr "Voor een bevestigde order"
-
-#~ msgid "On quote"
-#~ msgstr "Voor een offerte"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "Productprijzen zijn herberekend volgens prijslijst %s."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "De productprijzen werden herberekend."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Bereken alle prijzen opnieuw op basis van deze prijslijst"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Verkoop: zichtbaar op"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "Hierdoor wordt de prijs van alle producten bijgewerkt op basis van de "
-#~ "nieuwe prijslijst."
-
-#~ msgid "Update Prices"
-#~ msgstr "Prijzen bijwerken"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Hello,\n"
-#~ "        <br/><br/>\n"
-#~ "        Your <t t-out=\"doc_name or ''\">quotation</t> <span style=\"font-"
-#~ "weight: bold;\" t-out=\"object.name or ''\"/>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (with reference: <t t-out=\"object.origin or ''\">S00052</"
-#~ "t> )\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10.00</span> is ready for review.\n"
-#~ "        <br/>\n"
-#~ "        <t t-set=\"documents\" t-value=\"object._get_product_documents()"
-#~ "\"/>\n"
-#~ "        <t t-if=\"documents\">\n"
-#~ "            <br/>\n"
-#~ "            <t t-if=\"len(documents)&gt;1\">\n"
-#~ "                Here are some additional documents that may interest "
-#~ "you:\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                Here is an additional document that may interest you:\n"
-#~ "            </t>\n"
-#~ "            <ul style=\"margin-bottom: 0;\">\n"
-#~ "                <t t-foreach=\"documents\" t-as=\"document\">\n"
-#~ "                    <li style=\"font-size: 13px;\">\n"
-#~ "                        <a t-out=\"document.ir_attachment_id.name\" t-att-"
-#~ "href=\"object.get_portal_url('/document/' + str(document.id))\" t-att-"
-#~ "target=\"target\"/>\n"
-#~ "                    </li>\n"
-#~ "                </t>\n"
-#~ "            </ul>\n"
-#~ "        </t>\n"
-#~ "        <br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'offerte' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Hallo,\n"
-#~ "        <br/><br/>\n"
-#~ "        Je <t t-out=\"doc_name or ''\">offerte</t> <span style=\"font-"
-#~ "weight: bold;\" t-out=\"object.name or ''\"/>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (met referentie: <t t-out=\"object.origin or ''\">S00052</"
-#~ "t>)\n"
-#~ "        </t>\n"
-#~ "        ter waarde van <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">€ "
-#~ "10,00</span> staat klaar voor bevestiging.\n"
-#~ "        <br/>\n"
-#~ "        <t t-set=\"documents\" t-value=\"object._get_product_documents()"
-#~ "\"/>\n"
-#~ "        <t t-if=\"documents\">\n"
-#~ "            <br/>\n"
-#~ "            <t t-if=\"len(documents)&gt;1\">\n"
-#~ "                Hier zijn enkele extra documenten die voor jou "
-#~ "interessant kunnen zijn:\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "               Hier is een extra document dat voor jou interessant kan "
-#~ "zijn:\n"
-#~ "            </t>\n"
-#~ "            <ul style=\"margin-bottom: 0;\">\n"
-#~ "                <t t-foreach=\"documents\" t-as=\"document\">\n"
-#~ "                    <li style=\"font-size: 13px;\">\n"
-#~ "                        <a t-out=\"document.ir_attachment_id.name\" t-att-"
-#~ "href=\"object.get_portal_url('/document/' + str(document.id))\" t-att-"
-#~ "target=\"target\"/>\n"
-#~ "                    </li>\n"
-#~ "                </t>\n"
-#~ "            </ul>\n"
-#~ "        </t>\n"
-#~ "        <br/>\n"
-#~ "           Aarzel niet om contact met ons op te nemen bij eventuele "
-#~ "vragen.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Hello,\n"
-#~ "        <br/><br/>\n"
-#~ "        Your Pro Forma invoice for <t t-out=\"doc_name or ''\">quotation</"
-#~ "t> <span style=\"font-weight: bold;\" t-out=\"object.name or ''\">S00052</"
-#~ "span>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (with reference: <t t-out=\"object.origin or ''\"/> )\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10.00</span> is available.\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'Offerte' if object.state in "
-#~ "('draft', 'sent') else 'Auftrag'\"/>\n"
-#~ "        Hallo,\n"
-#~ "        <br/><br/>\n"
-#~ "        Je pro-formafactuur voor <t t-out=\"doc_name or ''\">offerte</t> "
-#~ "<span style=\"font-weight: bold;\" t-out=\"object.name or ''\">S00052</"
-#~ "span>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (met referentie: <t t-out=\"object.origin or ''\"/>)\n"
-#~ "        </t>\n"
-#~ "        ter waarde van <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">€ "
-#~ "10,00</span> is beschikbaar.\n"
-#~ "        <br/><br/>\n"
-#~ "        Aarzel niet om contact met ons op te nemen bij eventuele vragen.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "Once a sales order is confirmed, you can't remove one of its lines (we "
-#~ "need to track if something gets invoiced or delivered).\n"
-#~ "Set the quantity to 0instead."
-#~ msgstr ""
-#~ "Zodra een verkooporder is bevestigd, kun je geen regels meer verwijderen "
-#~ "(we moeten bijhouden of iets gefactureerd of geleverd is). \n"
-#~ "Stel in plaats daarvan het aantal in op 0."
-
-#~ msgid "Online payment"
-#~ msgstr "Online betaling"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Percentage vooruitbetaling"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Vraag een online betaling aan de klant om de order te bevestigen."
-
-#~ msgid ""
-#~ "{{ object.company_id.name }} "
-#~ "{{ (object.get_portal_last_transaction().state == 'pending') and 'Pending "
-#~ "Order' or 'Order' }} {{ object.name or 'n/a' }}"
-#~ msgstr ""
-#~ "{{ object.company_id.name }} "
-#~ "{{ (object.get_portal_last_transaction().state == 'pending') and 'Order "
-#~ "in behandeling' or 'Order' }} {{ object.name or 'n.v.t.' }}"
-
-#~ msgid ""
-#~ "{{ object.company_id.name }} {{ object.state in ('draft', 'sent') and "
-#~ "'Quotation' or 'Order' }} {{ object.name or 'n/a' }}"
-#~ msgstr ""
-#~ "{{ object.company_id.name }} {{ object.state in ('draft', 'sent') and "
-#~ "'Offerte' or 'Order' }} {{ object.name or 'n.v.t.' }}"
-
-#~ msgid "Add a note"
-#~ msgstr "Voeg een notitie toe"
-
-#~ msgid "Add a product"
-#~ msgstr "Product toevoegen"
-
-#~ msgid "Add a section"
-#~ msgstr "Sectie toevoegen"
-
-#~ msgid "Add note"
-#~ msgstr "Notitie toevoegen"
-
-#~ msgid "Add product"
-#~ msgstr "Product toevoegen"
-
-#~ msgid "Add section"
-#~ msgstr "Sectie toevoegen"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Automatische factuur"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Factureer wat is geleverd"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Factureer wat is besteld"
-
-#~ msgid "Online Payments"
-#~ msgstr "Online betalingen"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Betaalwijzes"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Betaalproviders"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Betaaltokens"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Betaaltransacties"
-
-#~ msgid "Product Tags"
-#~ msgstr "Productlabels"
-
-#~ msgid "Show Deliver Button"
-#~ msgstr "Knop 'Leveren' weergeven"
-
-#~ msgid ""
-#~ "Some order lines are missing a product, you need to correct them before "
-#~ "going further."
-#~ msgstr ""
-#~ "Sommige orderregels hebben geen product. Pas dit aan voordat je "
-#~ "verdergaat."
-
-#~ msgid "Website Messages"
-#~ msgstr "Websiteberichten"
-
-#~ msgid "Website communication history"
-#~ msgstr "Website communicatiegeschiedenis"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Is fiscale positie gewijzigd"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr ""
-#~ "De btw's van de producten zijn herberekend volgens fiscale positie %s."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Bereken alle btw's opnieuw op basis van deze fiscale positie"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Hiermee worden alle btw's bijgewerkt op basis van de nu geselecteerde "
-#~ "fiscale positie."
-
-#~ msgid "Update Taxes"
-#~ msgstr "Btw bijwerken"
-
-#~ msgid "Communication history"
-#~ msgstr "Communicatiegeschiedenis"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Genereer een betaallink"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Markeer offerte als verzonden"
-
-#~ msgid "Print"
-#~ msgstr "Afdrukken"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Facturatiedagboek"
-
-#~ msgid "You cannot set a negative quantity on services."
-#~ msgstr "Je kunt geen negatieve hoeveelheid instellen voor diensten."

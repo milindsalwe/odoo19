@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-11 13:54+0000\n"
+"POT-Creation-Date: 2026-07-16 14:18+0000\n"
 "PO-Revision-Date: 2025-10-28 08:54+0000\n"
 "Last-Translator: \"Marta (wacm)\" <wacm@odoo.com>\n"
 "Language-Team: Polish <https://translate.odoo.com/projects/odoo-19/api_doc/"
@@ -20,6 +20,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 5.12.2\n"
+
+#. module: api_doc
+#: model:ir.module.module,description:base.module_api_doc
+msgid ""
+"\n"
+"Odoo Dynamic API Documentation\n"
+"==============================\n"
+"\n"
+"This module provides a dynamic documentation page for developpers at the\n"
+"/doc URL. The documentation is generated using the database to list the\n"
+"models and their fields and methods. It also provides a playground to run\n"
+"the methods over HTTP, with examples in various programming languages.\n"
+msgstr ""
+"\n"
+"Dokumentacja dynamicznej API Odoo\n"
+"==============================\n"
+"\n"
+"Moduł ten udostępnia dynamiczną stronę dokumentacji dla programistów pod "
+"adresem\n"
+"/doc. Dokumentacja jest generowana przy użyciu bazy danych w celu "
+"wyświetlenia listy\n"
+"modeli oraz ich pól i metod. Udostępnia również środowisko testowe do "
+"uruchamiania\n"
+"metod przez HTTP, wraz z przykładami w różnych językach programowania.\n"
+
+#. module: api_doc
+#: model:ir.module.module,shortdesc:base.module_api_doc
+msgid "API Documentation"
+msgstr "Dokumentacja API"
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/api_action.js:0
+msgid "API Key Wizard"
+msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -34,15 +69,15 @@ msgstr "Załącznik"
 
 #. module: api_doc
 #. odoo-javascript
-#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
-msgid "Cancel"
-msgstr ""
-
-#. module: api_doc
-#. odoo-javascript
 #: code:addons/api_doc/static/src/components/doc_request.xml:0
 msgid "Copied!"
 msgstr "Skopiowano!"
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_model.xml:0
+msgid "Derived from _explanation attribute"
+msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -57,6 +92,12 @@ msgid "Deselect all"
 msgstr "Odznacz wszystkie"
 
 #. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
+msgid "Discard"
+msgstr ""
+
+#. module: api_doc
 #: model:ir.model.fields,field_description:api_doc.field_ir_attachment__display_name
 msgid "Display Name"
 msgstr "Nazwa wyświetlana"
@@ -66,18 +107,6 @@ msgstr "Nazwa wyświetlana"
 #: code:addons/api_doc/static/src/components/doc_request.xml:0
 msgid "Error"
 msgstr "Błąd"
-
-#. module: api_doc
-#. odoo-javascript
-#: code:addons/api_doc/static/src/components/doc_model.xml:0
-msgid "Error while loading model"
-msgstr ""
-
-#. module: api_doc
-#. odoo-javascript
-#: code:addons/api_doc/static/src/doc_client.xml:0
-msgid "Error while loading models"
-msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -97,6 +126,12 @@ msgstr "Pola"
 #: code:addons/api_doc/static/src/doc_client.xml:0
 msgid "Find anything..."
 msgstr "Znajdź cokolwiek..."
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
+msgid "Generate a new API key here"
+msgstr ""
 
 #. module: api_doc
 #: model:ir.model.fields,field_description:api_doc.field_ir_attachment__id

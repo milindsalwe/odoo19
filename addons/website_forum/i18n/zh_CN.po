@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:45+0000\n"
 "PO-Revision-Date: 2026-06-21 23:47+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
@@ -24,6 +24,39 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: website_forum
+#: model:ir.module.module,description:base.module_website_forum
+msgid ""
+"\n"
+"Ask questions, get answers, no distractions\n"
+msgstr ""
+
+#. module: website_forum
+#. odoo-python
+#: code:addons/website_forum/controllers/website_forum.py:0
+#: code:addons/website_forum/models/forum_forum.py:0
+#: code:addons/website_forum/models/website.py:0
+#: model:ir.actions.act_url,name:website_forum.action_open_forum
+#: model:ir.model,name:website_forum.model_forum_forum
+#: model:ir.model.fields,field_description:website_forum.field_forum_post__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_post_comment__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_post_vote__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_tag__forum_id
+#: model:ir.module.module,shortdesc:base.module_website_forum
+#: model:ir.ui.menu,name:website_forum.menu_website_forum_global
+#: model:website.menu,name:website_forum.menu_website_forums
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_form
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_search
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_post_view_search
+#: model_terms:ir.ui.view,arch_db:website_forum.gamification_karma_tracking_view_search
+msgid "Forum"
+msgstr "论坛"
+
+#. module: website_forum
+#: model:ir.module.module,summary:base.module_website_forum
+msgid "Manage a forum with FAQ and Q&A"
+msgstr ""
 
 #. module: website_forum
 #. odoo-javascript
@@ -1928,26 +1961,6 @@ msgstr ""
 "评。相反，如果答案具有误导性，则会被负评。每个正评当作 10 分计算，每个负评会"
 "扣 2 分。一个问题或答案每天最多可累积 200 分。有关各类版主审批权限的最低信誉"
 "积分要求，请见文末列表。"
-
-#. module: website_forum
-#. odoo-python
-#: code:addons/website_forum/controllers/website_forum.py:0
-#: code:addons/website_forum/models/forum_forum.py:0
-#: code:addons/website_forum/models/website.py:0
-#: model:ir.actions.act_url,name:website_forum.action_open_forum
-#: model:ir.model,name:website_forum.model_forum_forum
-#: model:ir.model.fields,field_description:website_forum.field_forum_post__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_post_comment__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_post_vote__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_tag__forum_id
-#: model:ir.ui.menu,name:website_forum.menu_website_forum_global
-#: model:website.menu,name:website_forum.menu_website_forums
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_form
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_search
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_post_view_search
-#: model_terms:ir.ui.view,arch_db:website_forum.gamification_karma_tracking_view_search
-msgid "Forum"
-msgstr "论坛"
 
 #. module: website_forum
 #: model:ir.model.fields,field_description:website_forum.field_website__forum_count
@@ -4264,36 +4277,3 @@ msgstr "您的基础资料可以被视为提示工具"
 #: model_terms:ir.ui.view,arch_db:website_forum.follow_button
 msgid "your email..."
 msgstr "您的EMail..."
-
-#~ msgid "Click here to accept this answer."
-#~ msgstr "点击这里以接受回复。"
-
-#~ msgid "Click to post your answer."
-#~ msgstr "点击贴出您的答案。"
-
-#~ msgid "Click to post your question."
-#~ msgstr "点击以贴出您的问题。"
-
-#~ msgid "Click to reply."
-#~ msgstr "点击以回复。"
-
-#~ msgid "Create a new post in this forum by clicking on the button."
-#~ msgstr "通过点击按钮在这个论坛上创建一个新的帖子。"
-
-#~ msgid "Give your post title."
-#~ msgstr "给予您的帖子标题。"
-
-#~ msgid "Insert tags related to your question."
-#~ msgstr "插入标签到和您有关的问题。"
-
-#~ msgid "Put your answer here."
-#~ msgstr "在这里放置您的回复。"
-
-#~ msgid "Put your question here."
-#~ msgstr "在这里放置您的问题。"
-
-#~ msgid "Website Messages"
-#~ msgstr "网站消息"
-
-#~ msgid "Website communication history"
-#~ msgstr "网站沟通记录"

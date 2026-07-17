@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:45+0000\n"
 "PO-Revision-Date: 2026-06-21 20:49+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,40 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: website_forum
+#: model:ir.module.module,description:base.module_website_forum
+msgid ""
+"\n"
+"Ask questions, get answers, no distractions\n"
+msgstr ""
+
+#. module: website_forum
+#. odoo-python
+#: code:addons/website_forum/controllers/website_forum.py:0
+#: code:addons/website_forum/models/forum_forum.py:0
+#: code:addons/website_forum/models/website.py:0
+#: model:ir.actions.act_url,name:website_forum.action_open_forum
+#: model:ir.model,name:website_forum.model_forum_forum
+#: model:ir.model.fields,field_description:website_forum.field_forum_post__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_post_comment__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_post_vote__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_tag__forum_id
+#: model:ir.module.module,shortdesc:base.module_website_forum
+#: model:ir.ui.menu,name:website_forum.menu_website_forum_global
+#: model:website.menu,name:website_forum.menu_website_forums
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_form
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_search
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_post_view_search
+#: model_terms:ir.ui.view,arch_db:website_forum.gamification_karma_tracking_view_search
+#, fuzzy
+msgid "Forum"
+msgstr "Forum"
+
+#. module: website_forum
+#: model:ir.module.module,summary:base.module_website_forum
+msgid "Manage a forum with FAQ and Q&A"
+msgstr ""
 
 #. module: website_forum
 #. odoo-javascript
@@ -2265,27 +2299,6 @@ msgstr ""
 "to‘planishi mumkin bo‘lgan ballar 200 ta bilan chegaralangan. Oxirida "
 "keltirilgan jadvalda moderatsiya vazifalarining har bir turi uchun nufuz "
 "ballariga qo‘yiladigan talablar tushuntirilgan."
-
-#. module: website_forum
-#. odoo-python
-#: code:addons/website_forum/controllers/website_forum.py:0
-#: code:addons/website_forum/models/forum_forum.py:0
-#: code:addons/website_forum/models/website.py:0
-#: model:ir.actions.act_url,name:website_forum.action_open_forum
-#: model:ir.model,name:website_forum.model_forum_forum
-#: model:ir.model.fields,field_description:website_forum.field_forum_post__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_post_comment__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_post_vote__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_tag__forum_id
-#: model:ir.ui.menu,name:website_forum.menu_website_forum_global
-#: model:website.menu,name:website_forum.menu_website_forums
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_form
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_search
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_post_view_search
-#: model_terms:ir.ui.view,arch_db:website_forum.gamification_karma_tracking_view_search
-#, fuzzy
-msgid "Forum"
-msgstr "Forum"
 
 #. module: website_forum
 #: model:ir.model.fields,field_description:website_forum.field_website__forum_count
@@ -5016,47 +5029,3 @@ msgstr "tarjimai holingizni maslahat sifatida ko‘rish mumkin"
 #, fuzzy
 msgid "your email..."
 msgstr "elektron pochtangiz..."
-
-#, fuzzy
-#~ msgid "Click here to accept this answer."
-#~ msgstr "Ushbu javobni qabul qilish uchun bu yerga bosing."
-
-#, fuzzy
-#~ msgid "Click to post your answer."
-#~ msgstr "Javobingizni joylash uchun bosing."
-
-#, fuzzy
-#~ msgid "Click to post your question."
-#~ msgstr "Savolingizni joylash uchun bosing."
-
-#, fuzzy
-#~ msgid "Click to reply."
-#~ msgstr "Javob berish uchun bosing."
-
-#, fuzzy
-#~ msgid "Create a new post in this forum by clicking on the button."
-#~ msgstr "Tugmani bosib, ushbu forumda yangi mavzu yarating."
-
-#, fuzzy
-#~ msgid "Give your post title."
-#~ msgstr "Postingiz sarlavhasini yozing"
-
-#, fuzzy
-#~ msgid "Insert tags related to your question."
-#~ msgstr "Savolingizga aloqador teglarni kiriting"
-
-#, fuzzy
-#~ msgid "Put your answer here."
-#~ msgstr "Javobingizni shu yerga yozing."
-
-#, fuzzy
-#~ msgid "Put your question here."
-#~ msgstr "Savolingizni shu yerga yozing."
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "Veb-sayt xabarlari"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "Veb-sayt muloqot tarixi"

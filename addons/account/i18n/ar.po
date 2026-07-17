@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-19 12:15+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Arabic <https://translate.odoo.com/projects/odoo-master/"
@@ -33,6 +33,47 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"الفوترة والدفعات\n"
+"====================\n"
+"يتيح لك نظام الفوترة الدقيق وبسيط الاستخدام من أودو متابعة عملياتك "
+"المحاسبية، حتى لو لم تكن محاسباً. يوفر لك طريقة سهلة لمتابعة مورديك وعملائك.\n"
+"\n"
+"يمكنك استخدام طريقة المحاسبة البسيطة هذه في حال كنت تستعمل حساباً خارجياً "
+"للاحتفاظ بسجلاتك، لكنك تريد متابعة الدفعات. كما يوفر لك هذا التطبيق طريقة "
+"سهلة لتسجيل الدفعات، دون أن تضطر إلى تشفير كافة قيم حسابك التجريدية.\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "الفواتير والمدفوعات"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "الفوترة"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4476,12 +4517,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "الرصيد"
@@ -8330,6 +8365,11 @@ msgid "Electronic Data Interchange"
 msgstr "تبادل البيانات إلكترونياً"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "التنسيق الإلكتروني"
@@ -11153,16 +11193,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "فواتير العملاء / فواتير المورّدين / التفويضات"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "الفوترة"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -13896,11 +13926,6 @@ msgstr "ملف PDF"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "ملف PDF غير مدفوع"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "PEPPOL Electronic Invoicing"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18564,8 +18589,7 @@ msgid ""
 msgstr "سيتم استخدام عنوان التوصيل عند احتساب الوضع المالي."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22450,325 +22474,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} الفاتورة الذاتية (المرجع {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s، أو / إذا لم يكن منطبقاً"
-
-#~ msgid "%s, or not applicable"
-#~ msgstr "%s، أو غير منطبق"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ إذا لم يكن منطبقاً"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "عرض إجمالي مبلغ الفاتورة بالحروف"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "رقم التعريف الضريبي. سيتم التحقق من القيم الموجودة هنا بناءً على صيغة "
-#~ "الدولة. يمكنك استخدام '/' للإشارة إلى أن الشريك لا يخضع للضريبة."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "إجمالي مبلغ الفاتورة بالحروف"
-
-#~ msgid "not applicable"
-#~ msgstr "غير منطبق"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "تسوية الحساب"
-
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "لا يمكن تغيير طريقة احتساب سعر الضريبة لشركة قد بدأت بالفوترة بالفعل."
-
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr "يتم قفل هذا الإعداد بمجرد أن يتم إنشاء قييد في دفتر اليومية."
-
-#, fuzzy
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 أودو 101850043"
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY أو 20XXXXXXXXY أو 15XXXXXXXXY أو 16XXXXXXXXY أو 17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid ""
-#~ "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
-#~ msgstr ""
-#~ "12345678 أو UA12345678 (EDRPOU), 1234567890 (RNOPP) أو 123456789012 (IPN)"
-
-#, fuzzy
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 أو 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr "310175397400003 [مكوّن من 15 رقم، ويجب أن يكون أول وآخر رقم \"3\"]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 أو 49098576"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            self-billing invoice <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            self-billing invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This self-billing invoice has already been paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        عزيزنا\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">براندن فريمان</t> (<t "
-#~ "t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">براندن فريمان</t>،\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        تفضل\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            الفاتورة الذاتية <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            الفاتورة الذاتية\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (مع المرجع: <t t-out=\"object.invoice_origin or ''\">SUB003</"
-#~ "t>)\n"
-#~ "        </t>\n"
-#~ "        والتي تبلغ قيمتها <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        من <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            لقد تم دفع قيمة هذه الفاتورة الذاتية بالفعل.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            ملاحظة: يمكنك مراجعة جداولك الزمنية <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">من خلال "
-#~ "البوابة الإلكترونية.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        لا تتردد في التواصل معنا إذا كانت لديك أي أسئلة أو استفسارات.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">\">ميتشل آدمن</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr "الحساب %s هو حساب مستحق الدفع، ولكنه يُستخدم في عملية بيع."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr "الحساب %s هو حساب مستحق القبض، ولكنه يُستخدم في عملية شراء."
-
-#~ msgid "Account Properties"
-#~ msgstr "خصائص الحساب"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "يجب أن يكون لأي عنصر يومية في حساب دائنين تاريخ استحقاق، والعكس صحيح."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "يجب أن يكون لأي عنصر يومية في حساب مدينين تاريخ استحقاق، والعكس صحيح."
-
-#, fuzzy
-#~ msgid "Branch Code"
-#~ msgstr "رمز الفرع"
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr "CHE-123.456.788 TVA أو CHE-123.456.788 MWST أو CHE-123.456.788 IVA"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "انقر هنا لإضافة وصف لمنتجك."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "اضغط على زر إدخال (Enter) لإضافة وصف"
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 أو 12/345/67890"
-
-#~ msgid "Export ZIP"
-#~ msgstr "تصدير الملف المضغوط"
-
-#, fuzzy
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "France FRCTC Electronic Address"
-
-#, fuzzy
-#~ msgid "France Register of legal persons"
-#~ msgstr "France Register of legal persons"
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 أو XI123456782"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "GS1 identification keys"
-
-#, fuzzy
-#~ msgid "LEI"
-#~ msgstr "معرّف الكيان القانوني (LEI)"
-
-#, fuzzy
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "معرّف الكيان القانوني"
-
-#~ msgid "Stock Variation"
-#~ msgstr "تباين المخزون"
-
-#~ msgid "Website Messages"
-#~ msgstr "رسائل الموقع الإلكتروني"
-
-#~ msgid "Website communication history"
-#~ msgstr "سجل تواصل الموقع الإلكتروني"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr ""
-#~ "XXXXXXXXX [9 أرقام] ويجب أن تضع بعين الاعتبار Luhn algorithm checksum"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "مثال GAAP، IFRS، ..."
-
-#~ msgid "A fiscal position with a foreign VAT already exists in this country."
-#~ msgstr "يوجد وضع مالي مع ضريبة أجنبية بالفعل في هذه الدولة."
-
-#~ msgid "Allow Foreign VAT"
-#~ msgstr "السماح بالضريبة الأجنبية"
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "التطبيق فقط إذا كان للشريك رقم ضريبة القيمة المضافة."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "تطبيق الضريبة وتخطيطات الحسابات في الفواتير تلقائياً إذا تم استيفاء "
-#~ "المعايير المطابقة (ضريبة القيمة المضافة/الدولة)."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "الدول التي تمتلك الشركة فيها رقم لضريبة القيمة المضافة"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "دول ضريبة القيمة المضافة الأجنبية"
-
-#~ msgid ""
-#~ "The country of the foreign VAT number could not be detected. Please "
-#~ "assign a country to the fiscal position."
-#~ msgstr ""
-#~ "تعذر رصد دولة رقم ضريبة القيمة المضافة الأجنبية. يُرجى تعيين دولة للوضع "
-#~ "المالي."
-
-#~ msgid ""
-#~ "This entry has already been reviewed. You need the bookkeeper role to "
-#~ "change it."
-#~ msgstr ""
-#~ "تمت مراجعة هذا القيد بالفعل. تحتاج إلى صلاحيات وصول المحاسب حتى تتمكن من "
-#~ "تغييره."
-
-#~ msgid "VAT required"
-#~ msgstr "مطلوب ضريبة القيمة المضافة"
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "لا يمكنك إنشاء وضع مالي مع ضريبة أجنبية ضمن دولتك المالية دون تعيين حالة "
-#~ "لها."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "إضافة رمز QR لفواتيرك"
-
-#~ msgid "Communication history"
-#~ msgstr "سجل التواصل"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "أتح لعملائك سداد فواتيرهم عبر الإنترنت"
-
-#~ msgid "QR Codes"
-#~ msgstr "QR Codes"

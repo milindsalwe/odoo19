@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-21 19:52+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -27,6 +27,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Inventaris"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4576,21 +4597,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Kuantitas yang Diinventarisasi"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Inventaris"
 
 #. module: stock
 #. odoo-python
@@ -11782,218 +11788,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Pilih tanggal"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Barcode Lokasi"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mixin Katalog Produk"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Riwayat Kuantitas Stok"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Nama Tampilan Demo"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sistem Manajemen Dispatch"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Pengiriman yang Diharapkan:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Bila kotak ini dicentang, Odoo akan secara otomatis menunjukkan laporan "
-#~ "reseipsi (bila tidak ada pegerakkan untuk dialokasikan) saat memvalidasi."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Tidak ada %s yang dipilih atau pesanan pengiriman yang dipilih"
-
-#~ msgid "Print Label"
-#~ msgstr "Cetak Labe"
-
-#~ msgid "Reason"
-#~ msgstr "Alasan"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Tunjukkan Laporan Resepsi pada Validasi"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Laporan Resepsi Stok"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Laporan ini tidak dapat digunakan untuk selesai dan tidak selesai %s pada "
-#~ "saat yang sama"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Manajemen transport: atur kelompok-kelompok di armada atau carrier Anda."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Gunakan Laporan Resepsi"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Semua produk tidak dapat direservasi. "
-#~ "Klik pada tombol \"Periksa Ketersediaan\" untuk mencoba mereservasi "
-#~ "produk."
-
-#~ msgid "Check Availability"
-#~ msgstr "Periksa Ketersediaan"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Klik atau pencet enter untuk menambahkan keterangan"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Hitung biaya pengiriman dan kirimkan dengan Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Hitung biaya pengiriman dan kirim dengan Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Hitung biaya pengiriman dan kirimkan dengan Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express Connector"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Nama Default Pengembalian"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo Alamat dan Nama"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost Connector"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Connector Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx Connector"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Buat Seri/Lot"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Impor Seri/Lot"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Tidak ada yang bisa diperiksa ketersediaannya."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Mohon masukkan dokumen ini di dalam parsel pengembalian.<br/>\n"
-#~ "                                Parsel Anda harus dikirim ke alamat ini:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud Connector"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Konektor Pengiriman"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket Connector"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit Connector"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Field teknis yang digunakan untuk menghitung apakah tombol \"Periksa "
-#~ "Ketersediaan\" akan ditampilkan."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS Connector"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS Connector"
-
-#~ msgid "Website Messages"
-#~ msgstr "Pesan situs"
-
-#~ msgid "Website communication history"
-#~ msgstr "Sejarah komunikasi situs"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost Connector"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo Nomor Seri/Lot"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo Produk"
-
-#~ msgid "Final Location"
-#~ msgstr "Lokasi Final"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Operasi membawa produk ke lokasi intermediat. Tapi operasi ini adalah "
-#~ "bagian dari rantai operasi yang menarget lokasi final."
-
-#~ msgid "On hand:"
-#~ msgstr "Di tangan:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Kuantitas Nyata"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:37+0000\n"
 "PO-Revision-Date: 2026-06-20 01:48+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Turkish <https://translate.odoo.com/projects/odoo-master/"
@@ -21,6 +21,20 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: project_todo
+#: model:ir.module.module,summary:base.module_project_todo
+msgid "Organize your work with memos and to-do lists"
+msgstr ""
+
+#. module: project_todo
+#. odoo-javascript
+#. odoo-python
+#: code:addons/project_todo/models/res_users.py:0
+#: code:addons/project_todo/static/src/webclient/share_target/todo_share_target_item.js:0
+#: model:ir.module.module,shortdesc:base.module_project_todo
+msgid "To-Do"
+msgstr "Yapılacak"
 
 #. module: project_todo
 #: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
@@ -168,8 +182,8 @@ msgstr ""
 "        Yapılacak işleriniz ve atanmış görevlerinizle birlikte kişisel işlem "
 "hattınıza erişmek için Proje Yönetimi uygulamasına gidin ve\n"
 "       <span>\n"
-"            <font style=\"font-weight: bolder;\" class=\"text-o-color-2\">"
-"Görevlerim</font>.\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-"
+"color-2\">Görevlerim</font>.\n"
 "       </span>\n"
 "    </span>\n"
 "   <br/>\n"
@@ -202,8 +216,8 @@ msgstr ""
 "görülebilir. Bunları şu şekilde ekleyerek diğer kullanıcılarla "
 "paylaşabilirsiniz\n"
 "       <span>\n"
-"            <font style=\"font-weight: bolder;\" class=\"text-o-color-2\">"
-"atananlar</font>.\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-"
+"color-2\">atananlar</font>.\n"
 "       </span>\n"
 "    </span>\n"
 "   <br/>"
@@ -245,8 +259,8 @@ msgstr ""
 "        Yapılacaklarınızı belirli bir projeye atamak istiyorsanız, ⚙️ "
 "menüsünü açın ve\n"
 "       <span>\n"
-"            <font style=\"font-weight: bolder;\" class=\"text-o-color-2\">"
-"Görve dönüştürmek için </font>.\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-"
+"color-2\">Görve dönüştürmek için </font>.\n"
 "       </span>\n"
 "        Bu işlem diğer kullanıcılar tarafından görülebilir hale "
 "getirecektir.\n"
@@ -674,14 +688,6 @@ msgid ""
 msgstr ""
 "Yapılacaklar açıklamasında şu anda geri yüklenebilecek herhangi bir geçmiş "
 "içerik bulunmamaktadır."
-
-#. module: project_todo
-#. odoo-javascript
-#. odoo-python
-#: code:addons/project_todo/models/res_users.py:0
-#: code:addons/project_todo/static/src/webclient/share_target/todo_share_target_item.js:0
-msgid "To-Do"
-msgstr "Yapılacak"
 
 #. module: project_todo
 #: model:ir.ui.menu,name:project_todo.menu_todo_todos

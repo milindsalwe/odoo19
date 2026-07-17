@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:34+0000\n"
 "PO-Revision-Date: 2026-06-20 04:28+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Arabic <https://translate.odoo.com/projects/odoo-master/"
@@ -26,6 +26,33 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: pos_restaurant
+#: model:ir.module.module,description:base.module_pos_restaurant
+msgid ""
+"\n"
+"\n"
+"This module adds several features to the Point of Sale that are specific to "
+"restaurant management:\n"
+"- Bill Printing: Allows you to print a receipt before the order is paid\n"
+"- Bill Splitting: Allows you to split an order into different orders\n"
+"- Kitchen Order Printing: allows you to print orders updates to kitchen or "
+"bar printers\n"
+"\n"
+msgstr ""
+
+#. module: pos_restaurant
+#. odoo-python
+#: code:addons/pos_restaurant/models/pos_config.py:0
+#: model:ir.module.module,shortdesc:base.module_pos_restaurant
+#: model_terms:ir.ui.view,arch_db:pos_restaurant.view_pos_preset_form_inherit_pos_restaurant
+msgid "Restaurant"
+msgstr "مطعم"
+
+#. module: pos_restaurant
+#: model:ir.module.module,summary:base.module_pos_restaurant
+msgid "Restaurant extensions for the Point of Sale "
+msgstr ""
 
 #. module: pos_restaurant
 #. odoo-python
@@ -1132,13 +1159,6 @@ msgid "Reprint"
 msgstr ""
 
 #. module: pos_restaurant
-#. odoo-python
-#: code:addons/pos_restaurant/models/pos_config.py:0
-#: model_terms:ir.ui.view,arch_db:pos_restaurant.view_pos_preset_form_inherit_pos_restaurant
-msgid "Restaurant"
-msgstr "مطعم"
-
-#. module: pos_restaurant
 #: model:ir.model,name:pos_restaurant.model_restaurant_floor
 #: model_terms:ir.ui.view,arch_db:pos_restaurant.view_restaurant_floor_form
 msgid "Restaurant Floor"
@@ -1657,30 +1677,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "السماح بتقسيم الفاتورة"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "يسمح بتقسيم الفاتورة في نقطة البيع."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "تقسيم فاتورة Iface نقطة البيع"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "تقسيم المجموع أو بنود الطلب"
-
-#~ msgid "Options"
-#~ msgstr "الخيارات"
-
-#~ msgid "Sides"
-#~ msgstr "الأطباق الجانبية"
-
-#~ msgid "Message"
-#~ msgstr "الرسالة"
-
-#~ msgid "Note"
-#~ msgstr "الملاحظات"
-
-#~ msgid "Split"
-#~ msgstr "تقسيم"

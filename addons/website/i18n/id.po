@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-19 15:03+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -26,6 +26,181 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: website
+#: model:ir.module.module,summary:base.module_website
+msgid "Enterprise website builder"
+msgstr ""
+
+#. module: website
+#: model:ir.module.module,description:base.module_website
+msgid ""
+"Odoo Website Builder\n"
+"--------------------\n"
+"\n"
+"Get an awesome and <a href=\"https://www.odoo.com/app/website\">free "
+"website</a>,\n"
+"easily customizable with the Odoo <a href=\"https://www.odoo.com/app/"
+"website\">website builder</a>.\n"
+"\n"
+"Create enterprise grade website with our super easy builder. Use finely\n"
+"designed building blocks and edit everything inline.\n"
+"\n"
+"Benefit from out-of-the-box business features; e-Commerce, events, blogs, "
+"jobs\n"
+"announces, customer references, call-to-actions, etc.\n"
+"\n"
+"Edit Anything Inline\n"
+"--------------------\n"
+"\n"
+"Create beautiful websites with no technical knowledge. Odoo's unique *'edit\n"
+"inline'* approach makes website creation surprisingly easy. No more complex\n"
+"backend; just click anywhere to change any content.\n"
+"\n"
+"\"Want to change the price of a product? or put it in bold? Want to change "
+"a\n"
+"blog title?\" Just click and change. What you see is what you get. Really.\n"
+"\n"
+"Awesome. Astonishingly Beautiful.\n"
+"---------------------------------\n"
+"\n"
+"Odoo's building blocks allow to design modern websites that are not "
+"possible\n"
+"with traditional WYSIWYG page editors.\n"
+"\n"
+"Whether it's for products descriptions, blogs or static pages, you don't "
+"need\n"
+"to be a professional designer to create clean contents. Just drag and drop "
+"and\n"
+"customize predefined building blocks.\n"
+"\n"
+"Enterprise-Ready, out-of-the-box\n"
+"--------------------------------\n"
+"\n"
+"Activate ready-to-use enterprise features in just a click; e-commerce,\n"
+"call-to-actions, jobs announces, events, customer references, blogs, etc.\n"
+"\n"
+"Traditional eCommerce and CMS have poorly designed backends as it's not "
+"their\n"
+"core focus. With the Odoo integration, you benefit from the best management\n"
+"software to follow-up on your orders, your jobs applicants, your leads, "
+"etc.\n"
+"\n"
+"A Great Mobile Experience\n"
+"-------------------------\n"
+"\n"
+"Get a mobile friendly website thanks to our responsive design based on\n"
+"bootstrap. All your pages adapt automatically to the screen size. (mobile\n"
+"phones, tablets, desktop) You don't have to worry about mobile contents, it\n"
+"works by default.\n"
+"\n"
+"SEO tools at your finger tips\n"
+"-----------------------------\n"
+"\n"
+"The *Promote* tool suggests keywords according to Google most searched "
+"terms.\n"
+"Search Engine Optimization tools are ready to use, with no configuration\n"
+"required.\n"
+"\n"
+"Google Analytics tracks your shopping cart events by default. Sitemap and\n"
+"structured content are created automatically for Google indexation.\n"
+"\n"
+"Multi-Languages Made Easy\n"
+"-------------------------\n"
+"\n"
+"Get your website translated in multiple languages with no effort. Odoo "
+"proposes\n"
+"and propagates translations automatically across pages, following what you "
+"edit\n"
+"on the master page.\n"
+"\n"
+"Designer-Friendly Templates\n"
+"---------------------------\n"
+"\n"
+"Templates are awesome and easy to design. You don't need to develop to "
+"create\n"
+"new pages, themes or building blocks. We use a clean HTML structure, a\n"
+"[bootstrap](http://getbootstrap.com/) CSS.\n"
+"\n"
+"Customize every page on the fly with the integrated template editor. "
+"Distribute\n"
+"your work easily as an Odoo module.\n"
+"\n"
+"Fluid Grid Layouting\n"
+"--------------------\n"
+"\n"
+"Design perfect pages by drag and dropping building blocks. Move and scale "
+"them\n"
+"to fit the layout you are looking for.\n"
+"\n"
+"Building blocks are based on a responsive, mobile friendly fluid grid "
+"system\n"
+"that appropriately scales up to 12 columns as the device or viewport size\n"
+"increases.\n"
+"\n"
+"Professional Themes\n"
+"-------------------\n"
+"\n"
+"Design a custom theme or reuse pre-defined themes to customize the look and\n"
+"feel of your website.\n"
+"\n"
+"Test new color scheme easily; you can change your theme at any time in just "
+"a\n"
+"click.\n"
+"\n"
+"Integrated With Odoo Apps\n"
+"-------------------------\n"
+"\n"
+"### e-Commerce\n"
+"\n"
+"Promote products, sell online, optimize visitors' shopping experience.\n"
+"\n"
+"\n"
+"### Blog\n"
+"\n"
+"Write news, attract new visitors, build customer loyalty.\n"
+"\n"
+"\n"
+"### Online Events\n"
+"\n"
+"Schedule, organize, promote or sell events online; conferences, trainings, "
+"webinars, etc.\n"
+msgstr ""
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
+#: code:addons/website/static/src/components/fields/redirect_field.xml:0
+#: model:ir.actions.act_url,name:website.action_website
+#: model:ir.model,name:website.model_website
+#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
+#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
+#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
+#: model:ir.model.fields,field_description:website.field_product_document__website_id
+#: model:ir.model.fields,field_description:website.field_res_company__website_id
+#: model:ir.model.fields,field_description:website.field_res_partner__website_id
+#: model:ir.model.fields,field_description:website.field_res_users__website_id
+#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_menu__website_id
+#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
+#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
+#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
+#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
+#: model:ir.module.module,shortdesc:base.module_website
+#: model:ir.ui.menu,name:website.menu_website_configuration
+#: model:res.groups.privilege,name:website.res_groups_privilege_website
+#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:website.menu_search
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
+#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
+msgid "Website"
+msgstr "Website"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact
@@ -737,20 +912,16 @@ msgstr "<a class=\"o_translate_inline\" href=\"#\">Link</a>"
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_faq_horizontal
 msgid ""
-"<a class=\"o_translate_inline\" href=\"#\">Read More <i class=\"fa fa-angle-"
-"right\" role=\"img\"/></a>"
+"<a class=\"o_translate_inline\" href=\"#\">Read More <i class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\" role=\"img\"/></a>"
 msgstr ""
-"<a class=\"o_translate_inline\" href=\"#\">Baca Lebih <i class=\"fa fa-angle-"
-"right\" role=\"img\"/></a>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_references
 msgid ""
 "<a class=\"o_translate_inline\" href=\"#\">See our case studies <i "
-"class=\"fa fa-long-arrow-right ms-2\"/></a>"
+"class=\"oi ms-2\" data-icon=\"east\"/></a>"
 msgstr ""
-"<a class=\"o_translate_inline\" href=\"#\">Lihat studi kasus kami <i "
-"class=\"fa fa-long-arrow-right ms-2\"/></a>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_contact_info
@@ -1076,162 +1247,6 @@ msgid "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"URL\"/>"
 msgstr "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"URL\"/>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  24/7 toll-free support"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  24/7 bantuan gratis"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Access all modules"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Akses semua modul-modul"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Account management"
-msgstr "<i class=\"fa fa-check text-success\" role=\"img\"/>  Manajemen akun"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  All modules &amp; "
-"features"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Semua modul &amp; fitur"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Complete CRM for any "
-"team"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Selesaikan CRM untuk "
-"tim apa pun"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-check text-success\" role=\"img\"/>  Email support"
-msgstr "<i class=\"fa fa-check text-success\" role=\"img\"/>  Bantuan email"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Limited customization"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Kustomisasi terbatas"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Sales &amp; marketing "
-"for 2"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Sales &amp; marketing "
-"untuk 2"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Unlimited CRM support"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Bantuan CRM tanpa batas"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Unlimited customization"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Kustomisasi tanpa batas"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_default_template
-#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_text_template
-msgid "<i class=\"fa fa-clock-o\"/> Sale ends in"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                        Office"
-msgstr ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                        Kantor"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_website_form_info
-msgid ""
-"<i class=\"fa fa-fw fa-envelope o_not-animable\" role=\"img\"/>\n"
-"                      yourcompany@example.com\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-phone o_not-animable\" "
-"role=\"img\"/>\n"
-"                       +32(0)499 123 456\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-map-marker o_not-animable\" "
-"role=\"img\"/>\n"
-"                      Brussels, Belgium"
-msgstr ""
-"<i class=\"fa fa-fw fa-envelope o_not-animable\" role=\"img\"/>\n"
-"                      perusahaanAnda@contoh.com\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-phone o_not-animable\" "
-"role=\"img\"/>\n"
-"                       +32(0)499 123 456\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-map-marker o_not-animable\" "
-"role=\"img\"/>\n"
-"                      Brussels, Belgia"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_website_form_bold
-msgid ""
-"<i class=\"fa fa-fw fa-envelope\" role=\"img\"/>\n"
-"                          yourcompany@example.com\n"
-"                        <br/>\n"
-"                        <i class=\"fa fa-fw fa-phone\" role=\"img\"/>\n"
-"                          +32(0)499 123 456\n"
-"                        <br/>\n"
-"                        <i class=\"fa fa-fw fa-map-marker\" role=\"img\"/>\n"
-"                          Brussels, Belgium"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                        Email"
-msgstr ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                        Email"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_cta_badge
-#: model_terms:ir.ui.view,arch_db:website.s_discovery
-#: model_terms:ir.ui.view,arch_db:website.s_empowerment
-msgid ""
-"<i class=\"fa fa-fw fa-info-circle o_not-animable\" role=\"img\"/> What's "
-"new ?"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                        Phone"
-msgstr ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                        Telepon"
-
-#. module: website
 #: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
 msgid ""
 "<i class=\"fa fa-fw o_button_icon fa-circle text-danger\" title=\"Offline\"/>"
@@ -1281,126 +1296,256 @@ msgstr ""
 "                            <span class=\"mt-1\">Password salah</span>"
 
 #. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_cta_badge
+#: model_terms:ir.ui.view,arch_db:website.s_discovery
+#: model_terms:ir.ui.view,arch_db:website.s_empowerment
+msgid ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"info\" role=\"img\"/> "
+"What's new ?"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" "
+"role=\"img\"/>\n"
+"                      yourcompany@example.com\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw oi-filled o_not-animable\" data-"
+"icon=\"phone\" role=\"img\"/>\n"
+"                       +32(0)499 123 456\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw o_not-animable\" data-"
+"icon=\"location_on\" role=\"img\"/>\n"
+"                      Brussels, Belgium"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled\" data-icon=\"phone\" role=\"presentation\"/>\n"
+"                        Phone"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"business\" role=\"presentation\"/>\n"
+"                        Office"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_bold
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"img\"/>\n"
+"                          yourcompany@example.com\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"phone\" "
+"role=\"img\"/>\n"
+"                          +32(0)499 123 456\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"location_on\" "
+"role=\"img\"/>\n"
+"                          Brussels, Belgium"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                        Email"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-times text-danger\" role=\"img\"/>  No customization"
+msgid ""
+"<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No "
+"customization"
 msgstr ""
-"<i class=\"fa fa-times text-danger\" role=\"img\"/>  Tidak ada kustomisasi"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-times text-danger\" role=\"img\"/>  No support"
-msgstr "<i class=\"fa fa-times text-danger\" role=\"img\"/>  Tidak ada bantuan"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-calendar fa-fw me-2\"/>\n"
-"                            <b>Events</b>"
+"<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No support"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-calendar fa-fw me-2\"/>\n"
-"                            <b>Events</b>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-eye fa-fw me-2\"/>\n"
-"                            <b>About us</b>"
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  24/7 toll-"
+"free support"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-eye fa-fw me-2\"/>\n"
-"                            <b>Tentang kami</b>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-group fa-fw me-2\"/>\n"
-"                            <b>Partners</b>"
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Access all "
+"modules"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-group fa-fw me-2\"/>\n"
-"                            <b>Mitra-Mitra</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Account "
+"management"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  All modules "
+"&amp; features"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Complete "
+"CRM for any team"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Email "
+"support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Limited "
+"customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Sales &amp; "
+"marketing for 2"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited "
+"CRM support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited "
+"customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_default_template
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_text_template
+msgid "<i class=\"oi\" data-icon=\"schedule\"/> Sale ends in"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-handshake-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"handshake\"/>\n"
 "                            <b>Services</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-handshake-o fa-fw me-2\"/>\n"
-"                            <b>Layanan</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-headphones fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"headphones\"/>\n"
 "                            <b>Help center</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-headphones fa-fw me-2\"/>\n"
-"                            <b>Pusat Bantuan</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-map-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"map\"/"
+">\n"
 "                            <b>Guides</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-map-o fa-fw me-2\"/>\n"
-"                            <b>Pedoman</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-newspaper-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"newspaper\"/>\n"
 "                            <b>Our blog</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-newspaper-o fa-fw me-2\"/>\n"
-"                            <b>Blog kami</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-star-o fa-fw me-2\"/>\n"
-"                            <b>Customers</b>"
-msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-star-o fa-fw me-2\"/>\n"
-"                            <b>Pelanggan</b>"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
-msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-tags fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"sell\"/"
+">\n"
 "                            <b>Products</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-tags fa-fw me-2\"/>\n"
-"                            <b>Produk</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"star\"/"
+">\n"
+"                            <b>Customers</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"visibility\"/>\n"
+"                            <b>About us</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-"
+"icon=\"calendar_today\"/>\n"
+"                            <b>Events</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-"
+"icon=\"group\"/>\n"
+"                            <b>Partners</b>"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-comments me-2\"/> Contact us"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"deployed_code\"/"
+"> Free returns"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-comments me-2\"/> Hubungi kami"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
-msgid "<i class=\"s_mega_menu_thumbnails_icon fa fa-cube me-2\"/> Free returns"
-msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-cube me-2\"/> Pengembalian "
-"gratis"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-shopping-basket me-2\"/> Pickup "
-"in store"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-"
+"icon=\"local_shipping\"/> Express delivery"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-shopping-basket me-2\"/> "
-"Pengambilan di toko"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-truck me-2\"/> Express delivery"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-"
+"icon=\"shopping_basket\"/> Pickup in store"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-truck me-2\"/> Express delivery"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
+msgid ""
+"<i class=\"s_mega_menu_thumbnails_icon oi oi-filled me-2\" data-"
+"icon=\"forum\"/> Contact us"
+msgstr ""
 
 #. module: website
 #. odoo-python
@@ -1760,52 +1905,6 @@ msgstr ""
 "                <br/>Next Adventure"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  24/7 Support"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Bantuan 24/7"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Access all modules"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Akses semua modul"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  All modules &amp; features"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Semua modul &amp; fitur"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Complete CRM for any team"
-msgstr ""
-"<span class=\"fa fa-check-circle-o\"/>  Selesaikan CRM untuk tim apa pun"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Email support"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Email bantuan"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Limited Customization"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Kustomisasi Terbatas"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  PaaS Access"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Akses PaaS"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Unlimited CRM support"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Bantuan CRM Tanpa Batas"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Unlimited customization"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Kustomisasi tanpa batas"
-
-#. module: website
 #: model_terms:ir.ui.view,arch_db:website.contactus
 msgid "<span class=\"flex-grow-1\">By Bike</span>"
 msgstr ""
@@ -2133,6 +2232,54 @@ msgid "<span class=\"o_stat_text\">Offline</span>"
 msgstr "<span class=\"o_stat_text\">Offline</span>"
 
 #. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  24/7 Support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Access all modules"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  All modules &amp; features"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  Complete CRM for any team"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Email support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Limited Customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  PaaS Access"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited CRM support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited customization"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.cookies_bar
 msgid ""
 "<span class=\"pe-1\">We use cookies to provide you a better user experience "
@@ -2147,13 +2294,10 @@ msgstr ""
 msgid ""
 "<span class=\"s_badge badge text-bg-secondary o_animable\" data-"
 "name=\"Badge\" data-vxml=\"001\">\n"
-"        <i class=\"fa fa-fw fa-folder o_not-animable\"/>Category\n"
+"        <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"folder\"/"
+">Category\n"
 "    </span>"
 msgstr ""
-"<span class=\"s_badge badge text-bg-secondary o_animable\" data-"
-"name=\"Badge\" data-vxml=\"001\">\n"
-"        <i class=\"fa fa-fw fa-folder o_not-animable\"/>Kategori\n"
-"    </span>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_numbers
@@ -6022,10 +6166,8 @@ msgstr "Lanjutkan"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_media_list
-msgid ""
-"Continue reading <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Continue reading <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
-"Teruskan membaca <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
 
 #. module: website
 #. odoo-javascript
@@ -6381,6 +6523,7 @@ msgstr "Kode Custom"
 #. module: website
 #. odoo-javascript
 #: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+#: code:addons/website/static/src/builder/plugins/form/form_option_plugin.js:0
 msgid "Custom Field"
 msgstr "Field Kustom"
 
@@ -7051,8 +7194,8 @@ msgstr "Temukan lebih lanjut"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_media_list
-msgid "Discover more <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
-msgstr "Discover more <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Discover more <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_image_text
@@ -8297,7 +8440,7 @@ msgstr "Explore our<br/> key statistics"
 #: model_terms:ir.ui.view,arch_db:website.s_cta_badge
 #: model_terms:ir.ui.view,arch_db:website.s_discovery
 #: model_terms:ir.ui.view,arch_db:website.s_empowerment
-msgid "Explore <i class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "Explore <i class=\"oi\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -8497,8 +8640,6 @@ msgid "Fetched Elements"
 msgstr "Fetched Elements"
 
 #. module: website
-#. odoo-javascript
-#: code:addons/website/static/src/builder/plugins/form/utils.js:0
 #: model:ir.model,name:website.model_ir_model_fields
 msgid "Field"
 msgstr "Field"
@@ -9716,6 +9857,12 @@ msgstr "Sembunyikan Border"
 #: code:addons/website/static/src/builder/plugins/options/popup_option.xml:0
 msgid "Hide For"
 msgstr "Sembunyikan untuk"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Hide Label"
+msgstr ""
 
 #. module: website
 #. odoo-javascript
@@ -14218,6 +14365,12 @@ msgid "Pay"
 msgstr "Bayar"
 
 #. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/social_media_option_plugin.js:0
+msgid "Paypal"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_pricelist_boxed
 msgid "Penne all'Arrabbiata"
 msgstr "Penne all'Arrabbiata"
@@ -16040,7 +16193,7 @@ msgstr "Kebijakan Keamanan"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_dynamic_snippet_template
-msgid "See All <i class=\"fa fa-long-arrow-right ms-2\" role=\"img\"/>"
+msgid "See All <i class=\"oi ms-2\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -17059,12 +17212,12 @@ msgstr "Mulai Sekarang"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_banner
-msgid "Start Now <span class=\"fa fa-angle-right ms-2\"/>"
+msgid "Start Now <span class=\"oi ms-2\" data-icon=\"keyboard_arrow_right\"/>"
 msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_bento_grid_avatars
-msgid "Start saving  <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "Start saving  <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -20067,40 +20220,6 @@ msgid "Web design"
 msgstr ""
 
 #. module: website
-#. odoo-javascript
-#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
-#: code:addons/website/static/src/components/fields/redirect_field.xml:0
-#: model:ir.actions.act_url,name:website.action_website
-#: model:ir.model,name:website.model_website
-#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
-#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
-#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
-#: model:ir.model.fields,field_description:website.field_product_document__website_id
-#: model:ir.model.fields,field_description:website.field_res_company__website_id
-#: model:ir.model.fields,field_description:website.field_res_partner__website_id
-#: model:ir.model.fields,field_description:website.field_res_users__website_id
-#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_menu__website_id
-#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
-#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
-#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
-#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
-#: model:ir.ui.menu,name:website.menu_website_configuration
-#: model:res.groups.privilege,name:website.res_groups_privilege_website
-#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:website.menu_search
-#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
-#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
-#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
-msgid "Website"
-msgstr "Website"
-
-#. module: website
 #: model:ir.model.fields,field_description:website.field_res_partner__website_absolute_url
 #: model:ir.model.fields,field_description:website.field_res_users__website_absolute_url
 #: model:ir.model.fields,field_description:website.field_website_controller_page__website_absolute_url
@@ -22725,891 +22844,3 @@ msgstr "✽  Pizzas"
 #: model_terms:ir.ui.view,arch_db:website.s_key_benefits
 msgid "✽  What We Offer"
 msgstr "✽  What We Offer"
-
-#~ msgid "Donation Button"
-#~ msgstr "Tombol Donasi"
-
-#~ msgid "4 steps"
-#~ msgstr "4 langkah"
-
-#~ msgid "<b>Add</b> the selected image."
-#~ msgstr "<b>Tambahkan</b> gambar yang dipilih."
-
-#~ msgid "<b>Click Edit</b> dropdown"
-#~ msgstr "<b>Klik Edit</b> dropdown"
-
-#~ msgid "<b>Click Edit</b> to start designing your homepage."
-#~ msgstr "<b>Klik Edit</b> untuk mulai mendesain halaman anda."
-
-#~ msgid "<b>Click on a snippet</b> to access its options menu."
-#~ msgstr "<b>Klik potongan</b> untuk mengakses menu opsi."
-
-#~ msgid "<b>Click on a text</b> to start editing it."
-#~ msgstr "<b>Klik tulisan</b> untuk mulai mengedit."
-
-#~ msgid "<b>Click</b> on this column to access its options."
-#~ msgstr "<b>Klik</b> kolom ini untuk mengakses menu opsi."
-
-#~ msgid "<b>Click</b> on this header to configure it."
-#~ msgstr "<b>Klik</b> header ini untuk mengkonfigurasi."
-
-#~ msgid "<b>Click</b> on this option to change the %s of the block."
-#~ msgstr "<b>Klik</b> opsi ini untuk mengganti %s block."
-
-#~ msgid ""
-#~ "<b>Customize</b> any block through this menu. Try to change the "
-#~ "background color of this block."
-#~ msgstr ""
-#~ "<b>Kustomisasi</b> blok apapun menggunakan menu ini. Coba ubah warna "
-#~ "latar belakang block ini."
-
-#~ msgid ""
-#~ "<b>Customize</b> any block through this menu. Try to change the "
-#~ "background image of this block."
-#~ msgstr ""
-#~ "<b>Kustomisasi</b> blok apapun menggunakan menu ini. Coba ubah warna "
-#~ "latar belakang blok ini."
-
-#~ msgid ""
-#~ "<b>Double click on an image</b> to change it with one of your choice."
-#~ msgstr ""
-#~ "<b>Klik dua kali gambar</b> untuk mengganti gambar tersebut sesuai "
-#~ "keinginan Anda."
-
-#~ msgid "<b>Select</b> a %s."
-#~ msgstr "<b>Pilih</b> satu %s."
-
-#~ msgid "<b>Select</b> a Color Palette."
-#~ msgstr "<b>Pilih</b> Palet Warna."
-
-#~ msgid "<b>Slide</b> this button to change the %s padding"
-#~ msgstr "<b>Geser</b> tombol ini untuk mengubah padding %s"
-
-#~ msgid "<b>Slide</b> this button to change the column size."
-#~ msgstr "<b>Geser</b> tombol ini untuk mengubah ukuran kolom."
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Berikutnya</"
-#~ "span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Berikutnya</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Berikutnya</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Previous</"
-#~ "span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Sebelumnya</"
-#~ "span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Sebelumnya</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                    <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                    <span class=\"visually-hidden\">Sebelumnya</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Sebelumnya</span>"
-
-#~ msgid "A PUNCHY HEADLINE"
-#~ msgstr "A PUNCHY HEADLINE"
-
-#~ msgid "About"
-#~ msgstr "Tentang"
-
-#~ msgid "About Me"
-#~ msgstr "Tentang Saya"
-
-#~ msgid ""
-#~ "Achieve holistic health with personalized nutritional advice that "
-#~ "complements your workouts, promoting overall well-being."
-#~ msgstr ""
-#~ "Raih kesehatan holistik dengan nasihat nutrisi yang dipersonalisasi yang "
-#~ "melengkapi workout Anda, mempromosikan kesejahteraan Anda secara umum."
-
-#~ msgid "Activating the last features."
-#~ msgstr "Mengaktifkan fitur-fitur terakhir."
-
-#~ msgid "Activating your %s."
-#~ msgstr "Mengaktifkan %s Anda."
-
-#~ msgid "Adding features."
-#~ msgstr "Menambahkan fitur-fitur."
-
-#~ msgid ""
-#~ "Adjust volume, skip tracks, answer calls, and activate voice assistants "
-#~ "with a simple tap, keeping your hands free and your focus on what matters "
-#~ "most."
-#~ msgstr ""
-#~ "Sesuaikan volume, skip album, jawab telepon, dan aktifkan asisten suara "
-#~ "dengan ketukan sederhana, sehingga tangan Anda bebas dan fokus Anda tetap "
-#~ "pada apa yang penting."
-
-#~ msgid "All You Can Eat"
-#~ msgstr "All You Can Eat"
-
-#~ msgid "All-Day Comfort"
-#~ msgstr "All-Day Comfort"
-
-#~ msgid "Amazing Sound Quality"
-#~ msgstr "Amazing Sound Quality"
-
-#~ msgid "Backend"
-#~ msgstr "Backend"
-
-#~ msgid "Basic"
-#~ msgstr "Dasar"
-
-#~ msgid "Beef Carpaccio, Filet Mignon 8oz and Cheesecake"
-#~ msgstr "Beef Carpaccio, Filet Mignon 8oz and Cheesecake"
-
-#~ msgid "Book your table today"
-#~ msgstr "Book meja Anda hari ini"
-
-#~ msgid ""
-#~ "But before deleting, make sure you update all links referring to it. That "
-#~ "way, your customers won't bump into the not-so-famous 404 error page."
-#~ msgstr ""
-#~ "Tapi sebelum menghapus, pastikan Anda mengupdate semua link yang merujuk "
-#~ "ke halaman tersebut. Dengan demikian, pelanggan Anda tidak akan menemui "
-#~ "halaman error 404 yang tidak disukai."
-
-#~ msgid ""
-#~ "But before deleting, make sure you update all links referring to them. "
-#~ "That way, your customers won't bump into the not-so-famous 404 error page."
-#~ msgstr ""
-#~ "Tapi sebelum menghapus, pastikan Anda mengupdate semua link yang merujuk "
-#~ "ke halaman tersebut. Dengan demikian, pelanggan Anda tidak akan menemui "
-#~ "halaman error 404 yang tidak disukai."
-
-#~ msgid ""
-#~ "By Crafting unique and compelling brand identities that leave a lasting "
-#~ "impact."
-#~ msgstr ""
-#~ "Dengan Membuat identitas brand yang unik dan menarik yang meninggalkan "
-#~ "kenangan yang kuat."
-
-#~ msgid "Carousel indicator"
-#~ msgstr "Indikator carousel"
-
-#~ msgid "Choose"
-#~ msgstr "Pilih"
-
-#~ msgid "Click here to go back to block tab."
-#~ msgstr "Klik di sini untuk kembali ke tab blok."
-
-#~ msgid "Click on the <b>%s</b> building block."
-#~ msgstr "Klik pada blok penyusun <b>%s</b>."
-
-#~ msgid "Click on the <b>%s</b> category."
-#~ msgstr "Klik pada kategori <b>%s</b>."
-
-#~ msgid "Clients"
-#~ msgstr "Klien"
-
-#~ msgid "Coming Soon"
-#~ msgstr "Hadir Sebentar Lagi"
-
-#~ msgid "Configuring your %s."
-#~ msgstr "Mengonfigurasi %s Anda."
-
-#~ msgid "Consulting"
-#~ msgstr "Konsultansi"
-
-#~ msgid ""
-#~ "Contact us today to embark on your path to a healthier, more vibrant you. "
-#~ "Your fitness journey begins here."
-#~ msgstr ""
-#~ "Hubungi kami hari ini untuk mulai perjalan Anda menjadi diri Anda yang "
-#~ "lebih sehat dan bersemangat. Fitness journey Anda dimulai di sini."
-
-#~ msgid "Crafting Your Digital Success Story"
-#~ msgstr "Buat Cerita Sukses Digital Anda"
-
-#~ msgid "Crystal Clear Sound"
-#~ msgstr "Suara Sebening Berlian"
-
-#~ msgid "Custom Text"
-#~ msgstr "Teks Kustom"
-
-#~ msgid "Designed to provide an immersive audio experience on the go."
-#~ msgstr ""
-#~ "Dirancang untuk menyediakan pengalaman audio yang mendalam dari awal."
-
-#~ msgid "Detect"
-#~ msgstr "Deteksi"
-
-#~ msgid "Digital Consulting Expertise"
-#~ msgstr "Keahlian Konsultasi Digital"
-
-#~ msgid "Discover New <strong>Opportunities</strong>"
-#~ msgstr "Temukan <strong>Opportunity</strong> Baru"
-
-#~ msgid "Discover Our Univers"
-#~ msgstr "Temukan Semesta Kami"
-
-#~ msgid ""
-#~ "Discover our comprehensive marketing service designed to amplify your "
-#~ "brand's reach and impact."
-#~ msgstr ""
-#~ "Temukan layanan marketing komprehensif kami yang dirancang untuk "
-#~ "memperkuat jangkauan dan dampak brand Anda."
-
-#~ msgid "Drag the <b>%s</b> block and drop it at the bottom of the page."
-#~ msgstr "Drag and drop blok <b>%s</b> di bagian bawah halaman."
-
-#~ msgid "EchoTunes Wireless Earbuds"
-#~ msgstr "EchoTunes Wireless Earbuds"
-
-#~ msgid ""
-#~ "EchoTunes comes with customizable ear tip sizes that provide a secure and "
-#~ "comfortable fit."
-#~ msgstr ""
-#~ "EchoTune hadir dengan ukuran ujung telinga yang dapat di kustom yang "
-#~ "menyediakan pengalaman yang aman dan nyaman."
-
-#~ msgid "Elevate Your Audio Journey Today"
-#~ msgstr "Elevate Your Audio Journey Today"
-
-#~ msgid "Elevate Your Brand With Us"
-#~ msgstr "Elevate Your Brand With Us"
-
-#~ msgid ""
-#~ "Embark on a journey through time as we share the story of our humble "
-#~ "beginnings. What started as a simple idea in a garage has evolved into an "
-#~ "innovative force in the industry."
-#~ msgstr ""
-#~ "Mulai perjalanan melalui waktu selagi kita menceritakan perjalanan kami "
-#~ "yang dimulai dari bawah. Apa yang awalnya dimulai sebagai ide sederhana "
-#~ "di garasi telah berevolusi menjadi tenaga inovatif di industri ini."
-
-#~ msgid ""
-#~ "Empowering your business through strategic digital insights and expertise."
-#~ msgstr ""
-#~ "Memperkuat bisnis Anda melalui insight dan keahlian digital strategis."
-
-#~ msgid "Enabling your %s."
-#~ msgstr "Mengaktifkan %s Anda."
-
-#~ msgid "Enhance Your <strong>Experience</strong>"
-#~ msgstr "Enhance Your <strong>Experience</strong>"
-
-#~ msgid "Every Friday From 6PM to 7PM !"
-#~ msgstr "Setiap Jumat Dari 6PM sampai 7PM!"
-
-#~ msgid ""
-#~ "Experience a digital transformation like never before with our range of "
-#~ "innovative solutions, designed to illuminate your brand's potential."
-#~ msgstr ""
-#~ "Rasakan transformasi digital seperti yang belum pernah terjadi sebelumnya "
-#~ "dengan rangkaian solusi inovatif kami, yang dirancang untuk menerangi "
-#~ "potensi merek Anda."
-
-#~ msgid ""
-#~ "Experience the power of our software without breaking the bank – choose a "
-#~ "plan that suits you best and start unlocking its full potential today."
-#~ msgstr ""
-#~ "Rasakan kekuatan perangkat lunak kami tanpa membuat Anda miskin – pilih "
-#~ "paket yang paling sesuai dengan Anda dan mulai ungkap potensi Anda secara "
-#~ "penuh hari ini juga"
-
-#~ msgid "Experienced fullstack developer."
-#~ msgstr "Developer fullstack berpengalaman"
-
-#~ msgid ""
-#~ "Experienced in effective project management, adept at leading cross-"
-#~ "functional teams and delivering successful outcomes with a strategic "
-#~ "approach."
-#~ msgstr ""
-#~ "Berpengalaman dalam manajemen project secara efektif, mahir dalam "
-#~ "memimpin tim lintas fungsi serta memberikan hasil yang baik dengan "
-#~ "pendekatan strategis."
-
-#~ msgid ""
-#~ "Explore our captivating gallery, a visual journey showcasing our finest "
-#~ "work and creative projects. Immerse yourself in a collection of images "
-#~ "that capture the essence of our craftsmanship, innovation, and dedication "
-#~ "to excellence."
-#~ msgstr ""
-#~ "Jelajahi galeri memukau kami, suatu perjalanan visual yang memamerkan "
-#~ "karya terbaik serta project-project kreatif kami. Saksikan koleksi gambar "
-#~ "kami yang menangkap esensi keahlian, inovasi, dan dedikasi kami terhadap "
-#~ "keunggulan."
-
-#~ msgid ""
-#~ "Founder and chief visionary, Tony is the driving force behind the "
-#~ "company. He loves to keep his hands full by participating in the "
-#~ "development of the software, marketing, and customer experience "
-#~ "strategies."
-#~ msgstr ""
-#~ "Pendiri dan visioner utama, Tony adalah tenaga penggerak di belakang "
-#~ "perusahaan. Ia suka menyibukkan diri dengan berpartisipasi di development "
-#~ "software, marketing, dan strategi customer experience."
-
-#~ msgid ""
-#~ "Founder, Tony is the driving force behind the company. He loves to keep "
-#~ "his hands full by participating in the development of the software, "
-#~ "marketing, and UX strategies."
-#~ msgstr ""
-#~ "Sebagai Pendiri, Tony adalah tenaga penggerak di belakang perusahaan. Ia "
-#~ "suka menyibukkan diri dengan berpartisipasi di development software, "
-#~ "marketing, dan strategi UX."
-
-#~ msgid ""
-#~ "Founder, Tony is the driving force behind the company. He loves to keep "
-#~ "his hands full by participating in the development of the software, "
-#~ "marketing, and customer experience."
-#~ msgstr ""
-#~ "Sebagai Pendiri, Tony adalah tenaga penggerak di belakang perusahaan. Ia "
-#~ "suka menyibukkan diri dengan berpartisipasi di development software, "
-#~ "marketing, dan strategi customer experience."
-
-#~ msgid ""
-#~ "From SEO to social media, we create campaigns that not only get you "
-#~ "noticed but also drive engagement and conversions."
-#~ msgstr ""
-#~ "Dari SEO sampai sosmed, kami membuat kampanye yang tidak hanya dapat Anda "
-#~ "lihat tapi yang juga mendorong engagement dan percakapan."
-
-#~ msgid ""
-#~ "From revitalizing your visual identity to realigning your messaging for "
-#~ "the digital landscape, we'll guide you through a strategic process that "
-#~ "ensures your brand remains relevant and resonates with your audience."
-#~ msgstr ""
-#~ "Dari merevitalisasi identitas visual Anda hingga menyesuaikan ulang pesan "
-#~ "Anda di dunia digital, kami akan memandu Anda melalui proses strategis "
-#~ "yang memastikan merek Anda tetap relevan dan bergaung dengan audiens Anda."
-
-#~ msgid "Frontend"
-#~ msgstr "Frontend"
-
-#~ msgid "Go to the Theme tab"
-#~ msgstr "Pergi ke tab Tema"
-
-#~ msgid "Good job! It's time to <b>Save</b> your work."
-#~ msgstr "Good job! Sekarang waktunya untuk <b>Simpan</b> pekerjaan Anda."
-
-#~ msgid ""
-#~ "Great stories are <b>for everyone</b> even when only written <b>for just "
-#~ "one person</b>. If you try to write with a wide, general audience in "
-#~ "mind, your story will sound fake and lack emotion. No one will be "
-#~ "interested. Write for one person. If it’s genuine for the one, it’s "
-#~ "genuine for the rest."
-#~ msgstr ""
-#~ "Cerita yang hebat adalah untuk <b>semua orang</b> bahkan bila mereka "
-#~ "hanya ditulis <b>untuk satu orang saja</b>. Jika Anda mencoba untuk "
-#~ "menulis bagi audiens yang luas, cerita Anda akan terlihat palsu dan "
-#~ "hampa. Tidak akan ada yang tertarik membaca. Tulislah untuk satu orang. "
-#~ "Jika terasa tulus untuk satu orang, akan terasa tulus untuk siapapun juga."
-
-#~ msgid ""
-#~ "Great stories have a <b>personality</b>. Consider telling a great story "
-#~ "that provides personality. Writing a story with personality for potential "
-#~ "clients will assist with making a relationship connection. This shows up "
-#~ "in small quirks like word choices or phrases. Write from your point of "
-#~ "view, not from someone else's experience."
-#~ msgstr ""
-#~ "Cerita yang hebat memiliki <b>karakter</b>. Coba buat cerita hebat yang "
-#~ "memiliki karakter, karena membuat cerita hebat untuk klien akan membantu "
-#~ "menguatkan hubungan kerja. Karakter dapat muncul pada keunikan kecil "
-#~ "seperti pilihan kata atau frasa. Tulislah dari sudut pandang Anda, bukan "
-#~ "dari lensa pengalaman orang lain."
-
-#~ msgid "Growth Rate"
-#~ msgstr "Tingkat Pertumbuhan"
-
-#~ msgid "Happy Hour"
-#~ msgstr "Happy Hour"
-
-#~ msgid "Hello, I'm Tony Fred"
-#~ msgstr "Halo, Saya Tony Fred"
-
-#~ msgid ""
-#~ "I'm a fullstack developer with a background in management. My analytical "
-#~ "skills, coupled with effective communication, enable me to lead cross-"
-#~ "functional teams to success."
-#~ msgstr ""
-#~ "Saya adalah developer fullstack dengan latar belakang di manajemen. "
-#~ "Ketrampilan analitik saya, digabung dengan komunikasi efektif, "
-#~ "memungkinkan saya untuk memimpin tim lintas fungsi menuju kesuksesan."
-
-#~ msgid "Installing your %s."
-#~ msgstr "Menginstal %s Anda."
-
-#~ msgid "Integrating your %s."
-#~ msgstr "Mengintegrasikan %s Anda."
-
-#~ msgid "Intuitive Touch Controls"
-#~ msgstr "Kontrol Sentuhan Intuitif"
-
-#~ msgid ""
-#~ "It's time to elevate your fitness journey with coaching that's as unique "
-#~ "as you are. Choose your path, embrace the guidance, and transform your "
-#~ "life."
-#~ msgstr ""
-#~ "Waktunya meningkatkan fitness journey Anda dengan coach yang seunik diri "
-#~ "Anda. Pilih jalan Anda, ikuti panduannya, dan ubah hidup Anda."
-
-#~ msgid ""
-#~ "Join us for a remarkable dining experience that blends exquisite flavors "
-#~ "with a warm ambiance."
-#~ msgstr ""
-#~ "Bergabunglah dengan kami dalam pengalaman makan yang luar biasa yang "
-#~ "menyatukan cita rasa luar biasa dengan suasana yang hangat."
-
-#~ msgid "Landing Pages"
-#~ msgstr "Landing Page"
-
-#~ msgid ""
-#~ "Let's collaborate to create innovative solutions that stand out in the "
-#~ "digital landscape. Reach out today and let's build something "
-#~ "extraordinary together."
-#~ msgstr ""
-#~ "Mari berkolaborasi untuk membuat solusi inovatif yang menonjol di dunia "
-#~ "digital. Hubungi kami hari ini dan mari bersama-sama kita bangun sesuatu "
-#~ "yang luar biasa."
-
-#~ msgid "Let's do it"
-#~ msgstr "Ayo lakukan"
-
-#~ msgid ""
-#~ "Let's turn your vision into reality. Contact us today to set your brand "
-#~ "on the path to digital excellence with us."
-#~ msgstr ""
-#~ "Mari ubah visi Anda menjadi kenyataan. Hubungi kami hari ini untuk "
-#~ "menetapkan brand Anda di awal perjalanan menuju keunggulan digital Anda "
-#~ "dengan kami."
-
-#~ msgid "Management"
-#~ msgstr "Manajemen"
-
-#~ msgid "Marketing"
-#~ msgstr "Pemasaran"
-
-#~ msgid ""
-#~ "Mastering frontend craftsmanship with expertise in HTML, CSS, and "
-#~ "JavaScript to craft captivating and responsive user experiences."
-#~ msgstr ""
-#~ "Menguasai ketrampilan frontend dengan keahlian dalam HTML, CSS, dan "
-#~ "JavaScript untuk membuat pengalaman user yang memukau dan responsif."
-
-#~ msgid "Mediterranean buffet of starters, main dishes and desserts"
-#~ msgstr "Buffet mediterranean dari starter, hidangan utama dan penutup"
-
-#~ msgid "Meet The Team"
-#~ msgstr "Meet The Team"
-
-#~ msgid "Menu One"
-#~ msgstr "Menu Satu"
-
-#~ msgid "Menu Two"
-#~ msgstr "Menu Dua"
-
-#~ msgid ""
-#~ "Mich loves taking on challenges. With his multi-year experience as "
-#~ "Commercial Director in the software industry, Mich has helped the company "
-#~ "to get where it is today."
-#~ msgstr ""
-#~ "Mich suka menerima tantangan. Menggunakan pengalamannya sebagai Direktur "
-#~ "Komersil di industri software, Mich telah membantu perusahaan mencapai "
-#~ "posisinya saat ini."
-
-#~ msgid "Multi Website Published Mixin"
-#~ msgstr "Multi Website Mixin yang Dipublikasikan"
-
-#~ msgid "My Skills"
-#~ msgstr "Ketrampilan-Ketrampilan Saya"
-
-#~ msgid "Nutritional Guidance"
-#~ msgstr "Panduan Nutrisi"
-
-#~ msgid "OR"
-#~ msgstr "ATAU"
-
-#~ msgid "On-the-Go Charging"
-#~ msgstr "Charging Dalam Perjalanan"
-
-#~ msgid "Our Approach"
-#~ msgstr "Pendekatan Kami"
-
-#~ msgid ""
-#~ "Our Coaching combines personalized fitness plans with mindfulness "
-#~ "practices, ensuring you achieve harmony in your body and peace in your "
-#~ "mind."
-#~ msgstr ""
-#~ "Coaching kami menggabungkan rencana fitness yang pribadi dengan latihan "
-#~ "mindfulness, memastikan Anda meraih keharmonisan badan dan keadamaian "
-#~ "pikiran Anda."
-
-#~ msgid "Our Goals"
-#~ msgstr "Tujuan Kami"
-
-#~ msgid "Our Menus"
-#~ msgstr "Menu Kami"
-
-#~ msgid "Our Mission"
-#~ msgstr "Misi Kami"
-
-#~ msgid "Our Offer"
-#~ msgstr "Tawaran Kami"
-
-#~ msgid "Our Offices"
-#~ msgstr "Kantor Kami"
-
-#~ msgid "Our Story"
-#~ msgstr "Kisah Kami"
-
-#~ msgid "Our Values"
-#~ msgstr "Value Kami"
-
-#~ msgid ""
-#~ "Our experienced fitness coaches design workouts that align with your "
-#~ "goals, fitness level, and preferences."
-#~ msgstr ""
-#~ "Coach fitness berpengalaman kami merancang olahraga yang sesuai dengan "
-#~ "tujuan, tingkat fitness, dan preferensi Anda."
-
-#~ msgid ""
-#~ "Our mission is to create transformative experiences and foster growth, "
-#~ "driven by a relentless pursuit of innovation and a commitment to "
-#~ "exceeding expectations."
-#~ msgstr ""
-#~ "Misi kami adalah untuk membuat pengalaman transformatif dan mendorong "
-#~ "pertumbuhan, berkat hasrat yang tidak kenal lelah untuk terus berinovasi "
-#~ "dan komitmen kami dalam melampaui ekspektasi."
-
-#~ msgid ""
-#~ "Our seasoned consultants provide tailored guidance, leveraging their deep "
-#~ "industry knowledge to analyze your current strategies, identify "
-#~ "opportunities, and formulate data-driven recommendations."
-#~ msgstr ""
-#~ "Konsultan berpengalaman kami menyediakan pedoman yang sesuai untuk Anda, "
-#~ "menggunakan pengetahuan industri yang mendalam untuk menganalisis "
-#~ "strategi Anda saat ini, mengidentifikasi kesempatan, dan merumuskan saran "
-#~ "yang berdasarkan data."
-
-#~ msgid ""
-#~ "Our software plans are designed to cater to a variety of needs, ensuring "
-#~ "that you find the perfect fit for your requirements. From individual "
-#~ "users to businesses of all sizes, we offer pricing options that provide "
-#~ "exceptional value without compromising on features or performance."
-#~ msgstr ""
-#~ "Rencana software kami dirancang untuk melayani beragam macam kebutuhan, "
-#~ "memastikan Anda mendapatkan pilihan terbaik untuk persyaratan Anda. Dari "
-#~ "user individu sampai bisnis dengan semua ukuran, kami menyediakan opsi "
-#~ "pembayaran yang menyediakan manfaat luar biasa tanpa memotong fitur atau "
-#~ "performa yang ditawarkan."
-
-#~ msgid ""
-#~ "Our values shape our culture, influence our decisions, and guide us in "
-#~ "providing exceptional service. They reflect our dedication to integrity, "
-#~ "collaboration, and client satisfaction."
-#~ msgstr ""
-#~ "Value kami membentuk kultur kami, memengaruhi keputusan kami, dan memandu "
-#~ "kami dalam menyediakan layanan yang luar biasa. Mereka mencerminkan "
-#~ "dedikasi kami terhadap integritas, kolaborasi, dan kepuasan klien."
-
-#~ msgid "Personalized Fitness"
-#~ msgstr "Fitness yang Dipersonalisasikan"
-
-#~ msgid "Personalized Workouts"
-#~ msgstr "Olahraga yang Dipersonalisasikan"
-
-#~ msgid "Pricing Plans"
-#~ msgstr "Paket Harga"
-
-#~ msgid ""
-#~ "Proficient in backend development, specializing in Python, Django, and "
-#~ "database management to create efficient and scalable solutions."
-#~ msgstr ""
-#~ "Ahli dalam development backend, spesialis dalam Python, Django, dan "
-#~ "manajemen database untuk membuat solusi yang efisien dan dapat "
-#~ "disesuaikan."
-
-#~ msgid "Progress Tracking"
-#~ msgstr "Tracking Progress"
-
-#~ msgid "Public User"
-#~ msgstr "Pengguna Umum"
-
-#~ msgid "Punycode Domain"
-#~ msgstr "Punycode Domain"
-
-#~ msgid "Questions?"
-#~ msgstr "Pertanyaan?"
-
-#~ msgid "Ready to Embrace Your Fitness Journey?"
-#~ msgstr "Ready to Embrace Your Fitness Journey?"
-
-#~ msgid "Ready to bring your digital vision to life?"
-#~ msgstr "Siap menghidupkan visi digital Anda?"
-
-#~ msgid "Ready to embark on a journey of digital transformation?"
-#~ msgstr "Siap memulai perjalanan transformasi digital?"
-
-#~ msgid ""
-#~ "Ready to embark on your auditory adventure? Order your EchoTunes Wireless "
-#~ "Earbuds today and let the symphony begin."
-#~ msgstr ""
-#~ "Ready to embark on your auditory adventure? Pesan EchoTunes Wireless Anda "
-#~ "dan dengarkan simfoni musik hari ini juga."
-
-#~ msgid "Ready to make these web pages disappear into thin air? Are you sure?"
-#~ msgstr "Siap untuk membuat halaman website ini hilang? Apakah Anda yakin?"
-
-#~ msgid "Ready to make this web page disappear into thin air? Are you sure?"
-#~ msgstr "Siap untuk membuat halaman website ini hilang? Apakah Anda yakin?"
-
-#~ msgid "Rebranding"
-#~ msgstr "Rebrand"
-
-#~ msgid "Record Rule"
-#~ msgstr "Peraturan Pencatatan"
-
-#~ msgid "Secure and Comfortable Fit"
-#~ msgstr "Secure and Comfortable Fit"
-
-#~ msgid "Setting up your %s."
-#~ msgstr "Menyiapkan %s Anda."
-
-#~ msgid ""
-#~ "Step into our past and witness the transformation of a simple idea into "
-#~ "an innovative force. Our journey, born in a garage, reflects the power of "
-#~ "passion and hard work."
-#~ msgstr ""
-#~ "Melangkah ke masa lalu dan saksikan transformasi ide sederhana menjadi "
-#~ "tenaga inovatif. Perjalanan kami, dimulai dari garasi, mencerminkan "
-#~ "kekuatan passion dan kerja keras."
-
-#~ msgid "Strategic Marketing Solutions"
-#~ msgstr "Solusi Strategis Marketing"
-
-#~ msgid "Strength Training:"
-#~ msgstr "Latihan Kekuatan:"
-
-#~ msgid "Team spotlight"
-#~ msgstr "Spotlight ti"
-
-#~ msgid ""
-#~ "The compact charging case offers convenient on-the-go charging with a "
-#~ "battery life that lasts up to 17h, you can enjoy your favorite tunes "
-#~ "without interruption."
-#~ msgstr ""
-#~ "Compact charging case menawarkan charging dalam perjalanan dengan daya "
-#~ "tahan baterai sampai dengan 17jam, Anda dapat menikmati lagu favorit Anda "
-#~ "tanpa gangguan."
-
-#~ msgid ""
-#~ "This coaching program offers specialized strength-focused workouts, "
-#~ "nutrition guidance, and expert coaching. Elevate your fitness level and "
-#~ "achieve feats you never thought possible."
-#~ msgstr ""
-#~ "Program coaching ini menawarkan workout yang terfokus ke kekuatan, "
-#~ "panduan nutrisi, dan coaching ahli. Tingkatkan fitness level Anda dan "
-#~ "raih pencapaian yang Anda sebelumnya rasa tidak mungkin."
-
-#~ msgid "To what purpose?"
-#~ msgstr "Apa tujuannya?"
-
-#~ msgid "Transform Your Brand"
-#~ msgstr "Transform Your Brand"
-
-#~ msgid "Vegetable Salad, Beef Burger and Mango Ice Cream"
-#~ msgstr "Vegetable Salad, Beef Burger and Mango Ice Cream"
-
-#~ msgid "View more themes"
-#~ msgstr "Lihat lebih banyak tema"
-
-#~ msgid "We Are Coming Soon"
-#~ msgstr "We Are Coming Soon"
-
-#~ msgid "We Are Down for Maintenance"
-#~ msgstr "Kami Tutup Sementara untuk Maintenance"
-
-#~ msgid ""
-#~ "We believe that every fitness journey is unique. Our approach begins with "
-#~ "understanding your fitness aspirations, your current lifestyle, and any "
-#~ "challenges you face."
-#~ msgstr ""
-#~ "Kami percaya bahwa setiap fitness journey itu unik. Pendekatan kami "
-#~ "dimulai dengan memahami aspirasi fitness Anda, gaya hidup Anda saat ini, "
-#~ "dan tantangan apapun yang Anda hadapi."
-
-#~ msgid "We found these links:"
-#~ msgstr "Kami menemukan link-link berikut:"
-
-#~ msgid ""
-#~ "We monitor your progress meticulously, adjusting your plan as needed to "
-#~ "ensure continuous improvement and results."
-#~ msgstr ""
-#~ "Kami memonitor progress Anda dengan teliti, menyesuaikan rencana sesuai "
-#~ "kebutuhan untuk memastikan perkembangan dan hasil yang terus menerus."
-
-#~ msgid ""
-#~ "We're driven by the aspiration to redefine industry standards, to exceed "
-#~ "the expectations of our clients, and to foster a culture of continuous "
-#~ "growth."
-#~ msgstr ""
-#~ "Kita didorong oleh aspirasi untuk mendefinisikan ulang standar industri, "
-#~ "untuk melampaui ekspektasi klien kami, dan untuk membuat kultur "
-#~ "pertumbuhan terus menerus."
-
-#~ msgid "Website Domain should be unique."
-#~ msgstr "Domain Website harus unik."
-
-#~ msgid "Weight Loss Transformation"
-#~ msgstr "Weight Loss Transformation"
-
-#~ msgid ""
-#~ "Welcome to our comprehensive range of Tailored Fitness Coaching Services, "
-#~ "with personalized workouts, customized nutrition plans, and unwavering "
-#~ "support, we're committed to helping you achieve lasting results that "
-#~ "align with your aspirations."
-#~ msgstr ""
-#~ "Selamat datang ke rentang komprehensif Layanan Tailored Fitness Coaching "
-#~ "kami, dengan workout yang dapat disesuaikan, rencana nutrisi yang kustom, "
-#~ "dan bantuan tanpa henti, kami berkomitmen untuk membantu Anda mencapai "
-#~ "hasil yang berkelanjutkan yang selaras dengan aspirasi Anda."
-
-#~ msgid "Wellness Coaching"
-#~ msgstr "Wellness Coaching"
-
-#~ msgid "What Makes Me Proud"
-#~ msgstr "Apa Yang Membuat Saya Bangga"
-
-#~ msgid "Wireless Freedom"
-#~ msgstr "Kebebasan Wireless"
-
-#~ msgid ""
-#~ "With personalized fitness plans, tailored nutrition guidance, and "
-#~ "consistent support, you'll shed unwanted pounds while building healthy "
-#~ "habits that last."
-#~ msgstr ""
-#~ "Dengan rencana fitness pribadi, panduan nutrisi yang disesuaikan, dan "
-#~ "bantuan konsisten, Anda akan mengikis kilogram-kilogram yang tidak "
-#~ "diinginkan selagi membangun kebiasaan sehat yang akan bertahan lama."
-
-#~ msgid ""
-#~ "Your brand is your story. We help you tell it through cohesive visual "
-#~ "identity and messaging that resonates with your audience."
-#~ msgstr ""
-#~ "Brand Anda adalah cerita Anda. Kami membantu Anda menceritakannya melalui "
-#~ "identitas visual yang kohesif dan bergaung dengan audiens Anda."
-
-#~ msgid "a new image"
-#~ msgstr "gambar baru"
-
-#~ msgid "blog"
-#~ msgstr "blog"
-
-#~ msgid "develop the brand"
-#~ msgstr "mengembangkan brand"
-
-#~ msgid "e-learning platform"
-#~ msgstr "platform e-learning"
-
-#~ msgid "e.g. /my-awesome-page"
-#~ msgstr "e.g. /my-awesome-page"
-
-#~ msgid "e.g. /your-website-page"
-#~ msgstr "contoh. /halaman-website-Anda"
-
-#~ msgid "forum"
-#~ msgstr "foru"
-
-#~ msgid "get leads"
-#~ msgstr "mendapatkan lead"
-
-#~ msgid "inform customers"
-#~ msgstr "menginformasikan pelanggan"
-
-#~ msgid "online appointment system"
-#~ msgstr "sistem appointment online"
-
-#~ msgid "online store"
-#~ msgstr "toko online"
-
-#~ msgid "perfect website?"
-#~ msgstr "website sempurna?"
-
-#~ msgid "recruitment platform"
-#~ msgstr "platform rekrutmen"
-
-#~ msgid "schedule appointments"
-#~ msgstr "menjadwalkan appointment"
-
-#~ msgid "sell more"
-#~ msgstr "meningkatkan penjualan"
-
-#~ msgid ""
-#~ "<span class=\"pe-1\">We use cookies to provide you a better user "
-#~ "experience on this website.</span>\n"
-#~ "                                            <a href=\"/cookie-policy\" "
-#~ "class=\"o_cookies_bar_text_policy btn btn-link btn-sm px-0 "
-#~ "o_translate_inline\">Cookie Policy</a>"
-#~ msgstr ""
-#~ "<span class=\"pe-1\">Kami menggunakan cookies untuk menyediakan Anda "
-#~ "pengalaman user yang lebih baik di website ini.</span>\n"
-#~ "                                            <a href=\"/cookie-policy\" "
-#~ "class=\"o_cookies_bar_text_policy btn btn-link btn-sm px-0 "
-#~ "o_translate_inline\">Kebijakan Cookie</a>"
-
-#~ msgid "The language of the keyword and related keywords."
-#~ msgstr "Bahasa untuk keyword dan keyword terkait."
-
-#~ msgid "Translate the whole content with AI"
-#~ msgstr "Terjemahkan seluruh konten dengan AI"
-
-#~ msgid "Google Analytics"
-#~ msgstr "Google Analytics"
-
-#~ msgid "How to get my Measurement ID"
-#~ msgstr "Bagaimana cara mendapatkan Measurement ID saya"
-
-#~ msgid "Measurement ID or Tag"
-#~ msgstr "ID atau Tag Pengukuran"
-
-#~ msgid "Track visits using Google Analytics or Google Tag Manager"
-#~ msgstr ""
-#~ "Melacak kunjungan menggunakan Google Analytics atau Google Tag Manager"
-
-#~ msgid "UTM Campaign"
-#~ msgstr "Kampanye UTM"
-
-#~ msgid "UTM Medium"
-#~ msgstr "Medium UTM"
-
-#~ msgid "UTM Source"
-#~ msgstr "Sumber UTM"
-
-#~ msgid "Add predefined error message"
-#~ msgstr "Tambahkan pesan error yang didefinisikan sebelumnya"

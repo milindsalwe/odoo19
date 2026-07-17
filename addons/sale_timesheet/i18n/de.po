@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:40+0000\n"
 "PO-Revision-Date: 2026-06-20 01:50+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: German <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,28 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale_timesheet
+#: model:ir.module.module,description:base.module_sale_timesheet
+msgid ""
+"\n"
+"Allows to sell timesheets in your sales order\n"
+"=============================================\n"
+"\n"
+"This module set the right product on all timesheet lines\n"
+"according to the order/contract you work on. This allows to\n"
+"have real delivered quantities in sales orders.\n"
+msgstr ""
+
+#. module: sale_timesheet
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet
+msgid "Sales Timesheet"
+msgstr ""
+
+#. module: sale_timesheet
+#: model:ir.module.module,summary:base.module_sale_timesheet
+msgid "Sell based on timesheets"
+msgstr ""
 
 #. module: sale_timesheet
 #. odoo-python
@@ -1727,25 +1749,3 @@ msgstr "der verkauften Stunden."
 #: code:addons/sale_timesheet/models/account_move.py:0
 msgid "project_id"
 msgstr "project_id"
-
-#~ msgid "remaining"
-#~ msgstr "verbleibend"
-
-#~ msgid ""
-#~ "<span class=\"text-muted\">Timesheets without a sales order item are "
-#~ "reported as</span>"
-#~ msgstr ""
-#~ "<span class=\"text-muted\">Zeiterfassungen ohne Verkaufsauftragsposition "
-#~ "werden gemeldet als</span>"
-
-#~ msgid "- Timesheet product"
-#~ msgstr "- Zeiterfassungsprodukt"
-
-#~ msgid "Revenues (Time & Material)"
-#~ msgstr "Einnahmen (Zeit & Material)"
-
-#~ msgid "S0001"
-#~ msgstr "S0001"
-
-#~ msgid "Timesheets for the"
-#~ msgstr "Zeiterfassungen für"

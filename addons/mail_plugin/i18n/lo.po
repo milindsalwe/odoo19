@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.2a1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-04 18:35+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-19 23:59+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Lao <https://translate.odoo.com/projects/odoo-master/"
@@ -18,6 +18,23 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mail_plugin
+#: model:ir.module.module,summary:base.module_mail_plugin
+msgid "Allows integration with mail plugins."
+msgstr ""
+
+#. module: mail_plugin
+#: model:ir.module.module,description:base.module_mail_plugin
+msgid ""
+"Integrate Odoo with your mailbox, get information about contacts directly "
+"inside your mailbox, log content of emails as internal notes"
+msgstr ""
+
+#. module: mail_plugin
+#: model:ir.module.module,shortdesc:base.module_mail_plugin
+msgid "Mail Plugin"
+msgstr ""
 
 #. module: mail_plugin
 #. odoo-python
@@ -32,8 +49,8 @@ msgstr ""
 msgid ""
 "Access Error: Only Internal Users can link their inboxes to this database."
 msgstr ""
-"ຂໍ້ຜິດພາດໃນການເຂົ້າເຖິງ: ສະເພາະຜູ້ໃຊ້ພາຍໃນເທົ່ານັ້ນທີ່ສາມາດເຊື່ອມຕໍ່ກ່ອງຈົດໝາຍຂອງພວກເຂົາເຂົ້າກັບຖານຂໍ້ມູນ"
-"ນີ້ໄດ້."
+"ຂໍ້ຜິດພາດໃນການເຂົ້າເຖິງ: "
+"ສະເພາະຜູ້ໃຊ້ພາຍໃນເທົ່ານັ້ນທີ່ສາມາດເຊື່ອມຕໍ່ກ່ອງຈົດໝາຍຂອງພວກເຂົາເຂົ້າກັບຖານຂໍ້ມູນນີ້ໄດ້."
 
 #. module: mail_plugin
 #. odoo-javascript
@@ -214,6 +231,12 @@ msgstr ""
 #. module: mail_plugin
 #. odoo-javascript
 #: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "No contact found."
+msgstr ""
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
 #: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
 msgid "No record found."
 msgstr ""
@@ -315,8 +338,7 @@ msgstr "ບໍ່ມີຜູ້ຕິດຕໍ່ນີ້ຢູ່ໃນຖາ
 msgid ""
 "This is your notification address. Search the Contact manually to link this "
 "email to a record."
-msgstr ""
-"ນີ້ແມ່ນທີ່ຢູ່ສຳລັບການແຈ້ງເຕືອນຂອງທ່ານ. ຄົ້ນຫາຜູ້ຕິດຕໍ່ດ້ວຍຕົນເອງເພື່ອເຊື່ອມຕໍ່ອີເມລນີ້ເຂົ້າກັບຂໍ້ມູນບັນທຶກ."
+msgstr "ນີ້ແມ່ນທີ່ຢູ່ສຳລັບການແຈ້ງເຕືອນຂອງທ່ານ. ຄົ້ນຫາຜູ້ຕິດຕໍ່ດ້ວຍຕົນເອງເພື່ອເຊື່ອມຕໍ່ອີເມລນີ້ເຂົ້າກັບຂໍ້ມູນບັນທຶກ."
 
 #. module: mail_plugin
 #: model_terms:digest.tip,tip_description:mail_plugin.digest_tip_mail_plugin

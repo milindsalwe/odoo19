@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-23 22:53+0000\n"
 "Last-Translator: Nusara Boonma <nuboo@odoo.com>\n"
 "Language-Team: Thai <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -31,6 +31,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "สินค้าคงคลัง"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4458,21 +4479,6 @@ msgstr "การกำหนดค่ากฎไม่ถูกต้อง �
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "ปริมาณสินค้าคงคลัง"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "สินค้าคงคลัง"
 
 #. module: stock
 #. odoo-python
@@ -11488,201 +11494,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} คำสั่งในการจัดส่ง (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "เลือกวันที่"
-
-#~ msgid "Location Barcode"
-#~ msgstr "บาร์โค้ดสถานที่"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "แคตตาล็อกสินค้า Mixin"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "ประวัติปริมาณสต็อก"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "ชื่อที่แสดงการสาธิต"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "การส่งมอบที่คาดหวัง:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "หากทำเครื่องหมายที่ช่องนี้ Odoo จะแสดงรายงานการรับโดยอัตโนมัติ "
-#~ "(หากมีการเคลื่อนไหวที่ต้องจัดสรร) เมื่อตรวจสอบความถูกต้อง"
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "ไม่ได้เลือก %s หรือคำสั่งการจัดส่งที่เลือก"
-
-#~ msgid "Print Label"
-#~ msgstr "พิมพ์ฉลาก"
-
-#~ msgid "Reason"
-#~ msgstr "เหตุผล"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "แสดงรายงานการรับเมื่อตรวจสอบความถูกต้อง"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "รายงานการรับสต็อก"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "รายงานนี้ไม่สามารถใช้สำหรับ %s ที่เสร็จสิ้นและยังไม่เสร็จสิ้นในเวลาเดียวกันได้"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr "การจัดการการขนส่ง: จัดระเบียบแพ็คเกจในยานพาหนะหรือผู้ให้บริการของคุณ"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "ใช้รายงานการรับ"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                ไม่สามารถสำรองสินค้าทั้งหมดได้ คลิกที่ปุ่ม "
-#~ "\"ตรวจสอบสินค้าที่มีจำหน่าย\" เพื่อลองสำรองสินค้า"
-
-#~ msgid "Check Availability"
-#~ msgstr "ตรวจสอบความพร้อมจำหน่ายสินค้า"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "คลิกหรือกด Enter เพื่อเพิ่มคำอธิบาย"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "ตัวเชื่อมต่อ DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "ชื่อการส่งคืนเริ่มต้น"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "ที่อยู่และชื่อการสาธิต"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "ตัวเชื่อมต่อ Easypost"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "ตัวเชื่อมต่อ FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "สร้างหมายเลขซีเรียล/ล็อต"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "นำเข้าหมายเลขซีเรียล/ล็อต"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "ไม่มีอะไรให้ตรวจสอบความพร้อม"
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "กรุณาใส่เอกสารนี้ไว้ในพัสดุส่งคืนของคุณ<br/>\n"
-#~ "                                พัสดุของคุณจะต้องส่งไปยังที่อยู่นี้:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "ตัวเชื่อมต่อ Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "ตัวเชื่อมต่อการจัดส่งสินค้า"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "ตัวเชื่อมต่อ Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit Connector"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "ข้อมูลทางเทคนิคที่ใช้ในการคำนวณว่าควรแสดงปุ่ม \"ตรวจสอบความพร้อมจำหน่ายสินค้า\" หรือไม่"
-
-#~ msgid "UPS Connector"
-#~ msgstr "ตัวเชื่อมต่อ UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "ตัวเชื่อมต่อ USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "ข้อความเว็บไซต์"
-
-#~ msgid "Website communication history"
-#~ msgstr "ประวัติการสื่อสารของเว็บไซต์"
-
-#~ msgid "bpost Connector"
-#~ msgstr "ตัวเชื่อมต่อ bpost"
-
-#~ msgid "Demo Product"
-#~ msgstr "สาธิตการใช้งานสินค้า"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "การดำเนินการนำผลิตภัณฑ์ไปยังตำแหน่งกลาง "
-#~ "แต่การดำเนินการนี้เป็นส่วนหนึ่งของห่วงโซ่การดำเนินการที่กำหนดเป้าหมายไปยังตำแหน่งสุดท้าย"
-
-#~ msgid "On hand:"
-#~ msgstr "ในมือ:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "ปริมาณจริง"

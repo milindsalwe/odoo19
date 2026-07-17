@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-19 04:29+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -24,6 +24,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "庫存"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4393,21 +4414,6 @@ msgstr "無效規則配置。以下規則導致出現無限循環：%s"
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "庫存數量"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "庫存"
 
 #. module: stock
 #. odoo-python
@@ -11371,209 +11377,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr "{{ object.company_id.name }} 送貨單 (參照 {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "選擇您的日期"
-
-#~ msgid "Location Barcode"
-#~ msgstr "位置條碼"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "產品目錄混入程式"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "庫存數量歷史"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "模擬顯示名稱"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "調派管理系統"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "預計送貨："
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "如果勾選此復選框，Odoo 將在驗證時自動顯示接收報表 (如果有要分配的移動)."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "沒有選擇 %s 或選擇送貨單"
-
-#~ msgid "Print Label"
-#~ msgstr "列印標籤"
-
-#~ msgid "Reason"
-#~ msgstr "原因"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "在驗證時顯示接收報表"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "入庫報告"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "此報表不能同時用於 %s 已完成和未完成"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr "運輸管理：安排你的車隊或外間承運商運送包裹。"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "使用收貨報表"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                無法預訂全部產品.點選“檢查可用性”按鈕嘗試"
-#~ "預訂產品."
-
-#~ msgid "Check Availability"
-#~ msgstr "檢查可用性"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "按一下此處，或按輸入鍵，以加入描述"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "計算運輸成本並用DHL裝運"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "計算運輸成本並用Easypost裝運"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "計算運費並使用 Envia.com 發貨"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "計算運輸成本並用FedEx裝運"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "計算運輸成本並用Sendcloud裝運"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "使用Shiprocket計算運輸成本及發貨"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "計算運送成本，並以 Starshipit 送貨"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "計算運輸成本並用USPS裝運"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "計算運輸成本並用USPS裝運"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "計算運輸成本並用bpost裝運"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL 快遞連接器"
-
-#~ msgid "Default Return Name"
-#~ msgstr "預設退貨名稱"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "模擬地址及名稱"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost 連接器"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com 連接器"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx連接器"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "產生序號/批次號碼"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "匯入序號/批次"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "沒有東西要檢查可用性."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "請將此文件放在退貨包裹內。<br/>\n"
-#~ "                                退貨包裹必須寄往此地址："
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud 連接器"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "貨運連接器"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket連接器"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit 連接器"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr "用於計算是否應顯示“檢查可用性”按鈕的技術欄位."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS 連接器"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS 連接器"
-
-#~ msgid "Website Messages"
-#~ msgstr "網站資訊"
-
-#~ msgid "Website communication history"
-#~ msgstr "網站溝通記錄"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost 連接器"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "模擬批次/序號"
-
-#~ msgid "Demo Product"
-#~ msgstr "模擬產品"
-
-#~ msgid "Final Location"
-#~ msgstr "最終位置"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr "該操作將產品帶到中期位置。但此操作是針對最終位置的操作鏈的一部份。"
-
-#~ msgid "On hand:"
-#~ msgstr "在庫："
-
-#~ msgid "Real Quantity"
-#~ msgstr "實際數量"

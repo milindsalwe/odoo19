@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:28+0000\n"
 "PO-Revision-Date: 2026-06-21 20:43+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: German <https://translate.odoo.com/projects/odoo-master/mrp/"
@@ -28,6 +28,185 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mrp
+#. odoo-python
+#: code:addons/mrp/models/stock_warehouse.py:0
+#: model:ir.actions.client,name:mrp.action_mrp_display_fullscreen
+#: model:ir.model.fields.selection,name:mrp.selection__stock_picking_type__code__mrp_operation
+#: model:ir.module.module,shortdesc:base.module_mrp
+#: model:ir.ui.menu,name:mrp.menu_mrp_root
+#: model:res.groups.privilege,name:mrp.res_groups_privilege_manufacturing
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_bom_line_view_search
+#: model_terms:ir.ui.view,arch_db:mrp.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:mrp.stock_move_line_view_search
+#: model_terms:ir.ui.view,arch_db:mrp.view_mrp_bom_filter
+msgid "Manufacturing"
+msgstr "Fertigung"
+
+#. module: mrp
+#: model:ir.module.module,summary:base.module_mrp
+msgid "Manufacturing Orders & BOMs"
+msgstr "Fertigungsaufträge & Stücklisten"
+
+#. module: mrp
+#: model:ir.module.module,description:base.module_mrp
+msgid ""
+"Odoo Manufacturing Resource Planning\n"
+"------------------------------------\n"
+"\n"
+"Manage Bill of Materials, plan manufacturing orders, track work orders with "
+"the\n"
+"Odoo <a href=\"https://www.odoo.com/app/manufacturing\">Open Source MRP</a> "
+"app.\n"
+"\n"
+"Get all your assembly or manufacturing operations managed by Odoo. Schedule\n"
+"manufacturing orders and work orders automatically. Review the proposed\n"
+"planning with the smart kanban and gantt views. Use the advanced analytics\n"
+"features to detect bottleneck in resources capacities and inventory "
+"locations.\n"
+"\n"
+"Schedule Manufacturing Orders Efficiently\n"
+"-----------------------------------------\n"
+"\n"
+"Get manufacturing orders and work orders scheduled automatically based on "
+"your\n"
+"procurement rules, quantities forecasted and dependent demand (demand for "
+"this\n"
+"part based on another part consuming it).\n"
+"\n"
+"Define Flexible Master Data\n"
+"---------------------------\n"
+"\n"
+"Get the flexibility to create multi-level bill of materials, optional "
+"routing,\n"
+"version changes and phantom bill of materials. You can use BoM for kits or "
+"for\n"
+"manufacturing orders.\n"
+"\n"
+"Get Flexibility In All Operations\n"
+"---------------------------------\n"
+"\n"
+"Edit manually all proposed operations at any level of the progress. With "
+"Odoo,\n"
+"you will not be frustrated by a rigid system.\n"
+"\n"
+"Schedule Work Orders\n"
+"--------------------\n"
+"\n"
+"Check resources capacities and fix bottlenecks.  Define routings and plan "
+"the\n"
+"working time and capacity of your resources. Quickly identify resource\n"
+"requirements and bottlenecks to ensure your production meets your delivery\n"
+"schedule dates.\n"
+"\n"
+"\n"
+"A Productive User Interface\n"
+"---------------------------\n"
+"\n"
+"Organize manufacturing orders and work orders the way you like it. Process "
+"next\n"
+"orders from the list view, control in the calendar view and edit the "
+"proposed\n"
+"schedule in the Gantt view.\n"
+"\n"
+"\n"
+"Inventory & Manufacturing Analytics\n"
+"-----------------------------------\n"
+"\n"
+"Track the evolution of the stock value, according to the level of "
+"manufacturing\n"
+"activities as they progress in the transformation process.\n"
+"\n"
+"Fully Integrated with Operations\n"
+"--------------------------------\n"
+"\n"
+"Get your manufacturing resource planning accurate with it's full "
+"integration\n"
+"with sales and purchases apps. The accounting integration allows real time\n"
+"accounting valuation and deeper reporting on costs and revenues on your\n"
+"manufacturing operations.\n"
+"\n"
+msgstr ""
+"Odoos Ressourcenplanung für die Fertigung\n"
+"------------------------------------\n"
+"\n"
+"Verwalten Sie Stücklisten, planen Sie Fertigungsaufträge, verfolgen Sie "
+"Arbeitsaufträge mit der\n"
+"Odoo-<a href=\"https://www.odoo.com/app/manufacturing\">Open-Source-MRP</a>-"
+"App.\n"
+"\n"
+"Verwalten Sie alle Ihre Montage- oder Fertigungsvorgänge mit Odoo. Planen "
+"Sie\n"
+"Fertigungs- und Arbeitsaufträge automatisch. Überprüfen Sie die "
+"vorgeschlagene\n"
+"Planung mit den intelligenten Kanban- und Gantt-Ansichten. Nutzen Sie die "
+"erweiterten Analysefunktionen\n"
+"zur Erkennung von Engpässen bei Ressourcenkapazitäten und Lagerorten.\n"
+"\n"
+"Effiziente Planung von Fertigungsaufträgen\n"
+"-----------------------------------------\n"
+"\n"
+"Automatische Einplanung von Fertigungs- und Arbeitsaufträgen auf der "
+"Grundlage Ihrer\n"
+"Beschaffungsregeln, prognostizierten Mengen und abhängigem Bedarf (Bedarf "
+"für ein\n"
+"Teil basierend auf einem anderen Teil, das es erfordert).\n"
+"\n"
+"Flexible Stammdaten definieren\n"
+"---------------------------\n"
+"\n"
+"Sie erhalten die Flexibilität, mehrstufige Stücklisten, optionales Routing,\n"
+"Versionsänderungen und Phantom-Stücklisten zu erstellen. Sie können "
+"Stücklisten für Bausätze oder für\n"
+"Fertigungsaufträge verwenden.\n"
+"\n"
+"Mehr Flexibilität bei allen Vorgängen\n"
+"---------------------------------\n"
+"\n"
+"Bearbeiten Sie manuell alle vorgeschlagenen Vorgänge auf jeder "
+"Bearbeitungsebene. Bei Odoo\n"
+"müssen Sie sich nicht mit einem starren System abfinden.\n"
+"\n"
+"Planen von Arbeitsaufträgen\n"
+"--------------------\n"
+"\n"
+"Überprüfen Sie die Kapazitäten der Ressourcen und beheben Sie Engpässe. "
+"Definieren Sie Arbeitspläne und planen Sie die\n"
+"Arbeitszeiten und Kapazitäten Ihrer Ressourcen. Identifizieren Sie schnell "
+"Ressourcen\n"
+"und Engpässe, um sicherzustellen, dass Sie Ihre Produktion im Einklang mit "
+"Ihren Lieferterminen ist.\n"
+"\n"
+"\n"
+"Eine produktive Benutzeroberfläche\n"
+"---------------------------\n"
+"\n"
+"Organisieren Sie Fertigungs- und Arbeitsaufträge so, wie Sie es wünschen. "
+"Bearbeiten Sie nächste\n"
+"Aufträge in der Listenansicht, navigieren Sie in der Kalenderansicht und "
+"bearbeiten Sie den vorgeschlagenen\n"
+"Zeitplan in der Gantt-Ansicht.\n"
+"\n"
+"\n"
+"Bestands- und Fertigungsanalyse\n"
+"-----------------------------------\n"
+"\n"
+"Verfolgen Sie die Entwicklung des Bestandswerts entsprechend dem Niveau der "
+"Fertigungsaktivitäten\n"
+"im Verlauf des Transformationsprozesses.\n"
+"\n"
+"Vollständig in den Betrieb integriert\n"
+"--------------------------------\n"
+"\n"
+"Sorgen Sie für eine präzise Planung Ihrer Fertigungsressourcen durch die "
+"vollständige Integration\n"
+"mit den Anwendungen für Verkauf und Einkauf. Die Buchhaltungsintegration "
+"ermöglicht\n"
+"buchhalterische Bewertung und tiefere Berichterstattung über Kosten und "
+"Erlöse Ihrer\n"
+"Fertigungsvorgänge in Echtzeit.\n"
+"\n"
 
 #. module: mrp
 #: model:ir.model.fields,help:mrp.field_mrp_production__state
@@ -3629,20 +3808,6 @@ msgstr "Gefertigte Produkte"
 #: model_terms:ir.ui.view,arch_db:mrp.product_template_form_view_bom_button
 msgid "Manufactured in the last 365 days"
 msgstr "Gefertigt in den letzten 365 Tagen"
-
-#. module: mrp
-#. odoo-python
-#: code:addons/mrp/models/stock_warehouse.py:0
-#: model:ir.actions.client,name:mrp.action_mrp_display_fullscreen
-#: model:ir.model.fields.selection,name:mrp.selection__stock_picking_type__code__mrp_operation
-#: model:ir.ui.menu,name:mrp.menu_mrp_root
-#: model:res.groups.privilege,name:mrp.res_groups_privilege_manufacturing
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_bom_line_view_search
-#: model_terms:ir.ui.view,arch_db:mrp.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:mrp.stock_move_line_view_search
-#: model_terms:ir.ui.view,arch_db:mrp.view_mrp_bom_filter
-msgid "Manufacturing"
-msgstr "Fertigung"
 
 #. module: mrp
 #. odoo-javascript
@@ -7510,192 +7675,3 @@ msgstr "tatsächliche Dauer"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "aufgeteilt"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "Zuteilungsbericht für Fertigungsaufträge"
-
-#~ msgid "Create backorder"
-#~ msgstr "Lieferrückstand erstellen"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "MRP-Empfangsbericht"
-
-#~ msgid "No Backorder"
-#~ msgstr "Kein Lieferrückstand"
-
-#~ msgid "Operation Category"
-#~ msgstr "Vorgangskategorie"
-
-#~ msgid "Produce All"
-#~ msgstr "Alles produzieren"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "Mengen einstellen & validieren"
-
-#~ msgid "Show Produce"
-#~ msgstr "Produzieren anzeigen"
-
-#~ msgid "Show Produce All"
-#~ msgstr "„Alles produzieren“ anzeigen"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Bestandsempfangsbericht"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "Technisches Feld zur Prüfung, ob „Alles produzieren“-Schaltfläche "
-#~ "angezeigt werden kann"
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr ""
-#~ "Technisches Feld zum Prüfen, ob die Schaltfläche „Produzieren“ angezeigt "
-#~ "werden kann"
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "Empfangsbericht mit Fertigungsaufträgen verwenden"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr ""
-#~ "Zeigen Sie Produktionsmengen für Kundenaufträge oder andere "
-#~ "Fertigungsaufträge an und ordnen Sie sie zu"
-
-#~ msgid "Check availability"
-#~ msgstr "Verfügbarkeit prüfen"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "Erstellen Sie Abhängigkeiten auf Vorgangsebene, die sowohl die Planung "
-#~ "als auch den Status von Arbeitsaufträgen bei der Bestätigung von "
-#~ "Fertigungsaufträgen beeinflussen. Wenn diese Funktion aktiviert ist und "
-#~ "nichts angegeben wird, geht Odoo davon aus, dass alle Vorgänge "
-#~ "gleichzeitig gestartet werden können."
-
-#~ msgid "Custom Work Order Dependencies"
-#~ msgstr "Abhängigkeiten benutzerdefinierter Arbeitsaufträgen"
-
-#~ msgid "MO Cancelled"
-#~ msgstr "Fertigungsauftrag storniert"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "Fertigungsauftrag bestätigt"
-
-#~ msgid "MO Done"
-#~ msgstr "Fertigungsauftrag erledigt"
-
-#~ msgid "MO Planned"
-#~ msgstr "Fertigungsauftrag geplant"
-
-#~ msgid "MO Progress"
-#~ msgstr "Fortschritt des Fertigungsauftrags"
-
-#~ msgid "MO To Close"
-#~ msgstr "Abzuschließender Fertigungsauftrag"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "Vorgangsabhängigkeiten"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "Legen Sie die Reihenfolge fest, in der Arbeitsaufträge bearbeitet werden "
-#~ "sollen. Aktivieren Sie die Funktion auf der Registerkarte „Sonstiges“ der "
-#~ "einzelnen Stücklisten."
-
-#~ msgid "Show BoM Lines"
-#~ msgstr "Stücklistenzeilen anzeigen"
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr ""
-#~ "Die Anzahl Produkte, die bereits von diesem Arbeitsauftrag bearbeitet "
-#~ "wurden"
-
-#~ msgid "Time Remaining"
-#~ msgstr "Verbleibende Zeit"
-
-#~ msgid "Total To Consume"
-#~ msgstr "Insgesamt zu verbrauchen"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "Demontage: %s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "Vorgangsabhängigkeiten verwenden"
-
-#~ msgid "Website Messages"
-#~ msgstr "Website-Nachrichten"
-
-#~ msgid "Website communication history"
-#~ msgstr "Website-Kommunikationsverlauf"
-
-#~ msgid "days"
-#~ msgstr "Tage"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "Endgültiger Standort aus Beschaffung"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Laden Sie Dateien für Ihr Produkt hoch\n"
-#~ "                    </p><p>\n"
-#~ "                        Verwenden Sie diese Funktion, um Dateien wie "
-#~ "Zeichnungen oder Spezifikationen zu speichern.\n"
-#~ "                    </p>"
-
-#~ msgid "Are you sure you want to Update the Planning ?"
-#~ msgstr "Sind Sie sicher, dass Sie die Planung aktualisieren möchten?"
-
-#~ msgid "Are you sure you want to Update the Work Center Planning ?"
-#~ msgstr ""
-#~ "Sind Sie sicher, dass Sie die Planung des Arbeitsplatzes aktualisieren "
-#~ "möchten?"
-
-#~ msgid "Attachments Count"
-#~ msgstr "Anzahl Anhänge"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "An das Produkt angehängte Dateien."
-
-#~ msgid "Hidden"
-#~ msgstr "Verborgen"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "Ausgeblendet lassen, wenn das Dokument nur im Produktformular zugänglich "
-#~ "ist.\n"
-#~ "Wählen Sie Stückliste, um dieses Dokument als Produktanhang anzuzeigen, "
-#~ "wenn dieses Produkt in einer Stückliste enthalten ist."
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP bei: sichtbar bei"
-
-#~ msgid "Product Attachments"
-#~ msgstr "Produktanhänge"
-
-#~ msgid "Product Document"
-#~ msgstr "Produktdokument"
-
-#~ msgid "Update"
-#~ msgstr "Aktualisieren"
-
-#~ msgid "Update Planning"
-#~ msgstr "Planung aktualisieren"
-
-#~ msgid "Update work center planning"
-#~ msgstr "Planung des Arbeitsplatzes aktualisieren"

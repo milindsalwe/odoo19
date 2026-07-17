@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:25+0000\n"
 "PO-Revision-Date: 2026-06-21 21:05+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,16 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_work_entry
+#: model:ir.module.module,summary:base.module_hr_work_entry
+msgid "Manage work entries"
+msgstr "Ish yozuvlarini yuritish"
+
+#. module: hr_work_entry
+#: model:ir.module.module,shortdesc:base.module_hr_work_entry
+msgid "Work Entries"
+msgstr "Ish yozuvlari"
 
 #. module: hr_work_entry
 #. odoo-python
@@ -99,6 +109,14 @@ msgstr ""
 #: model:hr.work.entry.type,display_code:hr_work_entry.uae_work_entry_type_attendance
 #: model:hr.work.entry.type,display_code:hr_work_entry.us_work_entry_type_attendance
 msgid "A"
+msgstr ""
+
+#. module: hr_work_entry
+#. odoo-python
+#: code:addons/hr_work_entry/models/resource_calendar_attendance.py:0
+msgid ""
+"A working schedule not linked to a company cannot have a country defined on "
+"one of its work entry types."
 msgstr ""
 
 #. module: hr_work_entry
@@ -391,6 +409,11 @@ msgstr ""
 #, fuzzy
 msgid "Breastfeeding Break"
 msgstr "Emizish tanaffusi"
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_thematic_leave_informal_carer
+msgid "CAR"
+msgstr ""
 
 #. module: hr_work_entry
 #: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_non_provided_service_childminders
@@ -842,6 +865,7 @@ msgstr ""
 
 #. module: hr_work_entry
 #: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_economic_unemployment
+#: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_temporary_economic_unemployement_employee
 msgid "ECO"
 msgstr ""
 
@@ -1556,6 +1580,11 @@ msgid "Last Updated on"
 msgstr "Oxirgi yangilangan sana:"
 
 #. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_leave_palliative_care
+msgid "Leave palliative care"
+msgstr ""
+
+#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_ch_swissdec_lesson_wt
 #, fuzzy
 msgid "Lesson Salary"
@@ -2244,6 +2273,11 @@ msgid "Overtime: Week Day"
 msgstr ""
 
 #. module: hr_work_entry
+#: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_leave_palliative_care
+msgid "PAL"
+msgstr ""
+
+#. module: hr_work_entry
 #: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_parental_time_off
 msgid "PAR"
 msgstr ""
@@ -2619,6 +2653,11 @@ msgid "Regular Holiday"
 msgstr ""
 
 #. module: hr_work_entry
+#: model:ir.model.fields,field_description:hr_work_entry.field_hr_work_entry_type__resource_calendar_attendance_ids
+msgid "Resource Calendar Attendance"
+msgstr ""
+
+#. module: hr_work_entry
 #: model:ir.model,name:hr_work_entry.model_resource_calendar_leaves
 #, fuzzy
 msgid "Resource Time Off Detail"
@@ -2706,6 +2745,7 @@ msgstr ""
 #: model:hr.work.entry.type,display_code:hr_work_entry.it_work_entry_type_sick_leave
 #: model:hr.work.entry.type,display_code:hr_work_entry.jo_work_entry_type_sick_leave
 #: model:hr.work.entry.type,display_code:hr_work_entry.ke_work_entry_type_sick_leave
+#: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_senior_time_off
 #: model:hr.work.entry.type,display_code:hr_work_entry.l10n_kw_work_entry_type_sick_leave
 #: model:hr.work.entry.type,display_code:hr_work_entry.lt_work_entry_type_sick_leave
 #: model:hr.work.entry.type,display_code:hr_work_entry.lu_work_entry_type_sick_leave
@@ -2789,6 +2829,11 @@ msgstr ""
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_om_work_entry_type_sdrcl
 msgid "Second Degree Relatives Compassionate Leave"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_senior_time_off
+msgid "Senior Time Off"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3006,6 +3051,11 @@ msgid "Sunday Shift"
 msgstr ""
 
 #. module: hr_work_entry
+#: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_time_credit_not_equated
+msgid "TCN"
+msgstr ""
+
+#. module: hr_work_entry
 #: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_environmental_protection
 msgid "TME"
 msgstr ""
@@ -3080,6 +3130,11 @@ msgstr ""
 msgid ""
 "Technical malfunction in the company or closure of the company for "
 "environmental protection purposes"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_temporary_economic_unemployement_employee
+msgid "Temporary economic unemployment for employee"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3158,6 +3213,27 @@ msgid ""
 msgstr ""
 
 #. module: hr_work_entry
+#. odoo-python
+#: code:addons/hr_work_entry/models/hr_work_entry_type.py:0
+msgid ""
+"The country of the work entry type does not match the country of the "
+"associated resource calendar."
+msgstr ""
+
+#. module: hr_work_entry
+#. odoo-python
+#: code:addons/hr_work_entry/models/resource_calendar_attendance.py:0
+msgid ""
+"The country of the work entry types linked to the attendances must be the "
+"same as the company's country."
+msgstr ""
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_thematic_leave_informal_carer
+msgid "Thematic leave - Leave for informal carer"
+msgstr ""
+
+#. module: hr_work_entry
 #: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__display_code
 #: model:ir.model.fields,help:hr_work_entry.field_resource_calendar_attendance__display_code
 #, fuzzy
@@ -3179,6 +3255,11 @@ msgstr ""
 #: model:ir.actions.act_window,name:hr_work_entry.hr_work_entry_type_action
 #: model:ir.ui.menu,name:hr_work_entry.menu_hr_work_entry_type_view_employee
 msgid "Time Types"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_time_credit_not_equated
+msgid "Time credit not equated"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3578,7 +3659,7 @@ msgstr ""
 
 #. module: hr_work_entry
 #: model:hr.work.entry.type,display_code:hr_work_entry.l10n_be_work_entry_type_youth_time_off
-msgid "YSO"
+msgid "YTO"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3602,7 +3683,7 @@ msgstr "Bir xil xodimni ikki marta kirita olmaysiz."
 
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_youth_time_off
-msgid "Youth / Senior Time Off"
+msgid "Youth Time Off"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3625,59 +3706,3 @@ msgstr ""
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Xizmat davridagi ta'tilni naqd pulga almashtirish"
-
-#, fuzzy
-#~ msgid "Other Paid Leave"
-#~ msgstr "Boshqa haq to‘lanadigan ta'til"
-
-#, fuzzy
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Qo‘shimcha ish vaqti: Dam olish kuni"
-
-#, fuzzy
-#~ msgid "Overtime: Regular"
-#~ msgstr "Qo‘shimcha ish vaqti: Oddiy"
-
-#, fuzzy
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Qo‘shimcha ish vaqti: Shanba va dam olish kuni"
-
-#, fuzzy
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Qo‘shimcha ish vaqti: Yakshanba va dam olish kuni"
-
-#, fuzzy
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Ishdan bo‘shaganda foydalanilmagan ta'til"
-
-#, fuzzy
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Qisqa bayram (tug‘ilish)"
-
-#, fuzzy
-#~ msgid "Double Time Hours"
-#~ msgstr "Ikki barobar vaqt soatlari"
-
-#, fuzzy
-#~ msgid "Overtime Hours (Paid at 150%)"
-#~ msgstr "Qo‘shimcha ish soatlari (150% to‘lov bilan)"
-
-#, fuzzy
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Orqa sana bilan hisoblangan qo‘shimcha ish soatlari"
-
-#, fuzzy
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Orqa sana bilan hisoblangan oddiy ish soatlari"
-
-#, fuzzy
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Qisqa muddatli ishsizlik (qisqa ta'til)"
-
-#, fuzzy
-#~ msgid "Work Entry Type"
-#~ msgstr "Ish yozuvi turi"

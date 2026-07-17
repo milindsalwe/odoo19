@@ -25,6 +25,7 @@ from collections.abc import Iterable, Iterator
 from contextlib import suppress
 from datetime import datetime
 from difflib import get_close_matches
+from itertools import chain
 from os.path import join
 from pathlib import Path
 from tokenize import generate_tokens, STRING, NEWLINE, INDENT, DEDENT
@@ -1292,10 +1293,18 @@ class PoFileWriter:
 
     def write_rows(self, rows):
         # we now group the translations by source. That means one translation per source.
+        grouped_manifest_rows = {}
         grouped_rows = {}
         modules = set()
         for module, type, name, res_id, src, trad, comments in rows:
-            row = grouped_rows.setdefault(src, {})
+            if 'ir.module.module,' in name:
+                # We store the manifest terms first in the PO(T) file to read them quickly.
+                row = grouped_rows.pop(src, {})
+                grouped_manifest_rows.setdefault(src, row)
+            elif src in grouped_manifest_rows:
+                row = grouped_manifest_rows[src]
+            else:
+                row = grouped_rows.setdefault(src, {})
             row.setdefault('modules', set()).add(module)
             if not row.get('translation') and trad != src:
                 row['translation'] = trad
@@ -1303,7 +1312,7 @@ class PoFileWriter:
             row.setdefault('comments', set()).update(comments)
             modules.add(module)
 
-        for src, row in sorted(grouped_rows.items()):
+        for src, row in chain(sorted(grouped_manifest_rows.items()), sorted(grouped_rows.items())):
             if not self.lang:
                 # translation template, so no translation value
                 row['translation'] = ''
@@ -1567,15 +1576,18 @@ class TranslationReader:
         if is_meaningful_term(source):
             self._to_translate.append((module, source, name, res_id, ttype, tuple(comments or ()), record_id, value))
 
-    def _export_imdinfo(self, model: str, imd_per_id: dict[int, ImdInfo]):
+    def _export_imdinfo(self, model: str, imd_per_id: dict[int, ImdInfo], export_modules=None):
         records = self._get_translatable_records(imd_per_id.values())
         if not records:
             return
 
         env = records.env
         for record in records.with_context(check_translations=True):
-            module = imd_per_id[record.id].module
-            xml_name = "%s.%s" % (module, imd_per_id[record.id].name)
+            module = record.name if model == 'ir.module.module' else imd_per_id[record.id].module
+            if model == 'ir.module.module' and export_modules is not None and module not in export_modules:
+                continue
+            xml_module = imd_per_id[record.id].module
+            xml_name = "%s.%s" % (xml_module, imd_per_id[record.id].name)
             for field_name, field in record._fields.items():
                 # ir_actions_actions.name is filtered because unlike other inherited fields,
                 # this field is inherited as postgresql inherited columns.
@@ -1746,22 +1758,35 @@ class TranslationModuleReader(TranslationReader):
                     for entry in translation_file_reader(source, fileformat=fileformat, module=module):
                         xml_defined.add((entry['imd_model'], module, entry['imd_name']))
 
-        query = """SELECT min(name), model, res_id, module
-                     FROM ir_model_data
-                    WHERE module = ANY(%s)
-                 GROUP BY model, res_id, module
-                 ORDER BY module, model, min(name)"""
+        manifest_xmlids = [f'module_{module}' for module in modules]
+        imd_data = self.env.execute_query(SQL("""
+            SELECT min(name), model, res_id, module
+              FROM (
+                    SELECT name, model, res_id, module
+                      FROM ir_model_data
+                     WHERE module = ANY(%(modules)s)
+                       AND model != 'ir.module.module'
 
-        self._cr.execute(query, (modules,))
+                    UNION ALL
+
+                    SELECT name, model, res_id, module
+                      FROM ir_model_data
+                     WHERE model = 'ir.module.module'
+                       AND module = 'base'
+                       AND name = ANY(%(manifest_xmlids)s)
+                   ) AS imd
+          GROUP BY model, res_id, module
+        """, modules=modules, manifest_xmlids=manifest_xmlids))
 
         records_per_model = defaultdict(dict)
-        for (imd_name, model, res_id, module) in self._cr.fetchall():
-            if (model, module, imd_name) in xml_defined:
+        for (imd_name, model, res_id, module) in imd_data:
+            if model != 'ir.module.module' and (model, module, imd_name) in xml_defined:
                 continue
             records_per_model[model][res_id] = ImdInfo(imd_name, model, res_id, module)
 
+        export_modules = set(modules)
         for model, imd_per_id in records_per_model.items():
-            self._export_imdinfo(model, imd_per_id)
+            self._export_imdinfo(model, imd_per_id, export_modules=export_modules)
 
     def _get_module_from_path(self, path):
         dirname = os.path.join(os.path.dirname(path), '')
@@ -2176,6 +2201,161 @@ def get_datafile_translation_path(module_name: str) -> Iterator[str]:
         for path in manifest.get(data_type, ()):
             if path.endswith(('.xml', '.csv')):
                 yield file_path(join(module_name, path))
+
+
+def get_translations_for_references(po_path: str, references: Iterable[str]) -> dict[str, dict[str, str]]:
+    """Extract the relevant translations from the PO file, and return them as a dictionary.
+
+    :param str po_path: Path to the PO file.
+    :param list references: List of reference strings.
+    :return dict: Dictionary mapping references to a dictionary mapping msgid to msgstr.
+    """
+    reference_comments = {f'#: {ref.strip()}'.encode() for ref in references}
+
+    translations = {}
+    current_references = set()
+    is_reading_msgid = False
+    is_reading_msgstr = False
+    msgid_lines = []
+    msgstr_lines = []
+
+    with file_open(po_path, 'rb') as po_file, suppress(FileNotFoundError):
+        for line in po_file:
+            stripped_line = line.strip()
+            if not stripped_line:
+                if current_references and msgid_lines and msgstr_lines:
+                    msgid = polib.unescape(b"".join(msgid_lines).decode('utf-8').strip('"'))
+                    msgstr = polib.unescape(b"".join(msgstr_lines).decode('utf-8').strip('"'))
+                    if msgid and msgstr:
+                        for ref in current_references:
+                            translations.setdefault(ref, {})[msgid] = msgstr
+                current_references = set()
+                is_reading_msgid = False
+                is_reading_msgstr = False
+                msgid_lines = []
+                msgstr_lines = []
+                continue
+
+            if stripped_line in reference_comments:
+                current_references.add(stripped_line[len(b'#: '):].decode('utf-8'))
+            elif current_references and stripped_line.startswith(b'msgid '):
+                is_reading_msgstr = False
+                is_reading_msgid = True
+                msgid_lines.append(stripped_line[len(b'msgid "'):-1])
+            elif current_references and stripped_line.startswith(b'msgstr '):
+                is_reading_msgid = False
+                is_reading_msgstr = True
+                msgstr_lines.append(stripped_line[len(b'msgstr "'):-1])
+            elif is_reading_msgid and stripped_line.startswith(b'"'):
+                msgid_lines.append(stripped_line[1:-1])
+            elif is_reading_msgstr and stripped_line.startswith(b'"'):
+                msgstr_lines.append(stripped_line[1:-1])
+
+        if current_references and msgid_lines and msgstr_lines:
+            msgid = polib.unescape(b"".join(msgid_lines).decode('utf-8'))
+            msgstr = polib.unescape(b"".join(msgstr_lines).decode('utf-8'))
+            if msgid and msgstr:
+                for ref in current_references:
+                    translations.setdefault(ref, {})[msgid] = msgstr
+
+    return translations
+
+
+def get_translations_for_references2(po_path: str, references: list[str]) -> dict[str, dict[str, str]]:
+    """
+    Read the file in binary mode, use bytes.find() to locate target reference
+    patterns, then decode only the matching entry windows and parse with polib.
+
+    Limitations:
+    1. The PO file should not mix \r\n and \n line endings.
+    2. Each reference must be on a single line. And there is only one space after the #:.
+    3. Entries must be separated by at least two consecutive newlines.
+    A file after ``msgcat file.po`` should always be a valid PO file.
+    """
+    polib_to_full = {ref: "#: " + ref for ref in references}
+    with open(po_path, "rb") as f, suppress(FileNotFoundError):
+        data = f.read()
+
+    first_LF = data.find(b'\n', 0)
+    newline = b'\n' if first_LF <= 0 or data[first_LF - 1] != 0x0D else b'\r\n'
+    newline_len = len(newline)
+    # in a PO file, we assume entries are separated by at least 2 consecutive newlines
+    double_newline = newline * 2
+
+    # get header
+    #                           [top of file comments]
+    #        (header_start) --> msgid ""[\n]
+    #                           msgstr ""[\n]
+    #                           "Content-Type: text/plain; charset=UTF-8\n"[\n]
+    #                           "X-key: value"[\n] <-- (header_end)
+    #                           [\n]
+    #                           [first entry][\n]
+    header_start = data.find(b'msgid ""', 0)
+    if not header_start:
+        return {}
+    header_end = data.find(double_newline, header_start)
+    header_bytes = data[0: header_end]
+    PATTERN = rb'"?Content-Type:.+? charset=([\w_\-:\.]+)'
+    match = re.search(PATTERN, header_bytes)
+    encoding = match.group(1).decode('ascii') if match else 'UTF-8'
+    blocks = [header_bytes]
+
+    seen_offsets = set()
+    for target in references:
+        full_reference = newline + b'#: ' + target.encode(encoding) + newline  # matching the whole reference line content
+        search_start = header_end
+        while True:
+            #                   [previous entry][\n]
+            #                   [\n]
+            # (entry_start) --> #. base[\n] <-- (full_reference_start)
+            #                   #: reference[\n]
+            #                   msgid "source"[\n]
+            #                   msgstr ""[\n]
+            #                   "line1\n"[\n]
+            #                   "line2\n"[\n]
+            #                   ""[\n] <-- (entry_end)
+            #                   [\n]
+            #                   [next entry]
+            full_reference_start = data.find(full_reference, search_start)
+            if full_reference_start == -1:
+                break
+
+            # Find entry start (last \n\n)
+            entry_start = data.rfind(double_newline, header_end, full_reference_start + newline_len + 1) + newline_len * 2
+            if entry_start in seen_offsets:
+                # entry has already been added to `blocks`
+                search_start = full_reference_start + len(full_reference)
+                continue
+
+            seen_offsets.add(entry_start)
+
+            # Find entry end (next \n\n or EOF)
+            entry_end = data.find(double_newline, full_reference_start)
+            if entry_end == -1:
+                entry_end = len(data)
+
+            entry_bytes = data[entry_start:entry_end]
+            blocks.append(entry_bytes)
+
+            search_start = entry_end
+
+    if len(blocks) == 1:
+        return {}
+
+    combined = double_newline.join(blocks).decode(encoding)
+    # Parse all blocks in a single polib call
+    po = polib.pofile(combined)
+
+    results: dict[str, dict[str, str]] = {}
+    for entry in po:
+        if entry.occurrences:
+            for occ in entry.occurrences:
+                occ_str = f"{occ[0]}:{occ[1]}" if occ[1] else occ[0]
+                full = polib_to_full.get(occ_str)
+                if full:
+                    results.setdefault(full[3:], {})[entry.msgid] = entry.msgstr
+
+    return results
 
 
 class CodeTranslations:

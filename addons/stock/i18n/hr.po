@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-21 19:14+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Croatian <https://translate.odoo.com/projects/odoo-master/"
@@ -44,6 +44,27 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Skladište"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4391,21 +4412,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Prebrojana količina"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Skladište"
 
 #. module: stock
 #. odoo-python
@@ -11268,160 +11274,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr "{{ object.company_id.name }} Otpremnica (Ref {{ object.name or '/' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Odaberite datum...."
-
-#~ msgid "Location Barcode"
-#~ msgstr "Barkod lokacije"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sustav upravljanja otpremom"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Očekivana dostava:"
-
-#~ msgid "Print Label"
-#~ msgstr "Ispiši naljepnicu"
-
-#~ msgid "Reason"
-#~ msgstr "Razlog"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Prikaži izvještaj o prijemu pri potvrdi"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Upravljanje transportom: organizirajte pakete unutar vaše flote ili kod "
-#~ "prijevozničkih tvrtki."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Koristi izvještaj o zaprimanju"
-
-#~ msgid "Check Availability"
-#~ msgstr "Provjeri dostupnost"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Kliknite ili pritisnite enter za dodavanje opisa"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Izračunajte troškove dostave i šaljite DHL-om"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Izračunajte troškove dostave i pošaljite putem DHL-a<br/>\n"
-#~ "<strong>(molimo idite na Početna>Aplikacije za instalaciju)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Izračunajte troškove dostave i šaljite Easypost-om"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Izračunajte troškove dostave i pošaljite putem Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Izračunajte troškove dostave i šaljite FedEx-om"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Izračunajte troškove dostave i pošaljite putem FedExa<br/>\n"
-#~ "<strong>(molimo idite na Početna>Aplikacije za instalaciju)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Izračunajte troškove dostave i pošaljite putem Sendclouda"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Izračunajte troškove dostave i pošaljite putem Shiprocketa"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Izračunajte troškove dostave i pošaljite putem Starshipita"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Izračunajte troškove dostave i šaljite UPS-om"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Izračunajte troškove dostave i pošaljite putem UPS-a<br/>\n"
-#~ "<strong>(molimo idite na Početna>Aplikacije za instalaciju)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Izračunajte troškove dostave i šaljite USPS-om"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Izračunajte troškove dostave i pošaljite putem USPS-a<br/>\n"
-#~ "<strong>(molimo idite na Početna>Aplikacije za instalaciju)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Izračunajte troškove dostave i šaljite Bpost-om"
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHL konektor"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express konektor"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Zadani naziv povrata"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost priključak"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com konektor"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx priključak"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Uvoz Lotova/serijskih brojeva"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Dostupnost se nema za što provjeriti."
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "SendCloud konektor"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Integracija s dostavom"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocker konektor"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Konektor Starshipita"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS priključak"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS priključak"
-
-#~ msgid "Website Messages"
-#~ msgstr "Poruke webstranica"
-
-#~ msgid "Website communication history"
-#~ msgstr "Povijest komunikacije Web stranice"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Bpost priključak"
-
-#~ msgid "Final Location"
-#~ msgstr "Krajnja lokacija"
-
-#~ msgid "On hand:"
-#~ msgstr "Dostupno:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Realna količina"

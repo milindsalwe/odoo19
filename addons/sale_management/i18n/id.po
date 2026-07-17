@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:39+0000\n"
 "PO-Revision-Date: 2026-06-20 07:34+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,53 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale_management
+#: model:ir.module.module,description:base.module_sale_management
+msgid ""
+"\n"
+"Manage sales quotations and orders\n"
+"==================================\n"
+"\n"
+"This application allows you to manage your sales goals in an effective and "
+"efficient manner by\n"
+"keeping track of all sales orders and history.\n"
+"\n"
+"It handles the full sales workflow:\n"
+"\n"
+"* **Quotation** -> **Sales order** -> **Invoice**\n"
+"\n"
+"Preferences (only with Warehouse Management installed)\n"
+"------------------------------------------------------\n"
+"\n"
+"If you also installed the Warehouse Management, you can deal with the "
+"following preferences:\n"
+"\n"
+"* Shipping: Choice of delivery at once or partial delivery\n"
+"* Invoicing: choose how invoices will be paid\n"
+"* Incoterms: International Commercial terms\n"
+"\n"
+"\n"
+"With this module you can personnalize the sales order and invoice report "
+"with\n"
+"categories, subtotals or page-breaks.\n"
+"\n"
+"The Dashboard for the Sales Manager will include\n"
+"------------------------------------------------\n"
+"* My Quotations\n"
+"* Monthly Turnover (Graph)\n"
+msgstr ""
+
+#. module: sale_management
+#: model:ir.module.module,summary:base.module_sale_management
+msgid "From quotations to invoices"
+msgstr ""
+
+#. module: sale_management
+#: model:ir.module.module,shortdesc:base.module_sale_management
+#: model_terms:ir.ui.view,arch_db:sale_management.digest_digest_view_form
+msgid "Sales"
+msgstr "Penjualan"
 
 #. module: sale_management
 #: model:ir.model.fields,field_description:sale_management.field_sale_order_template__active
@@ -401,11 +448,6 @@ msgstr ""
 "otomatis."
 
 #. module: sale_management
-#: model_terms:ir.ui.view,arch_db:sale_management.digest_digest_view_form
-msgid "Sales"
-msgstr "Penjualan"
-
-#. module: sale_management
 #: model:ir.model,name:sale_management.model_sale_order
 msgid "Sales Order"
 msgstr "Order Penjualan"
@@ -696,30 +738,3 @@ msgstr "hari"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "contoh Paket Konsultansi Standar"
-
-#~ msgid "Online Payment"
-#~ msgstr "Pembayaran Daring"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Persentase pembayaran di muka"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr ""
-#~ "Minta pembayaran online ke pelanggan untuk mengonfirmasi order secara "
-#~ "otomatis."
-
-#~ msgid "Config Settings"
-#~ msgstr "Pengaturan Konfigurasi"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "Buat tawaran standar dengan produk default"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr ""
-#~ "Kekurangan produk yang dibutuhkan dan satuan ukuran pada baris quote "
-#~ "accountable sale."
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Jurnal Faktur"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:27+0000\n"
 "PO-Revision-Date: 2026-06-21 12:40+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Italian <https://translate.odoo.com/projects/odoo-master/"
@@ -26,6 +26,274 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mass_mailing
+#: model:ir.module.module,summary:base.module_mass_mailing
+msgid "Design, send and track emails"
+msgstr "Creazione, invio e monitoraggio email"
+
+#. module: mass_mailing
+#. odoo-python
+#: code:addons/mass_mailing/models/res_users.py:0
+#: model:ir.module.module,shortdesc:base.module_mass_mailing
+#: model:ir.ui.menu,name:mass_mailing.mass_mailing_menu_root
+#: model:res.groups.privilege,name:mass_mailing.res_groups_privilege_email_marketing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.res_config_settings_view_form
+msgid "Email Marketing"
+msgstr "E-mail marketing"
+
+#. module: mass_mailing
+#: model:ir.module.module,description:base.module_mass_mailing
+msgid ""
+"Odoo Mass Mailing\n"
+"-----------------\n"
+"\n"
+"Easily send mass mailing to your leads, opportunities or customers\n"
+"with Odoo <a href=\"https://www.odoo.com/app/email-marketing\">Email "
+"Marketing</a>. Track\n"
+"marketing campaigns performance to improve conversion rates. Design\n"
+"professional emails and reuse templates in a few clicks.\n"
+"\n"
+"Send Professional Emails\n"
+"------------------------\n"
+"\n"
+"Import database of prospects or filter on existing leads, opportunities and\n"
+"customers in just a few clicks.\n"
+"\n"
+"Define email templates to reuse content or specific design for your "
+"newsletter.\n"
+"Setup several email servers with their own IP/domain to optimise opening "
+"rates.\n"
+"\n"
+"Organize Marketing Campaigns\n"
+"----------------------------\n"
+"\n"
+"Design, Send, Track by Campaigns with our <a href=\"https://www.odoo.com/app/"
+"email-marketing\">Lead Automation</a> app.\n"
+"\n"
+"Get real time statistics on campaigns performance to improve your "
+"conversion\n"
+"rate. Track mails sent, received, opened and answered.\n"
+"\n"
+"Easily manage your marketing campaigns, discussion groups, leads and\n"
+"opportunities in one simple and powerful platform.\n"
+"\n"
+"Integrated with Odoo Apps\n"
+"-------------------------\n"
+"\n"
+"Get access to mass mailing features from every Odoo app to improve the way "
+"your\n"
+"users communicate.\n"
+"\n"
+"Send template of emails from Odoo <a href=\"https://www.odoo.com/app/email-"
+"marketing\">CRM opportunities</a>, select leads based\n"
+"on marketing segments, send <a href=\"https://www.odoo.com/app/"
+"recruitment\">job offers</a> and automate\n"
+"answers to applicants, reuse email template in the lead automation "
+"marketing\n"
+"campaigns.\n"
+"\n"
+"Answers to your emails appears automatically in the history of every "
+"document\n"
+"with the social network module.\n"
+"\n"
+"Clean Your Lead Database\n"
+"------------------------\n"
+"\n"
+"Get a clean lead database that improves over the time using the performance "
+"of\n"
+"your mails. Odoo handle bounce mails efficiently, flag erroneous leads\n"
+"accordingly and gives you statistics on the quality of your leads.\n"
+"\n"
+"One click emails send\n"
+"---------------------\n"
+"\n"
+"The marketing department will love working on campaigns. But you can also "
+"give\n"
+"a one click mass mailing facility to all others users on their own prospects "
+"or\n"
+"documents.\n"
+"\n"
+"Select a few documents (e.g. leads, support tickets, suppliers, applicants,\n"
+"...) and send emails to their contacts in one click, reusing existing "
+"emails\n"
+"templates.\n"
+"\n"
+"Follow-up On Answers\n"
+"--------------------\n"
+"\n"
+"The chatter feature enables you to communicate faster and more efficiently "
+"with\n"
+"your customer. Get documents created automatically (leads, opportunities,\n"
+"tasks, ...) based on answers to your mass mailing campaigns Follow the\n"
+"discussion directly on the business documents within Odoo or via email.\n"
+"\n"
+"Get all the negotiations and discussions attached to the right document and\n"
+"relevent managers notified on specific events.\n"
+"\n"
+"Campaigns Dashboard\n"
+"-------------------\n"
+"\n"
+"Get the insights you need to make smarter marketing campaign. Track "
+"statistics\n"
+"per campaign: bounce rates, sent mails, best content, etc. The clear "
+"dashboards\n"
+"gives you a direct overview of your campaign performance.\n"
+"\n"
+"Fully Integrated With Others Apps\n"
+"---------------------------------\n"
+"\n"
+"Define automation rules (e.g. ask a salesperson to call, send an "
+"email, ...)\n"
+"based on triggers (no activity since 20 days, answered a promotional email,\n"
+"etc.)\n"
+"\n"
+"Optimize campaigns from lead to close, on every channel. Make smarter "
+"decisions\n"
+"about where to invest and show the impact of your marketing activities on "
+"your\n"
+"company's bottom line.\n"
+"\n"
+"Integrate a contact form in your website easily. Forms submissions create "
+"leads\n"
+"automatically in Odoo CRM. Leads can be used in marketing campaigns.\n"
+"\n"
+"Manage your <a href=\"https://www.odoo.com/app/crm\">sales funnel</a> with "
+"no\n"
+"effort. Attract leads, follow-up on phone calls and meetings. Analyse the\n"
+"quality of your leads to make informed decisions and save time by "
+"integrating\n"
+"emails directly into the application.\n"
+"\n"
+msgstr ""
+"Odoo Mass Mailing\n"
+"-----------------\n"
+"\n"
+"Invia facilmente mail di massa a contatti, opportunità o clienti\n"
+"con Odoo <a href=\"https://www.odoo.com/app/email-marketing\">Marketing via "
+"e-mail</a>. Traccia\n"
+"le prestazioni delle campagne di marketing per migliorare i tassi di "
+"conversione. Scrivi\n"
+"e-mail professionali e riutilizza i modelli in pochi clic.\n"
+"\n"
+"Invia e-mail professionali\n"
+"------------------------\n"
+"\n"
+"Importa il database di potenziali clienti o filtra i contatti esistenti, le "
+"opportunità e\n"
+"i clienti in pochi clic.\n"
+"\n"
+"Indica i modelli di e-mail di cui riutilizzare il contenuto o strutture "
+"specifiche per la newsletter.\n"
+"Configura diversi server e-mail con iil proprio IP/dominio per ottimizzare i "
+"tassi di apertura.\n"
+"\n"
+"Organizza campagne di marketing\n"
+"----------------------------\n"
+"\n"
+"Progetta, invia, traccia a seconda della campagna con la nostra app per l'<a "
+"href=\"https://www.odoo.com/app/email-marketing\">automazione dei contatti</"
+"a>.\n"
+"\n"
+"Ottieni statistiche in tempo reale sulle prestazioni delle campagne per "
+"migliorare il tasso\n"
+"di conversione. Traccia le e-mail inviate, ricevute, aperte e con risposta.\n"
+"\n"
+"Gestisci facilmente le campagne di marketing, i gruppi di discussione, i "
+"contatti e\n"
+"le opportunità in una piattaforma semplice e potente.\n"
+"\n"
+"Integrata con le app di Odoo\n"
+"-------------------------\n"
+"\n"
+"Accedi alle funzionalità per l'invio di e-mail di massa da ogni app di Odoo "
+"per migliorare la comunicazione\n"
+"degli utenti.\n"
+"\n"
+"Invia modelli di e-mail dalle <a href=\"https://www.odoo.com/app/email-"
+"marketing\">opportunità di CRM</a>, seleziona i contatti in base\n"
+"ai segmenti di marketing, invia <a href=\"https://www.odoo.com/app/"
+"recruitment\">offerte di lavoro</a> e automatizza\n"
+"le risposte fornite ai candidati, riutilizza i modelli di e-mail per le "
+"campagne di automazione dei\n"
+"contatti.\n"
+"\n"
+"Le risposte alle e-mail appariranno automaticamente nella cronologia di ogni "
+"documento\n"
+"con il modulo social media.\n"
+"\n"
+"Database contatti chiaro\n"
+"------------------------\n"
+"\n"
+"Ottieni un database chiaro dei contatti che migliora nel tempo grazie alle "
+"prestazioni delle\n"
+"e-mail. Odoo gestisce il bounce delle e-mail in maniera efficace, segnala i "
+"contatti sbagliati\n"
+"e fornisce statistiche in base alla qualità dei contatti.\n"
+"\n"
+"E-mail inviate con un clic\n"
+"---------------------\n"
+"\n"
+"Il dipartimento marketing adora lavorare sulle campagne ma puoi anche "
+"fornire\n"
+"uno strumento per l'invio di e-mail di massa in un solo clic a tutti gli "
+"utenti per i propri potenziali clienti\n"
+"o documenti.\n"
+"\n"
+"Seleziona un po' di documenti (ad es. contatti, ticket di assistenza, "
+"fornitori, candidati\n"
+"...) e invia e-mail ai contatti in un solo clic, riutilizzando i modelli di "
+"e-mail\n"
+"esistenti.\n"
+"\n"
+"Follow-up delle risposte\n"
+"--------------------\n"
+"\n"
+"Il chatter permette di comunicare in maniera più veloce ed efficiente con\n"
+"i tuoi clienti. Crea automaticamente documenti (contatti, opportunità,\n"
+"attività, ...) in base alle risposte alle campagne e-mail. Segui\n"
+"direttamente la discussione sui documenti aziendali in Odoo o tramite e-"
+"maill.\n"
+"\n"
+"Tutte le discussioni e le negoziazioni verranno allegate al documento giusto "
+"e\n"
+"i manager interessati verranno notificati riguardo eventi specifici.\n"
+"\n"
+"Dashboard campagne\n"
+"-------------------\n"
+"\n"
+"Ottenete le informazioni necessarie per realizzare campagne di marketing più "
+"mirate. Traccia e statistiche\n"
+"per campagna: tasso di rimbalzo, e-mail inviate, contenuto migliore, ecc. Le "
+"dashboard\n"
+"forniscono una panoramica diretta della prestazione della campagna.\n"
+"\n"
+"Completamente integrata con le altre app\n"
+"---------------------------------\n"
+"\n"
+"Definisci azioni automatiche (ad es. chiedi ad un addetto alle vendite di "
+"chiamare, inviare e-mail ...)\n"
+"in base ai trigger (nessuna attività da 20 giorni, risposta ad un'e-mail "
+"promozionale,\n"
+"ecc.)\n"
+"\n"
+"Ottimizza le campagne dal contatto alla chiusura, su ogni canale. Prendi "
+"decisioni mirate\n"
+"su dove investire e mostra l'impatto delle attività di marketing sui\n"
+"guadagni dell'azienda.\n"
+"\n"
+"Integra facilmente un modulo di contatto sul tuo sito web. L'invio dei "
+"moduli crea automaticamente\n"
+"contatti nell'app CRM di Odoo. I contatti possono essere utilizzati per le "
+"campagne di marketing.\n"
+"\n"
+"Gestisci il <a href=\"https://www.odoo.com/app/crm\">flusso delle vendite</"
+"a> senza\n"
+"sforzo. Attrai i contatti, effettua il follow-up tramite chiamate e  "
+"meeting. Analizza la qualità\n"
+"dei contatti per prendere decisioni e risparmia tempo integrando\n"
+"direttamente le e-mail nell'applicazione.\n"
+"\n"
 
 #. module: mass_mailing
 #. odoo-python
@@ -674,113 +942,6 @@ msgstr ""
 "<span class=\"fa fa-asterisk me-2\" contenteditable=\"false\"/>Cosa offriamo"
 
 #. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Curated Industry "
-"Insights"
-msgstr ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Approfondimenti "
-"settoriali selezionati"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Expert Tips &amp; "
-"How-Tos"
-msgstr ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Consigli degli "
-"esperti e istruzioni pratiche"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
-msgid ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guides &amp; "
-"Resources"
-msgstr ""
-"<span class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guide e risorse"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Access all modules"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Accesso a tutti i "
-"moduli"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Account management"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Gestione conti"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Complete CRM for "
-"any team"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  CRM completo per "
-"qualsiasi team"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid "<span class=\"fa fa-check text-success\" role=\"img\"/>  Email support"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Assistenza via e-"
-"mail"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Limited "
-"customization"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Personalizzazione "
-"limitata"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Sales &amp; "
-"marketing for 2"
-msgstr ""
-"<span class=\"fa fa-check text-success\" role=\"img\"/>  Vendite e marketing "
-"per 2"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_badge
-msgid "<span class=\"fa fa-fw fa-folder\"/>Category"
-msgstr "<span class=\"fa fa-fw fa-folder\"/>Categoria"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
-msgid ""
-"<span class=\"fa fa-fw fa-info-circle\" role=\"img\"/>  What do you want to "
-"promote&amp;nbsp;?"
-msgstr ""
-"<span class=\"fa fa-fw fa-info-circle\" role=\"img\"/>  Cosa vuoi "
-"promuovere&amp;nbsp;?"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_centered_cta_badge
-msgid ""
-"<span class=\"fa fa-fw fa-shopping-cart\" contenteditable=\"false\"/>  Huge "
-"holiday sale savings. Don't miss out."
-msgstr ""
-"<span class=\"fa fa-fw fa-shopping-cart\" contenteditable=\"false\"/"
-">  Grandi sconti per le vacanze. Non perderteli!"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_special_offer_cta
-msgid ""
-"<span class=\"fa fa-fw fa-tag\" contenteditable=\"false\"/>  <strong>Special "
-"Offers</strong>. Complimentary care packs included with every sofa."
-msgstr ""
-"<span class=\"fa fa-fw fa-tag\" contenteditable=\"false\"/>  <strong>Offerte "
-"speciali</strong>. Pacchetti di assistenza gratuiti inclusi con ogni divano."
-
-#. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_kanban
 msgid ""
 "<span class=\"fa fa-hourglass-half me-2 small my-auto\" aria-"
@@ -808,30 +969,6 @@ msgid ""
 msgstr ""
 "<span class=\"fa fa-paper-plane me-2 small my-auto\" aria-label=\"Sent "
 "date\"/>"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid ""
-"<span class=\"fa fa-times text-danger\" role=\"img\"/>  No customization"
-msgstr ""
-"<span class=\"fa fa-times text-danger\" role=\"img\"/>  Nessuna "
-"personalizzazione"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
-msgid "<span class=\"fa fa-times text-danger\" role=\"img\"/>  No support"
-msgstr ""
-"<span class=\"fa fa-times text-danger\" role=\"img\"/>  Nessun supporto"
-
-#. module: mass_mailing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_logo_and_button
-#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_name_and_button
-msgid ""
-"<span class=\"fa fa-user me-2\" contenteditable=\"false\"/>My Account<span "
-"class=\"fa fa-chevron-right ms-2\" contenteditable=\"false\"/>"
-msgstr ""
-"<span class=\"fa fa-user me-2\" contenteditable=\"false\"/>Il mio "
-"account<span class=\"fa fa-chevron-right ms-2\" contenteditable=\"false\"/>"
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
@@ -922,6 +1059,118 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mass_mailing.mailing_trace_view_form
 msgid "<span class=\"o_stat_text\">Open Recipient</span>"
 msgstr "<span class=\"o_stat_text\">Apri destinatario</span>"
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_logo_and_button
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mail_block_header_name_and_button
+msgid ""
+"<span class=\"oi oi-filled me-2\" data-icon=\"person\" "
+"contenteditable=\"false\"/>My Account<span class=\"oi ms-2\" data-"
+"icon=\"chevron_right\" contenteditable=\"false\"/>"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_badge
+msgid "<span class=\"oi oi-fw oi-filled\" data-icon=\"folder\"/>Category"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"info\" role=\"img\"/>  What do you want "
+"to promote&amp;nbsp;?"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_special_offer_cta
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"label\" contenteditable=\"false\"/"
+">  <strong>Special Offers</strong>. Complimentary care packs included with "
+"every sofa."
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_centered_cta_badge
+msgid ""
+"<span class=\"oi oi-fw\" data-icon=\"shopping_cart\" "
+"contenteditable=\"false\"/>  Huge holiday sale savings. Don't miss out."
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No "
+"customization"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No support"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/"
+">  Curated Industry Insights"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Expert "
+"Tips &amp; How-Tos"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_mailing_list_advertisement
+msgid ""
+"<span class=\"oi text-o-color-1\" data-icon=\"check\" role=\"img\"/>  Guides "
+"&amp; Resources"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Access "
+"all modules"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Account "
+"management"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Complete "
+"CRM for any team"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Email "
+"support"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Limited "
+"customization"
+msgstr ""
+
+#. module: mass_mailing
+#: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
+msgid ""
+"<span class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Sales "
+"&amp; marketing for 2"
+msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.mailing_contact_view_form_split_name
@@ -2531,9 +2780,8 @@ msgstr "Larghezza contenuto"
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_media_list
 msgid ""
-"Continue reading <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+"Continue reading <span class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
-"Continua a leggere <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
 
 #. module: mass_mailing
 #. odoo-python
@@ -2863,10 +3111,8 @@ msgstr "Scopri tutte le funzionalità"
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_media_list
-msgid ""
-"Discover more <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Discover more <span class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
-"Scopri di più <span class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_content_card_4
@@ -3101,15 +3347,6 @@ msgstr "E-mail"
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_form
 msgid "Email Content"
 msgstr "Contenuto e-mail"
-
-#. module: mass_mailing
-#. odoo-python
-#: code:addons/mass_mailing/models/res_users.py:0
-#: model:ir.ui.menu,name:mass_mailing.mass_mailing_menu_root
-#: model:res.groups.privilege,name:mass_mailing.res_groups_privilege_email_marketing
-#: model_terms:ir.ui.view,arch_db:mass_mailing.res_config_settings_view_form
-msgid "Email Marketing"
-msgstr "E-mail marketing"
 
 #. module: mass_mailing
 #. odoo-python
@@ -5751,8 +5988,8 @@ msgstr "Scopri di più"
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_cta_badge
-msgid "See more <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
-msgstr "Scopri di più <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "See more <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
+msgstr ""
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.view_mail_mass_mailing_form
@@ -7470,163 +7707,3 @@ msgstr "✽  Pasta"
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_pricelist_boxed
 msgid "✽  Pizzas"
 msgstr "✽  Pizza"
-
-#~ msgid "# Favorite Filters"
-#~ msgstr "# Filtri preferiti"
-
-#~ msgid "<span name=\"canceled_text\">emails have been cancelled.</span>"
-#~ msgstr "<span name=\"canceled_text\">e-mail sono state annullate.</span>"
-
-#~ msgid "<span name=\"failed_text\">emails failed.</span>"
-#~ msgstr "<span name=\"failed_text\">e-mail con errori di invio.</span>"
-
-#~ msgid "<span name=\"process_text\">emails are being processed.</span>"
-#~ msgstr ""
-#~ "<span name=\"process_text\">le e-mail sono in corso di elaborazione.</"
-#~ "span>"
-
-#~ msgid ""
-#~ "<span name=\"scheduled_text\">emails are in queue and will be sent soon.</"
-#~ "span>"
-#~ msgstr ""
-#~ "<span name=\"scheduled_text\">e-mail sono in coda e verranno inviate a "
-#~ "breve.</span>"
-
-#~ msgid "<span name=\"sent\">emails have been sent.</span>"
-#~ msgstr "<span name=\"sent\">e-mail sono state inviate.</span>"
-
-#~ msgid ""
-#~ "<strong class=\"d-block\" invisible=\"mailing_type == 'mail' or not "
-#~ "ab_testing_enabled or state != 'done' or sent != 0 or failed != 0 or "
-#~ "canceled != 0\">\n"
-#~ "                                <span name=\"ab_test_text\">There wasn't "
-#~ "enough recipients given to this mailing. </span>\n"
-#~ "                            </strong>"
-#~ msgstr ""
-#~ "<strong class=\"d-block\" invisible=\"mailing_type == 'mail' or not "
-#~ "ab_testing_enabled or state != 'done' or sent != 0 or failed != 0 or "
-#~ "canceled != 0\">\n"
-#~ "                                    <span name=\"ab_test_text\">Non vi "
-#~ "erano destinatari a sufficienza assegnati a questa e-mail. </span>\n"
-#~ "                                </strong>"
-
-#~ msgid "Domain field"
-#~ msgstr "Campo dominio"
-
-#~ msgid "Favorite Filter"
-#~ msgstr "Filtro preferito"
-
-#~ msgid "Favorite Filters"
-#~ msgstr "Filtri preferiti"
-
-#~ msgid "Favorite filter domain"
-#~ msgstr "Campo filtro preferito"
-
-#~ msgid "Filter Name"
-#~ msgstr "Nome filtro"
-
-#~ msgid "Filters saved by me"
-#~ msgstr "Filtri salvati da me"
-
-#~ msgid "Fullscreen"
-#~ msgstr "Schermo intero"
-
-#~ msgid "Mailing Favorite Filter"
-#~ msgstr "Filtro preferito e-mail"
-
-#~ msgid "Mailing List Contacts"
-#~ msgstr "Contatti liste invio e-mail"
-
-#~ msgid "Model field"
-#~ msgstr "Campo modello"
-
-#~ msgid "My Filters"
-#~ msgstr "I miei filtri"
-
-#~ msgid "No saved filter yet!"
-#~ msgstr "Ancora nessun filtro salvato."
-
-#~ msgid "Open Recipient"
-#~ msgstr "Destinatario Aperto"
-
-#~ msgid "Please provide a name for the filter"
-#~ msgstr "Fornisci un nome per il filtro"
-
-#~ msgid "Preview & Test"
-#~ msgstr "Anteprima e test"
-
-#~ msgid "Reload a favorite filter"
-#~ msgstr "RIcarica filtro preferito"
-
-#~ msgid "Remove from Favorites"
-#~ msgstr "Rimuovi dai preferiti"
-
-#~ msgid "Save as Favorite Filter"
-#~ msgstr "Salva come filtro preferito"
-
-#~ msgid "Save as favorite"
-#~ msgstr "Salva come preferito"
-
-#~ msgid "Send Test"
-#~ msgstr "Invia test"
-
-#~ msgid "Send test to"
-#~ msgstr "Invia test a"
-
-#~ msgid ""
-#~ "The saved filter targets different recipients and is incompatible with "
-#~ "this mailing."
-#~ msgstr ""
-#~ "Il filtro salvato si rivolge a vari destinatari ed è incompatibile con "
-#~ "questa lista di distribuzione."
-
-#~ msgid ""
-#~ "While designing the mailing, you can define the rules to filter "
-#~ "recipients.\n"
-#~ "                To save the same criteria for future use, you can add it "
-#~ "to the favorite list\n"
-#~ "                by clicking on <i class=\"fa fa-floppy-o text-warning\"></"
-#~ "i> icon next to \"Recipients\"."
-#~ msgstr ""
-#~ "Mentre progetti l'e-mail è possibile indicare le regole per filtrare i "
-#~ "destinatari.\n"
-#~ "                Per salvare lo stesso criterio per usi futuri è possibile "
-#~ "aggiungerlo all'elenco dei preferiti\n"
-#~ "                facendo clic sull' <i class=\"fa fa-floppy-o text-"
-#~ "warning\"></i> icona accanto a \"Destinatari\"."
-
-#~ msgid "e.g. \"VIP Customers\""
-#~ msgstr "ad es. \"Clienti VIP\""
-
-#~ msgid "email1@example.com, email2@example.com"
-#~ msgstr "email1@esempio.com, email2@esempio.com"
-
-#~ msgid "Add Contacts to Mailing List"
-#~ msgstr "Aggiungi contatti alla mailing list"
-
-#~ msgid "Add Contacts to a Mailing List"
-#~ msgstr "Aggiungi contatti a una mailing list"
-
-#~ msgid "Select a list..."
-#~ msgstr "Seleziona un elenco..."
-
-#~ msgid "Website Messages"
-#~ msgstr "Messaggi sito web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Cronologia comunicazioni sito web"
-
-#~ msgid "Heading 1"
-#~ msgstr "Titolo 1"
-
-#~ msgid "Heading 2"
-#~ msgstr "Titolo 2"
-
-#~ msgid "Heading 3"
-#~ msgstr "Titolo 3"
-
-#~ msgid "Primary Button"
-#~ msgstr "Pulsante primario"
-
-#~ msgid "Secondary Button"
-#~ msgstr "Pulsante secondario"

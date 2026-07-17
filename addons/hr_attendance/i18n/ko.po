@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-21 20:35+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Korean <https://translate.odoo.com/projects/odoo-master/"
@@ -24,6 +24,41 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_attendance
+#: model:ir.module.module,description:base.module_hr_attendance
+msgid ""
+"\n"
+"This module aims to manage employee's attendances.\n"
+"==================================================\n"
+"\n"
+"Keeps account of the attendances of the employees on the basis of the\n"
+"actions(Check in/Check out) performed by them.\n"
+msgstr ""
+"\n"
+"이 모듈은 직원의 참석 관리를 목적으로 합니다.\n"
+"==================================================\n"
+"\n"
+"직원이 수행한 활동(체크인/체크아웃)에 따라\n"
+"직원의 출석을 계속 기록합니다.\n"
+
+#. module: hr_attendance
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
+#: model:ir.module.module,shortdesc:base.module_hr_attendance
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
+#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
+msgid "Attendances"
+msgstr "근태 관리"
+
+#. module: hr_attendance
+#: model:ir.module.module,summary:base.module_hr_attendance
+msgid "Track employee attendance"
+msgstr "직원 출석 추적"
 
 #. module: hr_attendance
 #. odoo-python
@@ -457,18 +492,6 @@ msgstr "근태: 직원 자동 체크아웃"
 #: model:ir.actions.server,name:hr_attendance.hr_attendance_absence_cron_ir_actions_server
 msgid "Attendance: Detect Absences for employees"
 msgstr "근태: 직원 결근 파악"
-
-#. module: hr_attendance
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
-#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-msgid "Attendances"
-msgstr "근태 관리"
 
 #. module: hr_attendance
 #. odoo-python
@@ -2781,44 +2804,3 @@ msgstr "다음 비율로"
 #: code:addons/hr_attendance/static/src/public_kiosk/public_kiosk_app.xml:0
 msgid "with optional PIN code"
 msgstr "선택 사항으로 PIN 코드 포함"
-
-#~ msgid "Enter Badge Number"
-#~ msgstr "배지 번호 입력"
-
-#~ msgid "Select Employee Without Badge"
-#~ msgstr "배지 없는 직원 선택"
-
-#~ msgid "Set-up"
-#~ msgstr "설정"
-
-#~ msgid "e.g. John Doe"
-#~ msgstr "예: 홍길동"
-
-#~ msgid "Start"
-#~ msgstr "시작"
-
-#~ msgid "Starting time should be before end time."
-#~ msgstr "시작 시간은 종료 시간 이전이어야 합니다."
-
-#~ msgid "Stop"
-#~ msgstr "중단하기"
-
-#~ msgid "Website Messages"
-#~ msgstr "웹사이트 메시지"
-
-#~ msgid "Website communication history"
-#~ msgstr "웹사이트 대화 기록"
-
-#~ msgid ""
-#~ "Automatically Check-Out Employees based on their working schedule with an "
-#~ "additional tolerance. Does not apply to employees with a flexible working "
-#~ "schedule."
-#~ msgstr ""
-#~ "근무 일정에 따라 추가 허용 오차를 적용하여 직원을 자동으로 체크아웃 처리합"
-#~ "니다. 유연 근무 중인 직원에게는 적용되지 않습니다."
-
-#~ msgid "Check IN"
-#~ msgstr "출근"
-
-#~ msgid "Check OUT"
-#~ msgstr "퇴근"

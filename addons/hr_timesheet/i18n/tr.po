@@ -25,7 +25,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:25+0000\n"
 "PO-Revision-Date: 2026-06-20 02:04+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Turkish <https://translate.odoo.com/projects/odoo-master/"
@@ -36,6 +36,44 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_timesheet
+#: model:ir.module.module,description:base.module_hr_timesheet
+msgid ""
+"\n"
+"This module implements a timesheet system.\n"
+"==========================================\n"
+"\n"
+"Each employee can encode and track their time spent on the different "
+"projects.\n"
+"\n"
+"Lots of reporting on time and employee tracking are provided.\n"
+"\n"
+"It is completely integrated with the cost accounting module. It allows you "
+"to set\n"
+"up a management by affair.\n"
+msgstr ""
+"\n"
+"Bu modül bir zaman çizelgesi sistemi uygular.\n"
+"==========================================\n"
+"\n"
+"Her çalışan, farklı projelere harcadığı süreyi kaydedebilir ve takip "
+"edebilir.\n"
+"\n"
+"Zaman yönetimi ve çalışan takibiyle ilgili kapsamlı raporlar sunar.\n"
+"\n"
+"Maliyet muhasebesi modülüyle tamamen entegredir\n"
+"ve proje bazlı yönetim yapılmasına olanak tanır..\n"
+
+#. module: hr_timesheet
+#: model:ir.module.module,shortdesc:base.module_hr_timesheet
+msgid "Task Logs"
+msgstr "Görev Logları"
+
+#. module: hr_timesheet
+#: model:ir.module.module,summary:base.module_hr_timesheet
+msgid "Track employee time on tasks"
+msgstr "Görevlerde çalışanların zamanını izleyin"
 
 #. module: hr_timesheet
 #. odoo-python
@@ -1514,15 +1552,3 @@ msgid ""
 "on\n"
 "                        <span class=\"fw-bold ms-1\">Sub-tasks</span>"
 msgstr ""
-
-#~ msgid "(%(sign)s%(hours)s:%(minutes)s remaining)"
-#~ msgstr "(%(sign)s%(hours)s:%(minutes)s kalan)"
-
-#~ msgid "<span style=\"margin-right: 15px;\">Total (Days)</span>"
-#~ msgstr "<span style=\"margin-right: 15px;\">Toplam (Gün)</span>"
-
-#~ msgid "<span style=\"margin-right: 15px;\">Total (Hours)</span>"
-#~ msgstr "<span style=\"margin-right: 15px;\">Toplam (Saat)</span>"
-
-#~ msgid "Research and Development/New Portal System"
-#~ msgstr "Ar-Ge/Yeni Portal Sistemi"
