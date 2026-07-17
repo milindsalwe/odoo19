@@ -4,13 +4,13 @@
 from datetime import datetime, timedelta
 from dateutil.relativedelta import relativedelta
 from freezegun import freeze_time
+import re
 
 from odoo import fields
 from odoo.addons.mail.tests.common import mail_new_test_user
 from odoo.addons.mail.tests.common_activity import ActivityScheduleCase
 from odoo.exceptions import UserError, ValidationError
-from odoo.tests import Form, tagged, users
-from odoo.tools.misc import format_date
+from odoo.tests import Form, RecordCapturer, tagged, users
 
 
 @tagged('mail_activity', 'mail_activity_plan')
@@ -328,6 +328,33 @@ class TestActivitySchedule(ActivityScheduleCase):
                     expected_deadlines=[plan_date + relativedelta(days=-1),
                                         plan_date + relativedelta(days=7)],
                     expected_responsible=responsible_id)
+
+            with self.subTest(test_case=f'Consolidated notifications: {test_case}', on_n_records=len(test_records)):
+                form = self._instantiate_activity_schedule_wizard(test_records)
+                form.plan_id = self.plan_party
+                form.plan_date = plan_date
+                form.plan_on_demand_user_id = self.user_admin
+                self.assertEqual(form.plan_id.template_ids.mapped('responsible_id'), self.user_admin,
+                                 "All activities should be assigned to the admin user.")
+
+                with RecordCapturer(self.env['mail.message']) as capture_messages:
+                    form.save().action_schedule_plan()
+                notifications = capture_messages.records.filtered(
+                    lambda m: m.partner_ids == self.partner_admin
+                              and m.model == test_records._name and m.res_id in test_records.ids
+                              and re.match(r'2 activities.*test_record_\d', m.subject))
+                self.assertEqual(len(notifications), len(test_records),
+                                 "Each record should trigger exactly one message per assignee (responsible_id).")
+                self.assertEqual(set(notifications.mapped('res_id')), set(test_records.ids))
+                for notification in notifications:
+                    record = self.env[test_records._name].browse(notification.res_id)
+                    self.assertIn(record, test_records)
+                    self.assertRegex(
+                        notification.body,
+                        re.compile(
+                            (rf'{self.partner_admin.name}.*{self.partner_employee.name}.*{record.display_name}'
+                             r'.*Book a place.*10/13/2023.*Invite special guest.*10/21/2023'),
+                            re.DOTALL))
 
     @users('admin')
     def test_plan_setup_model_consistency(self):

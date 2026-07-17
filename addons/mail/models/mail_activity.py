@@ -503,42 +503,53 @@ class MailActivity(models.Model):
             records_sudo = self.env[model].sudo().browse(activity_data['record_ids'])
             activity_data['record_ids'] = records_sudo.exists().ids  # in case record was cascade-deleted in DB, skipping unlink override
 
-        for activity in self.filtered('res_model'):
-            if activity.res_id not in classified[activity.res_model]['record_ids']:
-                continue
-
-            if activity.user_id.lang:
+        to_notify = self.filtered(
+            lambda act: act.res_model and act.user_id and act.res_id in classified[act.res_model]['record_ids'])
+        for (user, res_model, res_id, user_author_id), activities in to_notify.grouped(
+                lambda act: (act.user_id, act.res_model, act.res_id, act.create_uid)
+        ).items():
+            if user.lang:
                 # Send the notification in the assigned user's language
-                activity = activity.with_context(lang=activity.user_id.lang)
+                activities = activities.with_context(lang=user.lang)
 
-            model_description = activity.env['ir.model']._get(activity.res_model).display_name
-            body = activity.env['ir.qweb']._render(
+            model_description = activities.env['ir.model']._get(res_model).display_name
+            tpl_base_values = {'model_description': model_description, 'is_html_empty': is_html_empty,
+                               'author': user_author_id.partner_id}
+            if len(activities) == 1:
+                subject = _('"%(activity_name)s: %(summary)s" assigned to you',
+                            activity_name=activities.res_name,
+                            summary=activities.summary or activities.activity_type_id.name or '')
+                subtitles = [
+                    _lt('Activity: %s', activities.activity_type_id.name) if activities.activity_type_id.name
+                    else _lt('Activity: Todo'),
+                    _lt('Deadline: %s', activities.date_deadline.strftime(get_lang(activities.env).date_format))]
+            else:
+                activities = activities.sorted('date_deadline')
+                first_activity = activities[0]
+                subject = _('%(count)s activities on "%(res_name)s" (%(model_description)s) assigned to you',
+                            count=len(activities),
+                            res_name=first_activity.res_name, model_description=model_description)
+                subtitles = [
+                    _lt('First Activity: %s', first_activity.activity_type_id.name) if first_activity.activity_type_id.name
+                    else _lt('Activity: Todo'),
+                    _lt('Deadline: %s', first_activity.date_deadline.strftime(get_lang(activities.env).date_format))]
+            body = activities.env['ir.qweb']._render(
                 'mail.message_activity_assigned',
-                {
-                    'activity': activity,
-                    'model_description': model_description,
-                    'is_html_empty': is_html_empty,
-                },
-                minimal_qcontext=True
+                {'activities': activities, **tpl_base_values},
+                minimal_qcontext=True,
             )
-            record = activity.env[activity.res_model].browse(activity.res_id)
-            if activity.user_id:
-                record.with_context(
-                    email_notification_force_header=True,
-                    email_notification_force_footer=True,
-                ).message_notify(
-                    partner_ids=activity.user_id.partner_id.ids,
-                    body=body,
-                    model_description=model_description,
-                    email_layout_xmlid='mail.mail_notification_layout',
-                    subject=_('"%(activity_name)s: %(summary)s" assigned to you',
-                              activity_name=activity.res_name,
-                              summary=activity.summary or activity.activity_type_id.name or ''),
-                    subtitles=[
-                        _lt('Activity: %s', activity.activity_type_id.name) if activity.activity_type_id.name
-                        else _lt('Activity: Todo'),
-                        _lt('Deadline: %s', activity.date_deadline.strftime(get_lang(activity.env).date_format))],
-                )
+            record = self.env[res_model].browse(res_id)
+            record.with_context(
+                email_notification_force_header=True,
+                email_notification_force_footer=True,
+            ).message_notify(
+                partner_ids=user.partner_id.ids,
+                body=body,
+                model_description=model_description,
+                email_layout_xmlid='mail.mail_notification_layout',
+                subject=subject,
+                subtitles=subtitles,
+            )
 
     def action_done(self):
         """ Wrapper without feedback because web button add context as
