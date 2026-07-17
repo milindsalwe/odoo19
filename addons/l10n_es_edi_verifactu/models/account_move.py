@@ -192,8 +192,7 @@ class AccountMove(models.Model):
         rejected_before = documents._get_last(document_type).state == 'rejected'
 
         tax_applicability = self._l10n_es_edi_verifactu_get_tax_applicability()
-        raw_clave = self.l10n_es_regime_code
-        clave_regimen = raw_clave and raw_clave.split('_', 1)[0]
+        clave_regimen = self.env['account.tax']._l10n_es_regime_code_aeat(self.l10n_es_regime_code)
         substituted_move = self.l10n_es_edi_verifactu_substituted_entry_id
         reversed_move = self.reversed_entry_id
 

@@ -342,13 +342,9 @@ class AccountMove(models.Model):
             else:
                 invoice_node['DescripcionOperacion'] = 'manual'
 
-            if move.l10n_es_regime_code:
-                regime_code = move.l10n_es_regime_code[:2]
-            else:
-                regime_code = '01'
-
-            if move.l10n_es_regime_code_additional:
-                regime_code_additional = move.l10n_es_regime_code_additional[:2]
+            AccountTax = self.env['account.tax']
+            regime_code = AccountTax._l10n_es_regime_code_aeat(move.l10n_es_regime_code) or '01'
+            regime_code_additional = AccountTax._l10n_es_regime_code_aeat(move.l10n_es_regime_code_additional)
 
             if move.is_sale_document():
                 if move.company_id.vat and move.company_id.vat.startswith('ES'):
@@ -366,7 +362,8 @@ class AccountMove(models.Model):
                     }
 
                 invoice_node['ClaveRegimenEspecialOTrascendencia'] = regime_code
-                invoice_node['ClaveRegimenEspecialOTrascendenciaAdicional1'] = regime_code_additional
+                if regime_code_additional:
+                    invoice_node['ClaveRegimenEspecialOTrascendenciaAdicional1'] = regime_code_additional
 
             else:
                 if move._l10n_es_is_dua():

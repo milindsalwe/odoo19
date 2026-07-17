@@ -6,10 +6,15 @@ from odoo import _, api, fields, models
 class AccountTax(models.Model):
     _inherit = 'account.tax'
 
+    # Generic default: what's available to a Spanish company with no EDI (SII/TicketBAI/VeriFactu)
+    # enabled. '12_sale'/'13_sale' are deliberately NOT here — per the AEAT spec they only apply
+    # when SII or TicketBAI reporting is used (see `_REGIME_CODES_SII_TBAI_SALE_EXTRA` below); their
+    # labels still live in `_l10n_es_regime_code_labels` (single source of the text), just not in
+    # this default availability list.
     _REGIME_CODES_BY_USE = {
         'sale': [
             '01', '03', '04', '05', '06', '07', '08',
-            '02_sale', '09_sale', '12_sale', '13_sale',
+            '02_sale', '09_sale',
             '10', '11', '14_sale', '15', '17',
         ],
         'purchase': [
@@ -17,6 +22,11 @@ class AccountTax(models.Model):
             '02_purchase', '09_purchase', '12_purchase', '13_purchase'
         ],
     }
+
+    # Codes valid only when SII or TicketBAI reporting is used, sale side. Shared here (instead of
+    # duplicated in each EDI's own override) since l10n_es_edi_sii and l10n_es_edi_tbai both need
+    # the exact same two codes with the exact same meaning.
+    _REGIME_CODES_SII_TBAI_SALE_EXTRA = ['12_sale', '13_sale']
 
     l10n_es_exempt_reason = fields.Selection(
         selection=[
@@ -142,6 +152,16 @@ class AccountTax(models.Model):
             '15': _("15 - Pending VAT — continuous supply contracts"),
             '17': _("17 - OSS and IOSS"),
         }
+
+    @api.model
+    def _l10n_es_regime_code_aeat(self, code):
+        """Strip the internal disambiguation suffix from a stored `l10n_es_regime_code` value
+        (e.g. '11_vf' -> '11', '02_sale' -> '02') to get the raw value AEAT expects on the wire.
+
+        Every EDI (SII, TicketBAI, VeriFactu) should call this instead of re-implementing its own
+        slicing/splitting when it reads `l10n_es_regime_code`/`_additional` to emit it.
+        """
+        return code.split('_', 1)[0] if code else False
 
     @api.model
     def _l10n_es_regime_code_selection(self):

@@ -308,11 +308,13 @@ class AccountMove(models.Model):
             base_line['price_total'] = sign * base_line['price_total']
         taxes = self.invoice_line_ids.tax_ids.flatten_taxes_hierarchy()
         is_oss = any(tax._l10n_es_get_regime_code() == '17' for tax in taxes)
+        regime_code = self.env['account.tax']._l10n_es_regime_code_aeat(self.l10n_es_regime_code) or '01'
 
         return {
             **self._l10n_es_tbai_get_credit_note_values(),
             'origin': self.invoice_origin and self.invoice_origin[:250] or 'manual',
             'taxes': taxes,
+            'regime_code': regime_code,
             'rate': abs(self.amount_total / self.amount_total_signed) if self.amount_total else 1,
             'base_lines': base_lines,
             'nosujeto_causa': 'IE' if is_oss else 'RL',
@@ -341,12 +343,8 @@ class AccountMove(models.Model):
 
         reagyp = self.invoice_line_ids.tax_ids.filtered(lambda t: t.l10n_es_type == 'sujeto_agricultura')
 
-        if self.l10n_es_regime_code:
-            values['regime_key'] = self.l10n_es_regime_code[:2]
-        else:
-            values['regime_key'] = '01'
-
-        values['regime_key'] = '01'
+        regime_code = self.env['account.tax']._l10n_es_regime_code_aeat(self.l10n_es_regime_code) or '01'
+        values['regime_key'] = [regime_code]
         # Credit notes (factura rectificativa)
         if values['is_refund']:
             values['refund_reason'] = self.l10n_es_tbai_refund_reason

@@ -444,7 +444,7 @@ class L10n_Es_Edi_TbaiDocument(models.Model):
     def _get_sale_values(self, values):
         sale_values = {
             'chain_prev_document': self.company_id._get_l10n_es_tbai_last_chained_document(),
-            **self._get_regime_code_value(values['taxes'], values['is_simplified']),
+            **self._get_regime_code_value(values['regime_code']),
             **self._get_refunded_values(values),
         }
         # Regime key override for Canarias/Ceuta/Melilla and no_sujeto_loc
@@ -459,8 +459,8 @@ class L10n_Es_Edi_TbaiDocument(models.Model):
 
         return sale_values
 
-    def _get_regime_code_value(self, taxes, is_simplified):
-        return {'regime_key': [taxes._l10n_es_get_regime_code()]}
+    def _get_regime_code_value(self, regime_code):
+        return {'regime_key': [regime_code]}
 
     @api.model
     def _add_base_lines_tax_amounts(self, base_lines, company, tax_lines=None):
