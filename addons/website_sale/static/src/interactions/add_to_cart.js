@@ -2,7 +2,7 @@ import { Interaction } from '@web/public/interaction';
 import { registry } from '@web/core/registry';
 
 export class AddToCart extends Interaction {
-    static selector = '.oe_website_sale button[name="add_to_cart"]';
+    static selector = '.oe_website_sale button[name="add_to_cart"], #o_wsale_product_mobile_bar button[name="add_to_cart"]';
     dynamicContent = {
         _root: { "t-on-click.prevent": this.locked(this.addToCart, true) },
     };
