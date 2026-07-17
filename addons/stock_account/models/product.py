@@ -721,7 +721,7 @@ class ProductProduct(models.Model):
 
         return std_price_by_product_id, value_by_product_id
 
-    def _get_fifo_value(self, quantity, lot=None):
+    def _get_fifo_value(self, quantity, lot=None, stack_size_extra_qty=0):
         """ Returns the value for the next outgoing product base on the qty give as argument."""
         self.ensure_one()
         if self.uom_id.compare(quantity, 0) <= 0:
@@ -729,7 +729,7 @@ class ProductProduct(models.Model):
             return quantity * std_price
 
         fifo_cost = 0
-        fifo_stack, qty_on_first_move = self._run_fifo_get_stack(lot=lot)
+        fifo_stack, qty_on_first_move = self._run_fifo_get_stack(lot=lot, stack_size_extra_qty=stack_size_extra_qty)
         last_move = False
         # Going up to get the quantity in the argument
         while quantity > 0 and fifo_stack:
@@ -759,21 +759,22 @@ class ProductProduct(models.Model):
                 fifo_cost += quantity * self.standard_price
         return fifo_cost
 
-    def _run_fifo_get_stack(self, lot=None, at_date=None, allow_negative=False):
+    def _run_fifo_get_stack(self, lot=None, at_date=None, allow_negative=False, stack_size_extra_qty=0):
         # TODO: return a list of tuple (move, valued_qty) instead
         # :param allow_negative: when the on hand is negative (oversold), build a stack of
         #     the outgoing moves that make up that shortage instead of returning an empty
         #     one. Only the re-costing/replay paths want this; a plain consumption does not,
         #     as it has nothing on hand to consume and extrapolates the price instead.
+        # :param stack_size_extra_qty: quantity to add to the on-hand stack size, for when
+        #     ``qty_available`` no longer reflects the valuation moment (e.g. out moves
+        #     valued once done, or several moves validated together).
         fifo_stack = []
         fifo_stack_size = 0
         if lot:
             fifo_stack_size = lot.product_qty
         else:
             fifo_stack_size = self._with_valuation_context().with_context(to_date=at_date).qty_available
-        if self.env.context.get('fifo_qty_already_processed'):
-            # When validating multiple moves at the same time, the qty_available won't be up to date yet
-            fifo_stack_size -= self.env.context['fifo_qty_already_processed']
+        fifo_stack_size += stack_size_extra_qty
         if self.uom_id.is_zero(fifo_stack_size):
             return fifo_stack, 0
 
