@@ -1,13 +1,27 @@
 # -*- coding: utf-8 -*-
 # Part of Odoo. See LICENSE file for full copyright and licensing details.
 
-from odoo import _, models, fields
+from odoo import _, Command, models, fields
 from odoo.tools.float_utils import float_is_zero, float_round
 from odoo.exceptions import UserError
 
 
 class StockMove(models.Model):
     _inherit = 'stock.move'
+
+    def _get_supplied_qty(self):
+        qty = super()._get_supplied_qty()
+        if not self.move_orig_ids.filtered(lambda m: m.state not in ('done', 'cancel')):
+            po_lines = self._get_active_created_purchase_lines()
+            qty += sum(l.uom_id._compute_quantity(l.product_qty, self.uom_id) for l in po_lines)
+        return qty
+
+    def _get_active_created_purchase_lines(self):
+        return self.created_purchase_line_ids.filtered(lambda l: l.state not in ('cancel', 'done'))
+
+    def _set_created_purchase_lines(self, po_lines):
+        self.created_purchase_line_ids = [Command.set(po_lines.ids)]
+        po_lines.move_dest_ids = [Command.link(self.id)]
 
     def _get_cost_ratio(self, quantity):
         self.ensure_one()
