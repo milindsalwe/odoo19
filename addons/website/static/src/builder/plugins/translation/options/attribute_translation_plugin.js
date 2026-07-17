@@ -55,36 +55,12 @@ export class TranslateAttributeAction extends BuilderAction {
     static id = "translateAttribute";
     static dependencies = ["translation"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.translateAttribute = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            commit.data.translateAttribute?.forEach(({ apply }) => apply());
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            commit.data.translateAttribute?.forEach(({ revert }) => revert());
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            this.historyStash.forEach(({ revert }) => revert());
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            savePoint.data.translateAttribute?.forEach(({ apply }) => apply());
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.translateAttribute?.length) {
                 return true;
             }
         },
     };
-
-    setup() {
-        this.historyStash = [];
-    }
 
     getValue({ editingElement, params: { mainParam: attr } }) {
         if (attr === "value" && editingElement.tagName === "TEXTAREA") {
@@ -118,7 +94,7 @@ export class TranslateAttributeAction extends BuilderAction {
         };
 
         setCustomHistory(value);
-        this.historyStash.push({
+        this.dependencies.history.stage("translateAttribute", {
             apply: () => {
                 setCustomHistory(value);
             },

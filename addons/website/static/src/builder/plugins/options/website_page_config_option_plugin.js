@@ -182,28 +182,11 @@ export class BaseWebsitePageConfigAction extends BuilderAction {
     static id = "baseWebsitePageConfig";
     static dependencies = ["websitePageConfigOptionPlugin", "visibility"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.baseWebsitePageConfig = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            commit.data.baseWebsitePageConfig?.forEach(({ apply }) => apply());
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            commit.data.baseWebsitePageConfig?.forEach(({ revert }) => revert());
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            this.historyStash.forEach(({ revert }) => revert());
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            savePoint.data.baseWebsitePageConfig?.forEach(({ apply }) => apply());
-        },
         has_history_commit_changes_predicates: (commit) => {
-            if (commit.data.baseWebsitePageConfig?.length) {
+            const hasChange = !!Object.entries(commit.data).find(
+                (k, v) => k.startsWith("baseWebsitePageConfig") && v.length
+            );
+            if (hasChange) {
                 return true;
             }
         },
@@ -213,7 +196,6 @@ export class BaseWebsitePageConfigAction extends BuilderAction {
         this.visibility = this.dependencies.visibility;
         this.headerVisibilityHandlers = this.getVisibilityHandlers("header");
         this.breadcrumbVisibilityHandlers = this.getVisibilityHandlers("breadcrumb");
-        this.historyStash = [];
     }
 
     getVisibilityHandlers(type) {
@@ -298,7 +280,7 @@ export class SetWebsiteHeaderVisibilityAction extends BaseWebsitePageConfigActio
     apply({ editingElement, value: headerPositionValue, isPreviewing }) {
         const lastValue = this.websitePageConfig.getVisibilityItem("header");
         this.headerVisibilityHandlers[headerPositionValue]();
-        this.historyStash.push({
+        this.dependencies.history.stage("baseWebsitePageConfig.setWebsiteHeaderVisibility", {
             apply: () => this.headerVisibilityHandlers[headerPositionValue](),
             revert: () => this.headerVisibilityHandlers[lastValue](),
         });
@@ -317,7 +299,7 @@ export class SetWebsiteBreadcrumbVisibilityAction extends BaseWebsitePageConfigA
     apply({ value, isPreviewing }) {
         const lastValue = this.websitePageConfig.getVisibilityItem("breadcrumb");
         this.breadcrumbVisibilityHandlers[value]();
-        this.historyStash.push({
+        this.dependencies.history.stage("baseWebsitePageConfig.setWebsiteBreadcrumbVisibility", {
             apply: () => this.breadcrumbVisibilityHandlers[value](),
             revert: () => this.breadcrumbVisibilityHandlers[lastValue](),
         });

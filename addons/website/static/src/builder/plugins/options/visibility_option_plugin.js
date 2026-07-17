@@ -178,40 +178,6 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
     static id = "toggleDeviceVisibility";
     static dependencies = ["visibility"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.apply.length) {
-                data.toggleDeviceVisibility ??= {};
-                data.toggleDeviceVisibility.apply = [...this.historyStash.apply];
-                this.historyStash.apply = [];
-            }
-            if (this.historyStash.revert.length) {
-                data.toggleDeviceVisibility ??= {};
-                data.toggleDeviceVisibility.revert = [...this.historyStash.revert];
-                this.historyStash.revert = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            for (const editingElement of commit.data.toggleDeviceVisibility?.apply || []) {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            }
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            for (const editingElement of commit.data.toggleDeviceVisibility?.revert || []) {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            }
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            for (const editingElement of this.historyStash) {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            }
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            for (const editingElement of savePoint.data.toggleDeviceVisibility?.apply || []) {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            }
-        },
         has_history_commit_changes_predicates: (commit) => {
             const localData = commit.data.toggleDeviceVisibility;
             if (localData?.apply?.length || localData?.revert?.length) {
@@ -219,10 +185,6 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
             }
         },
     };
-
-    setup() {
-        this.historyStash = { apply: [], revert: [] };
-    }
 
     apply({ editingElement, params: { mainParam: visibility } }) {
         // Clean first as the widget is not part of a group
@@ -242,7 +204,9 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
         const isMobile = this.services.website.context.isMobile;
         const show = visibility !== (isMobile ? "no_mobile" : "no_desktop");
         this.dependencies.visibility.onOptionVisibilityUpdate(editingElement, show);
-        this.historyStash.revert.push(editingElement);
+        this.dependencies.history.stage("toggleDeviceVisibility", {
+            revert: () => editingElement.classList.remove("o_snippet_override_invisible"),
+        });
         this.trigger("on_visibility_toggled_handlers", editingElement);
     }
     clean({ editingElement }) {
@@ -257,7 +221,9 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
         const display = style["display"];
         editingElement.classList.remove(`d-md-${display}`, `d-lg-${display}`);
         editingElement.classList.remove("o_snippet_override_invisible");
-        this.historyStash.apply.push(editingElement);
+        this.dependencies.history.stage("toggleDeviceVisibility", {
+            apply: () => editingElement.classList.remove("o_snippet_override_invisible"),
+        });
         this.trigger("on_visibility_toggled_handlers", editingElement);
     }
     isApplied({ editingElement, params: { mainParam: visibilityParam } }) {

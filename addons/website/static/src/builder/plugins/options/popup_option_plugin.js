@@ -34,34 +34,6 @@ export class PopupOptionPlugin extends Plugin {
         on_cloned_handlers: this.onCloned.bind(this),
         on_snippet_dropped_handlers: this.onSnippetDropped.bind(this),
         on_will_remove_handlers: this.onWillRemove.bind(this),
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.PopupOption = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            for (const { target, value } of commit.data.PopupOption || []) {
-                this.dependencies.visibility.toggleTargetVisibility(target, value);
-            }
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            for (const { target, value } of commit.data.PopupOption || []) {
-                this.dependencies.visibility.toggleTargetVisibility(target, !value);
-            }
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            for (const { target, value } of this.historyStash) {
-                this.dependencies.visibility.toggleTargetVisibility(target, !value);
-            }
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            for (const { target, value } of savePoint.data.PopupOption || []) {
-                this.dependencies.visibility.toggleTargetVisibility(target, value);
-            }
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.PopupOption?.length) {
                 return true;
@@ -70,10 +42,6 @@ export class PopupOptionPlugin extends Plugin {
         no_parent_containers: ".s_popup",
         anchor_excluded_selectors: ".s_popup",
     };
-
-    setup() {
-        this.historyStash = [];
-    }
 
     onCloned({ cloneEl }) {
         if (cloneEl.matches(".s_popup")) {
@@ -84,13 +52,19 @@ export class PopupOptionPlugin extends Plugin {
     onSnippetDropped({ snippetEl }) {
         if (snippetEl.matches(".s_popup")) {
             this.assignUniqueID(snippetEl);
-            this.historyStash.push({ target: snippetEl, value: true });
+            this.dependencies.history.stage("PopupOption", {
+                apply: () => this.dependencies.visibility.toggleTargetVisibility(snippetEl, true),
+                revert: () => this.dependencies.visibility.toggleTargetVisibility(snippetEl, false),
+            });
         }
     }
 
     onWillRemove(el) {
         this.dependencies.visibility.toggleTargetVisibility(el, false);
-        this.historyStash.push({ target: el, value: false });
+        this.dependencies.history.stage("PopupOption", {
+            apply: () => this.dependencies.visibility.toggleTargetVisibility(el, false),
+            revert: () => this.dependencies.visibility.toggleTargetVisibility(el, true),
+        });
     }
 
     assignUniqueID(editingElement) {

@@ -145,6 +145,11 @@ export class HistoryPlugin extends Plugin {
         on_editor_started_handlers: () => {
             this.reset();
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const value of Object.values(this.currentStage)) {
+                value.revert?.();
+            }
+        },
     };
 
     setup() {
@@ -379,6 +384,11 @@ export class HistoryPlugin extends Plugin {
      * @param { boolean } [params.restoreSelection = false]
      */
     applyCommit(commit, { ensureNewMutations = false, restoreSelection = false } = {}) {
+        for (const value of Object.values(commit.data)) {
+            if (!!value && typeof value === "object" && "apply" in value) {
+                value.apply();
+            }
+        }
         this.trigger("on_apply_history_commit_handlers", commit, {
             ensureNewMutations,
             restoreSelection,
@@ -395,6 +405,11 @@ export class HistoryPlugin extends Plugin {
      * @param { boolean } [params.restoreFocus = true]
      */
     revertCommit(commit, { ensureNewMutations = false, restoreFocus = true } = {}) {
+        for (const value of Object.values(commit.data)) {
+            if (!!value && typeof value === "object" && "revert" in value) {
+                value.revert();
+            }
+        }
         this.trigger("on_revert_history_commit_handlers", commit, {
             ensureNewMutations,
             restoreFocus,

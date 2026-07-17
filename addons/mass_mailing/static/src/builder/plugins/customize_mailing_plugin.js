@@ -204,34 +204,6 @@ export class CustomizeMailingVariable extends BuilderAction {
     static id = ACTION_ID;
     static dependencies = ["builderActions", "color", PLUGIN_ID];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data[ACTION_ID] = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            for (const { variable, value } of (commit.data[ACTION_ID] || [])) {
-                this.dependencies[PLUGIN_ID].setVariable(variable, value);
-            };
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            for (const { variable, oldValue } of (commit.data[ACTION_ID] || [])) {
-                this.dependencies[PLUGIN_ID].setVariable(variable, oldValue);
-            };
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            for (const { variable, oldValue } of this.historyStash) {
-                this.dependencies[PLUGIN_ID].setVariable(variable, oldValue);
-            };
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            for (const { variable, value } of (savePoint.data[ACTION_ID] || [])) {
-                this.dependencies[PLUGIN_ID].setVariable(variable, value);
-            };
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data[ACTION_ID]?.length) {
                 return true;
@@ -239,9 +211,6 @@ export class CustomizeMailingVariable extends BuilderAction {
         },
     };
 
-    setup() {
-        this.historyStash = [];
-    }
     isApplied({ value }) {
         return this.getValue(...arguments) === value;
     }
@@ -264,12 +233,26 @@ export class CustomizeMailingVariable extends BuilderAction {
     apply({ params, value }) {
         const oldValue = this.getValue(...arguments);
         this.dependencies[PLUGIN_ID].setVariable(params.variable, value);
-        this.historyStash.push({ variable: params.variable, value, oldValue });
+        this.dependencies.history.stage(ACTION_ID, {
+            apply: () => {
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, value);
+            },
+            revert: () => {
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, oldValue);
+            },
+        });
     }
     clean({ params }) {
         const [value, oldValue] = [params.clean ?? "", this.getValue(...arguments)];
         this.dependencies[PLUGIN_ID].setVariable(params.variable, value)
-        this.historyStash.push({ variable: params.variable, value, oldValue });
+        this.dependencies.history.stage(ACTION_ID, {
+            apply: () => {
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, value);
+            },
+            revert: () => {
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, oldValue);
+            },
+        });
     }
 }
 

@@ -60,38 +60,6 @@ export class DynamicFieldPlugin extends Plugin {
         normalize_processors: withSequence(11, this.normalizeQwebPlaceholders.bind(this)),
         clipboard_content_processors: withSequence(11, this.cleanQwebExpressionsForCopy.bind(this)),
         clean_for_save_processors: withSequence(11, this.cleanQwebExpressionsForSave.bind(this)),
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.dynamicField = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            for (const { target } of commit.data.dynamicField || []) {
-                target.textContent = "";
-                this.normalizeQwebPlaceholders(target);
-                this.trigger("on_dynamic_field_edit_applied_handlers", target);
-            }
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            for (const { target, prevText } of commit.data.dynamicField || []) {
-                target.textContent = prevText;
-            }
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            for (const { target, prevText } of this.historyStash) {
-                target.textContent = prevText;
-            }
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            for (const { target } of savePoint.data.dynamicField || []) {
-                target.textContent = "";
-                this.normalizeQwebPlaceholders(target);
-                this.trigger("on_dynamic_field_edit_applied_handlers", target);
-            }
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.dynamicField?.length) {
                 return true;
@@ -104,8 +72,6 @@ export class DynamicFieldPlugin extends Plugin {
 
     setup() {
         this.resModel = this.config.dynamicResModel;
-
-        this.historyStash = [];
 
         this.fieldPopover = this.dependencies.overlay.createOverlay(FieldSelectorPopover, {
             hasAutofocus: true,
@@ -209,7 +175,16 @@ export class DynamicFieldPlugin extends Plugin {
                         target.textContent = "";
                         this.normalizeQwebPlaceholders(target);
                         this.trigger("on_dynamic_field_edit_applied_handlers", target);
-                        this.historyStash.push({ target, prevText });
+                        this.dependencies.history.stage("dynamicField", {
+                            apply: () => {
+                                target.textContent = "";
+                                this.normalizeQwebPlaceholders(target);
+                                this.trigger("on_dynamic_field_edit_applied_handlers", target);
+                            },
+                            revert: () => {
+                                target.textContent = prevText;
+                            },
+                        });
                     }
 
                     if (path !== initialPath || label !== initialLabel) {

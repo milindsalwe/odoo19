@@ -17,52 +17,12 @@ export class PortalOptionPlugin extends Plugin {
         anchor_excluded_selectors: ".o_portal_index_card",
         immutable_link_selectors: [".o_portal_index_card > *"],
         on_will_save_handlers: this.savePortalOptions.bind(this),
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.portalOption = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            for (const { entries } of commit.data.portalOption || []) {
-                this.portalCards = entries;
-                this.hasPendingChanges = true;
-                this.applyPortalCardsToDOM(entries);
-            }
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            for (const { oldEntries, hadPendingChanges } of commit.data.portalOption || []) {
-                this.portalCards = oldEntries;
-                this.hasPendingChanges = hadPendingChanges;
-                this.applyPortalCardsToDOM(oldEntries);
-            }
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            for (const { oldEntries, hadPendingChanges } of this.historyStash) {
-                this.portalCards = oldEntries;
-                this.hasPendingChanges = hadPendingChanges;
-                this.applyPortalCardsToDOM(oldEntries);
-            }
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            for (const { entries } of savePoint.data.portalOption || []) {
-                this.portalCards = entries;
-                this.hasPendingChanges = true;
-                this.applyPortalCardsToDOM(entries);
-            }
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.portalOption?.length) {
                 return true;
             }
         },
     };
-
-    setup() {
-        this.historyStash = [];
-    }
 
     getPortalCards() {
         return this.portalCards;
@@ -97,7 +57,18 @@ export class PortalOptionPlugin extends Plugin {
         this.portalCards = entries;
         this.hasPendingChanges = true;
         this.applyPortalCardsToDOM(entries);
-        this.historyStash.push({ entries, oldEntries: previousEntries, hadPendingChanges });
+        this.dependencies.history.stage("portalOption", {
+            apply: () => {
+                this.portalCards = entries;
+                this.hasPendingChanges = true;
+                this.applyPortalCardsToDOM(entries);
+            },
+            revert: () => {
+                this.portalCards = previousEntries;
+                this.hasPendingChanges = hadPendingChanges;
+                this.applyPortalCardsToDOM(previousEntries);
+            },
+        });
     }
 
     applyPortalCardsToDOM(entries) {
@@ -151,29 +122,12 @@ export class SetPortalCardGapAction extends BuilderAction {
     static id = "setPortalCardGap";
     static dependencies = ["customizeWebsite"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.setPortalCardGap = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            commit.data.setPortalCardGap?.forEach(({ value }) => this.setGap(value));
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            commit.data.setPortalCardGap?.forEach(({ oldValue }) => this.setGap(oldValue));
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.setPortalCardGap?.length) {
                 return true;
             }
         },
     };
-
-    setup() {
-        this.historyStash = [];
-    }
 
     getValue() {
         return (
@@ -186,7 +140,10 @@ export class SetPortalCardGapAction extends BuilderAction {
         const previousValue = this.getValue();
         this.setGap(value);
         if (!isPreviewing) {
-            this.historyStash.push({ value, oldValue: previousValue });
+            this.dependencies.history.stage("setPortalCardGap", {
+                apply: () => this.setGap(value),
+                revert: () => this.setGap(previousValue),
+            });
         }
     }
 

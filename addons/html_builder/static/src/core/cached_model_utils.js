@@ -5,9 +5,9 @@ export function useCachedModel() {
 }
 
 export class ModelEdit {
-    constructor(stageChange, model, recordId) {
+    constructor(history, model, recordId) {
         this.values = {};
-        this.stageChange = stageChange;
+        this.history = history;
         this.model = model;
         this.recordId = recordId;
     }
@@ -25,7 +25,7 @@ export class ModelEdit {
         const previous = this.values[field].current;
         value = JSON.stringify(value);
         this.values[field].current = value;
-        this.stageChange({
+        this.history.stage("cachedModel.modelEditCache", {
             apply: () => {
                 this.values[field].current = value;
             },

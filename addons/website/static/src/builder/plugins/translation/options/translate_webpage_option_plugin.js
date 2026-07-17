@@ -18,42 +18,6 @@ export class TranslateToAction extends BuilderAction {
     static id = "translateWebpageAI";
     static dependencies = ["translateWebpageOption", "translation", "history"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.translateWebpageAI = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            for (const mutations of commit.data.translateWebpageAI || []) {
-                for (const mutation of mutations) {
-                    mutation.apply();
-                }
-            }
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            for (const mutations of commit.data.translateWebpageAI || []) {
-                for (let i = mutations.length - 1; i >= 0; i--) {
-                    mutations[i].revert();
-                }
-            }
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            for (const mutations of this.historyStash) {
-                for (let i = mutations.length - 1; i >= 0; i--) {
-                    mutations[i].revert();
-                }
-            }
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            for (const mutations of savePoint.data.translateWebpageAI || []) {
-                for (const mutation of mutations) {
-                    mutation.apply();
-                }
-            }
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.translateWebpageAI?.length) {
                 return true;
@@ -63,7 +27,6 @@ export class TranslateToAction extends BuilderAction {
 
     setup() {
         this.canTimeout = false;
-        this.historyStash = [];
     }
 
     async apply() {
@@ -327,10 +290,15 @@ export class TranslateToAction extends BuilderAction {
         }
 
         if (allMutations.length > 0) {
-            for (const mutation of allMutations) {
-                mutation.apply();
-            }
-            this.historyStash.push(allMutations);
+            allMutations.forEach((mutation) => mutation.apply());
+            this.dependencies.history.stage("translateWebpageAI", {
+                apply: () => allMutations.forEach((mutation) => mutation.apply()),
+                revert: () => {
+                    for (let i = allMutations.length - 1; i >= 0; i--) {
+                        allMutations[i].revert();
+                    }
+                },
+            });
             // Single commit for all translations, so that undo/redo is easier
             // to manage for the user.
             this.dependencies.history.commit();

@@ -87,36 +87,12 @@ export class CustomizeWebsitePlugin extends Plugin {
             }
         }),
         on_ready_to_save_document_handlers: this.onSave.bind(this),
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.customizeWebsite = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            commit.data.customizeWebsite?.forEach(({ apply }) => apply());
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            commit.data.customizeWebsite?.forEach(({ revert }) => revert());
-        },
-        on_will_invalidate_pending_changes_handlers: () => {
-            this.historyStash.forEach(({ revert }) => revert());
-            this.historyStash = [];
-        },
-        on_savepoint_restored_handlers: (savePoint) => {
-            savePoint.data.customizeWebsite?.forEach(({ apply }) => apply());
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.customizeWebsite?.length) {
                 return true;
             }
         },
     };
-
-    setup() {
-        this.historyStash = [];
-    }
 
     async onSave() {
         if (this.viewsToEnableOnSave.size || this.viewsToDisableOnSave.size) {
@@ -368,7 +344,7 @@ export class CustomizeWebsitePlugin extends Plugin {
                     .finally(() => this.services.ui.unblock());
             };
             await blockedApply(value);
-            this.historyStash.push({
+            this.dependencies.history.stage("customizeWebsite", {
                 apply: () => blockedApply(value),
                 revert: () => blockedApply(oldValue),
             });
@@ -522,23 +498,6 @@ export class ToggleBodyBgImageAction extends BuilderAction {
     static id = "toggleBodyBgImage";
     static dependencies = ["builderActions", "customizeWebsite", "media"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.toggleBodyBgImage = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            for (const { newConfig } of commit.data.toggleBodyBgImage || []) {
-                this.applyConfigWithLoader(newConfig);
-            }
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            for (const { oldConfig } of commit.data.toggleBodyBgImage || []) {
-                this.applyConfigWithLoader(oldConfig);
-            }
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.toggleBodyBgImage?.length) {
                 return true;
@@ -547,7 +506,6 @@ export class ToggleBodyBgImageAction extends BuilderAction {
     };
     setup() {
         this.canTimeout = false;
-        this.historyStash = [];
     }
     isApplied() {
         return !!this.dependencies.customizeWebsite.getWebsiteVariableValue("body-image");
@@ -585,7 +543,10 @@ export class ToggleBodyBgImageAction extends BuilderAction {
     }
     async applyConfig(oldConfig, newConfig) {
         await this.applyConfigWithLoader(newConfig);
-        this.historyStash.push({ newConfig, oldConfig });
+        this.dependencies.history.stage("toggleBodyBgImage", {
+            apply: () => this.applyConfigWithLoader(newConfig),
+            revert: () => this.applyConfigWithLoader(oldConfig),
+        });
     }
     async apply({ editingElement: el } = {}) {
         await this.dependencies.media.openMediaDialog(
@@ -632,19 +593,6 @@ export class BodyBgPositionOverlayAction extends BuilderAction {
     static id = "bodyBgPositionOverlay";
     static dependencies = ["overlayButtons", "backgroundPositionOption", "customizeWebsite"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.bodyBgPositionOverlay = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            commit.data.bodyBgPositionOverlay?.forEach(({ apply }) => apply());
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            commit.data.bodyBgPositionOverlay?.forEach(({ revert }) => revert());
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.bodyBgPositionOverlay?.length) {
                 return true;
@@ -654,7 +602,6 @@ export class BodyBgPositionOverlayAction extends BuilderAction {
     setup() {
         this.withLoadingEffect = false;
         this.canTimeout = false;
-        this.historyStash = [];
     }
     async apply({ editingElement }) {
         const imageEl = await loadImage(getBgImageURLFromEl(editingElement));
@@ -693,7 +640,7 @@ export class BodyBgPositionOverlayAction extends BuilderAction {
                     "body-image-background-position"
                 ) || "";
             setBackgroundPosition(bgPosition);
-            this.historyStash.push({
+            this.dependencies.history.stage("bodyBgPositionOverlay", {
                 apply: () => setBackgroundPosition(bgPosition),
                 revert: () => setBackgroundPosition(currentPosition),
             });
@@ -889,28 +836,12 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
     static id = "previewableWebsiteConfig";
     static dependencies = ["customizeWebsite"];
     resources = {
-        pending_history_commit_data_processors: (data) => {
-            if (this.historyStash.length) {
-                data.previewableWebsiteConfig = [...this.historyStash];
-                this.historyStash = [];
-            }
-            return data;
-        },
-        on_apply_history_commit_handlers: (commit) => {
-            commit.data.previewableWebsiteConfig?.forEach(({ apply }) => apply());
-        },
-        on_revert_history_commit_handlers: (commit) => {
-            commit.data.previewableWebsiteConfig?.forEach(({ revert }) => revert());
-        },
         has_history_commit_changes_predicates: (commit) => {
             if (commit.data.previewableWebsiteConfig?.length) {
                 return true;
             }
         },
     };
-    setup() {
-        this.historyStash = [];
-    }
     getPriority({ params }) {
         return (params.previewClass || "")?.trim().split(/\s+/).filter(Boolean).length || 0;
     }
@@ -929,7 +860,7 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
             const apply = () =>
                 this.dependencies.customizeWebsite.setViewsOnSave(viewsToApply, true);
             let undoApplyCallback = apply();
-            this.historyStash.push({
+            this.dependencies.history.stage("previewableWebsiteConfig", {
                 apply: () => {
                     undoApplyCallback = apply();
                 },
@@ -948,7 +879,7 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
             const apply = () =>
                 this.dependencies.customizeWebsite.setViewsOnSave(viewsToClean, false);
             let undoCleanCallback = apply();
-            this.historyStash.push({
+            this.dependencies.history.stage("previewableWebsiteConfig", {
                 apply: () => {
                     undoCleanCallback = apply();
                 },
