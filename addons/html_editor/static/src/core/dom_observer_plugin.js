@@ -138,10 +138,7 @@ export class DomObserverPlugin extends Plugin {
         // Start / Refresh
         on_editor_started_handlers: withSequence(9, this.observe.bind(this)),
         on_will_reset_history_handlers: this.reset.bind(this),
-        on_committed_to_history_handlers: () => {
-            this.triggerContentUpdated();
-            this.clearStage();
-        },
+        on_will_commit_to_history_handlers: this.triggerContentUpdated.bind(this),
 
         // Remote / Rebase
         on_will_rebase_history_handlers: () => {
@@ -264,7 +261,6 @@ export class DomObserverPlugin extends Plugin {
      * Reset the staged mutations and the `oldValue` manager.
      */
     reset() {
-        this.clearStage();
         if (this.oldValueManager) {
             this.oldValueManager.reset();
         } else {
@@ -362,14 +358,6 @@ export class DomObserverPlugin extends Plugin {
     }
 
     /**
-     * Clears the stage of all mutations.
-     */
-    clearStage() {
-        /** @type { SerializedMutation[] } */
-        this.mutations = [];
-    }
-
-    /**
      * Process the given native mutation records (or take the observer's current
      * mutation records by default) and stage them, then notify plugins.
      *
@@ -453,7 +441,7 @@ export class DomObserverPlugin extends Plugin {
         this.flush();
         this.revertMutations(this.mutations);
         this.observer.takeRecords();
-        this.clearStage();
+        this.mutations = [];
     }
 
     /**

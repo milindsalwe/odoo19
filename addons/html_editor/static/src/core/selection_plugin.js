@@ -238,11 +238,7 @@ export class SelectionPlugin extends Plugin {
         shortcuts: [{ hotkey: "control+a", commandId: "selectAll" }],
         history_commit_data_properties: ["activeElementId", "selection", "selectionAfter"],
 
-        on_will_reset_history_handlers: () => {
-            this.resetStagedData();
-        },
         on_committed_to_history_handlers: () => {
-            this.resetStagedData();
             this.stageSelection();
         },
         on_history_reset_handlers: () => {
@@ -322,7 +318,6 @@ export class SelectionPlugin extends Plugin {
     };
 
     setup() {
-        this.resetStagedData();
         this.resetSelection();
         this.addGlobalDomListener("selectionchange", () => {
             this.updateActiveSelection();
@@ -402,11 +397,6 @@ export class SelectionPlugin extends Plugin {
             this.editable.focus = this.editableOriginalFocus;
         }
         super.destroy();
-    }
-    resetStagedData() {
-        this.dependencies.history.stage("activeElementId", null);
-        this.dependencies.history.stage("selection", {});
-        this.dependencies.history.stage("selectionAfter", null);
     }
     processCommitData(data) {
         return { ...data, selectionAfter: this.serializeEditableSelection() };

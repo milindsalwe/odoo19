@@ -34,6 +34,7 @@ import { _t } from "@web/core/l10n/translation";
 /**
  * @typedef { string[] } history_commit_data_properties
  * @typedef { ((commit: HistoryCommit, options: { ensureNewMutations: boolean, restoreSelection: boolean }) => void)[] } on_apply_history_commit_handlers
+ * @typedef { ((commit: HistoryCommit) => void)[] } on_will_commit_to_history_handlers
  * @typedef { ((commit: HistoryCommit) => void)[] } on_committed_to_history_handlers
  * @typedef { (() => void)[] } on_history_commit_restored_handlers
  * @typedef { ((lastCommitUndone: HistoryCommit<"standard" | "redo"> | undefined) => void)[] } on_history_commit_undone_handlers
@@ -144,18 +145,15 @@ export class HistoryPlugin extends Plugin {
         on_editor_started_handlers: () => {
             this.reset();
         },
-        on_will_reset_history_handlers: this.resetAuthorTimestamp.bind(this),
-        on_committed_to_history_handlers: this.resetAuthorTimestamp.bind(this),
     };
 
     setup() {
-        this.resetAuthorTimestamp();
         this._onKeyupResetContenteditableNodes = [];
         this.addDomListener(this.document, "beforeinput", this.onDocumentBeforeInput.bind(this));
         this.addDomListener(this.document, "input", this.onDocumentInput.bind(this));
         /** @type { HistoryCommit<"stash">[] } */
         this.currentStash = [];
-        this.currentStage = {};
+        this.clearStage();
     }
 
     /**
@@ -166,6 +164,7 @@ export class HistoryPlugin extends Plugin {
      */
     reset(commits) {
         this.trigger("on_will_reset_history_handlers");
+        this.clearStage();
         this.commits = commits || [this.createSnapshotCommit()];
         /** @type {Set<HistoryCommitId>} Commits reverted by undo/redo operations */
         this.revertedCommits = new Set();
@@ -178,6 +177,11 @@ export class HistoryPlugin extends Plugin {
             this.trigger("on_history_rebased_handlers");
         }
         this.trigger("on_history_reset_handlers");
+    }
+
+    clearStage() {
+        this.currentStage = {};
+        this.authorTimestamp = Date.now();
     }
 
     // ===============
@@ -312,13 +316,6 @@ export class HistoryPlugin extends Plugin {
         return this.processThrough("pending_history_commit_data_processors", data);
     }
 
-    /**
-     * Reset the staged timestamp.
-     */
-    resetAuthorTimestamp() {
-        this.authorTimestamp = Date.now();
-    }
-
     // =======================
     // Commit creation/writing
     // =======================
@@ -341,10 +338,12 @@ export class HistoryPlugin extends Plugin {
         // @todo @phoenix sanitize plugin
         // this.sanitize();
         if (this.checkPredicates("has_history_commit_changes_predicates", commit) ?? false) {
+            this.trigger("on_will_commit_to_history_handlers", commit);
             this.commits.push(commit);
             // @todo @phoenix add this in the linkzws plugin.
             // this._setLinkZws();
             // Notify of changes.
+            this.clearStage();
             this.trigger("on_committed_to_history_handlers", commit);
             this.config.onChange?.({ isPreviewing: this.isPreviewing });
             return commit;
