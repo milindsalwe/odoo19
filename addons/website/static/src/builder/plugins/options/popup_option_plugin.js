@@ -51,6 +51,22 @@ export class PopupOptionPlugin extends Plugin {
                 this.dependencies.visibility.toggleTargetVisibility(target, !value);
             }
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const { target, value } of this.historyStash) {
+                this.dependencies.visibility.toggleTargetVisibility(target, !value);
+            }
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            for (const { target, value } of savePoint.data.PopupOption || []) {
+                this.dependencies.visibility.toggleTargetVisibility(target, value);
+            }
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.PopupOption?.length) {
+                return true;
+            }
+        },
         no_parent_containers: ".s_popup",
         anchor_excluded_selectors: ".s_popup",
     };

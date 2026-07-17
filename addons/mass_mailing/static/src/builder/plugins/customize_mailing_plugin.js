@@ -220,7 +220,23 @@ export class CustomizeMailingVariable extends BuilderAction {
             for (const { variable, oldValue } of (commit.data[ACTION_ID] || [])) {
                 this.dependencies[PLUGIN_ID].setVariable(variable, oldValue);
             };
-        }
+        },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const { variable, oldValue } of this.historyStash) {
+                this.dependencies[PLUGIN_ID].setVariable(variable, oldValue);
+            };
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            for (const { variable, value } of (savePoint.data[ACTION_ID] || [])) {
+                this.dependencies[PLUGIN_ID].setVariable(variable, value);
+            };
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data[ACTION_ID]?.length) {
+                return true;
+            }
+        },
     };
 
     setup() {

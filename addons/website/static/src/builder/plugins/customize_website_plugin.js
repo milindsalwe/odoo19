@@ -100,6 +100,18 @@ export class CustomizeWebsitePlugin extends Plugin {
         on_revert_history_commit_handlers: (commit) => {
             commit.data.customizeWebsite?.forEach(({ revert }) => revert());
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            this.historyStash.forEach(({ revert }) => revert());
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            savePoint.data.customizeWebsite?.forEach(({ apply }) => apply());
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.customizeWebsite?.length) {
+                return true;
+            }
+        },
     };
 
     setup() {
@@ -527,6 +539,11 @@ export class ToggleBodyBgImageAction extends BuilderAction {
                 this.applyConfigWithLoader(oldConfig);
             }
         },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.toggleBodyBgImage?.length) {
+                return true;
+            }
+        },
     };
     setup() {
         this.canTimeout = false;
@@ -627,6 +644,11 @@ export class BodyBgPositionOverlayAction extends BuilderAction {
         },
         on_revert_history_commit_handlers: (commit) => {
             commit.data.bodyBgPositionOverlay?.forEach(({ revert }) => revert());
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.bodyBgPositionOverlay?.length) {
+                return true;
+            }
         },
     };
     setup() {
@@ -879,6 +901,11 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
         },
         on_revert_history_commit_handlers: (commit) => {
             commit.data.previewableWebsiteConfig?.forEach(({ revert }) => revert());
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.previewableWebsiteConfig?.length) {
+                return true;
+            }
         },
     };
     setup() {

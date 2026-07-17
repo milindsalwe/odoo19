@@ -201,6 +201,23 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
                 editingElement.classList.remove("o_snippet_override_invisible");
             }
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const editingElement of this.historyStash) {
+                editingElement.classList.remove("o_snippet_override_invisible");
+            }
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            for (const editingElement of savePoint.data.toggleDeviceVisibility?.apply || []) {
+                editingElement.classList.remove("o_snippet_override_invisible");
+            }
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            const localData = commit.data.toggleDeviceVisibility;
+            if (localData?.apply?.length || localData?.revert?.length) {
+                return true;
+            }
+        },
     };
 
     setup() {

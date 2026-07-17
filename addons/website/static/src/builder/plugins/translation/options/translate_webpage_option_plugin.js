@@ -39,6 +39,26 @@ export class TranslateToAction extends BuilderAction {
                 }
             }
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const mutations of this.historyStash) {
+                for (let i = mutations.length - 1; i >= 0; i--) {
+                    mutations[i].revert();
+                }
+            }
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            for (const mutations of savePoint.data.translateWebpageAI || []) {
+                for (const mutation of mutations) {
+                    mutation.apply();
+                }
+            }
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.translateWebpageAI?.length) {
+                return true;
+            }
+        },
     };
 
     setup() {

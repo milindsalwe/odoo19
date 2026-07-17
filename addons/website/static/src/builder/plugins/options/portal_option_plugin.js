@@ -38,6 +38,26 @@ export class PortalOptionPlugin extends Plugin {
                 this.applyPortalCardsToDOM(oldEntries);
             }
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const { oldEntries, hadPendingChanges } of this.historyStash) {
+                this.portalCards = oldEntries;
+                this.hasPendingChanges = hadPendingChanges;
+                this.applyPortalCardsToDOM(oldEntries);
+            }
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            for (const { entries } of savePoint.data.portalOption || []) {
+                this.portalCards = entries;
+                this.hasPendingChanges = true;
+                this.applyPortalCardsToDOM(entries);
+            }
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.portalOption?.length) {
+                return true;
+            }
+        },
     };
 
     setup() {
@@ -143,6 +163,11 @@ export class SetPortalCardGapAction extends BuilderAction {
         },
         on_revert_history_commit_handlers: (commit) => {
             commit.data.setPortalCardGap?.forEach(({ oldValue }) => this.setGap(oldValue));
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.setPortalCardGap?.length) {
+                return true;
+            }
         },
     };
 

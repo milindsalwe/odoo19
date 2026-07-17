@@ -68,6 +68,18 @@ export class TranslateAttributeAction extends BuilderAction {
         on_revert_history_commit_handlers: (commit) => {
             commit.data.translateAttribute?.forEach(({ revert }) => revert());
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            this.historyStash.forEach(({ revert }) => revert());
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            savePoint.data.translateAttribute?.forEach(({ apply }) => apply());
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.translateAttribute?.length) {
+                return true;
+            }
+        },
     };
 
     setup() {

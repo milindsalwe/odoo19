@@ -29,6 +29,18 @@ export class CachedModelPlugin extends Plugin {
         on_revert_history_commit_handlers: (commit) => {
             commit.data["cachedModel.modelEditCache"]?.forEach(({ revert }) => revert());
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            this.historyStash.forEach(({ revert }) => revert());
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            savePoint.data["cachedModel.modelEditCache"]?.forEach(({ apply }) => apply());
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data["cachedModel.modelEditCache"]?.length) {
+                return true;
+            }
+        },
     };
     setup() {
         this.ormReadCache = new Cache(

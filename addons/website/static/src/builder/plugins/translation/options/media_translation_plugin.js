@@ -57,6 +57,22 @@ export class MediaTranslationPlugin extends Plugin {
                 this.dependencies.translation.updateTranslationMap(target, oldValue, attribute);
             }
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const { target, oldValue, attribute } of this.historyStash) {
+                this.dependencies.translation.updateTranslationMap(target, oldValue, attribute);
+            }
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            for (const { target, value, attribute } of savePoint.data.mediaTranslation || []) {
+                this.dependencies.translation.updateTranslationMap(target, value, attribute);
+            }
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.mediaTranslation?.length) {
+                return true;
+            }
+        },
     };
 
     setup() {

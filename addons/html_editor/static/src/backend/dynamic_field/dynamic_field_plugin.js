@@ -79,6 +79,24 @@ export class DynamicFieldPlugin extends Plugin {
                 target.textContent = prevText;
             }
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const { target, prevText } of this.historyStash) {
+                target.textContent = prevText;
+            }
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            for (const { target } of savePoint.data.dynamicField || []) {
+                target.textContent = "";
+                this.normalizeQwebPlaceholders(target);
+                this.trigger("on_dynamic_field_edit_applied_handlers", target);
+            }
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.dynamicField?.length) {
+                return true;
+            }
+        },
     };
 
     fieldTagName = "T";

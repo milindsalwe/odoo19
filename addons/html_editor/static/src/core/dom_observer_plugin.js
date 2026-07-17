@@ -228,8 +228,8 @@ export class DomObserverPlugin extends Plugin {
         // ----------
 
         has_history_commit_changes_predicates: (commit) => {
-            if ("mutations" in commit.data) {
-                return !!commit.data.mutations.length;
+            if (commit.data.mutations?.length) {
+                return true;
             }
         },
     };

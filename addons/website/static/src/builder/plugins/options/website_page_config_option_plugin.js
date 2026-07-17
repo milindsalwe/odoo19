@@ -195,6 +195,18 @@ export class BaseWebsitePageConfigAction extends BuilderAction {
         on_revert_history_commit_handlers: (commit) => {
             commit.data.baseWebsitePageConfig?.forEach(({ revert }) => revert());
         },
+        on_will_invalidate_pending_changes_handlers: () => {
+            this.historyStash.forEach(({ revert }) => revert());
+            this.historyStash = [];
+        },
+        on_savepoint_restored_handlers: (savePoint) => {
+            savePoint.data.baseWebsitePageConfig?.forEach(({ apply }) => apply());
+        },
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.baseWebsitePageConfig?.length) {
+                return true;
+            }
+        },
     };
     setup() {
         this.websitePageConfig = this.dependencies.websitePageConfigOptionPlugin;
