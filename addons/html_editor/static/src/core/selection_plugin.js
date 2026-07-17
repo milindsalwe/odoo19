@@ -203,7 +203,7 @@ function scrollToSelection(selection) {
 
 export class SelectionPlugin extends Plugin {
     static id = "selection";
-    static dependencies = ["domReferenceMap", "domObserver"];
+    static dependencies = ["domReferenceMap", "domObserver", "history"];
     static shared = [
         "getSelectionData",
         "getEditableSelection",
@@ -266,7 +266,7 @@ export class SelectionPlugin extends Plugin {
                     this.setSerializedSelection(commit.data.selection);
                 }
                 if ("selectionAfter" in commit.data) {
-                    this.currentData.selection = commit.data.selectionAfter;
+                    this.dependencies.history.stage("selection", commit.data.selectionAfter);
                 }
             }
         ),
@@ -404,18 +404,12 @@ export class SelectionPlugin extends Plugin {
         super.destroy();
     }
     resetStagedData() {
-        this.currentData = {
-            /** @type { NodeId | null } */
-            activeElementId: null,
-            /** @type { SerializedSelection | {} } */
-            selection: {},
-            /** @type { SerializedSelection | null } */
-            selectionAfter: null,
-        };
+        this.dependencies.history.stage("activeElementId", null);
+        this.dependencies.history.stage("selection", {});
+        this.dependencies.history.stage("selectionAfter", null);
     }
     processCommitData(data) {
-        this.currentData.selectionAfter = this.serializeEditableSelection();
-        return { ...data, ...this.currentData };
+        return { ...data, selectionAfter: this.serializeEditableSelection() };
     }
 
     editableDocumentHasFocus() {
@@ -1436,7 +1430,7 @@ export class SelectionPlugin extends Plugin {
             );
             return;
         }
-        this.currentData.selection = this.serializeEditableSelection();
+        this.dependencies.history.stage("selection", this.serializeEditableSelection());
     }
 
     /**
@@ -1448,8 +1442,10 @@ export class SelectionPlugin extends Plugin {
             activeElement = this.editable;
         }
         if (this.editable.contains(activeElement)) {
-            this.currentData.activeElementId =
-                this.dependencies.domReferenceMap.register(activeElement);
+            this.dependencies.history.stage(
+                "activeElementId",
+                this.dependencies.domReferenceMap.register(activeElement)
+            );
         }
     }
 

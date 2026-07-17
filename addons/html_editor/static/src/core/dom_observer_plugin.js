@@ -121,7 +121,7 @@ export const EDITOR_MUTATION_TYPES = /** @type {const} */ ({
 
 export class DomObserverPlugin extends Plugin {
     static id = "domObserver";
-    static dependencies = ["domReferenceMap"];
+    static dependencies = ["domReferenceMap", "history"];
     static shared = [
         "ignore",
         "hasStagedMutations",
@@ -221,7 +221,7 @@ export class DomObserverPlugin extends Plugin {
         },
         save_point_history_commit_data_processors: (data) => {
             this.stagePendingMutations();
-            return { ...data, mutations: [...this.mutations] };
+            return { ...data, mutations: this.mutations };
         },
 
         // Predicates
@@ -244,6 +244,20 @@ export class DomObserverPlugin extends Plugin {
             this.isObserverConnected = false;
         });
         this.reset();
+    }
+
+    /**
+     * @returns { SerializedMutation[] }
+     */
+    get mutations() {
+        return [...(this.dependencies.history.getStaged("mutations") || [])];
+    }
+
+    /**
+     * @param { SerializedMutation[] } mutations
+     */
+    set mutations(mutations) {
+        this.dependencies.history.stage("mutations", [...mutations]);
     }
 
     /**
@@ -341,8 +355,10 @@ export class DomObserverPlugin extends Plugin {
      * @param { SerializedMutation | SerializedMutation[] } mutations
      */
     stage(mutations) {
-        mutations = Array.isArray(mutations) ? mutations : [mutations];
-        this.mutations.push(...mutations);
+        this.mutations = [
+            ...(this.mutations || []),
+            ...(Array.isArray(mutations) ? mutations : [mutations]),
+        ];
     }
 
     /**
@@ -427,7 +443,7 @@ export class DomObserverPlugin extends Plugin {
                 this.triggerContentUpdated();
             }
         }
-        return { ...data, mutations: [...this.mutations] };
+        return { ...data, mutations: this.mutations };
     }
 
     /**
@@ -435,7 +451,7 @@ export class DomObserverPlugin extends Plugin {
      */
     discardPendingMutations() {
         this.flush();
-        this.revertMutations([...this.mutations]);
+        this.revertMutations(this.mutations);
         this.observer.takeRecords();
         this.clearStage();
     }

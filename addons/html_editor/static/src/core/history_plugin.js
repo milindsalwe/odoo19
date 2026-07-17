@@ -12,6 +12,9 @@ import { _t } from "@web/core/l10n/translation";
 
 /**
  * @typedef { Object } HistoryShared
+ * @property { HistoryPlugin['stage'] } stage
+ * @property { HistoryPlugin['unstage'] } unstage
+ * @property { HistoryPlugin['getStaged'] } getStaged
  * @property { HistoryPlugin['commit'] } commit
  * @property { HistoryPlugin['stash'] } stash
  * @property { HistoryPlugin['unstash'] } unstash
@@ -69,6 +72,9 @@ export class HistoryPlugin extends Plugin {
     static id = "history";
     static dependencies = ["domReferenceMap"];
     static shared = [
+        "stage",
+        "unstage",
+        "getStaged",
         "commit",
         "stash",
         "unstash",
@@ -149,6 +155,7 @@ export class HistoryPlugin extends Plugin {
         this.addDomListener(this.document, "input", this.onDocumentInput.bind(this));
         /** @type { HistoryCommit<"stash">[] } */
         this.currentStash = [];
+        this.currentStage = {};
     }
 
     /**
@@ -176,6 +183,35 @@ export class HistoryPlugin extends Plugin {
     // ===============
     // Core public API
     // ===============
+
+    /**
+     * Stage data for the history, to be collected into the next commit.
+     *
+     * @param { string } id
+     * @param { any } payload
+     */
+    stage(id, payload) {
+        this.currentStage[id] = payload;
+    }
+
+    /**
+     * Remove data from the stage so it won't be collected into the next commit.
+     *
+     * @param { string } id
+     */
+    unstage(id) {
+        delete this.currentStage[id];
+    }
+
+    /**
+     * Return the currently staged data for the given id.
+     *
+     * @param { string } id
+     * @returns { any }
+     */
+    getStaged(id) {
+        return this.currentStage[id];
+    }
 
     /**
      * Create a commit from data and write it to history.
@@ -264,11 +300,15 @@ export class HistoryPlugin extends Plugin {
      * @returns { HistoryCommitData<T> }
      */
     processCommitData(data = {}) {
-        // Set the timestamp of the commit or keep the timestamp of the commit
-        // it reverts:
-        data.commitTimestamp ??= Date.now();
-        data.authorTimestamp ??= this.authorTimestamp;
-        data.previousCommitId = this.commits?.at(-1)?.id;
+        data = {
+            // Set the timestamps of the commit or keep the timestamps of the
+            // commit it reverts:
+            commitTimestamp: Date.now(),
+            authorTimestamp: this.authorTimestamp,
+            ...data,
+            previousCommitId: this.commits?.at(-1)?.id,
+            ...this.currentStage,
+        };
         return this.processThrough("pending_history_commit_data_processors", data);
     }
 
