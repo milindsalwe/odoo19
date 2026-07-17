@@ -2241,19 +2241,19 @@ def get_translations_for_references(po_path: str, references: Iterable[str]) -> 
             elif current_references and stripped_line.startswith(b'msgid '):
                 is_reading_msgstr = False
                 is_reading_msgid = True
-                msgid_lines.append(stripped_line[len(b'msgid '):])
+                msgid_lines.append(stripped_line[len(b'msgid "'):-1])
             elif current_references and stripped_line.startswith(b'msgstr '):
                 is_reading_msgid = False
                 is_reading_msgstr = True
-                msgstr_lines.append(stripped_line[len(b'msgstr '):])
+                msgstr_lines.append(stripped_line[len(b'msgstr "'):-1])
             elif is_reading_msgid and stripped_line.startswith(b'"'):
-                msgid_lines.append(stripped_line)
+                msgid_lines.append(stripped_line[1:-1])
             elif is_reading_msgstr and stripped_line.startswith(b'"'):
-                msgstr_lines.append(stripped_line)
+                msgstr_lines.append(stripped_line[1:-1])
 
         if current_references and msgid_lines and msgstr_lines:
-            msgid = polib.unescape(b"".join(msgid_lines).decode('utf-8').strip('"'))
-            msgstr = polib.unescape(b"".join(msgstr_lines).decode('utf-8').strip('"'))
+            msgid = polib.unescape(b"".join(msgid_lines).decode('utf-8'))
+            msgstr = polib.unescape(b"".join(msgstr_lines).decode('utf-8'))
             if msgid and msgstr:
                 for ref in current_references:
                     translations.setdefault(ref, {})[msgid] = msgstr
