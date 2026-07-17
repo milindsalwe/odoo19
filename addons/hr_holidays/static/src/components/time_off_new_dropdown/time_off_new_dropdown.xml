@@ -1,18 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <templates>
     <t t-name="hr_holidays.TimeOffNewDropdown">
-        <Dropdown>
-            <button t-attf-class="btn btn-primary o-dropdown-caret d-inline-flex align-items-center">
+        <t t-if="!this.props.showAllocationOption">
+            <button
+                t-attf-class="btn btn-primary d-inline-flex align-items-center"
+                t-on-click="() => this.props.onNewTimeOffRequest()">
                 New
             </button>
-            <t t-set-slot="content">
-                <DropdownItem tag="'button'" class="'btn btn-link'" onSelected="this.props.onNewTimeOffRequest">
-                    New Time Off
-                </DropdownItem>
-                <DropdownItem tag="'button'" class="'btn btn-link'" onSelected="this.props.onNewAllocationRequest">
-                    New Allocation Request
-                </DropdownItem>
-            </t>
-        </Dropdown>
+        </t>
+        <t t-else="">
+            <Dropdown>
+                <button t-attf-class="btn btn-primary o-dropdown-caret d-inline-flex align-items-center">
+                    New
+                </button>
+                <t t-set-slot="content">
+                    <DropdownItem tag="'button'" class="'btn btn-link'" onSelected="this.props.onNewTimeOffRequest">
+                        New Time Off
+                    </DropdownItem>
+                    <DropdownItem tag="'button'" class="'btn btn-link'" onSelected="this.props.onNewAllocationRequest">
+                        New Allocation Request
+                    </DropdownItem>
+                </t>
+            </Dropdown>
+        </t>
     </t>
 </templates>

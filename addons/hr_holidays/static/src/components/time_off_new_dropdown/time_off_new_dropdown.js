@@ -11,6 +11,9 @@ export class TimeOffNewDropdown extends Component{
     static props = {
         onNewTimeOffRequest: Function,
         onNewAllocationRequest: Function,
-    }
-
+        showAllocationOption: { type: Boolean, optional: true },
+    };
+    static defaultProps = {
+        showAllocationOption: true,
+    };
 }
