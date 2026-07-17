@@ -1,6 +1,7 @@
 import { SNIPPET_SPECIFIC, SNIPPET_SPECIFIC_END } from "@html_builder/utils/option_sequence";
 import { Plugin } from "@html_editor/plugin";
 import { registry } from "@web/core/registry";
+import { _t } from "@web/core/l10n/translation";
 import { withSequence } from "@html_editor/utils/resource";
 import { BuilderAction } from "@html_builder/core/builder_action";
 import { BaseOptionComponent } from "@html_builder/core/utils";
@@ -47,18 +48,21 @@ class PopupOptionPlugin extends Plugin {
             CopyAnchorAction,
             SetPopupDelayAction,
         },
-        empty_node_predicates: (el) => {
-            if (!el.matches?.(".s_popup")) {
-                return false;
-            }
-            const popupModalChildrenEls = [...(el.querySelector(".modal-content")?.children ?? [])];
-            return popupModalChildrenEls.every((child) => child.matches(".s_popup_close"));
-        },
+        before_setup_editor_handlers: this.setPopupEditorMessage.bind(this),
         on_cloned_handlers: this.onCloned.bind(this),
+        on_removed_handlers: this.onRemoved.bind(this),
         on_snippet_dropped_handlers: this.onSnippetDropped.bind(this),
+        on_snippet_out_dropzone_handlers: this.onSnippetOutDropzone.bind(this),
+        on_snippet_to_insert_handlers: this.onSnippetToInsert.bind(this),
         on_will_remove_handlers: this.onWillRemove.bind(this),
         no_parent_containers: ".s_popup",
     };
+
+    setPopupEditorMessage() {
+        for (const popupEl of this.editable.querySelectorAll(".s_popup")) {
+            this.updatePopupEmptyState(popupEl);
+        }
+    }
 
     onCloned({ cloneEl }) {
         if (cloneEl.matches(".s_popup")) {
@@ -80,6 +84,32 @@ class PopupOptionPlugin extends Plugin {
         }
     }
 
+    onSnippetOutDropzone({ snippetEl, dragState }) {
+        const popupEl = dragState.currentDropzoneEl.closest(".s_popup");
+        if (popupEl) {
+            const modalContentEl = popupEl.querySelector(".modal-content.oe_structure");
+            const showEmptyMessage = [...modalContentEl.children].every((child) =>
+                child.matches(`.s_popup_close, .oe_drop_zone, .${snippetEl.dataset.snippet}`)
+            );
+            this.updatePopupEmptyState(popupEl, showEmptyMessage);
+        }
+    }
+
+    onSnippetToInsert({ snippetEl, dropzoneEl }) {
+        const popupEl = snippetEl?.closest(".s_popup") || dropzoneEl?.closest(".s_popup");
+        if (popupEl) {
+            this.updatePopupEmptyState(popupEl);
+        }
+    }
+
+    updatePopupEmptyState(popupEl, showEmptyMessage = false) {
+        const modalContentEl = popupEl.querySelector(".modal-content.oe_structure");
+        if (!modalContentEl.hasAttribute("data-editor-message")) {
+            modalContentEl.setAttribute("data-editor-message", _t("Drag blocks here"));
+        }
+        modalContentEl.classList.toggle("oe_structure_empty_message", showEmptyMessage);
+    }
+
     onWillRemove(el) {
         this.dependencies.visibility.toggleTargetVisibility(el, false);
         this.dependencies.history.addCustomMutation({
@@ -90,6 +120,17 @@ class PopupOptionPlugin extends Plugin {
                 this.dependencies.visibility.toggleTargetVisibility(el, true);
             },
         });
+    }
+
+    onRemoved({ nextTargetEl }) {
+        const popupEl = nextTargetEl?.closest(".s_popup");
+        if (popupEl) {
+            const modalContentEl = popupEl.querySelector(".modal-content.oe_structure");
+            this.updatePopupEmptyState(
+                popupEl,
+                !modalContentEl.querySelector(":scope > *:not(.s_popup_close)")
+            );
+        }
     }
 
     assignUniqueID(editingElement) {

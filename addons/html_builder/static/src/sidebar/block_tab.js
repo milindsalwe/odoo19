@@ -20,6 +20,7 @@ import { CustomInnerSnippet } from "./custom_inner_snippet";
  * @typedef {((arg: { droppedEl: HTMLElement, dragState: DragState, x, y }) => void)[]} on_snippet_move_handlers
  * @typedef {((arg: { droppedEl: HTMLElement, dragState: DragState }) => void)[]} on_snippet_out_dropzone_handlers
  * @typedef {((arg: { droppedEl: HTMLElement, dragState: DragState }) => void)[]} on_snippet_over_dropzone_handlers
+ * @typedef {((arg: { snippetEl: HTMLElement, dropzoneEl: HTMLElement }) => void)[]} on_snippet_to_insert_handlers
  */
 
 export class BlockTab extends Component {
@@ -118,6 +119,11 @@ export class BlockTab extends Component {
                                 // Insert the selected snippet.
                                 closestDropzoneEl.after(snippetEl);
                                 this.shared.dropzone.removeDropzones();
+
+                                this.env.editor.dispatchTo("on_snippet_to_insert_handlers", {
+                                    snippetEl,
+                                    dropzoneEl: closestDropzoneEl,
+                                });
                                 return snippetEl;
                             },
                             onClose: () => {
@@ -369,6 +375,10 @@ export class BlockTab extends Component {
                     snippetEl,
                     dragState: this.dragState,
                 });
+                this.env.editor.dispatchTo("on_snippet_to_insert_handlers", {
+                    snippetEl,
+                    dropZoneEl: dropzoneEl,
+                });
             },
             onDrag: ({ x, y }) => {
                 if (!this.dragState.currentDropzoneEl) {
@@ -436,6 +446,11 @@ export class BlockTab extends Component {
                             dragState: this.dragState,
                         });
                     }
+                    this.env.editor.dispatchTo("on_snippet_to_insert_handlers", {
+                        draggedEl,
+                        dropzoneEl: currentDropzoneEl,
+                    });
+
                     // The dragged element may have changed, so get it again.
                     draggedEl = this.dragState.draggedEl;
 
