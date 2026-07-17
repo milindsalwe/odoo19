@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:28+0000\n"
 "PO-Revision-Date: 2026-06-21 20:26+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
@@ -28,6 +28,171 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mrp
+#. odoo-python
+#: code:addons/mrp/models/stock_warehouse.py:0
+#: model:ir.actions.client,name:mrp.action_mrp_display_fullscreen
+#: model:ir.model.fields.selection,name:mrp.selection__stock_picking_type__code__mrp_operation
+#: model:ir.module.module,shortdesc:base.module_mrp
+#: model:ir.ui.menu,name:mrp.menu_mrp_root
+#: model:res.groups.privilege,name:mrp.res_groups_privilege_manufacturing
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_bom_line_view_search
+#: model_terms:ir.ui.view,arch_db:mrp.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:mrp.stock_move_line_view_search
+#: model_terms:ir.ui.view,arch_db:mrp.view_mrp_bom_filter
+msgid "Manufacturing"
+msgstr "制造"
+
+#. module: mrp
+#: model:ir.module.module,summary:base.module_mrp
+msgid "Manufacturing Orders & BOMs"
+msgstr "制造单和物料清单"
+
+#. module: mrp
+#: model:ir.module.module,description:base.module_mrp
+msgid ""
+"Odoo Manufacturing Resource Planning\n"
+"------------------------------------\n"
+"\n"
+"Manage Bill of Materials, plan manufacturing orders, track work orders with "
+"the\n"
+"Odoo <a href=\"https://www.odoo.com/app/manufacturing\">Open Source MRP</a> "
+"app.\n"
+"\n"
+"Get all your assembly or manufacturing operations managed by Odoo. Schedule\n"
+"manufacturing orders and work orders automatically. Review the proposed\n"
+"planning with the smart kanban and gantt views. Use the advanced analytics\n"
+"features to detect bottleneck in resources capacities and inventory "
+"locations.\n"
+"\n"
+"Schedule Manufacturing Orders Efficiently\n"
+"-----------------------------------------\n"
+"\n"
+"Get manufacturing orders and work orders scheduled automatically based on "
+"your\n"
+"procurement rules, quantities forecasted and dependent demand (demand for "
+"this\n"
+"part based on another part consuming it).\n"
+"\n"
+"Define Flexible Master Data\n"
+"---------------------------\n"
+"\n"
+"Get the flexibility to create multi-level bill of materials, optional "
+"routing,\n"
+"version changes and phantom bill of materials. You can use BoM for kits or "
+"for\n"
+"manufacturing orders.\n"
+"\n"
+"Get Flexibility In All Operations\n"
+"---------------------------------\n"
+"\n"
+"Edit manually all proposed operations at any level of the progress. With "
+"Odoo,\n"
+"you will not be frustrated by a rigid system.\n"
+"\n"
+"Schedule Work Orders\n"
+"--------------------\n"
+"\n"
+"Check resources capacities and fix bottlenecks.  Define routings and plan "
+"the\n"
+"working time and capacity of your resources. Quickly identify resource\n"
+"requirements and bottlenecks to ensure your production meets your delivery\n"
+"schedule dates.\n"
+"\n"
+"\n"
+"A Productive User Interface\n"
+"---------------------------\n"
+"\n"
+"Organize manufacturing orders and work orders the way you like it. Process "
+"next\n"
+"orders from the list view, control in the calendar view and edit the "
+"proposed\n"
+"schedule in the Gantt view.\n"
+"\n"
+"\n"
+"Inventory & Manufacturing Analytics\n"
+"-----------------------------------\n"
+"\n"
+"Track the evolution of the stock value, according to the level of "
+"manufacturing\n"
+"activities as they progress in the transformation process.\n"
+"\n"
+"Fully Integrated with Operations\n"
+"--------------------------------\n"
+"\n"
+"Get your manufacturing resource planning accurate with it's full "
+"integration\n"
+"with sales and purchases apps. The accounting integration allows real time\n"
+"accounting valuation and deeper reporting on costs and revenues on your\n"
+"manufacturing operations.\n"
+"\n"
+msgstr ""
+"Odoo 制造资源规划\n"
+"------------------------------------\n"
+"\n"
+"使用 Odoo 开源 MRP 应用程序管理物料清单、计划制造订单、跟踪工单。\n"
+"Odoo<a href=\"https://www.odoo.com/app/manufacturing\">开源 MRP</a>应用程"
+"序。\n"
+"\n"
+"使用 Odoo 管理您的所有装配或制造业务。自动安排\n"
+"制造订单和工单。通过智能看板和甘特图\n"
+"计划。使用高级分析\n"
+"功能来检测资源能力和库存位置的瓶颈。\n"
+"\n"
+"高效安排制造订单\n"
+"-----------------------------------------\n"
+"\n"
+"根据您的\n"
+"采购规则、预测数量和从属需求（基于另一部件消耗该部件的需求\n"
+"基于另一个零件消耗该零件的需求）。\n"
+"\n"
+"定义灵活的主数据\n"
+"---------------------------\n"
+"\n"
+"灵活创建多级物料清单、可选路由、\n"
+"版本更改和幽灵物料清单。您可以将物料清单用于套件或\n"
+"制造订单。\n"
+"\n"
+"在所有作业中获得灵活性\n"
+"---------------------------------\n"
+"\n"
+"在任何进度级别手动编辑所有建议的作业。有了 Odoo、\n"
+"您将不会因僵化的系统而感到沮丧。\n"
+"\n"
+"安排工单\n"
+"--------------------\n"
+"\n"
+"检查资源能力，解决瓶颈问题。  定义路线并计划\n"
+"工作时间和资源能力。快速确定资源\n"
+"需求和瓶颈，以确保您的制造符合交货计划日期。\n"
+"计划日期。\n"
+"\n"
+"\n"
+"高效的用户界面\n"
+"---------------------------\n"
+"\n"
+"以您喜欢的方式组织制造订单和工单。处理下一个\n"
+"在列表视图中处理下一个订单，在日历视图中进行控制，并在甘特图视图中编辑建议的"
+"时间表。\n"
+"计划。\n"
+"\n"
+"\n"
+"库存与制造分析\n"
+"-----------------------------------\n"
+"\n"
+"根据制造活动的水平，跟踪库存价值的变化情况。\n"
+"活动在转型过程中的进展情况。\n"
+"\n"
+"与运营完全集成\n"
+"--------------------------------\n"
+"\n"
+"通过与销售和采购应用程序的完全集成，使您的制造资源计划准确无误。\n"
+"与销售和采购应用程序的全面集成，使您的制造资源规划更加准确。会计集成允许实"
+"时\n"
+"会计估价和更深入的成本和收入报告。\n"
+"制造业务。\n"
+"\n"
 
 #. module: mrp
 #: model:ir.model.fields,help:mrp.field_mrp_production__state
@@ -3477,20 +3642,6 @@ msgstr "已制造产品"
 #: model_terms:ir.ui.view,arch_db:mrp.product_template_form_view_bom_button
 msgid "Manufactured in the last 365 days"
 msgstr "过去365天已制造"
-
-#. module: mrp
-#. odoo-python
-#: code:addons/mrp/models/stock_warehouse.py:0
-#: model:ir.actions.client,name:mrp.action_mrp_display_fullscreen
-#: model:ir.model.fields.selection,name:mrp.selection__stock_picking_type__code__mrp_operation
-#: model:ir.ui.menu,name:mrp.menu_mrp_root
-#: model:res.groups.privilege,name:mrp.res_groups_privilege_manufacturing
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_bom_line_view_search
-#: model_terms:ir.ui.view,arch_db:mrp.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:mrp.stock_move_line_view_search
-#: model_terms:ir.ui.view,arch_db:mrp.view_mrp_bom_filter
-msgid "Manufacturing"
-msgstr "制造"
 
 #. module: mrp
 #. odoo-javascript
@@ -7208,151 +7359,3 @@ msgstr "实际时长"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "拆分"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "制造订单分配报表"
-
-#~ msgid "Create backorder"
-#~ msgstr "创建欠单"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "物料需求计划（MRP）接收报表"
-
-#~ msgid "No Backorder"
-#~ msgstr "无欠单"
-
-#, fuzzy
-#~ msgid "Operation Category"
-#~ msgstr "操作类别"
-
-#~ msgid "Produce All"
-#~ msgstr "生产全部"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "设置数量和验证"
-
-#~ msgid "Show Produce"
-#~ msgstr "显示生产"
-
-#~ msgid "Show Produce All"
-#~ msgstr "显示生产全部"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "库存接收报表"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr "查看是否显示“生产全部”按钮的技术字段"
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr "查看是否显示“生产”按钮的技术字段"
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "将接收报表与制造订单一起使用"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr "查看并分配客户订单或其他制造订单的生产数量"
-
-#~ msgid "Check availability"
-#~ msgstr "检查可用性"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "创建会影响制造订单（MO）确定后安排和工单状态的作业级依赖项。如果勾选该功"
-#~ "能，且未指定任何内容，Odoo将假定所有作业可以同时开始。"
-
-#~ msgid "MO Cancelled"
-#~ msgstr "MO 已取消"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "MO 已确认"
-
-#~ msgid "MO Done"
-#~ msgstr "MO 已完成"
-
-#~ msgid "MO Progress"
-#~ msgstr "制造订单进度"
-
-#~ msgid "MO To Close"
-#~ msgstr "待关闭制造订单"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "作业依赖性"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr "设置工单处理顺序。在各物料清单（BOM）的杂项标签中启用该功能"
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "该工单已处理的产品数量"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "剩余时间"
-
-#~ msgid "Total To Consume"
-#~ msgstr "待消耗总计"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "分解：%s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "使用作业依赖性"
-
-#~ msgid "Website Messages"
-#~ msgstr "网站消息"
-
-#~ msgid "Website communication history"
-#~ msgstr "网站沟通记录"
-
-#~ msgid "days"
-#~ msgstr "天"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "采购物资最终位置"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        上传文件至产品\n"
-#~ "                    </p><p>\n"
-#~ "                        使用该功能保存任何文件，如图纸或规范。\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "附件数量"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "附至产品的文件。"
-
-#~ msgid "Hidden"
-#~ msgstr "隐藏"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "如果文档只能在产品表单中访问，则保持隐藏。\n"
-#~ "选择“物料清单”，当该产品在物料清单中时，将此文档可视化为产品附件。"
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP ：可见于"
-
-#~ msgid "Product Attachments"
-#~ msgstr "产品附件"
-
-#~ msgid "Product Document"
-#~ msgstr "产品文件"

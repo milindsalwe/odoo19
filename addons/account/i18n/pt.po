@@ -37,7 +37,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-18 16:28+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Portuguese <https://translate.odoo.com/projects/odoo-master/"
@@ -49,6 +49,38 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "Faturas & Pagamentos"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Faturação"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4040,12 +4072,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Saldo"
@@ -7928,6 +7954,11 @@ msgid "Electronic Data Interchange"
 msgstr "Intercâmbio Eletrônico de Dados (EDI)"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "Formato eletrônico"
@@ -10771,16 +10802,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "Faturas/Contas/Mandatos"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Faturação"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -13522,11 +13543,6 @@ msgstr "Arquivo PDF"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "PDF sem pagamento"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "Faturamento eletrônico PEPPOL"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18222,8 +18238,7 @@ msgid ""
 msgstr "O endereço de entrega será usado ao computar a posição fiscal."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22205,198 +22220,3 @@ msgid ""
 "{{ object.company_id.name }} Self-billing invoice (Ref {{ object.name or 'n/"
 "a' }})"
 msgstr ""
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, ou/se não for aplicável"
-
-#~ msgid "%s, or not applicable"
-#~ msgstr "%s, ou não aplicável"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/se não aplicável"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Exibir o valor total de uma fatura por extenso"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "O número de identificação fiscal. Os valores aqui definidos serão "
-#~ "validados de acordo com o formato do país. Pode utilizar \"/\" para "
-#~ "indicar que o contacto não está sujeito a impostos."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Valor total da fatura por extenso"
-
-#~ msgid "not applicable"
-#~ msgstr "não aplicável"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Reconciliar conta"
-
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "Não é possível alterar o método de cálculo do imposto sobre preços em uma "
-#~ "empresa que já tenha iniciado o faturamento."
-
-#, fuzzy
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr ""
-#~ "Esta configuração é trancada assim que um lançamento contabilístico é "
-#~ "criado."
-
-#, fuzzy
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 ou 101850043"
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY ou 20XXXXXXXXY ou 15XXXXXXXXY ou 16XXXXXXXXY ou 17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid ""
-#~ "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
-#~ msgstr ""
-#~ "12345678 ou UA12345678 (EDRPOU), 1234567890 (RNOPP) ou 123456789012 (IPN)"
-
-#, fuzzy
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 ou 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr ""
-#~ "310175397400003 [Quinze dígitos, o primeiro e o último deviam ser \"3\"]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 ou 49098576"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr ""
-#~ "A conta %s é do tipo a pagar, mas está sendo usada em uma operação de "
-#~ "venda."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr ""
-#~ "A conta %s é do tipo a receber, mas é usada em uma operação de compra."
-
-#~ msgid "Account Properties"
-#~ msgstr "Propriedades da Conta"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Qualquer item de diário em uma conta a pagar deve ter uma data de "
-#~ "vencimento e vice-versa."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Qualquer item de diário em uma conta a receber deve ter uma data de "
-#~ "vencimento e vice-versa."
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr "CHE-123.456.788 TVA ou CHE-123.456.788 MWST ou CHE-123.456.788 IVA"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "Clique aqui para adicionar uma descrição ao seu produto."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Clique ou pressione Enter para adicionar uma descrição"
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 ou 12/345/67890"
-
-#, fuzzy
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "France FRCTC Electronic Address"
-
-#, fuzzy
-#~ msgid "France Register of legal persons"
-#~ msgstr "France Register of legal persons"
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 ou XI123456782"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "Chaves de identificação GS1"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mensagens do Website"
-
-#~ msgid "Website communication history"
-#~ msgstr "Histórico de comunicação do Website"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr ""
-#~ "XXXXXXXXX [9 dígitos] e devia respeitar a checksum do algoritmo Luhn"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "ex.: GAAP, IFRS..."
-
-#~ msgid "A fiscal position with a foreign VAT already exists in this country."
-#~ msgstr "Uma posição fiscal com um NIF estrangeiro já existe neste país."
-
-#~ msgid "Allow Foreign VAT"
-#~ msgstr "Permitir NIF estrangeiro"
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Aplicar apenas se o parceiro tiver um NIF."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Aplique o mapeamento de conta e imposto em faturas automaticamente se os "
-#~ "critérios de correspondência (imposto/país) forem atendidos."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Países para os quais a empresa tem um NIF"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Países com NIF estrangeiro"
-
-#~ msgid ""
-#~ "The country of the foreign VAT number could not be detected. Please "
-#~ "assign a country to the fiscal position."
-#~ msgstr ""
-#~ "O país do número de identificação fiscal estrangeiro não pôde ser "
-#~ "detectado. Atribua um país à posição fiscal."
-
-#~ msgid "VAT required"
-#~ msgstr "NIF obrigatório"
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Não é possível criar uma posição fiscal com um NIF estrangeiro dentro do "
-#~ "seu país fiscal sem atribuir um estado."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Adicione um código QR às suas faturas"
-
-#~ msgid "Communication history"
-#~ msgstr "Histórico de comunicação"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "Permita que os seus clientes paguem as suas faturas online"
-
-#~ msgid "QR Codes"
-#~ msgstr "Códigos QR"

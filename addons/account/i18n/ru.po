@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-19 07:15+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Russian <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,50 @@ msgstr ""
 "n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"Счета и платежи\n"
+"====================\n"
+"Удобная и специализированная система выставления счетов в Odoo позволяет "
+"следить за учётом даже без специальных бухгалтерских знаний. Она "
+"предоставляет простой способ отслеживания взаимодействия с поставщиками и "
+"клиентами.\n"
+"\n"
+"Вы можете использовать эту упрощённую бухгалтерию, если работаете с внешним "
+"бухгалтером для ведения учёта, но хотите контролировать платежи. Этот модуль "
+"также предлагает простой способ регистрации платежей без необходимости ввода "
+"полных выписок по счетам.\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "Счета и платежи"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Выставление счетов"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4397,12 +4441,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Баланс"
@@ -8286,6 +8324,11 @@ msgid "Electronic Data Interchange"
 msgstr "Электронный обмен данными"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "Электронный формат"
@@ -11151,16 +11194,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "Счета клиентам/Счета поставщиков/Мандаты"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Выставление счетов"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -13922,11 +13955,6 @@ msgstr "Файл PDF"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "PDF без оплаты"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "Электронное выставление счетов PEPPOL"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18652,8 +18680,7 @@ msgid ""
 msgstr "Адрес доставки будет использован при расчете фискальной позиции."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22676,199 +22703,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Self-billing invoice (Ref {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, или / если не применимо"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ если не применимо"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Отображать общую сумму счёта-фактуры прописью"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Идентификационный номер налогоплательщика. Значения здесь проверяются на "
-#~ "соответствие формату страны. Используйте '/', чтобы указать, что партнер "
-#~ "не подлежит налогообложению."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Общая сумма счета прописью"
-
-#, fuzzy
-#~ msgid "not applicable"
-#~ msgstr "не применимо"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Сверка счёта"
-
-#, fuzzy
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr "Эта настройка блокируется после создания записи в журнале."
-
-#, fuzzy
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 или 101850043"
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY или 20XXXXXXXXY или 15XXXXXXXXY или 16XXXXXXXXY или "
-#~ "17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid "11111111111 (NIN) or 2222222222 (VKN)"
-#~ msgstr "11111111111 (ИНН) или 2222222222 (КПП)"
-
-#, fuzzy
-#~ msgid ""
-#~ "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
-#~ msgstr ""
-#~ "12345678 или UA12345678 (EDRPOU), 1234567890 (RNOPP) или 123456789012 "
-#~ "(IPN)"
-
-#, fuzzy
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 или 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr ""
-#~ "310175397400003 [Пятнадцать цифр, первая и последняя цифры должны быть "
-#~ "«3»]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 или 49098576"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr ""
-#~ "Счёт %s относится к типу «к оплате», но используется в операции продажи."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr ""
-#~ "Счёт %s относится к типу «к получению», но используется в операции "
-#~ "покупки."
-
-#~ msgid "Account Properties"
-#~ msgstr "Свойства счёта"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Любая статья журнала на кредиторском счёте должна иметь дату погашения, и "
-#~ "наоборот."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Любая статья журнала на дебиторском счёте должна иметь дату погашения, и "
-#~ "наоборот."
-
-#, fuzzy
-#~ msgid "Branch Code"
-#~ msgstr "Код филиала"
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr ""
-#~ "CHE-123.456.788 TVA или CHE-123.456.788 MWST или CHE-123.456.788 IVA"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "Нажмите здесь, чтобы добавить описание к вашему продукту."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Кликните или нажмите Enter, чтобы добавить описание"
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 или 12/345/67890"
-
-#, fuzzy
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "France FRCTC – Электронный адрес"
-
-#, fuzzy
-#~ msgid "France Register of legal persons"
-#~ msgstr "Франция – Реестр юридических лиц"
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 или XI123456782"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "GS1 identification keys"
-
-#, fuzzy
-#~ msgid "LEI"
-#~ msgstr "LEI"
-
-#, fuzzy
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "Идентификатор юридического лица"
-
-#, fuzzy
-#~ msgid "Stock Variation"
-#~ msgstr "Отклонение стоимости запасов"
-
-#~ msgid "Website Messages"
-#~ msgstr "Сообщения на веб-сайте"
-
-#~ msgid "Website communication history"
-#~ msgstr "История общения на веб-сайте"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr ""
-#~ "XXXXXXXXX [9 цифр], должен соответствовать контрольной сумме по алгоритму "
-#~ "Луна"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "например, GAAP, МСФО, ..."
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Применяется только в том случае, если у партнёра есть номер НДС."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Автоматически применяйте сопоставления налогов и счетов к счетам-"
-#~ "фактурам, если выполнены критерии соответствия (НДС/страна)."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Страны, для которых у компании есть номер НДС"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Страны с зарубежным НДС"
-
-#~ msgid "VAT required"
-#~ msgstr "Требуется НДС"
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Вы не можете создать фискальную позицию с иностранным НДС в вашей "
-#~ "фискальной стране без указания штата."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Добавьте QR-код оплаты к вашим счетам"
-
-#~ msgid "Communication history"
-#~ msgstr "История общения"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "Позвольте вашим клиентам оплачивать счета-фактуры онлайн"
-
-#~ msgid "QR Codes"
-#~ msgstr "QR-коды"

@@ -30,7 +30,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-21 15:00+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Hebrew <https://translate.odoo.com/projects/odoo-master/sale/"
@@ -42,6 +42,31 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "מכירות"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1712,11 +1737,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "התחבר עם התוכנה שלך !"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr "התחבר לתוכנה שלך"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4416,17 +4436,6 @@ msgid "Sale orders to cancel"
 msgstr "הזמנות לקוח לביטול"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "מכירות"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "חשבונית מכירה מראש"
@@ -5998,11 +6007,6 @@ msgid "sale order"
 msgstr "הזמנת לקוח"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr "לייצר הצעות מחיר אוטומטית"
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr "ללמוד את כל הדרכים לחיבור התוכנה שלך"
@@ -6011,11 +6015,6 @@ msgstr "ללמוד את כל הדרכים לחיבור התוכנה שלך"
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "יחידות"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "עם"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6055,134 +6054,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>נראות מכירות</span>"
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "האם המחירון השתנה"
-
-#~ msgid "Hidden"
-#~ msgstr "נסתר"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr "אם תשנה את המחירון, רק השורות החדשות שנוספו יושפעו."
-
-#~ msgid "On confirmed order"
-#~ msgstr "על הזמנת מאושרת"
-
-#~ msgid "On quote"
-#~ msgstr "בהצעת מחיר"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "מחירי המוצרים חושבו מחדש בהתאם למחירון %s."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "מחירי מוצרים חושבו מחדש."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "חשב מחדש את כל המחירים בהתבסס על מחירון זה"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "מכירות: גלוי ב"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr "פעולה זאת תעדכן את מחיר היחידה של כל המוצרים על בסיס המחירון החדש."
-
-#~ msgid "Update Prices"
-#~ msgstr "עדכון מחירים"
-
-#~ msgid "Online payment"
-#~ msgstr "תשלום מקוון"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "אחוז תשלום מראש"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "בקשת תשלום אונליין מהלקוח כדי לאשר את ההזמנה."
-
-#~ msgid "Add a note"
-#~ msgstr "הוסף הערה"
-
-#~ msgid "Add a product"
-#~ msgstr "הוסף מוצר"
-
-#~ msgid "Add a section"
-#~ msgstr "הוסף סעיף"
-
-#~ msgid "Add note"
-#~ msgstr "הוסף הערה"
-
-#~ msgid "Add product"
-#~ msgstr "הוסף מוצר"
-
-#~ msgid "Add section"
-#~ msgstr "הוסף סעיף"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "חשבונית אוטומטית"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "חייב מה שנשלח"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "חייב מה שהוזמן"
-
-#~ msgid "Online Payments"
-#~ msgstr "תשלומים מקוונים"
-
-#~ msgid "Payment Methods"
-#~ msgstr "אמצעי תשלום"
-
-#~ msgid "Payment Providers"
-#~ msgstr "חיבור לתשלומים מקוונים"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "אסימוני תשלום"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "עסקאות תשלום"
-
-#~ msgid "Product Tags"
-#~ msgstr "תגיות מוצר"
-
-#~ msgid "Website Messages"
-#~ msgstr "הודעות מאתר האינטרנט"
-
-#~ msgid "Website communication history"
-#~ msgstr "היסטורית התקשרויות מאתר האינטרנט"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "האם המעמד הפיסקלי השתנה"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr "מיסי מוצרים חושבו מחדש בהתאם לסוג תנועה %s."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "חשב מחדש את כל המיסים בהתאם לסוג תנועה"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr "פעולה זו תעדכן את כל המיסים על בסיס הסוג תנועה שנבחרה כעת."
-
-#~ msgid "Update Taxes"
-#~ msgstr "עדכון מיסים"
-
-#~ msgid "Communication history"
-#~ msgstr "היסטוריית התקשרות"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "צור קישור לתשלום"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "סמן הצעת מחיר כנשלחה"
-
-#~ msgid "Print"
-#~ msgstr "הדפס"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "יומן חשבוניות"

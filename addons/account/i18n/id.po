@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-21 13:05+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -30,6 +30,51 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"Faktur & Pembayaran\n"
+"====================\n"
+"Sistem Faktur Odoo yang spesifik dan mudah digunakan memungkinkan Anda untuk "
+"melacak akuntansi Anda, bahkan bila Anda bukan merupakan akuntan. Sistem "
+"kami menyediakan cara mudah untuk melakukan tindak lanjut untuk vendor dan "
+"pelanggan Anda.\n"
+"\n"
+"Anda dapat menggunakan akuntansi yang disederhanakan ini bila Anda bekerja "
+"dengan akun (eksternal) yang menyimpan pembukuan Anda, dan Anda masih ingin "
+"tetap bisa melacak pembayaran Anda. Modul ini juga menawarkan metode yang "
+"memudahkan pendaftaran pembayaran, tanpa harus menulis kode untuk complete "
+"abstracts of account.\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "Faktur & Pembayaran"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Penagihan"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4538,12 +4583,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Saldo"
@@ -8459,6 +8498,11 @@ msgid "Electronic Data Interchange"
 msgstr "Electronic Data Interchange (EDI)"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "Format elektronik"
@@ -11333,16 +11377,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "Faktur/Tagihan/Mandat"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Penagihan"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -14105,11 +14139,6 @@ msgstr "File PDF"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "PDF tanpa Pembayaran"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "Faktur Elektronik PEPPOL"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18848,8 +18877,7 @@ msgid ""
 msgstr "Alamat pengiriman akan digunakan di perhitungan posisi fiskal."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22897,800 +22925,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Faktur tagihan mandiri (Ref {{ object.name or "
 "'n/a' }})"
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, atau / bila tidak berlaku"
-
-#~ msgid "%s, or not applicable"
-#~ msgstr "%s, atau tidak berlaku"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ bila tidak berlaku"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Tampilkan total jumlah faktur dalam huruf"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Nomor Identifikasi Pajak. Nomor di sini akan divalidasi berdasarkan "
-#~ "format negara. Anda dapat menggunakan '/' untuk mengindikasikan bahwa "
-#~ "partner tidak dikenakan pajak."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Jumlah total faktur dalam huruf"
-
-#~ msgid "not applicable"
-#~ msgstr "tidak berlaku"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Rekonsiliasi Akun"
-
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "Tidak dapat mengubah metode perhitungan Harga Pajak pada perusahaan yang "
-#~ "sudah mulai memfaktur."
-
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr "Pengaturan ini terkunci setelah entri jurnal dibuat."
-
-#, fuzzy
-#~ msgid ""
-#~ "\n"
-#~ "Example: %(example)s"
-#~ msgstr ""
-#~ "\n"
-#~ "Contoh: %(example)s"
-
-#, fuzzy
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 atau 101850043"
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY atau 20XXXXXXXXY atau 15XXXXXXXXY atau 16XXXXXXXXY or "
-#~ "17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid "11111111111 (NIN) or 2222222222 (VKN)"
-#~ msgstr "11111111111 (NIN) atau 2222222222 (VKN)"
-
-#, fuzzy
-#~ msgid "123-45-67890 or 1234567890"
-#~ msgstr "123-45-67890 atau 1234567890"
-
-#, fuzzy
-#~ msgid ""
-#~ "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
-#~ msgstr ""
-#~ "12345678 atau UA12345678 (EDRPOU), 1234567890 (RNOPP) atau 123456789012 "
-#~ "(IPN)"
-
-#, fuzzy
-#~ msgid "12345678-1-11 or 8071592153"
-#~ msgstr "12345678-1-11 atau 8071592153"
-
-#, fuzzy
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 atau 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr ""
-#~ "310175397400003 [Lima belas bilangan, bilangan pertama dan terakhir harus "
-#~ "\"3\"]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 atau 49098576"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            invoice <span style=\"font-weight:bold;\" t-out=\"object.name "
-#~ "or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This invoice is already paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            Please remit payment at your earliest convenience.\n"
-#~ "            <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/><br/>\n"
-#~ "                Please use the following communication for your payment: "
-#~ "<strong t-out=\"object.payment_reference or ''\">INV/2021/05/0005</"
-#~ "strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    on the account <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                .\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Kepada\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Berikut\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            faktur Anda <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            faktur\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (dengan referensi: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        sejumlah <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or "
-#~ "''\">$143.750,00</span>\n"
-#~ "        dari <t t-out=\"object.company_id.name or ''\">PerusahaanAnda</"
-#~ "t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            Faktur ini sudah dibayar.\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            Silakan remit pembayaran sesegera mungkin.\n"
-#~ "            <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/><br/>\n"
-#~ "                Silakan gunakan komunikasi berikut untuk pembayaran Anda: "
-#~ "<strong t-out=\"object.payment_reference or ''\">INV/2021/05/0005</"
-#~ "strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    dengan rekening <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                .\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: Timesheet Anda dapat ditinjau <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">dari portal.</"
-#~ "a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Jangan ragu untuk menghubungi kami bila ada pertanyaan.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            self-billing invoice <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            self-billing invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This self-billing invoice has already been paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Kepada\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Berikut\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            faktur tagihan mandiri Anda <span style=\"font-weight:bold;\" "
-#~ "t-out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            faktur tagihan mandiri\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (dengan referensi: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        sejumlah <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        dari <t t-out=\"object.company_id.name or ''\">PerusahaanAnda</"
-#~ "t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            Faktur tagihan mandiri sudah dibayar.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: Anda dapat meninjau timesheet Anda <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">dari portal.</"
-#~ "a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Jangan ragu untuk menghubungi kami bila Anda memiliki pertanyaan "
-#~ "apa pun.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<span class=\"me-1\">One or more Bank Accounts set on this partner are "
-#~ "also used by others:</span>"
-#~ msgstr ""
-#~ "<span class=\"me-1\">Satu atau lebih Akun Bank yang ditetapkan pada "
-#~ "partner ini juga digunakan oleh lainnya:</span>"
-
-#, fuzzy
-#~ msgid "ACN"
-#~ msgstr "ACN"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr "Akun %s adalah tipe hutang, tapi digunakan di operasi sales."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr "Akun %s adalah tipe piutang, tapi digunakan di operasi purchase."
-
-#~ msgid "Account Properties"
-#~ msgstr "Akun Properti"
-
-#, fuzzy
-#~ msgid "Additional Identifiers"
-#~ msgstr "Pengidentifikasi Tambahan"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Setiap item jurnal pada akun utang harus memiliki tanggal jatuh tempo dan "
-#~ "sebaliknya."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Setiap item jurnal pada akun piutang harus memiliki tanggal jatuh tempo "
-#~ "dan sebaliknya."
-
-#, fuzzy
-#~ msgid "Australian Company Number."
-#~ msgstr "Nomor Perusahaan Australia."
-
-#, fuzzy
-#~ msgid "Austrian company registry number (UID)."
-#~ msgstr "Nomor pendaftaran perusahaan Austria (UID)."
-
-#, fuzzy
-#~ msgid "Available Additional Identifiers Metadata"
-#~ msgstr "Metadata Identifier Tambahan Tersedia"
-
-#, fuzzy
-#~ msgid "BCE/KBO"
-#~ msgstr "BCE/KBO"
-
-#, fuzzy
-#~ msgid "Belgian Crossroads Bank for Enterprises number."
-#~ msgstr "Nomor Induk Perusahaan Belgia."
-
-#, fuzzy
-#~ msgid "Belgian national identification number."
-#~ msgstr "Nomor identifikasi nasional Belgia."
-
-#, fuzzy
-#~ msgid "Branch Code"
-#~ msgstr "Branch Code"
-
-#, fuzzy
-#~ msgid "Brazilian company identification number. 14 digits."
-#~ msgstr "Nomor identifikasi perusahaan Brasil. 14 digit."
-
-#, fuzzy
-#~ msgid "Brazilian individual identification number."
-#~ msgstr "Nomor identifikasi pribadi Brasil."
-
-#, fuzzy
-#~ msgid "Brønnøysund nr"
-#~ msgstr "Brønnøysund nr"
-
-#, fuzzy
-#~ msgid "Business ID"
-#~ msgstr "ID Bisnis"
-
-#, fuzzy
-#~ msgid "Business ID (Y-tunnus)."
-#~ msgstr "ID Bisnis (Y-tunnus)."
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr ""
-#~ "CHE-123.456.788 TVA atau CHE-123.456.788 MWST atau CHE-123.456.788 IVA"
-
-#, fuzzy
-#~ msgid "CPF"
-#~ msgstr "CPF"
-
-#, fuzzy
-#~ msgid "CVR"
-#~ msgstr "CVR"
-
-#, fuzzy
-#~ msgid "Citizen Identification"
-#~ msgstr "Identifikasi Kependudukan"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "Klik di sini untuk menambahkan keterangan ke produk Anda."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Klik atau pencet enter untuk menambahkan keterangan"
-
-#, fuzzy
-#~ msgid "Company Registry"
-#~ msgstr "Daftar Perusahaan"
-
-#, fuzzy
-#~ msgid "Company registry"
-#~ msgstr "Daftar perusahaan"
-
-#, fuzzy
-#~ msgid "Croatian company registry number."
-#~ msgstr "Nomor registrasi perusahaan Kroasia."
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 atau 12/345/67890"
-
-#, fuzzy
-#~ msgid "DUNS"
-#~ msgstr "DUNS"
-
-#, fuzzy
-#~ msgid "Danish Central Business Register number."
-#~ msgstr "Nomor Registrasi Bisnis Pusat Denmark."
-
-#, fuzzy
-#~ msgid "Danish tax entity number (SE-nummer)."
-#~ msgstr "Nomor entitas pajak Denmark (SE-nummer)."
-
-#, fuzzy
-#~ msgid "Dun & Bradstreet unique 9-digit business identifier."
-#~ msgstr "Pengidentifikasi usaha unik 9 digit Dun & Bradstreet."
-
-#, fuzzy
-#~ msgid "Dutch Chamber of Commerce registration number."
-#~ msgstr "Nomor pendaftaran Kamar Dagang Belanda."
-
-#, fuzzy
-#~ msgid "Dutch government Organisation Identification Number."
-#~ msgstr "Nomor Identifikasi Organisasi pemerintah Belanda."
-
-#, fuzzy
-#~ msgid "EAN/GLN"
-#~ msgstr "EAN/GLN"
-
-#, fuzzy
-#~ msgid "Electronic address for French e-invoicing platforms (PDP/PPF)."
-#~ msgstr "Alamat elektronik untuk platform e-faktur Prancis (PDP/PPF)."
-
-#, fuzzy
-#~ msgid "Estonian business registry code."
-#~ msgstr "Kode pendaftaran bisnis Estonia."
-
-#~ msgid "Export ZIP"
-#~ msgstr "Ekspor ZIP"
-
-#, fuzzy
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "Alamat Elektronik FRCTC Prancis"
-
-#, fuzzy
-#~ msgid "France Register of legal persons"
-#~ msgstr "France Register of legal persons"
-
-#, fuzzy
-#~ msgid "French 14-digit establishment identification number (SIREN + NIC)."
-#~ msgstr "Nomor identifikasi usaha 14 digit Prancis (SIREN + NIC)."
-
-#, fuzzy
-#~ msgid "French 9-digit business identification number."
-#~ msgstr "Nomor identifikasi bisnis 9 digit Prancis."
-
-#, fuzzy
-#~ msgid "French national identification number (NIR)."
-#~ msgstr "Nomor identifikasi nasional Prancis (NIR)."
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 atau XI123456782"
-
-#, fuzzy
-#~ msgid "GEBA"
-#~ msgstr "GEBA"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "GS1 identification keys"
-
-#, fuzzy
-#~ msgid "GS1 identification keys for supply chain management."
-#~ msgstr "Kunci identifikasi GS1 untuk manajemen supply chain."
-
-#, fuzzy
-#~ msgid "German Electronic Business Address."
-#~ msgstr "Alamat Bisnis Elektronik Jerman."
-
-#, fuzzy
-#~ msgid "Global Location Number, used to identify parties and locations."
-#~ msgstr ""
-#~ "Nomor Lokasi Global, digunakan untuk mengidentifikasi pihak dan lokasi."
-
-#, fuzzy
-#~ msgid "Hungarian company registry number."
-#~ msgstr "Nomor pendaftaran perusahaan Hungaria."
-
-#, fuzzy
-#~ msgid "ICE"
-#~ msgstr "ICE"
-
-#, fuzzy
-#~ msgid "IIN"
-#~ msgstr "IIN"
-
-#, fuzzy
-#~ msgid "IVA"
-#~ msgstr "IVA"
-
-#, fuzzy
-#~ msgid "International Bank Account Number, used as an EDI identifier."
-#~ msgstr ""
-#~ "Nomor Rekening Bank Internasional, digunakan sebagai pengidentifikasi EDI."
-
-#, fuzzy
-#~ msgid "Invalid identifier: %(identifier)s.%(example)s"
-#~ msgstr "Pengidentifikasi tidak valid: %(identifier)s.%(example)s"
-
-#, fuzzy
-#~ msgid "Japanese corporate number (Specified Subject to Tax)."
-#~ msgstr "Nomor perusahaan Jepang (Subjek Pajak yang Ditentukan)."
-
-#, fuzzy
-#~ msgid "KVK"
-#~ msgstr "KVK"
-
-#, fuzzy
-#~ msgid "LEI"
-#~ msgstr "LEI"
-
-#, fuzzy
-#~ msgid "Latvian unified registration number."
-#~ msgstr "Nomor pendaftaran terpadu Latvia."
-
-#, fuzzy
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "Pengidentifikasi Entitas Legal (LEI)"
-
-#, fuzzy
-#~ msgid "Leitweg-ID"
-#~ msgstr "Leitweg-ID"
-
-#, fuzzy
-#~ msgid "Lithuanian legal entity code (JAK)."
-#~ msgstr "Kode entitas hukum Lituania (JAK)."
-
-#, fuzzy
-#~ msgid "Luxembourg business registry number."
-#~ msgstr "Nomor pendaftaran usaha Luksemburg."
-
-#, fuzzy
-#~ msgid "Malaysian company registration number."
-#~ msgstr "Nomor pendaftaran perusahaan Malaysia."
-
-#, fuzzy
-#~ msgid ""
-#~ "Moroccan joint business identifier (Identifiant Commun de l'Entreprise)."
-#~ msgstr ""
-#~ "Pengidentifikasi usaha bersama Maroko (Identifiant Commun de "
-#~ "l'Entreprise)."
-
-#, fuzzy
-#~ msgid "NZBN"
-#~ msgstr "NZBN"
-
-#, fuzzy
-#~ msgid "New Zealand Business Number."
-#~ msgstr "Nomor Bisnis New Zealand."
-
-#, fuzzy
-#~ msgid "Norwegian Register of Legal Entities (Brønnøysund Register Center)"
-#~ msgstr "Daftar Badan Hukum Norwegia (Brønnøysund Register Center)"
-
-#, fuzzy
-#~ msgid "OIN"
-#~ msgstr "OIN"
-
-#, fuzzy
-#~ msgid "Peruvian unique taxpayer registry number (RUC)."
-#~ msgstr "Nomor pendaftaran wajib pajak unik Peru (RUC)."
-
-#, fuzzy
-#~ msgid "RO1234567897 or 8001011234567 or 9000123456789"
-#~ msgstr "RO1234567897 atau 8001011234567 atau 9000123456789"
-
-#, fuzzy
-#~ msgid "Registrikood"
-#~ msgstr "Registrikood"
-
-#, fuzzy
-#~ msgid "Routing ID for invoicing German public authorities."
-#~ msgstr "ID Routing untuk pembuatan faktur kepada otoritas publik Jerman."
-
-#, fuzzy
-#~ msgid "SE"
-#~ msgstr "SE"
-
-#, fuzzy
-#~ msgid "SIREN"
-#~ msgstr "SIREN"
-
-#, fuzzy
-#~ msgid "SIRET"
-#~ msgstr "SIRET"
-
-#, fuzzy
-#~ msgid "SST"
-#~ msgstr "SST"
-
-#, fuzzy
-#~ msgid "Singapore Unique Entity Number."
-#~ msgstr "Nomor Entitas Unik Singapura."
-
-#, fuzzy
-#~ msgid "Slovak company identification number (IČO)."
-#~ msgstr "Nomor identifikasi perusahaan Slowakia (IČO)."
-
-#~ msgid "Stock Variation"
-#~ msgstr "Variasi Stok"
-
-#, fuzzy
-#~ msgid "Swedish organization number (Organisationsnummer)."
-#~ msgstr "Nomor organisasi Swedia (Organisationsnummer)."
-
-#, fuzzy
-#~ msgid "Swiss company identification number (UIDB)."
-#~ msgstr "Nomor identifikasi perusahaan Swiss (UIDB)."
-
-#, fuzzy
-#~ msgid "UEN"
-#~ msgstr "UEN"
-
-#, fuzzy
-#~ msgid "UIDB"
-#~ msgstr "UIDB"
-
-#~ msgid "Website Messages"
-#~ msgstr "Pesan situs"
-
-#~ msgid "Website communication history"
-#~ msgstr "Sejarah komunikasi situs"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr "XXXXXXXXX [9 digit] dan harus mematuhi Luhn algorithm checksum"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "e.g. GAAP, IFRS, ..."
-
-#~ msgid "A fiscal position with a foreign VAT already exists in this country."
-#~ msgstr "Posisi fiskal dengan PPN asing sudah tersedia di negara ini."
-
-#~ msgid "Allow Foreign VAT"
-#~ msgstr "Izinkan PPN Asing"
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Terapkan hanya jika rekanan memiliki nomor PPN."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Terapkan mapping pajak & akun pada faktur secara otomatis bila kriteria "
-#~ "pencocokkan (PPN/Negara) terpenuhi."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Negara-negara di mana perusahaan memiliki nomor PPN"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Negara PPN Asing"
-
-#~ msgid ""
-#~ "The country of the foreign VAT number could not be detected. Please "
-#~ "assign a country to the fiscal position."
-#~ msgstr ""
-#~ "Negara nomor PPN asing tidak dapat dideteksi. Silakan berikan negara ke "
-#~ "posisi fiskal."
-
-#~ msgid ""
-#~ "This action is irreversible: the credit/debit cannot be modified again "
-#~ "from this screen."
-#~ msgstr ""
-#~ "Tindakan ini tidak dapat dibatalkan: kredit/debit tidak dapat diubah lagi "
-#~ "dari layar ini."
-
-#~ msgid ""
-#~ "This entry has already been reviewed. You need the bookkeeper role to "
-#~ "change it."
-#~ msgstr ""
-#~ "Entri ini sudah ditinjau. Anda membutuhkan peran bookkeeper untuk "
-#~ "menggantinya."
-
-#~ msgid "VAT required"
-#~ msgstr "PPN diperlukan"
-
-#~ msgid ""
-#~ "You are attempting to validate opening entries belonging to another "
-#~ "company. Please switch to the correct company."
-#~ msgstr ""
-#~ "Anda mencoba memvalidasi entri pembuka milik perusahaan lain. Silakan "
-#~ "beralih ke perusahaan yang benar."
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Anda tidak dapat membuat posisi fiskal dengan PPN asing di dalam negara "
-#~ "fiskal sebelum menetapkan statusnya."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Menambahkan QR-Code Pembayaran pada Tagihan"
-
-#~ msgid "Communication history"
-#~ msgstr "Sejarah komunikasi"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "Ijinkan pelanggan Anda untuk membayar faktur secara online"
-
-#~ msgid "QR Codes"
-#~ msgstr "QR Code"
-
-#~ msgid ""
-#~ "You cannot switch the type of a document with an existing sequence number."
-#~ msgstr ""
-#~ "Anda tidak dapat mengganti tipe dokumen yang sudah memiliki nomor urutan."

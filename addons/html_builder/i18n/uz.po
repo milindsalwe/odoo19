@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:39+0000\n"
+"POT-Creation-Date: 2026-07-16 14:25+0000\n"
 "PO-Revision-Date: 2026-06-20 04:59+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,28 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: html_builder
+#: model:ir.module.module,description:base.module_html_builder
+msgid ""
+"\n"
+"This addon contains a generic html builder application. It is designed to "
+"be\n"
+"used by the website builder and mass mailing editor.\n"
+msgstr ""
+"Ushbu qo‘shimcha umumiy HTML yaratuvchi ilovasini o‘z ichiga oladi. U veb-"
+"sayt quruvchisi va ommaviy pochta muharriri tomonidan foydalanish uchun "
+"mo‘ljallangan."
+
+#. module: html_builder
+#: model:ir.module.module,summary:base.module_html_builder
+msgid "Generic html builder"
+msgstr "Umumiy HTML konstruktori"
+
+#. module: html_builder
+#: model:ir.module.module,shortdesc:base.module_html_builder
+msgid "HTML Builder"
+msgstr "HTML yaratuvchi"
 
 #. module: html_builder
 #. odoo-javascript
@@ -4181,7 +4203,3 @@ msgstr ""
 #: code:addons/html_builder/static/src/snippets/snippet_viewer.xml:0
 msgid "or the arrow keys. Select with"
 msgstr ""
-
-#, fuzzy
-#~ msgid "www.example.com"
-#~ msgstr "www.example.com"

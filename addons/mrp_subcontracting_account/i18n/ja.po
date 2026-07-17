@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:29+0000\n"
 "PO-Revision-Date: 2026-06-20 01:35+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -19,6 +19,20 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mrp_subcontracting_account
+#: model:ir.module.module,description:base.module_mrp_subcontracting_account
+msgid ""
+"\n"
+"This bridge module allows to manage subcontracting with valuation.\n"
+msgstr ""
+"\n"
+"このブリッジモジュールを使用すると、評価を使用して外注を管理できます。\n"
+
+#. module: mrp_subcontracting_account
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_account
+msgid "Subcontracting Management with Stock Valuation"
+msgstr "在庫評価による外注管理"
 
 #. module: mrp_subcontracting_account
 #: model:ir.model.fields,field_description:mrp_subcontracting_account.field_mrp_production__display_name

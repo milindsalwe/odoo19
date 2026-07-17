@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-20 06:12+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Bán hàng"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1772,11 +1797,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "Kết nối với phần mềm của bạn!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr "Kết nối với phần mềm của bạn"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4497,17 +4517,6 @@ msgid "Sale orders to cancel"
 msgstr "Đơn bán hàng cần huỷ"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Bán hàng"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Hoá đơn tạm ứng bán hàng"
@@ -6117,11 +6126,6 @@ msgid "sale order"
 msgstr "đơn bán hàng"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr "để tự động tạo báo giá."
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr "để tìm hiểu tất cả các cách kết nối phần mềm của bạn với"
@@ -6130,11 +6134,6 @@ msgstr "để tìm hiểu tất cả các cách kết nối phần mềm của b
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "đơn vị"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "với"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6174,312 +6173,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Chế độ hiển thị bán hàng</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Cho phép bạn chia sẻ tài liệu với khách hàng của mình trong quá trình bán "
-#~ "hàng.\n"
-#~ "Để trống nếu bạn không muốn chia sẻ tài liệu này với khách hàng.\n"
-#~ "Khi báo giá: tài liệu sẽ được gửi và khách hàng có thể truy cập bất cứ "
-#~ "lúc nào.\n"
-#~ "VD: tùy chọn này có thể hữu ích khi chia sẻ tệp mô tả Sản phẩm.\n"
-#~ "Khi xác nhận đơn hàng: tài liệu sẽ được gửi và khách hàng có thể truy "
-#~ "cập.\n"
-#~ "VD: tùy chọn này có thể hữu ích khi chia sẻ Hướng dẫn sử dụng hoặc nội "
-#~ "dung kỹ thuật số được mua trên sàn thương mại điện tử.\n"
-#~ "Bên trong báo giá: Tài liệu sẽ có trong tệp pdf của báo giá và đơn bán "
-#~ "hàng, nằm giữa trang header và bảng báo giá. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Bảng giá đã thay đổi"
-
-#~ msgid "Hidden"
-#~ msgstr "Ẩn"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr ""
-#~ "Nếu bạn thay đổi bảng giá, chỉ những dòng mới được thêm vào mới bị ảnh "
-#~ "hưởng."
-
-#~ msgid "On confirmed order"
-#~ msgstr "Khi đã xác nhận đơn hàng"
-
-#~ msgid "On quote"
-#~ msgstr "Khi báo giá"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "Giá sản phẩm đã được tính lại dựa theo bảng giá %s."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "Giá sản phẩm đã được tính lại."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Tính lại toàn bộ giá cả dựa vào bảng giá này"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Bán hàng: Hiển thị ở"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "Việc này sẽ cập nhật đơn giá của tất cả sản phẩm dựa trên bảng giá mới."
-
-#~ msgid "Update Prices"
-#~ msgstr "Cập nhật giá"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Hello,\n"
-#~ "        <br/><br/>\n"
-#~ "        Your <t t-out=\"doc_name or ''\">quotation</t> <span style=\"font-"
-#~ "weight: bold;\" t-out=\"object.name or ''\"/>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (with reference: <t t-out=\"object.origin or ''\">S00052</"
-#~ "t> )\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10.00</span> is ready for review.\n"
-#~ "        <br/>\n"
-#~ "        <t t-set=\"documents\" t-value=\"object._get_product_documents()"
-#~ "\"/>\n"
-#~ "        <t t-if=\"documents\">\n"
-#~ "            <br/>\n"
-#~ "            <t t-if=\"len(documents)&gt;1\">\n"
-#~ "                Here are some additional documents that may interest "
-#~ "you:\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                Here is an additional document that may interest you:\n"
-#~ "            </t>\n"
-#~ "            <ul style=\"margin-bottom: 0;\">\n"
-#~ "                <t t-foreach=\"documents\" t-as=\"document\">\n"
-#~ "                    <li style=\"font-size: 13px;\">\n"
-#~ "                        <a t-out=\"document.ir_attachment_id.name\" t-att-"
-#~ "href=\"object.get_portal_url('/document/' + str(document.id))\" t-att-"
-#~ "target=\"target\"/>\n"
-#~ "                    </li>\n"
-#~ "                </t>\n"
-#~ "            </ul>\n"
-#~ "        </t>\n"
-#~ "        <br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Xin chào,\n"
-#~ "        <br/><br/>\n"
-#~ "        <t t-out=\"doc_name or ''\">Báo giá</t> <span style=\"font-"
-#~ "weight: bold;\" t-out=\"object.name or ''\"/> \n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (với mã tham chiếu: <t t-out=\"object.origin or ''\">S00052</"
-#~ "t> )\n"
-#~ "        </t>\n"
-#~ "        có giá trị là <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10</span> đã sẵn sàng để bạn kiểm tra.\n"
-#~ "        <br/>\n"
-#~ "        <t t-set=\"documents\" t-value=\"object._get_product_documents()"
-#~ "\"/>\n"
-#~ "        <t t-if=\"documents\">\n"
-#~ "            <br/> \n"
-#~ "            <t t-if=\"len(documents)&gt;1\">\n"
-#~ "                Đây là một số tài liệu bổ sung mà bạn có thể quan tâm:\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                Đây là tài liệu bổ sung mà bạn có thể quan tâm:\n"
-#~ "            </t>\n"
-#~ "            <ul style=\"margin-bottom: 0;\">\n"
-#~ "                <t t-foreach=\"documents\" t-as=\"document\">\n"
-#~ "                    <li style=\"font-size: 13px;\">\n"
-#~ "                        <a t-out=\"document.ir_attachment_id.name\" t-att-"
-#~ "href=\"object.get_portal_url('/document/' + str(document.id))\" t-att-"
-#~ "target=\"target\"/>\n"
-#~ "                    </li>\n"
-#~ "                </t>\n"
-#~ "            </ul>\n"
-#~ "        </t>\n"
-#~ "        <br/>\n"
-#~ "        Đừng ngần ngại liên hệ với chúng tôi nếu bạn có câu hỏi cần được "
-#~ "giải đáp.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Hello,\n"
-#~ "        <br/><br/>\n"
-#~ "        Your Pro Forma invoice for <t t-out=\"doc_name or ''\">quotation</"
-#~ "t> <span style=\"font-weight: bold;\" t-out=\"object.name or ''\">S00052</"
-#~ "span>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (with reference: <t t-out=\"object.origin or ''\"/> )\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10.00</span> is available.\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        <t t-set=\"doc_name\" t-value=\"'quotation' if object.state in "
-#~ "('draft', 'sent') else 'order'\"/>\n"
-#~ "        Xin chào,\n"
-#~ "        <br/><br/>\n"
-#~ "        Hoá đơn chiếu lệ cho <t t-out=\"doc_name or ''\">báo giá</t> "
-#~ "<span style=\"font-weight: bold;\" t-out=\"object.name or ''\">S00052</"
-#~ "span>\n"
-#~ "        <t t-if=\"object.origin\">\n"
-#~ "            (với mã tham chiếu: <t t-out=\"object.origin or ''\"/> )\n"
-#~ "        </t>\n"
-#~ "        có số tiền là <span style=\"font-weight: bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "10.00</span> đã sẵn sàng.\n"
-#~ "        <br/><br/>\n"
-#~ "        Nếu bạn có bất kỳ thắc mắc nào, vui lòng liên hệ với chúng tôi.\n"
-#~ "        <t t-if=\"not is_html_empty(object.user_id.signature)\">\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.user_id.signature or ''\">Mitchell Admin</t></div>\n"
-#~ "        </t>\n"
-#~ "     </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid "Online payment"
-#~ msgstr "Thanh toán online"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Tỷ lệ thanh toán trước"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Yêu cầu thanh toán online từ khách hàng để xác nhận đơn hàng."
-
-#~ msgid "Add a note"
-#~ msgstr "Thêm ghi chú"
-
-#~ msgid "Add a product"
-#~ msgstr "Thêm sản phẩm"
-
-#~ msgid "Add a section"
-#~ msgstr "Thêm phần"
-
-#~ msgid "Add note"
-#~ msgstr "Thêm ghi chú"
-
-#~ msgid "Add product"
-#~ msgstr "Thêm sản phẩm"
-
-#~ msgid "Add section"
-#~ msgstr "Thêm phần"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Hóa đơn tự động"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Xuất hoá đơn theo số lượng hàng đã giao"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Xuất hoá đơn theo số lượng hàng đã đặt"
-
-#~ msgid "Online Payments"
-#~ msgstr "Khoản thanh toán online"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Phương thức thanh toán"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Nhà cung cấp dịch vụ thanh toán"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Token thanh toán"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Giao dịch thanh toán"
-
-#~ msgid "Product Tags"
-#~ msgstr "Thẻ sản phẩm"
-
-#~ msgid "Website Messages"
-#~ msgstr "Thông báo trên trang web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Lịch sử trao đổi qua trang web"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Vị trí tài chính đã thay đổi"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr "Thuế sản phẩm đã được tính lại dựa theo vị trí tài chính %s."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Tính lại toàn bộ thuế dựa vào vị trí tài chính này"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Việc này sẽ cập nhật mọi loại thuế dựa theo vị trí tài chính đang được "
-#~ "lựa chọn."
-
-#~ msgid "Update Taxes"
-#~ msgstr "Cập nhật thuế"
-
-#~ msgid "Communication history"
-#~ msgstr "Lịch sử trao đổi"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Tạo liên kết thanh toán"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Đánh dấu báo giá là Đã gửi"
-
-#~ msgid "Print"
-#~ msgstr "In"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Sổ nhật ký hoá đơn"

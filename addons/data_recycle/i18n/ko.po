@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-15 17:35+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-20 01:45+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Korean <https://translate.odoo.com/projects/odoo-master/"
@@ -18,6 +18,16 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: data_recycle
+#: model:ir.module.module,shortdesc:base.module_data_recycle
+msgid "Data Recycle"
+msgstr "데이터 재사용"
+
+#. module: data_recycle
+#: model:ir.module.module,summary:base.module_data_recycle
+msgid "Find old records and archive/delete them"
+msgstr "이전 기록 찾기 및 보관 처리/삭제하기"
 
 #. module: data_recycle
 #: model_terms:ir.ui.view,arch_db:data_recycle.notification
@@ -336,7 +346,8 @@ msgstr "알림주기는 0보다 커야합니다."
 #. odoo-python
 #: code:addons/data_recycle/models/data_recycle_model.py:0
 msgid "This model doesn't manage archived records. Only deletion is possible."
-msgstr "해당 모델은 보관된 레코드를 관리하지 않습니다. 대신 삭제할 수 있습니다."
+msgstr ""
+"해당 모델은 보관된 레코드를 관리하지 않습니다. 대신 삭제할 수 있습니다."
 
 #. module: data_recycle
 #: model:ir.model.fields,field_description:data_recycle.field_data_recycle_model__time_field_id
@@ -389,9 +400,3 @@ msgstr "여기"
 #: model_terms:ir.ui.view,arch_db:data_recycle.notification
 msgid "records to clean with the '"
 msgstr "정리할 레코드 '"
-
-#~ msgid "Discard"
-#~ msgstr "취소"
-
-#~ msgid "Discarded"
-#~ msgstr "취소됨"

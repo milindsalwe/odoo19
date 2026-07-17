@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-19 04:28+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,27 @@ msgstr ""
 "n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Склад"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4513,21 +4534,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Инвентаризированное количество"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Склад"
 
 #. module: stock
 #. odoo-python
@@ -11684,254 +11690,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Заказ на доставку (Ссылка {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Выберите дату"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Штрих-код места хранения"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Миксин каталога товаров"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "История количества запасов"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "ИМЯ_ПАРТНЕРА"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "ДЕМО_КОЛИЧЕСТВО"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Демонстрационное имя"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Система управления отгрузками"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Ожидаемая доставка:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Если этот флажок установлен, Odoo будет автоматически показывать отчет о "
-#~ "приеме (если есть ходы, которые нужно распределить) при проверке."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Не выбран %s или выбран заказ на доставку"
-
-#~ msgid "Print Label"
-#~ msgstr "Печать этикетки"
-
-#~ msgid "Reason"
-#~ msgstr "Причина"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Показать отчет о приеме при проверке"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Отчет о приеме акций"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Этот отчет нельзя использовать для выполненных и невыполненных %s "
-#~ "одновременно"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Управление перевозками: организация упаковок внутри автопарка или с "
-#~ "привлечением перевозчиков."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Используйте отчет о приеме"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Не удалось зарезервировать все товары. "
-#~ "Нажмите кнопку «Проверить доступность», чтобы попытаться зарезервировать "
-#~ "товары."
-
-#~ msgid "Check Availability"
-#~ msgstr "Проверить наличие"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Кликните или нажмите Enter, чтобы добавить описание"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Вычислить стоимость доставки и отгрузить DHL"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Рассчитать стоимость доставки и оформить отправку через DHL<br/>\n"
-#~ "                                    <strong>(перейдите в Главная &gt; "
-#~ "Модули, чтобы установить)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Рассчитайте стоимость доставки и отправьте с помощью Easypost"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Вычислить стоимость доставки и отгрузить FedEx"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Рассчитать стоимость доставки и оформить отправку через FedEx<br/>\n"
-#~ "                                    <strong>(перейдите в Главная &gt; "
-#~ "Модули, чтобы установить)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Рассчитывайте стоимость доставки и отправляйте с помощью Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr ""
-#~ "Рассчитайте стоимость доставки и отправьте груз с помощью Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Рассчитайте стоимость доставки и отправьте через Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Вычислить стоимость доставки и отгрузить UPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Рассчитать стоимость доставки и оформить отправку через UPS<br/>\n"
-#~ "                                    <strong>(перейдите в Главная &gt; "
-#~ "Модули, чтобы установить)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Вычислить стоимость доставки и отгрузить USPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Рассчитать стоимость доставки и оформить отправку через USPS<br/>\n"
-#~ "                                    <strong>(перейдите в Главная &gt; "
-#~ "Модули, чтобы установить)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Вычислить стоимость доставки и отгрузить bpost"
-
-#~ msgid "DHL Connector"
-#~ msgstr "Коннектор DHL"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express Connector"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Имя возврата по умолчанию"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Адрес и имя демонстратора"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Коннектор Easypost"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Коннектор Fedex"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Сгенерировать серийные номера/партии"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Импорт серийных номеров/партий"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Нет возможности проверить наличие."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Пожалуйста, вложите этот документ в возвращаемую посылку.<br/> \n"
-#~ "                                  Вашу посылку необходимо отправить по "
-#~ "следующему адресу:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Коннектор Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Разъемы для транспортировки"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Коннектор Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Коннектор Starshipit"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Техническое поле, используемое для вычисления того, должна ли "
-#~ "отображаться кнопка «Проверить наличие»."
-
-#~ msgid "UPS Connector"
-#~ msgstr "Коннектор Ups"
-
-#~ msgid "USPS Connector"
-#~ msgstr "Коннектор Usps"
-
-#~ msgid "Website Messages"
-#~ msgstr "Веб-сайт сообщения"
-
-#~ msgid "Website communication history"
-#~ msgstr "История общений с сайта"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Коннектор bpost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Демо-партия / серийный номер"
-
-#~ msgid "Demo Product"
-#~ msgstr "Демо-товар"
-
-#~ msgid "Final Location"
-#~ msgstr "Конечная локация"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Операция доставляет товары на промежуточное место, но она является частью "
-#~ "цепочки операций, направленных на конечное место."
-
-#~ msgid "On hand:"
-#~ msgstr "В наличии:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Фактическое количество"

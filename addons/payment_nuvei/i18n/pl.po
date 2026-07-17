@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:41+0000\n"
+"POT-Creation-Date: 2026-07-16 14:30+0000\n"
 "PO-Revision-Date: 2026-06-18 23:20+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Polish <https://translate.odoo.com/projects/odoo-master/"
@@ -22,6 +22,16 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: payment_nuvei
+#: model:ir.module.module,summary:base.module_payment_nuvei
+msgid "A payment provider covering Latin America."
+msgstr "Operator płatności w Afryce."
+
+#. module: payment_nuvei
+#: model:ir.module.module,shortdesc:base.module_payment_nuvei
+msgid "Payment Provider: Nuvei"
+msgstr "Operator płatności: Nuvei"
 
 #. module: payment_nuvei
 #. odoo-python
@@ -251,11 +261,3 @@ msgstr ""
 #: model:payment.method,name:payment_nuvei.payment_method_webpay
 msgid "WebPay"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%(reason)s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "Wystąpił błąd podczas przetwarzania płatności (%(reason)s). Proszę "
-#~ "spróbować ponownie."

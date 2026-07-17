@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:41+0000\n"
 "PO-Revision-Date: 2026-06-18 23:01+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -24,6 +24,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: spreadsheet
+#: model:ir.module.module,shortdesc:base.module_spreadsheet
+msgid "Spreadsheet"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -5043,6 +5048,36 @@ msgstr "根據指數增長曲線的局部數據，計算最佳擬合的理想指
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Go to %(label)s"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to link"
 msgstr ""
 
 #. module: spreadsheet
@@ -12799,6 +12834,12 @@ msgstr "試算表名稱不可留空。"
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
+msgid "The sheet on which the range is defined is hidden."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "The single period within life for which to calculate depreciation."
 msgstr "生命周期內計算折舊的單一期間。"
@@ -15897,33 +15938,3 @@ msgstr "明天"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "昨天"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "找到 %(matches)s 項符合，試算表：%(sheetName)s"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "找到 %(matches)s 項符合，範圍：%(range)s，試算表：%(sheetName)s"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "所有試算表找到 %s 項符合"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "變更顏色"
-
-#~ msgid "Filters"
-#~ msgstr "篩選"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "日期前一個月的第一天。"
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "日期後一個月的最後一天。"
-
-#~ msgid "Show Filters"
-#~ msgstr "顯示篩選器"

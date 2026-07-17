@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-20 07:23+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Norwegian Bokmål <https://translate.odoo.com/projects/odoo-"
@@ -32,6 +32,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Lager"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4418,21 +4439,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Telt mengde"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Lager"
 
 #. module: stock
 #. odoo-python
@@ -11484,138 +11490,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} Leveranse ordre (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Velg dato"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Lokasjonsstrekkode"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Lagerbeholdnings historikk"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATO"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Forventet levering:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Hvis denne avkrysningsboksen er merket, vil Odoo automatisk vise "
-#~ "mottaksrapporten (hvis det er bevegelser å tildele til) ved validering."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Ingen %s valgt eller en leveringsordre valgt."
-
-#~ msgid "Print Label"
-#~ msgstr "Print etikett"
-
-#~ msgid "Reason"
-#~ msgstr "Årsak"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Vis mottaksrapport ved validering."
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Varemottaksrapport"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Denne rapporten kan ikke brukes for både fullførte og ikke fullførte %s "
-#~ "samtidig."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Bruk mottaksrapport"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Noen av produktene kunne ikke reserveres. "
-#~ "Klikk på knappen \"Sjekk tilgjengelighet\" for å forsøke og reservere "
-#~ "produktene."
-
-#~ msgid "Check Availability"
-#~ msgstr "Sjekk tilgjengelighet"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Beregn fraktkostnader, og send med DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Beregn fraktkostnader, og send med Easypost"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Beregn fraktkostnader, og send med FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Beregn fraktkostnader og send med Sendcloud."
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Beregn fraktkostnader, og send med UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Beregn fraktkostnader, og send med USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Beregn fraktkostnader, og send med bpost"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Standard returnavn"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost-integrasjon"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx-integrasjon"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Opprett serienummer/LOT"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Importer serienr/Lots"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Ingenting å sjekke tilgjengelighet for."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Vennligst legg dette dokumentet i returpakken din. <br/>\n"
-#~ "                             Pakken din må sendes til denne adressen:"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Forsendelses connectorer"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Teknisk felt som brukes til å beregne om knappen \"Sjekk "
-#~ "tilgjengelighet\" skal vises."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS-integrasjon"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS-integrasjon"
-
-#~ msgid "Website Messages"
-#~ msgstr "Meldinger fra nettsted"
-
-#~ msgid "Website communication history"
-#~ msgstr "Kommunikasjonshistorikk for nettsted"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost-integrasjon"
-
-#~ msgid "On hand:"
-#~ msgstr "På lager:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Reelt antall"

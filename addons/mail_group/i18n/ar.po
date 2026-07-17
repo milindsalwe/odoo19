@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-21 06:29+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Arabic <https://translate.odoo.com/projects/odoo-master/"
@@ -20,6 +20,27 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mail_group
+#: model:ir.module.module,description:base.module_mail_group
+msgid ""
+"\n"
+"Manage your mailing lists from Odoo.\n"
+msgstr ""
+"\n"
+"قم بإدارة قوائمك البريدية من أودو.\n"
+
+#. module: mail_group
+#: model:ir.model,name:mail_group.model_mail_group
+#: model:ir.module.module,shortdesc:base.module_mail_group
+#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
+msgid "Mail Group"
+msgstr "مجموعة البريد الإلكتروني"
+
+#. module: mail_group
+#: model:ir.module.module,summary:base.module_mail_group
+msgid "Manage your mailing lists"
+msgstr "قم بإدارة قوائمك البريدية"
 
 #. module: mail_group
 #: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_list
@@ -78,8 +99,8 @@ msgstr ""
 "                لقد طلبت الاشتراك في القائمة البريدية <strong t-"
 "out=\"object.name or ''\"/>.\n"
 "                <br/><br/>\n"
-"                للتأكيد، يرجى زيارة الرابط التالي: <strong t-if=\"ctx.get"
-"('token_url')\"><a t-att-href=\"ctx['token_url']\"><t t-"
+"                للتأكيد، يرجى زيارة الرابط التالي: <strong t-"
+"if=\"ctx.get('token_url')\"><a t-att-href=\"ctx['token_url']\"><t t-"
 "out=\"ctx['token_url'] or ''\"/></a></strong>\n"
 "                <br/><br/>\n"
 "                إذا كان ذلك عن طريق الخطأ أو إذا لم تطلب تنفيذ هذا الإجراء، "
@@ -109,8 +130,8 @@ msgstr ""
 "                لقد طلبت إلغاء الاشتراك من القائمة البريدية <strong t-"
 "out=\"object.name or ''\"/>.\n"
 "                <br/><br/>\n"
-"                للتأكيد، يرجى زيارة الرابط التالي: <strong t-if=\"ctx.get"
-"('token_url')\"><a t-att-href=\"ctx['token_url']\"><t t-"
+"                للتأكيد، يرجى زيارة الرابط التالي: <strong t-"
+"if=\"ctx.get('token_url')\"><a t-att-href=\"ctx['token_url']\"><t t-"
 "out=\"ctx['token_url'] or ''\"/></a></strong>\n"
 "                <br/><br/>\n"
 "                إذا كان ذلك عن طريق الخطأ أو إذا لم تطلب تنفيذ هذا الإجراء، "
@@ -312,8 +333,8 @@ msgid ""
 "Add this email address to white list of people and accept all pending "
 "messages from the same author."
 msgstr ""
-"قم بإضافة عنوان البريد الإلكتروني هذا لرفع الحظر عن الأشخاص وقبول كافة الرسائل "
-"المعلقة من نفس الكاتب."
+"قم بإضافة عنوان البريد الإلكتروني هذا لرفع الحظر عن الأشخاص وقبول كافة "
+"الرسائل المعلقة من نفس الكاتب."
 
 #. module: mail_group
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__alias_id
@@ -699,7 +720,8 @@ msgid ""
 msgstr ""
 "مرحباً،\n"
 "    <br/><br/>\n"
-"    تم إغلاق القائمة البريدية التي تحاول الوصول إليها، ولن تقبل رسائل جديدة.\n"
+"    تم إغلاق القائمة البريدية التي تحاول الوصول إليها، ولن تقبل رسائل "
+"جديدة.\n"
 "    <br/><br/>\n"
 "    مع أطيب التحيات،"
 
@@ -816,12 +838,6 @@ msgstr "أتح للأفراد الاشتراك في قائمتك عبر الإن
 #: model:ir.model.fields,field_description:mail_group.field_mail_group__alias_incoming_local
 msgid "Local-part based incoming detection"
 msgstr "الكشف عن الوارد على أساس الجزء المحلي"
-
-#. module: mail_group
-#: model:ir.model,name:mail_group.model_mail_group
-#: model_terms:ir.ui.view,arch_db:mail_group.mail_group_view_form
-msgid "Mail Group"
-msgstr "مجموعة البريد الإلكتروني"
 
 #. module: mail_group
 #: model:res.groups,name:mail_group.group_mail_group_manager
@@ -1122,8 +1138,8 @@ msgid ""
 "attached, even if they did not reply to it. If set, this will disable the "
 "creation of new records completely."
 msgstr ""
-"معرف اختياري لمناقشة (سجل) سيتم إرفاق كافة رسائل البريد الإلكتروني الواردة فيه"
-"، حتى لو لم يتم الرد عليها. إذا تم تعيين قيمة له، سيعطل هذا إنشاء السجلات "
+"معرف اختياري لمناقشة (سجل) سيتم إرفاق كافة رسائل البريد الإلكتروني الواردة "
+"فيه، حتى لو لم يتم الرد عليها. إذا تم تعيين قيمة له، سيعطل هذا إنشاء السجلات "
 "الجديدة بالكامل."
 
 #. module: mail_group
@@ -1442,8 +1458,8 @@ msgid ""
 "email that does not reply to an existing record will cause the creation of a "
 "new record of this model (e.g. a Project Task)"
 msgstr ""
-"النموذج (مستندات أودو) الذي يقترن به هذا اللقب. أي رسالة واردة لا ترد على سجل "
-"موجود ستقوم بإنشاء سجل جديد من نفس نوع هذا النموذج (مثلًا: مهمة مشروع)"
+"النموذج (مستندات أودو) الذي يقترن به هذا اللقب. أي رسالة واردة لا ترد على "
+"سجل موجود ستقوم بإنشاء سجل جديد من نفس نوع هذا النموذج (مثلًا: مهمة مشروع)"
 
 #. module: mail_group
 #: model:ir.model.fields,help:mail_group.field_mail_group__alias_name

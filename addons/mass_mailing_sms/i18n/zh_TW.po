@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:28+0000\n"
 "PO-Revision-Date: 2026-06-21 20:25+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -24,6 +24,22 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mass_mailing_sms
+#: model:ir.module.module,summary:base.module_mass_mailing_sms
+msgid "Design, send and track SMS"
+msgstr "設計、發送和追蹤簡訊"
+
+#. module: mass_mailing_sms
+#. odoo-python
+#: code:addons/mass_mailing_sms/models/res_users.py:0
+#: model:ir.actions.act_window,name:mass_mailing_sms.mailing_mailing_action_sms
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_sms
+#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_mass_sms
+#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_root
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_mailing_view_tree_sms
+msgid "SMS Marketing"
+msgstr "短訊推廣"
 
 #. module: mass_mailing_sms
 #. odoo-javascript
@@ -834,16 +850,6 @@ msgid "SMS ID"
 msgstr "短訊識別碼"
 
 #. module: mass_mailing_sms
-#. odoo-python
-#: code:addons/mass_mailing_sms/models/res_users.py:0
-#: model:ir.actions.act_window,name:mass_mailing_sms.mailing_mailing_action_sms
-#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_mass_sms
-#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_root
-#: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_mailing_view_tree_sms
-msgid "SMS Marketing"
-msgstr "短訊推廣"
-
-#. module: mass_mailing_sms
 #: model:ir.actions.act_window,name:mass_mailing_sms.mailing_trace_report_action_sms
 msgid "SMS Marketing Analysis"
 msgstr "簡訊行銷分析"
@@ -1107,36 +1113,3 @@ msgstr "已成功移除從"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_tree
 msgid "📵 Blacklisted"
 msgstr ""
-
-#~ msgid ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Message have been cancelled and will not be sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != 'sms'\"> 個簡"
-#~ "訊已被取消，不會發送。</span>"
-
-#~ msgid ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Messages could not be delivered.</span>"
-#~ msgstr ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != 'sms'\">SMS 文"
-#~ "字訊息無法發送。</span>"
-
-#~ msgid ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">SMS Text "
-#~ "Messages have been sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">已發送 SMS 短"
-#~ "訊。</span>"
-
-#~ msgid "Mailing List Contacts"
-#~ msgstr "郵寄清單聯絡人"
-
-#~ msgid "Open Recipient"
-#~ msgstr "開放收件人"
-
-#~ msgid "Website Messages"
-#~ msgstr "網站資訊"
-
-#~ msgid "Website communication history"
-#~ msgstr "網站溝通記錄"

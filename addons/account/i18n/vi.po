@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-21 06:41+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-master/"
@@ -27,6 +27,50 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"Lập hóa đơn & Thanh toán\n"
+"====================\n"
+"Hệ thống Lập hóa đơn cụ thể và dễ sử dụng trong Odoo cho phép bạn nắm bắt "
+"hoạt động kế toán của mình, ngay cả khi bạn không phải là kế toán viên. Bạn "
+"có thể liên hệ lại với các nhà cung cấp và khách hàng một cách dễ dàng.\n"
+"\n"
+"Bạn có thể sử dụng hệ thống kế toán đơn giản này trong trường hợp bạn làm "
+"việc với một kế toán viên (bên ngoài) để quản lý sổ sách của mình và bạn vẫn "
+"muốn theo dõi các khoản thanh toán. Phân hệ này cũng cung cấp cho bạn một "
+"phương thức ghi nhận các khoản thanh toán dễ dàng mà không cần phải mã hóa "
+"toàn bộ sao kê tài khoản.\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "Hóa đơn & Thanh toán"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Hóa đơn"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -4508,12 +4552,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Số dư"
@@ -8412,6 +8450,11 @@ msgid "Electronic Data Interchange"
 msgstr "Trao đổi dữ liệu điện tử"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "Định dạng điện tử"
@@ -11256,16 +11299,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr "Hoá đơn bán hàng/Hoá đơn mua hàng/Uỷ nhiệm"
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Hóa đơn"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -14014,11 +14047,6 @@ msgstr "Tệp PDF"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "PDF không có thanh toán"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "Hoá đơn điện tử PEPPOL"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18729,8 +18757,7 @@ msgid ""
 msgstr "Địa chỉ giao hàng sẽ được sử dụng trong tính toán vị trí tài chính."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22717,494 +22744,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Hóa đơn tự lập (Tham chiếu {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, hoặc / nếu không áp dụng"
-
-#~ msgid "%s, or not applicable"
-#~ msgstr "%s, hoặc không áp dụng"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ nếu không áp dụng"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Hiển thị tổng số tiền của hóa đơn bằng chữ cái"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Mã số thuế. Các giá trị ở đây sẽ được xác thực dựa trên định dạng quốc "
-#~ "gia. Bạn có thể sử dụng dấu '/' để chỉ một đối tác không phải chịu thuế."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Tổng tiền của hoá đơn bằng chữ cái"
-
-#~ msgid "not applicable"
-#~ msgstr "không áp dụng"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Tài khoản đối chiếu"
-
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "Không thể thay đổi phương thức tính thuế mua ở công ty đã bắt đầu đã bắt "
-#~ "đầu xuất hóa đơn."
-
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr "Cài đặt này sẽ khóa sau khi một bút toán được tạo."
-
-#, fuzzy
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 hoặc 101850043"
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY hoặc 20XXXXXXXXY hoặc 15XXXXXXXXY hoặc 16XXXXXXXXY hoặc "
-#~ "17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 hoặc 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr ""
-#~ "310175397400003 [Mười lăm chữ số, chữ số đầu tiên và cuối cùng phải là "
-#~ "\"3\"]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 hoặc 49098576"
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            invoice <span style=\"font-weight:bold;\" t-out=\"object.name "
-#~ "or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This invoice is already paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            Please remit payment at your earliest convenience.\n"
-#~ "            <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/><br/>\n"
-#~ "                Please use the following communication for your payment: "
-#~ "<strong t-out=\"object.payment_reference or ''\">INV/2021/05/0005</"
-#~ "strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    on the account <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                .\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Xin chào\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Đây là\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            hoá đơn <span style=\"font-weight:bold;\" t-out=\"object.name "
-#~ "or ''\">INV/2021/05/0005</span> của bạn\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "           hoá đơn của bạn\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (với mã tham chiếu: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        có số tiền là <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143.750</span>\n"
-#~ "        từ <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            Hoá đơn này đã được thanh toán.\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            Vui lòng thanh toán sớm nhất có thể.\n"
-#~ "            <t t-if=\"object.payment_reference\">\n"
-#~ "                <br/><br/>\n"
-#~ "                Vui lòng điền thông tin thanh toán như sau: <strong t-"
-#~ "out=\"object.payment_reference or ''\">INV/2021/05/0005</strong>\n"
-#~ "                <t t-if=\"object.partner_bank_id\">\n"
-#~ "                    trên tài khoản <strong t-"
-#~ "out=\"object.partner_bank_id.account_number\"/>\n"
-#~ "                </t>\n"
-#~ "                .\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: Bạn có thể xem lại bảng chấm công của mình <a t-att-"
-#~ "href=\"'/my/timesheets?search_in=invoice&amp;search=%s' % "
-#~ "object.name\">trên cổng thông tin.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Nếu bạn có bất kỳ thắc mắc nào, xin vui lòng liên hệ với chúng "
-#~ "tôi.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Dear\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Here is your\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            self-billing invoice <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            self-billing invoice\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (with reference: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        amounting in <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143,750.00</span>\n"
-#~ "        from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            This self-billing invoice has already been paid.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: you can review your timesheets <a t-att-href=\"'/my/"
-#~ "timesheets?search_in=invoice&amp;search=%s' % object.name\">from the "
-#~ "portal.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Do not hesitate to contact us if you have any questions.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-#~ msgstr ""
-#~ "<div style=\"margin: 0px; padding: 0px;\">\n"
-#~ "    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
-#~ "        Xin chào\n"
-#~ "        <t t-if=\"object.partner_id.parent_id\">\n"
-#~ "            <t t-if=\"object.partner_id.name\">\n"
-#~ "                <t t-out=\"object.partner_id.name\">Brandon Freeman</t> "
-#~ "(<t t-out=\"object.partner_id.parent_id.name or ''\">Azure Interior</"
-#~ "t>),\n"
-#~ "            </t>\n"
-#~ "            <t t-else=\"\">\n"
-#~ "                <t t-out=\"object.partner_id.parent_id.name or ''\">Azure "
-#~ "Interior</t>,\n"
-#~ "            </t>\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            <t t-out=\"object.partner_id.name or ''\">Brandon Freeman</"
-#~ "t>,\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Đây là\n"
-#~ "        <t t-if=\"object.name\">\n"
-#~ "            hoá đơn tự xuất <span style=\"font-weight:bold;\" t-"
-#~ "out=\"object.name or ''\">INV/2021/05/0005</span> của bạn\n"
-#~ "        </t>\n"
-#~ "        <t t-else=\"\">\n"
-#~ "            hoá đơn tự xuất của bạn\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"object.invoice_origin\">\n"
-#~ "            (với mã tham chiếu: <t t-out=\"object.invoice_origin or "
-#~ "''\">SUB003</t>)\n"
-#~ "        </t>\n"
-#~ "        có số tiền là <span style=\"font-weight:bold;\" t-"
-#~ "out=\"format_amount(object.amount_total, object.currency_id) or ''\">$ "
-#~ "143.750</span>\n"
-#~ "        từ <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
-#~ "        <t t-if=\"object.payment_state in ('paid', 'in_payment')\">\n"
-#~ "            Hóa đơn tự xuất này đã được thanh toán.\n"
-#~ "        </t>\n"
-#~ "        <t t-if=\"hasattr(object, 'timesheet_count') and "
-#~ "object.timesheet_count\">\n"
-#~ "            <br/><br/>\n"
-#~ "            PS: Bạn có thể xem lại bảng chấm công của mình <a t-att-"
-#~ "href=\"'/my/timesheets?search_in=invoice&amp;search=%s' % "
-#~ "object.name\">trên cổng thông tin.</a>\n"
-#~ "        </t>\n"
-#~ "        <br/><br/>\n"
-#~ "        Nếu bạn có bất kỳ thắc mắc nào, xin vui lòng liên hệ với chúng "
-#~ "tôi.\n"
-#~ "        <t t-if=\"not is_html_empty(object.invoice_user_id.signature)\">\n"
-#~ "            <br/><br/>\n"
-#~ "            <div data-o-mail-quote=\"1\">--<br data-o-mail-quote=\"1\"/"
-#~ "><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell Admin</t></"
-#~ "div>\n"
-#~ "        </t>\n"
-#~ "    </p>\n"
-#~ "</div>\n"
-#~ "            "
-
-#~ msgid ""
-#~ "<span class=\"me-1\">One or more Bank Accounts set on this partner are "
-#~ "also used by others:</span>"
-#~ msgstr ""
-#~ "<span class=\"me-1\">Một hoặc nhiều tài khoản ngân hàng được thiết lập "
-#~ "trên đối tác này cũng được sử dụng bởi các bên khác:</span>"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr ""
-#~ "Loại tài khoản %s là phải trả, nhưng lại được sử dụng trong hoạt động bán "
-#~ "hàng."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr ""
-#~ "Loại tài khoản %s là phải thu, nhưng lại được sử dụng trong hoạt động bán "
-#~ "hàng."
-
-#~ msgid "Account Properties"
-#~ msgstr "Thuộc tính tài khoản"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Bất kỳ hạng mục bút toán nào trên khoản phải trả đều phải có ngày đến hạn "
-#~ "thanh toán và ngược lại."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Bất kỳ hạng mục bút toán nào trên khoản phải thu đều phải có ngày đến hạn "
-#~ "thanh toán và ngược lại."
-
-#, fuzzy
-#~ msgid "Branch Code"
-#~ msgstr "Mã chi nhánh"
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr ""
-#~ "CHE-123.456.788 TVA hoặc CHE-123.456.788 MWST hoặc CHE-123.456.788 IVA"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "Nhấp vào đây để thêm mô tả cho sản phẩm của bạn."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Nhấp hoặc nhấn enter để thêm mô tả"
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 hoặc 12/345/67890"
-
-#~ msgid "Export ZIP"
-#~ msgstr "Xuất ZIP"
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 hoặc XI123456782"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "Khoá định danh GS1"
-
-#, fuzzy
-#~ msgid "LEI"
-#~ msgstr "LEI"
-
-#, fuzzy
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "Mã định danh pháp nhân"
-
-#~ msgid "Stock Variation"
-#~ msgstr "Biến động hàng tồn kho"
-
-#~ msgid "Website Messages"
-#~ msgstr "Thông báo trên trang web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Lịch sử trao đổi qua trang web"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr "XXXXXXXXX [9 chữ số] và phải tuân thủ checksum thuật toán Luhn"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "vd: GAAP, IFRS, ..."
-
-#~ msgid "A fiscal position with a foreign VAT already exists in this country."
-#~ msgstr ""
-#~ "Một vị trí tài chính với mã số thuế GTGT nước ngoài đã tồn tại ở quốc gia "
-#~ "này."
-
-#~ msgid "Allow Foreign VAT"
-#~ msgstr "Cho phép thuế GTGT nước ngoài"
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Chỉ áp dụng khi đối tác có mã số GTGT."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Tự động áp dụng mapping tài khoản và thuế trên hóa đơn nếu đáp ứng các "
-#~ "tiêu chí phù hợp (VAT/Quốc gia)."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Quốc gia mà công ty có mã số thuế GTGT"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Mã thuế GTGT nước ngoài"
-
-#~ msgid ""
-#~ "The country of the foreign VAT number could not be detected. Please "
-#~ "assign a country to the fiscal position."
-#~ msgstr ""
-#~ "Không thể phát hiện quốc gia của mã số thuế GTGT nước ngoài. Vui lòng chỉ "
-#~ "định quốc gia cho vị trí tài chính."
-
-#~ msgid ""
-#~ "This action is irreversible: the credit/debit cannot be modified again "
-#~ "from this screen."
-#~ msgstr ""
-#~ "Hành động này không thể hoàn tác: số tiền nợ/có sẽ không thể chỉnh sửa "
-#~ "lại từ màn hình này."
-
-#~ msgid ""
-#~ "This entry has already been reviewed. You need the bookkeeper role to "
-#~ "change it."
-#~ msgstr ""
-#~ "Bút toán này đã được rà soát. Bạn cần có vai trò kế toán để thay đổi nó."
-
-#~ msgid "VAT required"
-#~ msgstr "Phải có thuế GTGT"
-
-#~ msgid ""
-#~ "You are attempting to validate opening entries belonging to another "
-#~ "company. Please switch to the correct company."
-#~ msgstr ""
-#~ "Bạn đang cố gắng xác minh các bút toán đầu kỳ thuộc về một công ty khác. "
-#~ "Vui lòng chuyển sang đúng công ty."
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Bạn không thể tạo vị trí tài chính với thuế GTGT nước ngoài trong quốc "
-#~ "gia tài chính của mình mà không xác định tỉnh thành."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Thêm mã QR thanh toán cho hóa đơn của bạn"
-
-#~ msgid "Communication history"
-#~ msgstr "Lịch sử trao đổi"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "Cho phép khách hàng của bạn thanh toán hóa đơn online"
-
-#~ msgid "QR Codes"
-#~ msgstr "Mã QR"
-
-#~ msgid ""
-#~ "You cannot switch the type of a document with an existing sequence number."
-#~ msgstr ""
-#~ "Bạn không thể thay đổi loại chứng từ khi chứng từ đó đã có số thứ tự."

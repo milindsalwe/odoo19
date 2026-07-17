@@ -25,7 +25,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:17+0000\n"
 "PO-Revision-Date: 2026-06-21 11:49+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Slovenian <https://translate.odoo.com/projects/odoo-master/"
@@ -37,6 +37,49 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: account
+#: model:ir.module.module,description:base.module_account
+msgid ""
+"\n"
+"Invoicing & Payments\n"
+"====================\n"
+"The specific and easy-to-use Invoicing system in Odoo allows you to keep "
+"track of your accounting, even when you are not an accountant. It provides "
+"an easy way to follow up on your vendors and customers.\n"
+"\n"
+"You could use this simplified accounting in case you work with an (external) "
+"account to keep your books, and you still want to keep track of payments. "
+"This module also offers you an easy method of registering payments, without "
+"having to encode complete abstracts of account.\n"
+msgstr ""
+"\n"
+"Izstavljanje računov in plačila\n"
+"====================\n"
+"Specifičen in enostaven sistem za izdajanje računov v Odooju vam omogoča "
+"spremljanje računovodstva, tudi če niste računovodja. Omogoča preprost način "
+"za spremljanje vaših dobaviteljev in strank.\n"
+"\n"
+"To poenostavljeno računovodstvo lahko uporabite, če za vodenje knjigovodstva "
+"uporabljate (zunanji) račun in želite še vedno spremljati plačila. Ta modul "
+"vam ponuja tudi preprost način registracije plačil, ne da bi vam bilo treba "
+"kodirati celotne izpiske računa.\n"
+
+#. module: account
+#: model:ir.module.module,summary:base.module_account
+msgid "Invoices & Payments"
+msgstr "Računi in plačila"
+
+#. module: account
+#: model:ir.module.module,shortdesc:base.module_account
+#: model:ir.ui.menu,name:account.account_invoicing_menu
+#: model:ir.ui.menu,name:account.menu_finance
+#: model:res.groups,name:account.group_account_invoice
+#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
+msgid "Invoicing"
+msgstr "Obračun"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__type
@@ -3995,12 +4038,6 @@ msgid "Bad Debts"
 msgstr ""
 
 #. module: account
-#. odoo-javascript
-#: code:addons/account/static/src/components/account_document_tax_mode_selector/account_document_tax_mode_selector.js:0
-msgid "Badges"
-msgstr ""
-
-#. module: account
 #: model:ir.model.fields,field_description:account.field_account_move_line__balance
 msgid "Balance"
 msgstr "Saldo"
@@ -7859,6 +7896,11 @@ msgid "Electronic Data Interchange"
 msgstr "Elektronska izmenjava podatkov"
 
 #. module: account
+#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
+msgid "Electronic Invoicing"
+msgstr ""
+
+#. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
 msgid "Electronic format"
 msgstr "Elektronska oblika"
@@ -10673,16 +10715,6 @@ msgid "Invoices/Bills/Mandates"
 msgstr ""
 
 #. module: account
-#: model:ir.ui.menu,name:account.account_invoicing_menu
-#: model:ir.ui.menu,name:account.menu_finance
-#: model:res.groups,name:account.group_account_invoice
-#: model_terms:ir.ui.view,arch_db:account.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:account.view_partner_property_form
-msgid "Invoicing"
-msgstr "Obračun"
-
-#. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_invoice_report__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__payment_state__invoicing_legacy
 #: model:ir.model.fields.selection,name:account.selection__account_move__status_in_payment__invoicing_legacy
@@ -13409,11 +13441,6 @@ msgstr "PDF Datoteka"
 #: model:ir.actions.report,name:account.account_invoices_without_payment
 msgid "PDF without Payment"
 msgstr "PDF brez plačila"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-msgid "PEPPOL Electronic Invoicing"
-msgstr "PEPPOL Elektronsko izdajanje računov"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_peppol
@@ -18085,8 +18112,7 @@ msgid ""
 msgstr "Naslov za dostavo bo uporabljen pri izračunu fiskalnega položaja."
 
 #. module: account
-#. odoo-python
-#: code:addons/account/models/account_move.py:0
+#: model:ir.model.constraint,message:account.constraint_account_move_check_document_tax_mode_set
 msgid "The document tax mode must be set."
 msgstr ""
 
@@ -22009,177 +22035,3 @@ msgid ""
 "{{ object.company_id.name }} Self-billing invoice (Ref {{ object.name or 'n/"
 "a' }})"
 msgstr ""
-
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, ali / če ni primerno"
-
-#~ msgid "/ if not applicable"
-#~ msgstr "/ če ni primerno"
-
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "Prikažite skupni znesek računa s črkami"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Davčna identifikacijska številka. Vrednosti tukaj bodo potrjene glede na "
-#~ "obliko zapisa države. Z znakom '/' lahko označite, da partner ni davčni "
-#~ "zavezanec."
-
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "Skupni znesek računa v črkah"
-
-#~ msgid "Account Reconcile"
-#~ msgstr "Usklajen konto"
-
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr ""
-#~ "Metode izračuna davka na dodano vrednost ni mogoče spremeniti za "
-#~ "podjetje, ki je že začelo izdajati račune."
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr ""
-#~ "10XXXXXXXXY ali 20XXXXXXXXY ali 15XXXXXXXXY ali 16XXXXXXXXY ali "
-#~ "17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 ali 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr ""
-#~ "310175397400003 [Petnajst števk, prva in zadnja števka morata biti \"3\"]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 ali 49098576"
-
-#~ msgid "Account %s is of payable type, but is used in a sale operation."
-#~ msgstr ""
-#~ "Konto%s je plačljivega tipa, vendar se uporablja v prodajni operaciji."
-
-#~ msgid ""
-#~ "Account %s is of receivable type, but is used in a purchase operation."
-#~ msgstr ""
-#~ "Konto%s je terjatvenega tipa, vendar se uporablja v nakupni operaciji."
-
-#~ msgid "Account Properties"
-#~ msgstr "Lastnosti konta"
-
-#~ msgid ""
-#~ "Any journal item on a payable account must have a due date and vice versa."
-#~ msgstr ""
-#~ "Vsaka postavka dnevnika na plačljivem računu mora imeti datum zapadlosti "
-#~ "in obratno."
-
-#~ msgid ""
-#~ "Any journal item on a receivable account must have a due date and vice "
-#~ "versa."
-#~ msgstr ""
-#~ "Vsaka postavka dnevnika na kontu terjatev mora imeti datum zapadlosti in "
-#~ "obratno."
-
-#, fuzzy
-#~ msgid "Branch Code"
-#~ msgstr "Koda podružnice"
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr ""
-#~ "CHE-123.456.788 TVA ali CHE-123.456.788 MWST ali CHE-123.456.788 IVA"
-
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "Kliknite tukaj, če želite dodati opis svojega izdelka."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Kliknite ali pritisnite tipko Enter, da dodate opis"
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 ali 12/345/67890"
-
-#, fuzzy
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "Elektronski naslov FRCTC v Franciji"
-
-#, fuzzy
-#~ msgid "France Register of legal persons"
-#~ msgstr "Francija Register pravnih oseb"
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 ali XI123456782"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "Identifikacijski ključi GS1"
-
-#, fuzzy
-#~ msgid "LEI"
-#~ msgstr "LEI"
-
-#, fuzzy
-#~ msgid "Legal Entity Identifier"
-#~ msgstr "Identifikator pravne osebe"
-
-#~ msgid "Website Messages"
-#~ msgstr "Sporočila iz spletne strani"
-
-#~ msgid "Website communication history"
-#~ msgstr "Kronologija komunikacij spletne strani"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr ""
-#~ "XXXXXXXXX [9 številk] in mora upoštevati kontrolno vsoto Luhnovega "
-#~ "algoritma"
-
-#~ msgid "e.g. GAAP, IFRS, ..."
-#~ msgstr "npr. GAAP, IFRS, ..."
-
-#~ msgid "Apply only if partner has a VAT number."
-#~ msgstr "Uporabi le če ima partner DDV številko."
-
-#~ msgid ""
-#~ "Apply tax & account mappings on invoices automatically if the matching "
-#~ "criterias (VAT/Country) are met."
-#~ msgstr ""
-#~ "Samodejno uporabi davčne in računske povezave na računih, če so "
-#~ "izpolnjeni ustrezni kriteriji (DDV/država)."
-
-#~ msgid "Countries for which the company has a VAT number"
-#~ msgstr "Države, za katere ima podjetje številko za DDV"
-
-#~ msgid "Foreign VAT countries"
-#~ msgstr "Tuje države z DDV"
-
-#~ msgid "VAT required"
-#~ msgstr "DDV zahtevan"
-
-#~ msgid ""
-#~ "You cannot create a fiscal position with a foreign VAT within your fiscal "
-#~ "country without assigning it a state."
-#~ msgstr ""
-#~ "Davčnega položaja s tujim DDV-jem znotraj vaše davčne države ne morete "
-#~ "ustvariti, ne da bi mu dodelili zvezno državo."
-
-#~ msgid "Add a payment QR-code to your invoices"
-#~ msgstr "Dodajte QR-kodo za plačilo na svoje račune"
-
-#~ msgid "Communication history"
-#~ msgstr "Zgodovina komunikacije"
-
-#~ msgid "Let your customers pay their invoices online"
-#~ msgstr "Omogočite kupcem plačevanje računov preko spleta"
-
-#~ msgid "QR Codes"
-#~ msgstr "QR Kode"

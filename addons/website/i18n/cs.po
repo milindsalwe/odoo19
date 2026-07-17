@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-21 19:36+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Czech <https://translate.odoo.com/projects/odoo-master/"
@@ -33,6 +33,181 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n "
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: website
+#: model:ir.module.module,summary:base.module_website
+msgid "Enterprise website builder"
+msgstr ""
+
+#. module: website
+#: model:ir.module.module,description:base.module_website
+msgid ""
+"Odoo Website Builder\n"
+"--------------------\n"
+"\n"
+"Get an awesome and <a href=\"https://www.odoo.com/app/website\">free "
+"website</a>,\n"
+"easily customizable with the Odoo <a href=\"https://www.odoo.com/app/"
+"website\">website builder</a>.\n"
+"\n"
+"Create enterprise grade website with our super easy builder. Use finely\n"
+"designed building blocks and edit everything inline.\n"
+"\n"
+"Benefit from out-of-the-box business features; e-Commerce, events, blogs, "
+"jobs\n"
+"announces, customer references, call-to-actions, etc.\n"
+"\n"
+"Edit Anything Inline\n"
+"--------------------\n"
+"\n"
+"Create beautiful websites with no technical knowledge. Odoo's unique *'edit\n"
+"inline'* approach makes website creation surprisingly easy. No more complex\n"
+"backend; just click anywhere to change any content.\n"
+"\n"
+"\"Want to change the price of a product? or put it in bold? Want to change "
+"a\n"
+"blog title?\" Just click and change. What you see is what you get. Really.\n"
+"\n"
+"Awesome. Astonishingly Beautiful.\n"
+"---------------------------------\n"
+"\n"
+"Odoo's building blocks allow to design modern websites that are not "
+"possible\n"
+"with traditional WYSIWYG page editors.\n"
+"\n"
+"Whether it's for products descriptions, blogs or static pages, you don't "
+"need\n"
+"to be a professional designer to create clean contents. Just drag and drop "
+"and\n"
+"customize predefined building blocks.\n"
+"\n"
+"Enterprise-Ready, out-of-the-box\n"
+"--------------------------------\n"
+"\n"
+"Activate ready-to-use enterprise features in just a click; e-commerce,\n"
+"call-to-actions, jobs announces, events, customer references, blogs, etc.\n"
+"\n"
+"Traditional eCommerce and CMS have poorly designed backends as it's not "
+"their\n"
+"core focus. With the Odoo integration, you benefit from the best management\n"
+"software to follow-up on your orders, your jobs applicants, your leads, "
+"etc.\n"
+"\n"
+"A Great Mobile Experience\n"
+"-------------------------\n"
+"\n"
+"Get a mobile friendly website thanks to our responsive design based on\n"
+"bootstrap. All your pages adapt automatically to the screen size. (mobile\n"
+"phones, tablets, desktop) You don't have to worry about mobile contents, it\n"
+"works by default.\n"
+"\n"
+"SEO tools at your finger tips\n"
+"-----------------------------\n"
+"\n"
+"The *Promote* tool suggests keywords according to Google most searched "
+"terms.\n"
+"Search Engine Optimization tools are ready to use, with no configuration\n"
+"required.\n"
+"\n"
+"Google Analytics tracks your shopping cart events by default. Sitemap and\n"
+"structured content are created automatically for Google indexation.\n"
+"\n"
+"Multi-Languages Made Easy\n"
+"-------------------------\n"
+"\n"
+"Get your website translated in multiple languages with no effort. Odoo "
+"proposes\n"
+"and propagates translations automatically across pages, following what you "
+"edit\n"
+"on the master page.\n"
+"\n"
+"Designer-Friendly Templates\n"
+"---------------------------\n"
+"\n"
+"Templates are awesome and easy to design. You don't need to develop to "
+"create\n"
+"new pages, themes or building blocks. We use a clean HTML structure, a\n"
+"[bootstrap](http://getbootstrap.com/) CSS.\n"
+"\n"
+"Customize every page on the fly with the integrated template editor. "
+"Distribute\n"
+"your work easily as an Odoo module.\n"
+"\n"
+"Fluid Grid Layouting\n"
+"--------------------\n"
+"\n"
+"Design perfect pages by drag and dropping building blocks. Move and scale "
+"them\n"
+"to fit the layout you are looking for.\n"
+"\n"
+"Building blocks are based on a responsive, mobile friendly fluid grid "
+"system\n"
+"that appropriately scales up to 12 columns as the device or viewport size\n"
+"increases.\n"
+"\n"
+"Professional Themes\n"
+"-------------------\n"
+"\n"
+"Design a custom theme or reuse pre-defined themes to customize the look and\n"
+"feel of your website.\n"
+"\n"
+"Test new color scheme easily; you can change your theme at any time in just "
+"a\n"
+"click.\n"
+"\n"
+"Integrated With Odoo Apps\n"
+"-------------------------\n"
+"\n"
+"### e-Commerce\n"
+"\n"
+"Promote products, sell online, optimize visitors' shopping experience.\n"
+"\n"
+"\n"
+"### Blog\n"
+"\n"
+"Write news, attract new visitors, build customer loyalty.\n"
+"\n"
+"\n"
+"### Online Events\n"
+"\n"
+"Schedule, organize, promote or sell events online; conferences, trainings, "
+"webinars, etc.\n"
+msgstr ""
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
+#: code:addons/website/static/src/components/fields/redirect_field.xml:0
+#: model:ir.actions.act_url,name:website.action_website
+#: model:ir.model,name:website.model_website
+#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
+#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
+#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
+#: model:ir.model.fields,field_description:website.field_product_document__website_id
+#: model:ir.model.fields,field_description:website.field_res_company__website_id
+#: model:ir.model.fields,field_description:website.field_res_partner__website_id
+#: model:ir.model.fields,field_description:website.field_res_users__website_id
+#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_menu__website_id
+#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
+#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
+#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
+#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
+#: model:ir.module.module,shortdesc:base.module_website
+#: model:ir.ui.menu,name:website.menu_website_configuration
+#: model:res.groups.privilege,name:website.res_groups_privilege_website
+#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:website.menu_search
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
+#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
+msgid "Website"
+msgstr "Webová stránka"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact
@@ -722,15 +897,15 @@ msgstr ""
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_faq_horizontal
 msgid ""
-"<a class=\"o_translate_inline\" href=\"#\">Read More <i class=\"fa fa-angle-"
-"right\" role=\"img\"/></a>"
+"<a class=\"o_translate_inline\" href=\"#\">Read More <i class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\" role=\"img\"/></a>"
 msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_references
 msgid ""
 "<a class=\"o_translate_inline\" href=\"#\">See our case studies <i "
-"class=\"fa fa-long-arrow-right ms-2\"/></a>"
+"class=\"oi ms-2\" data-icon=\"east\"/></a>"
 msgstr ""
 
 #. module: website
@@ -1037,163 +1212,6 @@ msgid "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"URL\"/>"
 msgstr "<i class=\"fa fa-2x fa-arrow-right text-primary\" title=\"URL\"/>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  24/7 toll-free support"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  24/7 bezplatná podpora"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Access all modules"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Přístup ke všem modulům"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Account management"
-msgstr "<i class=\"fa fa-check text-success\" role=\"img\"/>  Správa účtu"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  All modules &amp; "
-"features"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Všechny moduly a funkce"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Complete CRM for any "
-"team"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Komplexní CRM pro "
-"jakýkoliv tým"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-check text-success\" role=\"img\"/>  Email support"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  E-mailová podpora"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Limited customization"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Omezené přizpůsobení"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Sales &amp; marketing "
-"for 2"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Prodej &amp; marketing "
-"pro 2"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Unlimited CRM support"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Neomezená podpora CRM"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Unlimited customization"
-msgstr ""
-"<i class=\"fa fa-check text-success\" role=\"img\"/>  Neomezené přizpůsobení"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_default_template
-#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_text_template
-msgid "<i class=\"fa fa-clock-o\"/> Sale ends in"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                        Office"
-msgstr ""
-"<i class=\"fa fa-fw fa-building-o\" role=\"presentation\"/>\n"
-"                        Kancelář"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_website_form_info
-msgid ""
-"<i class=\"fa fa-fw fa-envelope o_not-animable\" role=\"img\"/>\n"
-"                      yourcompany@example.com\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-phone o_not-animable\" "
-"role=\"img\"/>\n"
-"                       +32(0)499 123 456\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-map-marker o_not-animable\" "
-"role=\"img\"/>\n"
-"                      Brussels, Belgium"
-msgstr ""
-"<i class=\"fa fa-fw fa-envelope o_not-animable\" role=\"img\"/>\n"
-"                      yourcompany@example.com\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-phone o_not-animable\" "
-"role=\"img\"/>\n"
-"                       +32(0)499 123 456\n"
-"                    <br/>\n"
-"                    <br/>\n"
-"                    <i class=\"fa fa-fw fa-map-marker o_not-animable\" "
-"role=\"img\"/>\n"
-"                      Brusel, Belgie"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_website_form_bold
-msgid ""
-"<i class=\"fa fa-fw fa-envelope\" role=\"img\"/>\n"
-"                          yourcompany@example.com\n"
-"                        <br/>\n"
-"                        <i class=\"fa fa-fw fa-phone\" role=\"img\"/>\n"
-"                          +32(0)499 123 456\n"
-"                        <br/>\n"
-"                        <i class=\"fa fa-fw fa-map-marker\" role=\"img\"/>\n"
-"                          Brussels, Belgium"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                        Email"
-msgstr ""
-"<i class=\"fa fa-fw fa-envelope-o\" role=\"presentation\"/>\n"
-"                        Email"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_cta_badge
-#: model_terms:ir.ui.view,arch_db:website.s_discovery
-#: model_terms:ir.ui.view,arch_db:website.s_empowerment
-msgid ""
-"<i class=\"fa fa-fw fa-info-circle o_not-animable\" role=\"img\"/> What's "
-"new ?"
-msgstr ""
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_contact_info
-msgid ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                        Phone"
-msgstr ""
-"<i class=\"fa fa-fw fa-phone\" role=\"presentation\"/>\n"
-"                        Telefon"
-
-#. module: website
 #: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
 msgid ""
 "<i class=\"fa fa-fw o_button_icon fa-circle text-danger\" title=\"Offline\"/>"
@@ -1243,125 +1261,256 @@ msgstr ""
 "                            <span class=\"mt-1\">Nesprávné heslo</span>"
 
 #. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_cta_badge
+#: model_terms:ir.ui.view,arch_db:website.s_discovery
+#: model_terms:ir.ui.view,arch_db:website.s_empowerment
+msgid ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"info\" role=\"img\"/> "
+"What's new ?"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" "
+"role=\"img\"/>\n"
+"                      yourcompany@example.com\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw oi-filled o_not-animable\" data-"
+"icon=\"phone\" role=\"img\"/>\n"
+"                       +32(0)499 123 456\n"
+"                    <br/>\n"
+"                    <br/>\n"
+"                    <i class=\"oi oi-fw o_not-animable\" data-"
+"icon=\"location_on\" role=\"img\"/>\n"
+"                      Brussels, Belgium"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw oi-filled\" data-icon=\"phone\" role=\"presentation\"/>\n"
+"                        Phone"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"business\" role=\"presentation\"/>\n"
+"                        Office"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_website_form_bold
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"img\"/>\n"
+"                          yourcompany@example.com\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"phone\" "
+"role=\"img\"/>\n"
+"                          +32(0)499 123 456\n"
+"                        <br/>\n"
+"                        <i class=\"oi oi-fw\" data-icon=\"location_on\" "
+"role=\"img\"/>\n"
+"                          Brussels, Belgium"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_contact_info
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                        Email"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-times text-danger\" role=\"img\"/>  No customization"
-msgstr "<i class=\"fa fa-times text-danger\" role=\"img\"/>  Bez přizpůsobení"
+msgid ""
+"<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No "
+"customization"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_comparisons
-msgid "<i class=\"fa fa-times text-danger\" role=\"img\"/>  No support"
-msgstr "<i class=\"fa fa-times text-danger\" role=\"img\"/>  Bez podpory"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-calendar fa-fw me-2\"/>\n"
-"                            <b>Events</b>"
+"<i class=\"oi text-danger\" data-icon=\"close\" role=\"img\"/>  No support"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-calendar fa-fw me-2\"/>\n"
-"                            <b>Události</b>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-eye fa-fw me-2\"/>\n"
-"                            <b>About us</b>"
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  24/7 toll-"
+"free support"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-eye fa-fw me-2\"/>\n"
-"                            <b>O nás</b>"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-group fa-fw me-2\"/>\n"
-"                            <b>Partners</b>"
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Access all "
+"modules"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-group fa-fw me-2\"/>\n"
-"                            <b>Partneři</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Account "
+"management"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  All modules "
+"&amp; features"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Complete "
+"CRM for any team"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Email "
+"support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Limited "
+"customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Sales &amp; "
+"marketing for 2"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited "
+"CRM support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons
+msgid ""
+"<i class=\"oi text-success\" data-icon=\"check\" role=\"img\"/>  Unlimited "
+"customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_default_template
+#: model_terms:ir.ui.view,arch_db:website.s_countdown_inline_text_template
+msgid "<i class=\"oi\" data-icon=\"schedule\"/> Sale ends in"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-handshake-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"handshake\"/>\n"
 "                            <b>Services</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-handshake-o fa-fw me-2\"/>\n"
-"                            <b>Služby</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-headphones fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"headphones\"/>\n"
 "                            <b>Help center</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-headphones fa-fw me-2\"/>\n"
-"                            <b>Centrum nápovědy</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-map-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"map\"/"
+">\n"
 "                            <b>Guides</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-map-o fa-fw me-2\"/>\n"
-"                            <b>Průvodce</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-newspaper-o fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"newspaper\"/>\n"
 "                            <b>Our blog</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-newspaper-o fa-fw me-2\"/>\n"
-"                            <b>Náš blog</b>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
 msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-star-o fa-fw me-2\"/>\n"
-"                            <b>Customers</b>"
-msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-star-o fa-fw me-2\"/>\n"
-"                            <b>Zákazníci</b>"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
-msgid ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-tags fa-fw me-2\"/>\n"
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"sell\"/"
+">\n"
 "                            <b>Products</b>"
 msgstr ""
-"<i class=\"s_mega_menu_little_icons_icon fa fa-tags fa-fw me-2\"/>\n"
-"                            <b>Produkty</b>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-icon=\"star\"/"
+">\n"
+"                            <b>Customers</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw me-2\" data-"
+"icon=\"visibility\"/>\n"
+"                            <b>About us</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-"
+"icon=\"calendar_today\"/>\n"
+"                            <b>Events</b>"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_little_icons
+msgid ""
+"<i class=\"s_mega_menu_little_icons_icon oi oi-fw oi-filled me-2\" data-"
+"icon=\"group\"/>\n"
+"                            <b>Partners</b>"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-comments me-2\"/> Contact us"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-icon=\"deployed_code\"/"
+"> Free returns"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-comments me-2\"/> Kontaktujte "
-"nás"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
-msgid "<i class=\"s_mega_menu_thumbnails_icon fa fa-cube me-2\"/> Free returns"
-msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-cube me-2\"/> Vrácení zdarma"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-shopping-basket me-2\"/> Pickup "
-"in store"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-"
+"icon=\"local_shipping\"/> Express delivery"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-shopping-basket me-2\"/> "
-"Vyzvednutí na skladě"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
 msgid ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-truck me-2\"/> Express delivery"
+"<i class=\"s_mega_menu_thumbnails_icon oi me-2\" data-"
+"icon=\"shopping_basket\"/> Pickup in store"
 msgstr ""
-"<i class=\"s_mega_menu_thumbnails_icon fa fa-truck me-2\"/>Expresní doručení"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_mega_menu_thumbnails
+msgid ""
+"<i class=\"s_mega_menu_thumbnails_icon oi oi-filled me-2\" data-"
+"icon=\"forum\"/> Contact us"
+msgstr ""
 
 #. module: website
 #. odoo-python
@@ -1721,52 +1870,6 @@ msgstr ""
 "                <br/>další dobrodružství"
 
 #. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  24/7 Support"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  24/7 Podpora"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Access all modules"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Přístup ke všem modulům"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  All modules &amp; features"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Všechny moduly a funkce"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Complete CRM for any team"
-msgstr ""
-"<span class=\"fa fa-check-circle-o\"/>  Komplexní CRM pro jakýkoliv tým"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Email support"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  E-mailová podpora"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Limited Customization"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Omezené přizpůsobení"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  PaaS Access"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Přístup PaaS"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Unlimited CRM support"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Neomezená podpora CRM"
-
-#. module: website
-#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
-msgid "<span class=\"fa fa-check-circle-o\"/>  Unlimited customization"
-msgstr "<span class=\"fa fa-check-circle-o\"/>  Neomezené přizpůsobení"
-
-#. module: website
 #: model_terms:ir.ui.view,arch_db:website.contactus
 msgid "<span class=\"flex-grow-1\">By Bike</span>"
 msgstr ""
@@ -2091,6 +2194,54 @@ msgid "<span class=\"o_stat_text\">Offline</span>"
 msgstr "<span class=\"o_stat_text\">Offline</span>"
 
 #. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  24/7 Support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Access all modules"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  All modules &amp; features"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  Complete CRM for any team"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Email support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Limited Customization"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  PaaS Access"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid "<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited CRM support"
+msgstr ""
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.s_comparisons_horizontal
+msgid ""
+"<span class=\"oi\" data-icon=\"check_circle\"/>  Unlimited customization"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.cookies_bar
 msgid ""
 "<span class=\"pe-1\">We use cookies to provide you a better user experience "
@@ -2105,13 +2256,10 @@ msgstr ""
 msgid ""
 "<span class=\"s_badge badge text-bg-secondary o_animable\" data-"
 "name=\"Badge\" data-vxml=\"001\">\n"
-"        <i class=\"fa fa-fw fa-folder o_not-animable\"/>Category\n"
+"        <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"folder\"/"
+">Category\n"
 "    </span>"
 msgstr ""
-"<span class=\"s_badge badge text-bg-secondary o_animable\" data-"
-"name=\"Badge\" data-vxml=\"001\">\n"
-"        <i class=\"fa fa-fw fa-folder o_not-animable\"/>Kategorie\n"
-"    </span>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_numbers
@@ -5947,10 +6095,8 @@ msgstr "Pokračovat"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_media_list
-msgid ""
-"Continue reading <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Continue reading <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
 msgstr ""
-"pokračovat ve čtení <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
 
 #. module: website
 #. odoo-javascript
@@ -6305,6 +6451,7 @@ msgstr "Vlastní kód"
 #. module: website
 #. odoo-javascript
 #: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+#: code:addons/website/static/src/builder/plugins/form/form_option_plugin.js:0
 msgid "Custom Field"
 msgstr "Vlastní pole"
 
@@ -6974,8 +7121,8 @@ msgstr "Objevte více"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_media_list
-msgid "Discover more <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
-msgstr "Objevte víc <i class=\"fa fa-long-arrow-right align-middle ms-1\"/>"
+msgid "Discover more <i class=\"oi align-middle ms-1\" data-icon=\"east\"/>"
+msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_image_text
@@ -8196,7 +8343,7 @@ msgstr "Prozkoumejte naše<br/>klíčové statistiky"
 #: model_terms:ir.ui.view,arch_db:website.s_cta_badge
 #: model_terms:ir.ui.view,arch_db:website.s_discovery
 #: model_terms:ir.ui.view,arch_db:website.s_empowerment
-msgid "Explore <i class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "Explore <i class=\"oi\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -8396,8 +8543,6 @@ msgid "Fetched Elements"
 msgstr "Načtené prvky"
 
 #. module: website
-#. odoo-javascript
-#: code:addons/website/static/src/builder/plugins/form/utils.js:0
 #: model:ir.model,name:website.model_ir_model_fields
 msgid "Field"
 msgstr ""
@@ -9597,6 +9742,12 @@ msgstr "Skrýt hranice"
 #: code:addons/website/static/src/builder/plugins/options/popup_option.xml:0
 msgid "Hide For"
 msgstr "Skrýt pro"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/form/form_option.xml:0
+msgid "Hide Label"
+msgstr ""
 
 #. module: website
 #. odoo-javascript
@@ -14066,6 +14217,12 @@ msgid "Pay"
 msgstr "Zaplatit"
 
 #. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/options/social_media_option_plugin.js:0
+msgid "Paypal"
+msgstr ""
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_pricelist_boxed
 msgid "Penne all'Arrabbiata"
 msgstr "Penne all'Arrabbiata"
@@ -15883,7 +16040,7 @@ msgstr "bezpečnostních zásad"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_dynamic_snippet_template
-msgid "See All <i class=\"fa fa-long-arrow-right ms-2\" role=\"img\"/>"
+msgid "See All <i class=\"oi ms-2\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -16899,12 +17056,12 @@ msgstr "Začněte hned"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_banner
-msgid "Start Now <span class=\"fa fa-angle-right ms-2\"/>"
+msgid "Start Now <span class=\"oi ms-2\" data-icon=\"keyboard_arrow_right\"/>"
 msgstr ""
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_bento_grid_avatars
-msgid "Start saving  <span class=\"fa fa-long-arrow-right\" role=\"img\"/>"
+msgid "Start saving  <span class=\"oi\" data-icon=\"east\" role=\"img\"/>"
 msgstr ""
 
 #. module: website
@@ -19864,40 +20021,6 @@ msgid "Web design"
 msgstr ""
 
 #. module: website
-#. odoo-javascript
-#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
-#: code:addons/website/static/src/components/fields/redirect_field.xml:0
-#: model:ir.actions.act_url,name:website.action_website
-#: model:ir.model,name:website.model_website
-#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
-#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
-#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
-#: model:ir.model.fields,field_description:website.field_product_document__website_id
-#: model:ir.model.fields,field_description:website.field_res_company__website_id
-#: model:ir.model.fields,field_description:website.field_res_partner__website_id
-#: model:ir.model.fields,field_description:website.field_res_users__website_id
-#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_menu__website_id
-#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
-#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
-#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
-#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
-#: model:ir.ui.menu,name:website.menu_website_configuration
-#: model:res.groups.privilege,name:website.res_groups_privilege_website
-#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:website.menu_search
-#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
-#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
-#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
-msgid "Website"
-msgstr "Webová stránka"
-
-#. module: website
 #: model:ir.model.fields,field_description:website.field_res_partner__website_absolute_url
 #: model:ir.model.fields,field_description:website.field_res_users__website_absolute_url
 #: model:ir.model.fields,field_description:website.field_website_controller_page__website_absolute_url
@@ -22421,787 +22544,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website.s_key_benefits
 msgid "✽  What We Offer"
 msgstr ""
-
-#~ msgid "Donation Button"
-#~ msgstr "Tlačítko Darování"
-
-#~ msgid "4 steps"
-#~ msgstr "4 kroky"
-
-#~ msgid "<b>Add</b> the selected image."
-#~ msgstr "<b>Přidat</b> vybraný obrázek."
-
-#~ msgid "<b>Click Edit</b> dropdown"
-#~ msgstr "<b>Kliknutím na Upravit</b>"
-
-#~ msgid "<b>Click Edit</b> to start designing your homepage."
-#~ msgstr ""
-#~ "Začněte navrhovat domovskou stránku <b>kliknutím na tlačítko Upravit</b>."
-
-#~ msgid "<b>Click on a snippet</b> to access its options menu."
-#~ msgstr "<b>Kliknutím na úryvek</b> otevřete jeho nabídku možností."
-
-#~ msgid "<b>Click on a text</b> to start editing it."
-#~ msgstr "<b>Kliknutím na text</b> zahájíte jeho úpravu."
-
-#~ msgid "<b>Click</b> on this column to access its options."
-#~ msgstr "<b>Kliknutím</b> na text zahájíte jeho úpravu."
-
-#~ msgid "<b>Click</b> on this header to configure it."
-#~ msgstr "<b>Kliknutím</b> na toto záhlaví jej nakonfigurujete."
-
-#~ msgid "<b>Click</b> on this option to change the %s of the block."
-#~ msgstr "<b>Kliknutím</b> na tuto možnost změníte %s bloku."
-
-#~ msgid ""
-#~ "<b>Customize</b> any block through this menu. Try to change the "
-#~ "background color of this block."
-#~ msgstr ""
-#~ "<b>Přizpůsobte</b> libovolný blok prostřednictvím této nabídky. Zkuste "
-#~ "změnit barvu pozadí tohoto bloku."
-
-#~ msgid ""
-#~ "<b>Customize</b> any block through this menu. Try to change the "
-#~ "background image of this block."
-#~ msgstr ""
-#~ "<b>Přizpůsobte</b> libovolný blok prostřednictvím této nabídky. Zkuste "
-#~ "změnit obrázek na pozadí tohoto bloku."
-
-#~ msgid ""
-#~ "<b>Double click on an image</b> to change it with one of your choice."
-#~ msgstr ""
-#~ "<b>Poklepáním na obrázek</b> jej změníte pomocí jednoho z vašich "
-#~ "vlastních."
-
-#~ msgid "<b>Select</b> a %s."
-#~ msgstr "<b>Vyberte</b> %s."
-
-#~ msgid "<b>Select</b> a Color Palette."
-#~ msgstr "<b>Select</b> paletu barev."
-
-#~ msgid "<b>Slide</b> this button to change the %s padding"
-#~ msgstr "<b>Posunutím</b> tohoto tlačítka změníte odsazení %s"
-
-#~ msgid "<b>Slide</b> this button to change the column size."
-#~ msgstr "<b>Posunutím</b> tohoto tlačítka změníte velikost sloupce."
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Další</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Další</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Next</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-next-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Další</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Previous</"
-#~ "span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                            <span class=\"visually-hidden\">Předchozí</"
-#~ "span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                        <span class=\"visually-hidden\">Předchozí</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                    <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                    <span class=\"visually-hidden\">Předchozí</span>"
-
-#~ msgid ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Previous</span>"
-#~ msgstr ""
-#~ "<span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"/>\n"
-#~ "                <span class=\"visually-hidden\">Předchozí</span>"
-
-#~ msgid "A PUNCHY HEADLINE"
-#~ msgstr "POUTAVÝ NADPIS"
-
-#~ msgid "About"
-#~ msgstr "O Nás"
-
-#~ msgid "About Me"
-#~ msgstr "O mě"
-
-#~ msgid ""
-#~ "Achieve holistic health with personalized nutritional advice that "
-#~ "complements your workouts, promoting overall well-being."
-#~ msgstr ""
-#~ "Dosáhněte celkového zdraví díky personalizovanému výživovému poradenství, "
-#~ "které doplňuje vaše tréninky a podporuje vaši celkovou pohodu."
-
-#~ msgid "Activating the last features."
-#~ msgstr "Aktivace posledních funkcí."
-
-#~ msgid "Activating your %s."
-#~ msgstr "Aktivace vašeho %s."
-
-#~ msgid "Adding features."
-#~ msgstr "Přidávání funkcí."
-
-#~ msgid ""
-#~ "Adjust volume, skip tracks, answer calls, and activate voice assistants "
-#~ "with a simple tap, keeping your hands free and your focus on what matters "
-#~ "most."
-#~ msgstr ""
-#~ "Upravujte hlasitost, přeskakujte skladby, přijímejte hovory a aktivujte "
-#~ "hlasové asistenty jednoduchým dotykem, aniž byste museli sundat ruce a "
-#~ "soustředit se na to, co je opravdu důležité."
-
-#~ msgid "All You Can Eat"
-#~ msgstr "Neomezený bufet"
-
-#~ msgid "All-Day Comfort"
-#~ msgstr "Pohodlí po celý den"
-
-#~ msgid "Amazing Sound Quality"
-#~ msgstr "Úžasná kvalita zvuku"
-
-#~ msgid "Backend"
-#~ msgstr "Backend"
-
-#~ msgid "Basic"
-#~ msgstr "Základní"
-
-#~ msgid "Beef Carpaccio, Filet Mignon 8oz and Cheesecake"
-#~ msgstr "Hovězí carpaccio, Filet Mignon 8oz a tvarohový koláč"
-
-#~ msgid "Book your table today"
-#~ msgstr "Zarezervujte si stůl již dnes"
-
-#~ msgid ""
-#~ "By Crafting unique and compelling brand identities that leave a lasting "
-#~ "impact."
-#~ msgstr ""
-#~ "Vytvářením jedinečných a působivých identit, které zanechají trvalý dopad."
-
-#~ msgid "Carousel indicator"
-#~ msgstr "Indikátor kolotoče"
-
-#~ msgid "Choose"
-#~ msgstr "Zvolit"
-
-#~ msgid "Click here to go back to block tab."
-#~ msgstr "Kliknutím sem se vrátíte na kartu blokování."
-
-#~ msgid "Click on the <b>%s</b> building block."
-#~ msgstr "Klikněte na stavební blok <b>%s</b>."
-
-#~ msgid "Click on the <b>%s</b> category."
-#~ msgstr "Klikněte na kategorii <b>%s</b>."
-
-#~ msgid "Clients"
-#~ msgstr "Klienti"
-
-#~ msgid "Coming Soon"
-#~ msgstr "Již brzy"
-
-#~ msgid "Configuring your %s."
-#~ msgstr "Nastavování vašeho %s."
-
-#~ msgid "Consulting"
-#~ msgstr "Konzultace"
-
-#~ msgid ""
-#~ "Contact us today to embark on your path to a healthier, more vibrant you. "
-#~ "Your fitness journey begins here."
-#~ msgstr ""
-#~ "Kontaktujte nás ještě dnes a vydejte se na cestu k zdravějšímu a "
-#~ "energičtějšímu já. Vaše fitness cesta začíná zde."
-
-#~ msgid "Crafting Your Digital Success Story"
-#~ msgstr "Tvoříme váš digitální úspěch"
-
-#~ msgid "Crystal Clear Sound"
-#~ msgstr "Křišťálově čistý zvuk"
-
-#~ msgid "Custom Text"
-#~ msgstr "Vlastní text"
-
-#~ msgid "Designed to provide an immersive audio experience on the go."
-#~ msgstr "Navrženo s cílem nabízet pohlcující zvukový zážitek na cestách."
-
-#~ msgid "Detect"
-#~ msgstr "Zjistit"
-
-#~ msgid "Digital Consulting Expertise"
-#~ msgstr "Odbornost v oblasti digitálního konsultování"
-
-#~ msgid "Discover New <strong>Opportunities</strong>"
-#~ msgstr "Odhalte nové <strong>příležitosti</strong>"
-
-#~ msgid "Discover Our Univers"
-#~ msgstr "Objevte náš vesmír"
-
-#~ msgid ""
-#~ "Discover our comprehensive marketing service designed to amplify your "
-#~ "brand's reach and impact."
-#~ msgstr ""
-#~ "Objevte naše komplexní marketingové služby navržené k posílení zásahu a "
-#~ "vlivu vaší značky."
-
-#~ msgid "Drag the <b>%s</b> block and drop it at the bottom of the page."
-#~ msgstr "Přetáhněte blok <b>%s</b> a umístěte jej do dolní části stránky."
-
-#~ msgid "EchoTunes Wireless Earbuds"
-#~ msgstr "Bezdrátová sluchátka EchoTunes"
-
-#~ msgid ""
-#~ "EchoTunes comes with customizable ear tip sizes that provide a secure and "
-#~ "comfortable fit."
-#~ msgstr ""
-#~ "EchoTunes mají přizpůsobitelné velikosti ušních koncovek, které zajišťují "
-#~ "bezpečné a pohodlné nošení."
-
-#~ msgid "Elevate Your Audio Journey Today"
-#~ msgstr "Pozvedněte svůj zvukový zážitek ještě dnes"
-
-#~ msgid "Elevate Your Brand With Us"
-#~ msgstr "Vyneste svou značku na novou úroveň s námi"
-
-#~ msgid ""
-#~ "Embark on a journey through time as we share the story of our humble "
-#~ "beginnings. What started as a simple idea in a garage has evolved into an "
-#~ "innovative force in the industry."
-#~ msgstr ""
-#~ "Vydejte se na cestu časem a poznejte příběh našich skromných začátků. To, "
-#~ "co začalo jako jednoduchý nápad v garáži, se proměnilo v inovativní sílu "
-#~ "v oboru."
-
-#~ msgid ""
-#~ "Empowering your business through strategic digital insights and expertise."
-#~ msgstr ""
-#~ "Podporujeme vaši společnost pomocí digitálních strategických postřehů a "
-#~ "odborných znalostí."
-
-#~ msgid "Enabling your %s."
-#~ msgstr "Zmocňování vašeho %s."
-
-#~ msgid "Enhance Your <strong>Experience</strong>"
-#~ msgstr "Vylepšete své <strong>zkušenosti</strong>"
-
-#~ msgid "Every Friday From 6PM to 7PM !"
-#~ msgstr "Každý pátek od 18:00 do 19:00!"
-
-#~ msgid ""
-#~ "Experience a digital transformation like never before with our range of "
-#~ "innovative solutions, designed to illuminate your brand's potential."
-#~ msgstr ""
-#~ "Zažijte digitální transformaci, jakou jste dosud nezažili, s naší řadou "
-#~ "inovativních řešení, která jsou navržena tak, aby rozzářila potenciál "
-#~ "vaší značky."
-
-#~ msgid ""
-#~ "Experience the power of our software without breaking the bank – choose a "
-#~ "plan that suits you best and start unlocking its full potential today."
-#~ msgstr ""
-#~ "Vyzkoušejte si výkon našeho softwaru, aniž byste museli utratit všechny "
-#~ "úspory – vyberte si plán, který vám nejlépe vyhovuje, a začněte využívat "
-#~ "jeho plný potenciál ještě dnes."
-
-#~ msgid "Experienced fullstack developer."
-#~ msgstr "Zkušený vývojář fullstack"
-
-#~ msgid ""
-#~ "Experienced in effective project management, adept at leading cross-"
-#~ "functional teams and delivering successful outcomes with a strategic "
-#~ "approach."
-#~ msgstr ""
-#~ "Zkušenosti s efektivním řízením projektů, schopnost vést mezifunkční týmy "
-#~ "a dosahovat úspěšných výsledků pomocí strategického přístupu."
-
-#~ msgid ""
-#~ "Explore our captivating gallery, a visual journey showcasing our finest "
-#~ "work and creative projects. Immerse yourself in a collection of images "
-#~ "that capture the essence of our craftsmanship, innovation, and dedication "
-#~ "to excellence."
-#~ msgstr ""
-#~ "Prozkoumejte naši fascinující galerii, vizuální cestu, která představuje "
-#~ "naše nejlepší práce a kreativní projekty. Ponořte se do kolekce obrázků, "
-#~ "které zachycují podstatu našeho řemesla, inovací a oddanosti dokonalosti."
-
-#~ msgid ""
-#~ "Founder and chief visionary, Tony is the driving force behind the "
-#~ "company. He loves to keep his hands full by participating in the "
-#~ "development of the software, marketing, and customer experience "
-#~ "strategies."
-#~ msgstr ""
-#~ "Tony, zakladatel a hlavní vizionář, je hnací silou společnosti. Miluje "
-#~ "plné ruce práce s vývojem softwaru, marketingem a strategiemi "
-#~ "zákaznických zkušeností."
-
-#~ msgid ""
-#~ "Founder, Tony is the driving force behind the company. He loves to keep "
-#~ "his hands full by participating in the development of the software, "
-#~ "marketing, and UX strategies."
-#~ msgstr ""
-#~ "Tony, zakladatel, je hnací silou společnosti. Miluje plné ruce práce s "
-#~ "vývojem softwaru, marketingem a strategiemi zákaznických zkušeností."
-
-#~ msgid ""
-#~ "Founder, Tony is the driving force behind the company. He loves to keep "
-#~ "his hands full by participating in the development of the software, "
-#~ "marketing, and customer experience."
-#~ msgstr ""
-#~ "Tony, zakladatel, je hnací silou společnosti. Miluje plné ruce práce s "
-#~ "vývojem softwaru, marketingem a strategiemi zákaznických zkušeností."
-
-#~ msgid ""
-#~ "From SEO to social media, we create campaigns that not only get you "
-#~ "noticed but also drive engagement and conversions."
-#~ msgstr ""
-#~ "Od SEO po sociální média vytváříme kampaně, které vás nejen zviditelní, "
-#~ "ale také podpoří zapojení a konverze."
-
-#~ msgid ""
-#~ "From revitalizing your visual identity to realigning your messaging for "
-#~ "the digital landscape, we'll guide you through a strategic process that "
-#~ "ensures your brand remains relevant and resonates with your audience."
-#~ msgstr ""
-#~ "Provedeme vás strategickým procesem, který zajistí, že vaše značka "
-#~ "zůstane relevantní a bude rezonovat s vaším publikem, od oživení vaší "
-#~ "vizuální identity po přizpůsobení vašich zpráv digitálnímu prostředí."
-
-#~ msgid "Frontend"
-#~ msgstr "Frontend"
-
-#~ msgid "Go to the Theme tab"
-#~ msgstr "Přejděte na záložku Téma"
-
-#~ msgid "Good job! It's time to <b>Save</b> your work."
-#~ msgstr "Dobrá práce! Je čas <b>Uložit</b> svou práci."
-
-#~ msgid ""
-#~ "Great stories are <b>for everyone</b> even when only written <b>for just "
-#~ "one person</b>. If you try to write with a wide, general audience in "
-#~ "mind, your story will sound fake and lack emotion. No one will be "
-#~ "interested. Write for one person. If it’s genuine for the one, it’s "
-#~ "genuine for the rest."
-#~ msgstr ""
-#~ "Skvělé příběhy jsou <b>pro každého</b>, i když jsou psány pouze <b>pro "
-#~ "jednu osobu</b>. Pokud se pokusíte psát s ohledem na široké publikum, "
-#~ "bude váš příběh znít falešně a bez emocí. Nikdo nebude mít zájem. Pište "
-#~ "pro jednu osobu. Pokud je to pravé pro jednoho, je to pravé pro ostatní."
-
-#~ msgid ""
-#~ "Great stories have a <b>personality</b>. Consider telling a great story "
-#~ "that provides personality. Writing a story with personality for potential "
-#~ "clients will assist with making a relationship connection. This shows up "
-#~ "in small quirks like word choices or phrases. Write from your point of "
-#~ "view, not from someone else's experience."
-#~ msgstr ""
-#~ "Velké příběhy mají <b>osobnost</b>. Zvažte vyprávění skvělého příběhu, "
-#~ "který poskytuje osobnost. Psaní příběhu s osobností pro potenciální "
-#~ "klienty pomůže při navazování vztahů. To se zobrazuje v malých vtípcích, "
-#~ "jako jsou volby slov nebo fráze. Pište ze svého úhlu pohledu, ne ze "
-#~ "zkušeností někoho jiného."
-
-#~ msgid "Growth Rate"
-#~ msgstr "Poměr růstu"
-
-#~ msgid "Happy Hour"
-#~ msgstr "Happy Hour"
-
-#~ msgid "Hello, I'm Tony Fred"
-#~ msgstr "Ahoj, jsem Tony Fred"
-
-#~ msgid ""
-#~ "I'm a fullstack developer with a background in management. My analytical "
-#~ "skills, coupled with effective communication, enable me to lead cross-"
-#~ "functional teams to success."
-#~ msgstr ""
-#~ "Jsem vývojář fullstack se zkušenostmi v managementu. Mé analytické "
-#~ "dovednosti spolu s efektivní komunikaci mi umožňují vést mezifunkční týmy "
-#~ "k úspěchu."
-
-#~ msgid "Installing your %s."
-#~ msgstr "Instalování vašeho %s."
-
-#~ msgid "Integrating your %s."
-#~ msgstr "Integrování vaší %s."
-
-#~ msgid "Intuitive Touch Controls"
-#~ msgstr "Intuitivní dotykové ovládání"
-
-#~ msgid ""
-#~ "It's time to elevate your fitness journey with coaching that's as unique "
-#~ "as you are. Choose your path, embrace the guidance, and transform your "
-#~ "life."
-#~ msgstr ""
-#~ "Je čas povznést svou fitness cestu pomocí koučování, které je stejně "
-#~ "jedinečné jako vy. Vyberte si svou cestu, přijměte vedení a změňte svůj "
-#~ "život."
-
-#~ msgid ""
-#~ "Join us for a remarkable dining experience that blends exquisite flavors "
-#~ "with a warm ambiance."
-#~ msgstr ""
-#~ "Přijďte k nám a užijte si výjimečný kulinářský zážitek, který spojuje "
-#~ "vynikající chutě s příjemnou atmosférou."
-
-#~ msgid "Landing Pages"
-#~ msgstr "Vstupní stránky"
-
-#~ msgid ""
-#~ "Let's collaborate to create innovative solutions that stand out in the "
-#~ "digital landscape. Reach out today and let's build something "
-#~ "extraordinary together."
-#~ msgstr ""
-#~ "Spojme síly a vytvořme inovativní řešení, která vyniknou v digitálním "
-#~ "světě. Ozvěte se ještě dnes a pojďme společně vytvořit něco výjimečného."
-
-#~ msgid "Let's do it"
-#~ msgstr "Pojďme na to"
-
-#~ msgid ""
-#~ "Let's turn your vision into reality. Contact us today to set your brand "
-#~ "on the path to digital excellence with us."
-#~ msgstr ""
-#~ "Proměňte svou vizi v realitu. Kontaktujte nás ještě dnes a vydejte se s "
-#~ "námi na cestu k digitální dokonalosti."
-
-#~ msgid "Management"
-#~ msgstr "Správa"
-
-#~ msgid "Marketing"
-#~ msgstr "Marketing"
-
-#~ msgid ""
-#~ "Mastering frontend craftsmanship with expertise in HTML, CSS, and "
-#~ "JavaScript to craft captivating and responsive user experiences."
-#~ msgstr ""
-#~ "Špičkové dovednosti ve frontendovém vývoji s důrazem na HTML, CSS a "
-#~ "JavaScript pro tvorbu moderních a responzivních uživatelských rozhraní."
-
-#~ msgid "Mediterranean buffet of starters, main dishes and desserts"
-#~ msgstr "Středomořský bufet předkrmů, hlavních jídel a dezertů."
-
-#~ msgid "Meet The Team"
-#~ msgstr "Seznamte se s týmem"
-
-#~ msgid "Menu One"
-#~ msgstr "Nabídka jedna"
-
-#~ msgid "Menu Two"
-#~ msgstr "Nabídka dvě"
-
-#~ msgid ""
-#~ "Mich loves taking on challenges. With his multi-year experience as "
-#~ "Commercial Director in the software industry, Mich has helped the company "
-#~ "to get where it is today."
-#~ msgstr ""
-#~ "Mich miluje přijímání výzev. Díky svým víceletým zkušenostem jako "
-#~ "obchodní ředitel v softwarovém průmyslu pomohl Mich společnosti dostat se "
-#~ "tam, kde je dnes."
-
-#~ msgid "Multi Website Published Mixin"
-#~ msgstr "Mixin publikovaných multi-webových stránek"
-
-#~ msgid "My Skills"
-#~ msgstr "Moje dovednosti"
-
-#~ msgid "Nutritional Guidance"
-#~ msgstr "Výživové informace"
-
-#~ msgid "OR"
-#~ msgstr "NEBO"
-
-#~ msgid "On-the-Go Charging"
-#~ msgstr "Přenosné nabíjení"
-
-#~ msgid "Our Approach"
-#~ msgstr "Náš přístup"
-
-#~ msgid ""
-#~ "Our Coaching combines personalized fitness plans with mindfulness "
-#~ "practices, ensuring you achieve harmony in your body and peace in your "
-#~ "mind."
-#~ msgstr ""
-#~ "Naše koučování kombinuje personalizované fitness plány s technikami "
-#~ "mindfulness, které vám pomohou dosáhnout harmonie těla a duševní "
-#~ "rovnováhy."
-
-#~ msgid "Our Goals"
-#~ msgstr "Naše cíle"
-
-#~ msgid "Our Menus"
-#~ msgstr "Naše nabídky"
-
-#~ msgid "Our Mission"
-#~ msgstr "Naše poslání"
-
-#~ msgid "Our Offer"
-#~ msgstr "Naše nabídka"
-
-#~ msgid "Our Offices"
-#~ msgstr "Naše kanceláře"
-
-#~ msgid "Our Story"
-#~ msgstr "Náš příběh"
-
-#~ msgid "Our Values"
-#~ msgstr "Naše hodnoty"
-
-#~ msgid ""
-#~ "Our experienced fitness coaches design workouts that align with your "
-#~ "goals, fitness level, and preferences."
-#~ msgstr ""
-#~ "Naši zkušení fitness trenéři navrhují tréninky, které odpovídají vašim "
-#~ "cílům, kondici a preferencím."
-
-#~ msgid ""
-#~ "Our mission is to create transformative experiences and foster growth, "
-#~ "driven by a relentless pursuit of innovation and a commitment to "
-#~ "exceeding expectations."
-#~ msgstr ""
-#~ "Naším posláním je vytvářet transformativní zážitky a podporovat růst, a "
-#~ "to díky neúnavnému úsilí o inovace a závazku překonávat očekávání."
-
-#~ msgid ""
-#~ "Our seasoned consultants provide tailored guidance, leveraging their deep "
-#~ "industry knowledge to analyze your current strategies, identify "
-#~ "opportunities, and formulate data-driven recommendations."
-#~ msgstr ""
-#~ "Naši zkušení konzultanti poskytují poradenství na míru a využívají své "
-#~ "hluboké znalosti odvětví k analýze vašich současných strategií, "
-#~ "identifikaci příležitostí a formulování doporučení založených na datech."
-
-#~ msgid ""
-#~ "Our software plans are designed to cater to a variety of needs, ensuring "
-#~ "that you find the perfect fit for your requirements. From individual "
-#~ "users to businesses of all sizes, we offer pricing options that provide "
-#~ "exceptional value without compromising on features or performance."
-#~ msgstr ""
-#~ "Naše softwarové plány jsou navrženy tak, aby vyhověly různorodým "
-#~ "potřebám, a zajistily tak, že si vyberete ten pravý pro své požadavky. Od "
-#~ "jednotlivců až po firmy všech velikostí nabízíme cenové varianty, které "
-#~ "poskytují výjimečnou hodnotu bez kompromisů v oblasti funkcí nebo výkonu."
-
-#~ msgid ""
-#~ "Our values shape our culture, influence our decisions, and guide us in "
-#~ "providing exceptional service. They reflect our dedication to integrity, "
-#~ "collaboration, and client satisfaction."
-#~ msgstr ""
-#~ "Naše hodnoty utvářejí naši kulturu, ovlivňují naše rozhodnutí a vedou nás "
-#~ "k poskytování výjimečných služeb. Odrážejí naši oddanost integritě, "
-#~ "spolupráci a spokojenosti klientů."
-
-#~ msgid "Personalized Fitness"
-#~ msgstr "Personalizované fitness"
-
-#~ msgid "Personalized Workouts"
-#~ msgstr "Personalizované tréninky"
-
-#~ msgid "Pricing Plans"
-#~ msgstr "Cenové plány"
-
-#~ msgid ""
-#~ "Proficient in backend development, specializing in Python, Django, and "
-#~ "database management to create efficient and scalable solutions."
-#~ msgstr ""
-#~ "Zkušení v oblasti backendového vývoje, specializující se na Python, "
-#~ "Django a správu databází pro vytváření efektivních a škálovatelných "
-#~ "řešení."
-
-#~ msgid "Progress Tracking"
-#~ msgstr "Sledování postupu"
-
-#~ msgid "Public User"
-#~ msgstr "Veřejný uživatel"
-
-#~ msgid "Questions?"
-#~ msgstr "Otázky?"
-
-#~ msgid "Ready to Embrace Your Fitness Journey?"
-#~ msgstr "Jste připravení začít svůj fitness příběh?"
-
-#~ msgid "Ready to bring your digital vision to life?"
-#~ msgstr "Jste připravení oživit svou digitální vizi?"
-
-#~ msgid "Ready to embark on a journey of digital transformation?"
-#~ msgstr "Jste připravení vydat se na cestu digitální transformace?"
-
-#~ msgid ""
-#~ "Ready to embark on your auditory adventure? Order your EchoTunes Wireless "
-#~ "Earbuds today and let the symphony begin."
-#~ msgstr ""
-#~ "Jste připraveni vyrazit na zvukové dobrodružství? Objednejte si "
-#~ "bezdrátová sluchátka EchoTunes ještě dnes a nechte symfonii začít."
-
-#~ msgid "Rebranding"
-#~ msgstr "Rebranding"
-
-#~ msgid "Record Rule"
-#~ msgstr "Pravidlo záznamu"
-
-#~ msgid "Secure and Comfortable Fit"
-#~ msgstr "Bezpečný a pohodlný střih"
-
-#~ msgid "Setting up your %s."
-#~ msgstr "Nastavování %s."
-
-#~ msgid ""
-#~ "Step into our past and witness the transformation of a simple idea into "
-#~ "an innovative force. Our journey, born in a garage, reflects the power of "
-#~ "passion and hard work."
-#~ msgstr ""
-#~ "Vstupte do naší minulosti a sledujte proměnu jednoduchého nápadu v "
-#~ "inovativní sílu. Naše cesta, která začala v garáži, odráží sílu vášně a "
-#~ "tvrdé práce."
-
-#~ msgid "Strategic Marketing Solutions"
-#~ msgstr "Strategická marketingová řešení"
-
-#~ msgid "Strength Training:"
-#~ msgstr "Silový trénink:"
-
-#~ msgid "Team spotlight"
-#~ msgstr "Tým zvýraznění"
-
-#~ msgid ""
-#~ "The compact charging case offers convenient on-the-go charging with a "
-#~ "battery life that lasts up to 17h, you can enjoy your favorite tunes "
-#~ "without interruption."
-#~ msgstr ""
-#~ "Kompaktní nabíjecí pouzdro nabízí pohodlné nabíjení na cestách s baterií, "
-#~ "která vydrží až 17 hodin, můžete si užívat svou oblíbenou hudbu bez "
-#~ "přerušení."
-
-#~ msgid ""
-#~ "This coaching program offers specialized strength-focused workouts, "
-#~ "nutrition guidance, and expert coaching. Elevate your fitness level and "
-#~ "achieve feats you never thought possible."
-#~ msgstr ""
-#~ "Tento tréninkový program nabízí specializované tréninky zaměřené na sílu, "
-#~ "výživové poradenství a odborné koučování. Zlepšete svou kondici a "
-#~ "dosáhněte výkonů, o kterých jste nikdy nesnili."
-
-#~ msgid ""
-#~ "We believe that every fitness journey is unique. Our approach begins with "
-#~ "understanding your fitness aspirations, your current lifestyle, and any "
-#~ "challenges you face."
-#~ msgstr ""
-#~ "Věříme, že každá fitness cesta je unikátní. Náš přístup začíná pochopením "
-#~ "vašich fitness aspirací, vašeho aktuálního životního stylu a výzev, "
-#~ "kterým čelíte."
-
-#~ msgid ""
-#~ "We monitor your progress meticulously, adjusting your plan as needed to "
-#~ "ensure continuous improvement and results."
-#~ msgstr ""
-#~ "Pečlivě sledujeme vaše pokroky a podle potřeby upravujeme váš plán, "
-#~ "abychom zajistili neustálé zlepšování a výsledky."
-
-#~ msgid ""
-#~ "We're driven by the aspiration to redefine industry standards, to exceed "
-#~ "the expectations of our clients, and to foster a culture of continuous "
-#~ "growth."
-#~ msgstr ""
-#~ "Naším hnacím motorem je snaha nově definovat standardy v oboru, "
-#~ "překonávat očekávání našich klientů a podporovat kulturu neustálého růstu."
-
-#~ msgid "Website Domain should be unique."
-#~ msgstr "Doména webu by měla být jedinečná."
-
-#~ msgid ""
-#~ "Welcome to our comprehensive range of Tailored Fitness Coaching Services, "
-#~ "with personalized workouts, customized nutrition plans, and unwavering "
-#~ "support, we're committed to helping you achieve lasting results that "
-#~ "align with your aspirations."
-#~ msgstr ""
-#~ "Vítejte v naší komplexní nabídce individuálních fitness coachingových "
-#~ "služeb. S personalizovanými tréninkovými plány, přizpůsobenými výživnými "
-#~ "plány a neochvějnou podporou jsme odhodláni pomoci vám dosáhnout trvalých "
-#~ "výsledků, které budou odpovídat vašim cílům a aspiracím."
-
-#~ msgid ""
-#~ "With personalized fitness plans, tailored nutrition guidance, and "
-#~ "consistent support, you'll shed unwanted pounds while building healthy "
-#~ "habits that last."
-#~ msgstr ""
-#~ "Díky personalizovaným fitness plánům, individuálním výživovým doporučením "
-#~ "a neustálé podpoře zhubnete nežádoucí kilogramy a zároveň si vytvoříte "
-#~ "zdravé návyky, které vám vydrží."
-
-#~ msgid ""
-#~ "Your brand is your story. We help you tell it through cohesive visual "
-#~ "identity and messaging that resonates with your audience."
-#~ msgstr ""
-#~ "Vaše značka je váš příběh. Pomůžeme vám ho vyprávět prostřednictvím "
-#~ "ucelené vizuální identity a sdělení, které rezonuje s vaším publikem."
-
-#~ msgid "a new image"
-#~ msgstr "nový obrázek"
-
-#~ msgid "develop the brand"
-#~ msgstr "rozvíjet značku"
-
-#~ msgid "e-learning platform"
-#~ msgstr "e-learningová platforma"
-
-#~ msgid "e.g. /my-awesome-page"
-#~ msgstr "např. /moje-uzasna-strana"
-
-#~ msgid "forum"
-#~ msgstr "fórum"
-
-#~ msgid "get leads"
-#~ msgstr "získat prospekty"
-
-#~ msgid "inform customers"
-#~ msgstr "neformální zákazníci"
-
-#~ msgid "online appointment system"
-#~ msgstr "system schůzek online"
-
-#~ msgid "online store"
-#~ msgstr "online obchod"
-
-#~ msgid "perfect website?"
-#~ msgstr "perfektní webové stránky?"
-
-#~ msgid "schedule appointments"
-#~ msgstr "naplánovat schůzky"
-
-#~ msgid "sell more"
-#~ msgstr "prodávejte více"
-
-#~ msgid "The language of the keyword and related keywords."
-#~ msgstr "Jazyk klíčového slova a souvisejících klíčových slov."
-
-#~ msgid "Google Analytics"
-#~ msgstr "Google Analytics"
-
-#~ msgid "How to get my Measurement ID"
-#~ msgstr "Jak získat moje ID měření"
-
-#~ msgid "UTM Campaign"
-#~ msgstr "UTM kampaň"
-
-#~ msgid "UTM Medium"
-#~ msgstr "UTM médium"
-
-#~ msgid "UTM Source"
-#~ msgstr "UTM zdroj"

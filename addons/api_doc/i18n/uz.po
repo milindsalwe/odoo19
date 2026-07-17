@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-08 18:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:18+0000\n"
 "PO-Revision-Date: 2025-10-08 18:37+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -23,6 +23,38 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: api_doc
+#: model:ir.module.module,description:base.module_api_doc
+msgid ""
+"\n"
+"Odoo Dynamic API Documentation\n"
+"==============================\n"
+"\n"
+"This module provides a dynamic documentation page for developpers at the\n"
+"/doc URL. The documentation is generated using the database to list the\n"
+"models and their fields and methods. It also provides a playground to run\n"
+"the methods over HTTP, with examples in various programming languages.\n"
+msgstr ""
+"Odoo dinamik API hujjatlari ================================\n"
+"\n"
+"Ushbu modul ishlab chiquvchilar uchun /doc URL manzilida dinamik "
+"hujjatlashtirish sahifasini taqdim etadi. Hujjatlar ma'lumotlar bazasidan "
+"foydalanib, modellar, ularning maydonlari va usullarini ro‘yxatga olish "
+"orqali yaratiladi. Bundan tashqari, u turli dasturlash tillaridagi misollar "
+"bilan HTTP orqali usullarni sinab ko‘rish uchun amaliy maydoncha ham taqdim "
+"etadi."
+
+#. module: api_doc
+#: model:ir.module.module,shortdesc:base.module_api_doc
+msgid "API Documentation"
+msgstr "API hujjatlari"
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/api_action.js:0
+msgid "API Key Wizard"
+msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -39,17 +71,16 @@ msgstr "Ilova"
 
 #. module: api_doc
 #. odoo-javascript
-#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
-#, fuzzy
-msgid "Cancel"
-msgstr "Bekor qilish"
-
-#. module: api_doc
-#. odoo-javascript
 #: code:addons/api_doc/static/src/components/doc_request.xml:0
 #, fuzzy
 msgid "Copied!"
 msgstr "Nusxalandi!"
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_model.xml:0
+msgid "Derived from _explanation attribute"
+msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -66,6 +97,12 @@ msgid "Deselect all"
 msgstr "Barchasini bekor qilish"
 
 #. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
+msgid "Discard"
+msgstr ""
+
+#. module: api_doc
 #: model:ir.model.fields,field_description:api_doc.field_ir_attachment__display_name
 #, fuzzy
 msgid "Display Name"
@@ -77,20 +114,6 @@ msgstr "Ko‘rsatiladigan nom"
 #, fuzzy
 msgid "Error"
 msgstr "Xato"
-
-#. module: api_doc
-#. odoo-javascript
-#: code:addons/api_doc/static/src/components/doc_model.xml:0
-#, fuzzy
-msgid "Error while loading model"
-msgstr "Modelni yuklashda xatolik yuz berdi"
-
-#. module: api_doc
-#. odoo-javascript
-#: code:addons/api_doc/static/src/doc_client.xml:0
-#, fuzzy
-msgid "Error while loading models"
-msgstr "Modellarni yuklashda xatolik yuz berdi"
 
 #. module: api_doc
 #. odoo-javascript
@@ -113,6 +136,12 @@ msgstr "Maydonlar"
 #, fuzzy
 msgid "Find anything..."
 msgstr "Istalgan narsani izlash..."
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
+msgid "Generate a new API key here"
+msgstr ""
 
 #. module: api_doc
 #: model:ir.model.fields,field_description:api_doc.field_ir_attachment__id

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-19 06:01+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -21,6 +21,25 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: event_booth_sale
+#: model:ir.module.module,description:base.module_event_booth_sale
+msgid ""
+"\n"
+"Sell your event booths and track payments on sale orders.\n"
+msgstr ""
+"\n"
+"銷售您的活動展位並跟蹤銷售訂單的付款情況。\n"
+
+#. module: event_booth_sale
+#: model:ir.module.module,shortdesc:base.module_event_booth_sale
+msgid "Events Booths Sales"
+msgstr "活動展位銷售"
+
+#. module: event_booth_sale
+#: model:ir.module.module,summary:base.module_event_booth_sale
+msgid "Manage event booths sale"
+msgstr "管理活動攤位銷售"
 
 #. module: event_booth_sale
 #: model_terms:ir.ui.view,arch_db:event_booth_sale.event_booth_view_form_from_event

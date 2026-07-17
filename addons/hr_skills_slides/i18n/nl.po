@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:25+0000\n"
 "PO-Revision-Date: 2026-06-21 18:16+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/"
@@ -24,6 +24,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_skills_slides
+#: model:ir.module.module,description:base.module_hr_skills_slides
+msgid ""
+"\n"
+"E-learning and Skills for HR\n"
+"============================\n"
+"\n"
+"This module add completed courses to resume for employees.\n"
+msgstr ""
+"\n"
+"E-learning en Vaardigheden voor Personeelszaken\n"
+"============================\n"
+"\n"
+"Deze module voegt voltooide cursussen toe aan het CV van werknemers.\n"
+
+#. module: hr_skills_slides
+#: model:ir.module.module,summary:base.module_hr_skills_slides
+msgid "Add completed courses to resume of your employees"
+msgstr "Voltooide cursussen toevoegen aan het CV van je werknemers"
+
+#. module: hr_skills_slides
+#: model:ir.module.module,shortdesc:base.module_hr_skills_slides
+msgid "Skills e-learning"
+msgstr "Vaardigheden e-learning"
 
 #. module: hr_skills_slides
 #. odoo-python

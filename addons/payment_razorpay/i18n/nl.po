@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:41+0000\n"
+"POT-Creation-Date: 2026-07-16 14:31+0000\n"
 "PO-Revision-Date: 2026-06-21 17:25+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/"
@@ -19,6 +19,16 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: payment_razorpay
+#: model:ir.module.module,summary:base.module_payment_razorpay
+msgid "A payment provider covering India."
+msgstr "Een betaalprovider die India dekt."
+
+#. module: payment_razorpay
+#: model:ir.module.module,shortdesc:base.module_payment_razorpay
+msgid "Payment Provider: Razorpay"
+msgstr "Betaalprovider: Razorpay"
 
 #. module: payment_razorpay
 #: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay
@@ -379,9 +389,3 @@ msgid ""
 msgstr ""
 "Je laatste betaling %s wordt binnenkort verwerkt. Wacht tot 24 uur voordat "
 "je het opnieuw probeert of gebruik een andere betaalmethode."
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr ""
-#~ "Er is een fout opgetreden tijdens de verwerking van je betaling. Probeer "
-#~ "het opnieuw."

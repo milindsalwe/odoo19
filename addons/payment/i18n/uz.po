@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:29+0000\n"
 "PO-Revision-Date: 2026-06-20 08:16+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,16 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: payment
+#: model:ir.module.module,shortdesc:base.module_payment
+msgid "Payment Engine"
+msgstr "To‘lov tizimi"
+
+#. module: payment
+#: model:ir.module.module,summary:base.module_payment
+msgid "The payment engine used by payment provider modules."
+msgstr "To‘lov provayderi modullari tomonidan foydalaniladigan to‘lov tizimi."
 
 #. module: payment
 #. odoo-python
@@ -136,6 +146,15 @@ msgstr ""
 "Barcha valyutalar qo‘llab-quvvatlanadi. </span>"
 
 #. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid ""
+"<span invisible=\"is_live\" class=\"badge rounded-pill text-bg-warning "
+"fs-6\">\n"
+"                            Test Mode\n"
+"                        </span>"
+msgstr ""
+
+#. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.method_form
 #: model_terms:ir.ui.view,arch_db:payment.token_form
 #, fuzzy
@@ -236,7 +255,6 @@ msgstr ""
 
 #. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_address
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #, fuzzy
 msgid "Address"
 msgstr "Manzil"
@@ -341,13 +359,10 @@ msgstr "Haqiqatan ham bu to‘lov usulini o‘chirib tashlamoqchimisiz?"
 
 #. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#, fuzzy
 msgid ""
-"Are you sure you want to void the authorized transaction? This action can't "
-"be undone."
+"Are you sure you want to void the authorized transaction? "
+"This                                  action can't be undone."
 msgstr ""
-"Ruxsat etilgan tranzaksiyani bekor qilmoqchimisiz? Bu amalni qaytarib "
-"bo‘lmaydi."
 
 #. module: payment
 #: model:payment.provider,name:payment.payment_provider_asiapay
@@ -440,6 +455,7 @@ msgstr "Yechib olish"
 
 #. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_provider__capture_manually
+#: model:ir.model.fields,field_description:payment.field_payment_transaction__capture_manually
 #, fuzzy
 msgid "Capture Amount Manually"
 msgstr "Summani qo‘lda yechib olish"
@@ -452,10 +468,16 @@ msgstr "Tranzaksiyani yechib olish"
 
 #. module: payment
 #: model:ir.model.fields,help:payment.field_payment_provider__capture_manually
+#: model:ir.model.fields,help:payment.field_payment_transaction__capture_manually
 msgid ""
 "Capture the amount from Odoo, when the delivery is completed. Use this if "
 "you want to charge your customers cards only when you are sure you can ship "
 "the goods to them."
+msgstr ""
+
+#. module: payment
+#: model:ir.model.fields,field_description:payment.field_payment_transaction__child_transaction_count
+msgid "Child Transaction Count"
 msgstr ""
 
 #. module: payment
@@ -465,12 +487,6 @@ msgid "Child Transactions"
 msgstr "Qo‘shimcha tranzaksiyalar"
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#, fuzzy
-msgid "Child transactions"
-msgstr "Bolalar tranzaksiyalari"
-
-#. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.form
 #, fuzzy
 msgid "Choose another method <i class=\"oi oi-arrow-down\"/>"
@@ -478,7 +494,6 @@ msgstr "Boshqa usulni tanlang <i class=\"oi oi-arrow-down\"/>"
 
 #. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_city
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #, fuzzy
 msgid "City"
 msgstr "Shahar"
@@ -572,7 +587,6 @@ msgstr "Mamlakatlar"
 #. module: payment
 #: model:ir.model,name:payment.model_res_country
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_country_id
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #, fuzzy
 msgid "Country"
 msgstr "Mamlakat"
@@ -655,6 +669,8 @@ msgstr "Valyuta"
 
 #. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_id
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_form
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_list
 #, fuzzy
 msgid "Customer"
 msgstr "Mijoz"
@@ -1112,6 +1128,13 @@ msgid "Messages"
 msgstr "Xabarlar"
 
 #. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_form
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_list
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_list
+msgid "Method"
+msgstr ""
+
+#. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_provider__minimum_amount
 msgid "Minimum Amount"
 msgstr ""
@@ -1233,6 +1256,13 @@ msgid "Operation"
 msgstr "Amaliyot"
 
 #. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid "Operations"
+msgstr ""
+
+#. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.payment_provider_form
 msgid "Options"
 msgstr ""
@@ -1308,6 +1338,7 @@ msgstr ""
 
 #. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.pay
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #, fuzzy
 msgid "Payment"
 msgstr "To‘lov"
@@ -1334,6 +1365,12 @@ msgstr ""
 #, fuzzy
 msgid "Payment Details"
 msgstr "To‘lov tafsilotlari"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_provider.py:0
+msgid "Payment History"
+msgstr ""
 
 #. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.payment_link_wizard_view_form
@@ -1431,8 +1468,6 @@ msgid "Payment Transaction"
 msgstr "To‘lov operatsiyasi"
 
 #. module: payment
-#. odoo-python
-#: code:addons/payment/models/payment_provider.py:0
 #: model:ir.actions.act_window,name:payment.action_payment_transaction
 #: model:ir.model.fields,field_description:payment.field_payment_provider__payment_transaction_ids
 #: model:ir.model.fields,field_description:payment.field_payment_token__transaction_ids
@@ -1607,6 +1642,11 @@ msgid "Post-process"
 msgstr ""
 
 #. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
+msgid "Post-processed"
+msgstr ""
+
+#. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_method__primary_payment_method_id
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__primary_payment_method_id
 #, fuzzy
@@ -1692,6 +1732,7 @@ msgstr "Redsys"
 #: model_terms:ir.ui.view,arch_db:payment.confirm
 #: model_terms:ir.ui.view,arch_db:payment.pay
 #: model_terms:ir.ui.view,arch_db:payment.payment_status
+#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #, fuzzy
 msgid "Reference"
 msgstr "Ma'lumotnoma"
@@ -1819,7 +1860,6 @@ msgstr "Manba tranzaksiyasi"
 
 #. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_state_id
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
 #, fuzzy
 msgid "State"
 msgstr "Holat"
@@ -2379,6 +2419,12 @@ msgid "Toggle the main company in the company switcher."
 msgstr "Kompaniya almashtirish menyusida asosiy kompaniyani tanlang."
 
 #. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_form
+#: model_terms:ir.ui.view,arch_db:payment.payment_token_list
+msgid "Token"
+msgstr ""
+
+#. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_provider__token_count
 msgid "Token Count"
 msgstr ""
@@ -2813,12 +2859,6 @@ msgid "Your payment operation has been successfully submitted."
 msgstr "To‘lov operatsiyangiz muvaffaqiyatli yuborildi."
 
 #. module: payment
-#: model_terms:ir.ui.view,arch_db:payment.payment_transaction_form
-#, fuzzy
-msgid "ZIP"
-msgstr "ZIP"
-
-#. module: payment
 #: model:ir.model.fields,field_description:payment.field_payment_transaction__partner_zip
 #, fuzzy
 msgid "Zip"
@@ -2836,6 +2876,12 @@ msgstr "id"
 #, fuzzy
 msgid "provider"
 msgstr "provayder"
+
+#. module: payment
+#. odoo-python
+#: code:addons/payment/models/payment_transaction.py:0
+msgid "source_transaction_id"
+msgstr ""
 
 #. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.no_pms_available_warning
@@ -2860,1010 +2906,3 @@ msgstr ""
 #: model:ir.model,name:payment.model_ir_websocket
 msgid "websocket message handling"
 msgstr ""
-
-#, fuzzy
-#~ msgid "(ID:"
-#~ msgstr "(ID:"
-
-#, fuzzy
-#~ msgid "7Eleven"
-#~ msgstr "7O‘n bir"
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"oi oi-fw o_button_icon oi-arrow-right\"/>\n"
-#~ "                                            Enable Payment Methods"
-#~ msgstr ""
-#~ "<i class=\"oi oi-fw o_button_icon oi-arrow-right\"/> To‘lov usullarini "
-#~ "faollashtirish"
-
-#, fuzzy
-#~ msgid ""
-#~ "<strong>Warning</strong> Creating a payment provider from the <em>CREATE</"
-#~ "em> button is not supported.\n"
-#~ "                        Please use the <em>Duplicate</em> action instead."
-#~ msgstr ""
-#~ "<strong>Diqqat!</strong> <em>YARATISH</em> tugmasi orqali to‘lov "
-#~ "provayderini yaratish qo‘llab-quvvatlanmaydi. Buning o‘rniga "
-#~ "<em>Nusxalash</em> amalidan foydalaning."
-
-#, fuzzy
-#~ msgid "ACH Direct Debit"
-#~ msgstr "ACH to‘g‘ridan-to‘g‘ri debet"
-
-#, fuzzy
-#~ msgid "Abitab"
-#~ msgstr "Abitab"
-
-#, fuzzy
-#~ msgid "Activate"
-#~ msgstr "Faollashtirish"
-
-#, fuzzy
-#~ msgid "Active Provider"
-#~ msgstr "Faol provayder"
-
-#, fuzzy
-#~ msgid "Affirm"
-#~ msgstr "Tasdiqlash"
-
-#, fuzzy
-#~ msgid "AfterPay"
-#~ msgstr "AfterPay"
-
-#, fuzzy
-#~ msgid "Afterpay"
-#~ msgstr "Afterpay"
-
-#, fuzzy
-#~ msgid "Akulaku PayLater"
-#~ msgstr "Akulaku PayLater"
-
-#, fuzzy
-#~ msgid "AliPayHK"
-#~ msgstr "AliPayHK"
-
-#, fuzzy
-#~ msgid "Alipay"
-#~ msgstr "Alipay"
-
-#, fuzzy
-#~ msgid "Alipay+"
-#~ msgstr "Alipay+"
-
-#, fuzzy
-#~ msgid "Alma"
-#~ msgstr "Alma"
-
-#, fuzzy
-#~ msgid "Aman"
-#~ msgstr "Aman"
-
-#, fuzzy
-#~ msgid "Amazon Pay"
-#~ msgstr "Amazon Pay"
-
-#, fuzzy
-#~ msgid "American Express"
-#~ msgstr "American Express"
-
-#, fuzzy
-#~ msgid "Argencard"
-#~ msgstr "Argencard"
-
-#, fuzzy
-#~ msgid "Astropay TEF"
-#~ msgstr "Astropay TEF"
-
-#, fuzzy
-#~ msgid "Atome"
-#~ msgstr "Atome"
-
-#, fuzzy
-#~ msgid "Availability"
-#~ msgstr "Mavjudlik"
-
-#, fuzzy
-#~ msgid "BACS Direct Debit"
-#~ msgstr "BACS to‘g‘ridan-to‘g‘ri debet"
-
-#, fuzzy
-#~ msgid "BCA"
-#~ msgstr "BCA"
-
-#, fuzzy
-#~ msgid "BECS Direct Debit"
-#~ msgstr "BECS to‘g‘ridan-to‘g‘ri debet"
-
-#, fuzzy
-#~ msgid "BLIK"
-#~ msgstr "BLIK"
-
-#, fuzzy
-#~ msgid "BRI"
-#~ msgstr "BRI"
-
-#, fuzzy
-#~ msgid "BancNet"
-#~ msgstr "BancNet"
-
-#, fuzzy
-#~ msgid "Banco Guayaquil"
-#~ msgstr "Guayaquil banki"
-
-#, fuzzy
-#~ msgid "Banco Pichincha"
-#~ msgstr "Pichincha banki"
-
-#, fuzzy
-#~ msgid "Banco de Bogota"
-#~ msgstr "Bogota banki"
-
-#, fuzzy
-#~ msgid "Bancolombia"
-#~ msgstr "Bancolombia"
-
-#, fuzzy
-#~ msgid "Bancontact"
-#~ msgstr "Bancontact"
-
-#, fuzzy
-#~ msgid "Bangkok Bank"
-#~ msgstr "Bangkok banki"
-
-#, fuzzy
-#~ msgid "Bank Account"
-#~ msgstr "Bank hisobi"
-
-#, fuzzy
-#~ msgid "Bank Installments"
-#~ msgstr "Bank bo‘lib to‘lash"
-
-#, fuzzy
-#~ msgid "Bank Negara Indonesia"
-#~ msgstr "Bank Negara Indonesia"
-
-#, fuzzy
-#~ msgid "Bank Permata"
-#~ msgstr "Bank Permata"
-
-#, fuzzy
-#~ msgid "Bank Syariah Indonesia"
-#~ msgstr "Bank Syariah Indonesia"
-
-#, fuzzy
-#~ msgid "Bank Transfer"
-#~ msgstr "Bank o‘tkazmasi"
-
-#, fuzzy
-#~ msgid "Bank of Ayudhya"
-#~ msgstr "Ayudhya banki"
-
-#, fuzzy
-#~ msgid "Bank reference"
-#~ msgstr "Bank ma'lumotnomasi"
-
-#, fuzzy
-#~ msgid "Belfius"
-#~ msgstr "Belfius"
-
-#, fuzzy
-#~ msgid "Benefit"
-#~ msgstr "Benefit"
-
-#, fuzzy
-#~ msgid "BharatQR"
-#~ msgstr "BharatQR"
-
-#, fuzzy
-#~ msgid "BillEase"
-#~ msgstr "BillEase"
-
-#, fuzzy
-#~ msgid "Billink"
-#~ msgstr "Billink"
-
-#, fuzzy
-#~ msgid "Bizum"
-#~ msgstr "Bizum"
-
-#, fuzzy
-#~ msgid "Boleto"
-#~ msgstr "Boleto"
-
-#, fuzzy
-#~ msgid "Boost"
-#~ msgstr "Boost"
-
-#, fuzzy
-#~ msgid "CIMB Niaga"
-#~ msgstr "CIMB Niaga"
-
-#, fuzzy
-#~ msgid "CMR"
-#~ msgstr "CMR"
-
-#, fuzzy
-#~ msgid "Cabal"
-#~ msgstr "Cabal"
-
-#, fuzzy
-#~ msgid "Caixa"
-#~ msgstr "Caixa"
-
-#, fuzzy
-#~ msgid "Card"
-#~ msgstr "Karta"
-
-#, fuzzy
-#~ msgid "Card / Mobile"
-#~ msgstr "Karta / Mobil"
-
-#, fuzzy
-#~ msgid "Carnet"
-#~ msgstr "Carnet"
-
-#, fuzzy
-#~ msgid "Cartes Bancaires"
-#~ msgstr "Cartes Bancaires"
-
-#, fuzzy
-#~ msgid "Cash App Pay"
-#~ msgstr "Cash App Pay"
-
-#, fuzzy
-#~ msgid "Cashalo"
-#~ msgstr "Cashalo"
-
-#, fuzzy
-#~ msgid "Cebuana"
-#~ msgstr "Cebuana"
-
-#, fuzzy
-#~ msgid "Cencosud"
-#~ msgstr "Cencosud"
-
-#, fuzzy
-#~ msgid "Cirrus"
-#~ msgstr "Cirrus"
-
-#, fuzzy
-#~ msgid "Clearpay"
-#~ msgstr "Clearpay"
-
-#, fuzzy
-#~ msgid "Codensa"
-#~ msgstr "Codensa"
-
-#, fuzzy
-#~ msgid "Color"
-#~ msgstr "Rang"
-
-#, fuzzy
-#~ msgid "Cordial"
-#~ msgstr "Cordial"
-
-#, fuzzy
-#~ msgid "Cordobesa"
-#~ msgstr "Cordobesa"
-
-#, fuzzy
-#~ msgid "Credit Payment"
-#~ msgstr "Kredit to‘lovi"
-
-#, fuzzy
-#~ msgid "Dana"
-#~ msgstr "Dana"
-
-#, fuzzy
-#~ msgid "Dankort"
-#~ msgstr "Dankort"
-
-#, fuzzy
-#~ msgid "Davivienda"
-#~ msgstr "Davivienda"
-
-#, fuzzy
-#~ msgid "Diners Club International"
-#~ msgstr "Diners Club International"
-
-#, fuzzy
-#~ msgid "Disabled"
-#~ msgstr "O‘chirilgan"
-
-#, fuzzy
-#~ msgid "Discover"
-#~ msgstr "Discover"
-
-#, fuzzy
-#~ msgid "DuitNow"
-#~ msgstr "DuitNow"
-
-#, fuzzy
-#~ msgid "EMI"
-#~ msgstr "EMI"
-
-#, fuzzy
-#~ msgid "EPS"
-#~ msgstr "EPS"
-
-#, fuzzy
-#~ msgid "EasyPaisa"
-#~ msgstr "EasyPaisa"
-
-#, fuzzy
-#~ msgid "Elo"
-#~ msgstr "Elo"
-
-#, fuzzy
-#~ msgid "Enabled"
-#~ msgstr "Faol"
-
-#, fuzzy
-#~ msgid "FPS"
-#~ msgstr "FPS"
-
-#, fuzzy
-#~ msgid "FPX"
-#~ msgstr "FPX"
-
-#, fuzzy
-#~ msgid "Facilito"
-#~ msgstr "Facilito"
-
-#, fuzzy
-#~ msgid "Floa Bank"
-#~ msgstr "Floa Bank"
-
-#, fuzzy
-#~ msgid "Forsa"
-#~ msgstr "Forsa"
-
-#, fuzzy
-#~ msgid "GCash"
-#~ msgstr "GCash"
-
-#, fuzzy
-#~ msgid "GoPay"
-#~ msgstr "GoPay"
-
-#, fuzzy
-#~ msgid "GrabPay"
-#~ msgstr "GrabPay"
-
-#, fuzzy
-#~ msgid "HD Bank"
-#~ msgstr "HD Bank"
-
-#, fuzzy
-#~ msgid "Halan"
-#~ msgstr "Halan"
-
-#, fuzzy
-#~ msgid "Has Enabled Provider"
-#~ msgstr "Faol provayderi bor"
-
-#, fuzzy
-#~ msgid "Hipercard"
-#~ msgstr "Hipercard"
-
-#, fuzzy
-#~ msgid "Hoolah"
-#~ msgstr "Hoolah"
-
-#, fuzzy
-#~ msgid "Humm"
-#~ msgstr "Humm"
-
-#, fuzzy
-#~ msgid ""
-#~ "In test mode, a fake payment is processed through a test payment "
-#~ "interface.\n"
-#~ "This mode is advised when setting up the provider."
-#~ msgstr ""
-#~ "Sinov rejimida soxta to‘lov test to‘lov interfeysi orqali amalga "
-#~ "oshiriladi. Bu rejim provayderlarni sozlashda tavsiya etiladi."
-
-#, fuzzy
-#~ msgid "JCB"
-#~ msgstr "JCB"
-
-#, fuzzy
-#~ msgid "JazzCash"
-#~ msgstr "JazzCash"
-
-#, fuzzy
-#~ msgid "JeniusPay"
-#~ msgstr "JeniusPay"
-
-#, fuzzy
-#~ msgid "Jkopay"
-#~ msgstr "Jkopay"
-
-#, fuzzy
-#~ msgid "KBC/CBC"
-#~ msgstr "KBC/CBC"
-
-#, fuzzy
-#~ msgid "KNET"
-#~ msgstr "KNET"
-
-#, fuzzy
-#~ msgid "KakaoPay"
-#~ msgstr "KakaoPay"
-
-#, fuzzy
-#~ msgid "Kasikorn Bank"
-#~ msgstr "Kasikorn banki"
-
-#, fuzzy
-#~ msgid "Kiosk"
-#~ msgstr "Kiosk"
-
-#, fuzzy
-#~ msgid "Klarna"
-#~ msgstr "Klarna"
-
-#, fuzzy
-#~ msgid "Klarna - Pay Now"
-#~ msgstr "Klarna - Hozir to‘lash"
-
-#, fuzzy
-#~ msgid "Klarna - Pay over time"
-#~ msgstr "Klarna - Muddatli to‘lov"
-
-#, fuzzy
-#~ msgid "Kredivo"
-#~ msgstr "Kredivo"
-
-#, fuzzy
-#~ msgid "KrungThai Bank"
-#~ msgstr "KrungThai banki"
-
-#, fuzzy
-#~ msgid "LINE Pay"
-#~ msgstr "LINE Pay"
-
-#, fuzzy
-#~ msgid "Lider"
-#~ msgstr "Lider"
-
-#, fuzzy
-#~ msgid "LinkAja"
-#~ msgstr "LinkAja"
-
-#, fuzzy
-#~ msgid "Local Payments"
-#~ msgstr "Mahalliy to‘lovlar"
-
-#, fuzzy
-#~ msgid "M-Pesa"
-#~ msgstr "M-Pesa"
-
-#, fuzzy
-#~ msgid "MB WAY"
-#~ msgstr "MB WAY"
-
-#, fuzzy
-#~ msgid "Mada"
-#~ msgstr "Mada"
-
-#, fuzzy
-#~ msgid "Maestro"
-#~ msgstr "Maestro"
-
-#, fuzzy
-#~ msgid "Magna"
-#~ msgstr "Magna"
-
-#, fuzzy
-#~ msgid ""
-#~ "Making a request to the provider is not possible because the provider is "
-#~ "disabled."
-#~ msgstr "Provayder o‘chirilganligi sababli, unga so‘rov yuborish imkonsiz."
-
-#, fuzzy
-#~ msgid "Mandiri"
-#~ msgstr "Mandiri"
-
-#, fuzzy
-#~ msgid "MasterCard"
-#~ msgstr "MasterCard"
-
-#, fuzzy
-#~ msgid "Maya"
-#~ msgstr "Maya"
-
-#, fuzzy
-#~ msgid "Maybank"
-#~ msgstr "Maybank"
-
-#, fuzzy
-#~ msgid "Meeza"
-#~ msgstr "Meeza"
-
-#, fuzzy
-#~ msgid "Mercado Livre"
-#~ msgstr "Mercado Livre"
-
-#, fuzzy
-#~ msgid "Mercado Pago Wallet"
-#~ msgstr "Mercado Pago hamyoni"
-
-#, fuzzy
-#~ msgid "MoMo"
-#~ msgstr "MoMo"
-
-#, fuzzy
-#~ msgid "Mobile Wallets Egypt"
-#~ msgstr "Misr mobil hamyonlari"
-
-#, fuzzy
-#~ msgid "Mobile money"
-#~ msgstr "Mobil pul"
-
-#, fuzzy
-#~ msgid "MobilePay"
-#~ msgstr "MobilePay"
-
-#, fuzzy
-#~ msgid "Multibanco"
-#~ msgstr "Multibanco"
-
-#, fuzzy
-#~ msgid "MyBank"
-#~ msgstr "MyBank"
-
-#, fuzzy
-#~ msgid "NAPS"
-#~ msgstr "NAPS"
-
-#, fuzzy
-#~ msgid "Napas Card"
-#~ msgstr "Napas kartasi"
-
-#, fuzzy
-#~ msgid "Naranja"
-#~ msgstr "Naranja"
-
-#, fuzzy
-#~ msgid "Nativa"
-#~ msgstr "Nativa"
-
-#, fuzzy
-#~ msgid "Netbanking"
-#~ msgstr "Internet-banking"
-
-#, fuzzy
-#~ msgid "OVO"
-#~ msgstr "OVO"
-
-#, fuzzy
-#~ msgid "Oca"
-#~ msgstr "Oca"
-
-#, fuzzy
-#~ msgid "Octopus"
-#~ msgstr "Octopus"
-
-#, fuzzy
-#~ msgid "OmanNet"
-#~ msgstr "OmanNet"
-
-#, fuzzy
-#~ msgid "Online Banking Czech Republic"
-#~ msgstr "Chexiya Respublikasi onlayn bankingi"
-
-#, fuzzy
-#~ msgid "Online Banking India"
-#~ msgstr "Hindiston onlayn bankingi"
-
-#, fuzzy
-#~ msgid "Online Banking Slovakia"
-#~ msgstr "Slovakiya onlayn bankingi"
-
-#, fuzzy
-#~ msgid "Online Banking Thailand"
-#~ msgstr "Tailand onlayn bankingi"
-
-#, fuzzy
-#~ msgid "Open banking"
-#~ msgstr "Ochiq banking"
-
-#, fuzzy
-#~ msgid "Oxxo Pay"
-#~ msgstr "Oxxo Pay"
-
-#, fuzzy
-#~ msgid "P24"
-#~ msgstr "P24"
-
-#, fuzzy
-#~ msgid "POLi"
-#~ msgstr "POLi"
-
-#, fuzzy
-#~ msgid "PPS"
-#~ msgstr "PPS"
-
-#, fuzzy
-#~ msgid "PSE"
-#~ msgstr "PSE"
-
-#, fuzzy
-#~ msgid "Pace."
-#~ msgstr "Pace."
-
-#, fuzzy
-#~ msgid "Pay Later"
-#~ msgstr "Keyinroq to‘lash"
-
-#, fuzzy
-#~ msgid "PayBright"
-#~ msgstr "PayBright"
-
-#, fuzzy
-#~ msgid "PayID"
-#~ msgstr "PayID"
-
-#, fuzzy
-#~ msgid "PayMe"
-#~ msgstr "PayMe"
-
-#, fuzzy
-#~ msgid "PayNow"
-#~ msgstr "PayNow"
-
-#, fuzzy
-#~ msgid "PaySafeCard"
-#~ msgstr "PaySafeCard"
-
-#, fuzzy
-#~ msgid "Payment Followup"
-#~ msgstr "To‘lovni kuzatib borish"
-
-#, fuzzy
-#~ msgid "Payment Form"
-#~ msgstr "To‘lov shakli"
-
-#, fuzzy
-#~ msgid "Paypal"
-#~ msgstr "PayPal"
-
-#, fuzzy
-#~ msgid "Paytm"
-#~ msgstr "Paytm"
-
-#, fuzzy
-#~ msgid "Paytrail"
-#~ msgstr "Paytrail"
-
-#, fuzzy
-#~ msgid "Pix"
-#~ msgstr "Pix"
-
-#, fuzzy
-#~ msgid ""
-#~ "Please make sure that %(payment_method)s is supported by %(provider)s."
-#~ msgstr ""
-#~ "Iltimos, %(payment_method)s usuli %(provider)s tomonidan qo‘llab-"
-#~ "quvvatlanishini tekshiring."
-
-#, fuzzy
-#~ msgid "PostFinance Pay"
-#~ msgstr "PostFinance to‘lovi"
-
-#, fuzzy
-#~ msgid "PostePay"
-#~ msgstr "PostePay"
-
-#, fuzzy
-#~ msgid "Premium Card"
-#~ msgstr "Premium karta"
-
-#, fuzzy
-#~ msgid "Presto"
-#~ msgstr "Presto"
-
-#, fuzzy
-#~ msgid "Prompt Pay"
-#~ msgstr "PromptPay"
-
-#, fuzzy
-#~ msgid "Providers"
-#~ msgstr "Provayderlar"
-
-#, fuzzy
-#~ msgid "QRIS"
-#~ msgstr "QRIS"
-
-#, fuzzy
-#~ msgid "Rabbit LINE Pay"
-#~ msgstr "Rabbit LINE Pay"
-
-#, fuzzy
-#~ msgid "Ratepay"
-#~ msgstr "Ratepay"
-
-#, fuzzy
-#~ msgid "Reason:"
-#~ msgstr "Sabab:"
-
-#, fuzzy
-#~ msgid "Redpagos"
-#~ msgstr "Redpagos"
-
-#, fuzzy
-#~ msgid "Revolut Pay"
-#~ msgstr "Revolut Pay"
-
-#, fuzzy
-#~ msgid "RuPay"
-#~ msgstr "RuPay"
-
-#, fuzzy
-#~ msgid "SPEI"
-#~ msgstr "SPEI"
-
-#, fuzzy
-#~ msgid "STCPay"
-#~ msgstr "STCPay"
-
-#, fuzzy
-#~ msgid "Samsung Pay"
-#~ msgstr "Samsung Pay"
-
-#, fuzzy
-#~ msgid "Select countries. Leave empty to make available everywhere."
-#~ msgstr ""
-#~ "Mamlakatlarni tanlang. Hamma joyda mavjud bo‘lishi uchun bo‘sh qoldiring."
-
-#, fuzzy
-#~ msgid "Select currencies. Leave empty not to restrict any."
-#~ msgstr ""
-#~ "Valyutalarni tanlang. Hech qanday cheklov qo‘ymaslik uchun bo‘sh "
-#~ "qoldiring."
-
-#, fuzzy
-#~ msgid "ShopBack"
-#~ msgstr "ShopBack"
-
-#, fuzzy
-#~ msgid "ShopeePay"
-#~ msgstr "ShopeePay"
-
-#, fuzzy
-#~ msgid "Shopping Card"
-#~ msgstr "Xarid kartasi"
-
-#, fuzzy
-#~ msgid "Siam Commerical Bank"
-#~ msgstr "Siam tijorat banki"
-
-#, fuzzy
-#~ msgid "Souhoola"
-#~ msgstr "Souhoola"
-
-#, fuzzy
-#~ msgid "Supported providers:"
-#~ msgstr "Qo‘llab-quvvatlanadigan provayderlar:"
-
-#, fuzzy
-#~ msgid "Swish"
-#~ msgstr "Swish"
-
-#, fuzzy
-#~ msgid "Sympl"
-#~ msgstr "Sympl"
-
-#, fuzzy
-#~ msgid "TENPAY"
-#~ msgstr "TENPAY"
-
-#, fuzzy
-#~ msgid "TTB"
-#~ msgstr "TTB"
-
-#, fuzzy
-#~ msgid "Tabby"
-#~ msgstr "Tabby"
-
-#, fuzzy
-#~ msgid "Tamara"
-#~ msgstr "Tamara"
-
-#, fuzzy
-#~ msgid "Tamilnad Mercantile Bank Limited"
-#~ msgstr "Tamilnad Mercantile Bank Limited"
-
-#, fuzzy
-#~ msgid "Tarjeta MercadoPago"
-#~ msgstr "Tarjeta MercadoPago"
-
-#, fuzzy
-#~ msgid "Techcombank"
-#~ msgstr "Techcombank"
-
-#, fuzzy
-#~ msgid "TendoPay"
-#~ msgstr "TendoPay"
-
-#, fuzzy
-#~ msgid "The color of the card in kanban view"
-#~ msgstr "Kanban ko‘rinishidagi karta rangi"
-
-#, fuzzy
-#~ msgid "The list of providers supporting this payment method."
-#~ msgstr "Ushbu to‘lov usulini qo‘llab-quvvatlovchi provayderlar ro‘yxati."
-
-#, fuzzy
-#~ msgid ""
-#~ "This payment method needs a partner in crime; you should enable a payment "
-#~ "provider supporting this method first."
-#~ msgstr ""
-#~ "Bu to‘lov usuli uchun hamkor kerak; avval ushbu usulni qo‘llab-"
-#~ "quvvatlaydigan to‘lov provayderini yoqishingiz lozim."
-
-#, fuzzy
-#~ msgid "Tienphong"
-#~ msgstr "Tienphong"
-
-#, fuzzy
-#~ msgid "Tinka"
-#~ msgstr "Tinka"
-
-#, fuzzy
-#~ msgid "Touch'n Go"
-#~ msgstr "Touch'n Go"
-
-#, fuzzy
-#~ msgid "Troy"
-#~ msgstr "Troy"
-
-#, fuzzy
-#~ msgid "TrueMoney"
-#~ msgstr "TrueMoney"
-
-#, fuzzy
-#~ msgid "Trustly"
-#~ msgstr "Trustly"
-
-#, fuzzy
-#~ msgid "Twint"
-#~ msgstr "Twint"
-
-#, fuzzy
-#~ msgid "UPI"
-#~ msgstr "UPI"
-
-#, fuzzy
-#~ msgid "USSD"
-#~ msgstr "USSD"
-
-#, fuzzy
-#~ msgid "UnionPay"
-#~ msgstr "UnionPay"
-
-#, fuzzy
-#~ msgid "United Overseas Bank"
-#~ msgstr "United Overseas Bank"
-
-#, fuzzy
-#~ msgid "Universal Air Travel Plan"
-#~ msgstr "Universal Air Travel Plan"
-
-#, fuzzy
-#~ msgid "V PAY"
-#~ msgstr "V PAY"
-
-#, fuzzy
-#~ msgid "VISA"
-#~ msgstr "VISA"
-
-#, fuzzy
-#~ msgid "ValU"
-#~ msgstr "ValU"
-
-#, fuzzy
-#~ msgid "Venmo"
-#~ msgstr "Venmo"
-
-#, fuzzy
-#~ msgid "Vietcombank"
-#~ msgstr "Vietcombank"
-
-#, fuzzy
-#~ msgid "Vipps"
-#~ msgstr "Vipps"
-
-#, fuzzy
-#~ msgid "Wallets India"
-#~ msgstr "Hindiston hamyonlari"
-
-#, fuzzy
-#~ msgid "Walley"
-#~ msgstr "Walley"
-
-#, fuzzy
-#~ msgid "WeChat Pay"
-#~ msgstr "WeChat Pay"
-
-#, fuzzy
-#~ msgid "WeLend"
-#~ msgstr "WeLend"
-
-#, fuzzy
-#~ msgid "WebPay"
-#~ msgstr "WebPay"
-
-#, fuzzy
-#~ msgid ""
-#~ "You can't unarchive tokens linked to inactive payment methods or disabled "
-#~ "providers."
-#~ msgstr ""
-#~ "Nofaol to‘lov usullari yoki o‘chirilgan provayderlarga bog‘langan "
-#~ "tokenlarni arxivdan chiqarib bo‘lmaydi."
-
-#, fuzzy
-#~ msgid ""
-#~ "You cannot delete the payment provider %s; disable it or uninstall it "
-#~ "instead."
-#~ msgstr ""
-#~ "%s to‘lov provayderini o‘chira olmaysiz; uni o‘chirib qo‘ying yoki "
-#~ "o‘rnatmani olib tashlang."
-
-#, fuzzy
-#~ msgid "You cannot publish a disabled provider."
-#~ msgstr "O‘chirilgan provayderni e'lon qila olmaysiz."
-
-#, fuzzy
-#~ msgid "cofidis"
-#~ msgstr "cofidis"
-
-#, fuzzy
-#~ msgid "eNETS"
-#~ msgstr "eNETS"
-
-#, fuzzy
-#~ msgid "express checkout not supported"
-#~ msgstr "tezkor to‘lov qo‘llab-quvvatlanmaydi"
-
-#, fuzzy
-#~ msgid "iDEAL"
-#~ msgstr "iDEAL"
-
-#, fuzzy
-#~ msgid "in3"
-#~ msgstr "in3"
-
-#, fuzzy
-#~ msgid "incompatible country"
-#~ msgstr "mos kelmaydigan mamlakat"
-
-#, fuzzy
-#~ msgid "incompatible currency"
-#~ msgstr "mos kelmaydigan valyuta"
-
-#, fuzzy
-#~ msgid "incompatible website"
-#~ msgstr "mos kelmaydigan veb-sayt"
-
-#, fuzzy
-#~ msgid "manual capture not supported"
-#~ msgstr "qo‘lda ushlash qo‘llab-quvvatlanmaydi"
-
-#, fuzzy
-#~ msgid "no supported provider available"
-#~ msgstr "qo‘llab-quvvatlanadigan provayder mavjud emas"
-
-#, fuzzy
-#~ msgid "payment method"
-#~ msgstr "to‘lov usuli"
-
-#, fuzzy
-#~ msgid "tokenization not supported"
-#~ msgstr "tokenlashtirish qo‘llab-quvvatlanmaydi"
-
-#, fuzzy
-#~ msgid "tokenization without payment no supported"
-#~ msgstr "to‘lovsiz tokenlashtirish qo‘llab-quvvatlanmaydi"

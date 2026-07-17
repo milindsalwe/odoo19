@@ -1,0 +1,32 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mrp_subcontracting_repair
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.5a1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-16 14:29+0000\n"
+"PO-Revision-Date: 2026-07-16 14:29+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#. module: mrp_subcontracting_repair
+#: model:ir.module.module,description:base.module_mrp_subcontracting_repair
+msgid ""
+"\n"
+"Bridge module between MRP subcontracting and Repair\n"
+msgstr ""
+"\n"
+"تطبيق وسيط بين التعاقد من الباطن بشأن تخطيط متطلبات المواد (MRP) والإصلاحات\n"
+
+#. module: mrp_subcontracting_repair
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_repair
+msgid "MRP Subcontracting Repair"
+msgstr "التعاقد من الباطن بشأن تخطيط متطلبات المواد للإصلاحات"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:41+0000\n"
 "PO-Revision-Date: 2026-06-20 21:32+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/"
@@ -21,6 +21,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: spreadsheet
+#: model:ir.module.module,shortdesc:base.module_spreadsheet
+msgid "Spreadsheet"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -4853,6 +4858,36 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Go to %(label)s"
 msgstr "Ga naar %(label)s"
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to link"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12263,6 +12298,12 @@ msgstr "De bladnaam mag niet leeg zijn."
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
+msgid "The sheet on which the range is defined is hidden."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "The single period within life for which to calculate depreciation."
 msgstr ""
 "De enige periode binnen de levensduur waarover de afschrijving moet worden "
@@ -15217,33 +15258,3 @@ msgstr "morgen"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "gisteren"
-
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s komt overeen in %(sheetName)s"
-
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s komt overeen met in bereik %(range)s van %(sheetName)s"
-
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s komt overeen in alle bladen"
-
-#~ msgid "At least one measure and/or dimension is not correct."
-#~ msgstr "Minstens een afmeting en/of dimensie is niet correct."
-
-#~ msgid "Change color"
-#~ msgstr "Kleur veranderen"
-
-#~ msgid "Filters"
-#~ msgstr "Filters"
-
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "Eerste dag van de maand voorafgaand aan een datum."
-
-#~ msgid "Last day of the month following a date."
-#~ msgstr "Laatste dag van de maand die volgt op een datum."
-
-#~ msgid "Show Filters"
-#~ msgstr "Filters weergeven"
-
-#~ msgid "x"
-#~ msgstr "x"

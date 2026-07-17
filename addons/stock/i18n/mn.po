@@ -34,7 +34,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-20 04:31+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Mongolian <https://translate.odoo.com/projects/odoo-master/"
@@ -45,6 +45,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Агуулах"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4410,21 +4431,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Тоолсон тоо хэмжээ"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Агуулах"
 
 #. module: stock
 #. odoo-python
@@ -11351,96 +11357,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
-
-#~ msgid "Choose your date"
-#~ msgstr "Огноо сонгоно уу"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Байрлалын баркод"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Агуулахын нөөцийн түүх"
-
-#~ msgid "Print Label"
-#~ msgstr "Шошго хэвлэх"
-
-#~ msgid "Reason"
-#~ msgstr "Шалтгаан"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Бүх барааны нөөц бүрэн хангагдсангүй. "
-#~ "\"Нөөц хүрэлцээ шалгах\" товч дээр дарж нөөцийг хангана уу."
-
-#~ msgid "Check Availability"
-#~ msgstr "Нөөцийн хүрэлцээг шалгах"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Энд дарах эсвэл Enter дарж тайлбар нэмнэ"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "DHL-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Easypost-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "FedEx-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Sendcloud ашиглан хүргэлтийн өртөг болон аргыг тооцоолох"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "UPS-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "USPS-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "bpost-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express Connector"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost холболт"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx холболт"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Цувралын дугаар үүсгэх"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Цувралын дугаар импортлох"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Нөөцийн хүрэлцээг шалгах зүйл алга."
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Тээврийн үйлчилгээний холболт"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS холболт"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS холболт"
-
-#~ msgid "Website Messages"
-#~ msgstr "Вебсайтын зурвас"
-
-#~ msgid "Website communication history"
-#~ msgstr "Вебсайтын харилцааны түүх"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost холболт"
-
-#~ msgid "On hand:"
-#~ msgstr "Гарт байгаа:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Бодит тоо хэмжээ"

@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:25+0000\n"
 "PO-Revision-Date: 2026-06-21 20:57+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
@@ -26,6 +26,43 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_timesheet
+#: model:ir.module.module,description:base.module_hr_timesheet
+msgid ""
+"\n"
+"This module implements a timesheet system.\n"
+"==========================================\n"
+"\n"
+"Each employee can encode and track their time spent on the different "
+"projects.\n"
+"\n"
+"Lots of reporting on time and employee tracking are provided.\n"
+"\n"
+"It is completely integrated with the cost accounting module. It allows you "
+"to set\n"
+"up a management by affair.\n"
+msgstr ""
+"\n"
+"该模块实现了一个时间表系统。\n"
+"==========================================\n"
+"\n"
+"每位员工都可以对自己在不同项目上花费的时间进行编码和跟踪。\n"
+"\n"
+"提供大量时间报告和员工跟踪。\n"
+"\n"
+"它与成本会计模块完全集成。它允许你设置\n"
+"事务管理。\n"
+
+#. module: hr_timesheet
+#: model:ir.module.module,shortdesc:base.module_hr_timesheet
+msgid "Task Logs"
+msgstr "任务日志"
+
+#. module: hr_timesheet
+#: model:ir.module.module,summary:base.module_hr_timesheet
+msgid "Track employee time on tasks"
+msgstr "跟踪员工执行任务的时间"
 
 #. module: hr_timesheet
 #. odoo-python
@@ -1462,15 +1499,3 @@ msgid ""
 "on\n"
 "                        <span class=\"fw-bold ms-1\">Sub-tasks</span>"
 msgstr ""
-
-#~ msgid "(%(sign)s%(hours)s:%(minutes)s remaining)"
-#~ msgstr "(%(sign)s%(hours)s:%(minutes)s 剩余)"
-
-#~ msgid "<span style=\"margin-right: 15px;\">Total (Days)</span>"
-#~ msgstr "<span style=\"margin-right: 15px;\">总计 (天)</span>"
-
-#~ msgid "<span style=\"margin-right: 15px;\">Total (Hours)</span>"
-#~ msgstr "<span style=\"margin-right: 15px;\">总计（小时）</span>"
-
-#~ msgid "Research and Development/New Portal System"
-#~ msgstr "研究与开发/新门户系统"

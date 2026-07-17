@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:19+0000\n"
 "PO-Revision-Date: 2026-06-18 20:00+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: German <https://translate.odoo.com/projects/odoo-master/"
@@ -19,6 +19,33 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: auth_totp_mail
+#: model:ir.module.module,description:base.module_auth_totp_mail
+msgid ""
+"\n"
+"2FA Invite mail\n"
+"===============\n"
+"Allow the users to invite another user to use Two-Factor authentication\n"
+"by sending an email to the target user. This email redirects them to:\n"
+"- the users security settings if the user is internal.\n"
+"- the portal security settings page if the user is not internal.\n"
+msgstr ""
+"\n"
+"2FA-Einladung per E-Mail\n"
+"===============\n"
+"Erlauben Sie den Benutzern, einen anderen Benutzer per E-Mail \n"
+"zur Verwendung der Zwei-Faktor-Authentifizierung einzuladen. Diese E-Mail "
+"leitet ihn weiter zu den:\n"
+"- Sicherheitseinstellungen des Benutzers, wenn es sich um einen internen "
+"Benutzer handelt.\n"
+"- Sicherheitseinstellungen des Portals, wenn es sich um einen externen "
+"Benutzer handelt.\n"
+
+#. module: auth_totp_mail
+#: model:ir.module.module,shortdesc:base.module_auth_totp_mail
+msgid "2FA Invite mail"
+msgstr "2FA-Einladungsmail"
 
 #. module: auth_totp_mail
 #: model_terms:ir.ui.view,arch_db:auth_totp_mail.auth_totp_mail_form
@@ -456,9 +483,3 @@ msgstr "Ihr Zwei-Faktor-Authentifizierungscode"
 #: model_terms:ir.ui.view,arch_db:auth_totp_mail.account_security_alert
 msgid "activating Two-factor Authentication"
 msgstr "die Zwei-Faktoren-Authentifizierung zu aktivieren"
-
-#~ msgid "Authentication code via email"
-#~ msgstr "Authentifizierungscode per E-Mail"
-
-#~ msgid "XXXXXX"
-#~ msgstr "XXXXXX"

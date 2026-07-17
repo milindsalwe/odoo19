@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:28+0000\n"
 "PO-Revision-Date: 2026-06-20 15:48+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -20,6 +20,22 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mass_mailing_sms
+#: model:ir.module.module,summary:base.module_mass_mailing_sms
+msgid "Design, send and track SMS"
+msgstr "SMSの作成・送信・追跡"
+
+#. module: mass_mailing_sms
+#. odoo-python
+#: code:addons/mass_mailing_sms/models/res_users.py:0
+#: model:ir.actions.act_window,name:mass_mailing_sms.mailing_mailing_action_sms
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_sms
+#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_mass_sms
+#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_root
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_mailing_view_tree_sms
+msgid "SMS Marketing"
+msgstr "SMSマーケティング"
 
 #. module: mass_mailing_sms
 #. odoo-javascript
@@ -848,16 +864,6 @@ msgid "SMS ID"
 msgstr "SMS ID"
 
 #. module: mass_mailing_sms
-#. odoo-python
-#: code:addons/mass_mailing_sms/models/res_users.py:0
-#: model:ir.actions.act_window,name:mass_mailing_sms.mailing_mailing_action_sms
-#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_mass_sms
-#: model:ir.ui.menu,name:mass_mailing_sms.mass_mailing_sms_menu_root
-#: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_mailing_view_tree_sms
-msgid "SMS Marketing"
-msgstr "SMSマーケティング"
-
-#. module: mass_mailing_sms
 #: model:ir.actions.act_window,name:mass_mailing_sms.mailing_trace_report_action_sms
 msgid "SMS Marketing Analysis"
 msgstr "SMSマーケティング分析"
@@ -1124,36 +1130,3 @@ msgstr "正常に以下から削除されました:"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_tree
 msgid "📵 Blacklisted"
 msgstr "📵 ブラックリスト"
-
-#~ msgid ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Message have been cancelled and will not be sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != 'sms'\">SMSテ"
-#~ "キストメッセージはキャンセルされ、送信されません。</span>"
-
-#~ msgid ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Messages could not be delivered.</span>"
-#~ msgstr ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != 'sms'\">SMSテキ"
-#~ "ストメッセージは送信できませんでした。</span>"
-
-#~ msgid ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">SMS Text "
-#~ "Messages have been sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">SMSテキスト"
-#~ "メッセージが送信されました。</span>"
-
-#~ msgid "Mailing List Contacts"
-#~ msgstr "メーリングリスト連絡先"
-
-#~ msgid "Open Recipient"
-#~ msgstr "受信者を開く"
-
-#~ msgid "Website Messages"
-#~ msgstr "ウェブサイトメッセージ"
-
-#~ msgid "Website communication history"
-#~ msgstr "ウェブサイト通信履歴"

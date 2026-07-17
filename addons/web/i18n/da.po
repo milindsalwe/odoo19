@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-21 02:46+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Danish <https://translate.odoo.com/projects/odoo-master/web/"
@@ -31,6 +31,21 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: web
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+
+#. module: web
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -811,12 +826,6 @@ msgstr "Alle"
 #: code:addons/web/static/src/webclient/navbar/navbar.xml:0
 msgid "All Apps"
 msgstr "Alle apps"
-
-#. module: web
-#. odoo-javascript
-#: code:addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.js:0
-msgid "All day"
-msgstr "Hele dagen"
 
 #. module: web
 #. odoo-javascript
@@ -27356,82 +27365,3 @@ msgstr ""
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "空"
 msgstr ""
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Skatteregistreringsnummeret. Værdierne valideres ud fra landets format. "
-#~ "Brug '/' for at angive, at partneren ikke er skattepligtig."
-
-#~ msgid "Custom"
-#~ msgstr "Brugerdefineret"
-
-#~ msgid "Hue"
-#~ msgstr "Farvetone"
-
-#~ msgid "Kanban: no action for type: %(type)s"
-#~ msgstr "Kanban: ingen handling for type: %(type)s"
-
-#~ msgid "Model Record Rules"
-#~ msgstr "Model for datasætregler"
-
-#~ msgid "Opacity"
-#~ msgstr "Opacitet"
-
-#~ msgid "Record Rules"
-#~ msgstr "Dokumentregler"
-
-#~ msgid "Reset"
-#~ msgstr "Nulstil"
-
-#~ msgid "Saturation and brightness color picker."
-#~ msgstr "Farvevælger til mætning og lysstyrke."
-
-#~ msgid "Saturation: %(saturationLvl)s %. Brightness: %(brightnessLvl)s %"
-#~ msgstr "Mætning: %(saturationLvl)s %. Lysstyrke: %(brightnessLvl)s %"
-
-#~ msgid "Solid"
-#~ msgstr "Fast"
-
-#~ msgid ""
-#~ "Use up and down arrow keys to adapt the brightness. Use left and right "
-#~ "arrow keys to adapt the saturation. Press the Control or Command key at "
-#~ "the same time to have finer control."
-#~ msgstr ""
-#~ "Brug pil op og pil ned til at justere lysstyrken, og pil venstre og pil "
-#~ "højre til at justere mætningen. Hold Ctrl- eller Cmd-tasten nede på samme "
-#~ "tid for præcis justering."
-
-#~ msgid "hex"
-#~ msgstr "hex"
-
-#~ msgid "Autosave"
-#~ msgstr "Gem automatisk"
-
-#~ msgid ""
-#~ "If checked, the record will be saved immediately when the field is "
-#~ "modified."
-#~ msgstr ""
-#~ "Hvis denne indstilling er aktiveret, gemmes posten med det samme, når "
-#~ "feltet ændres."
-
-#~ msgid "Invalid data"
-#~ msgstr "Ugyldige data"
-
-#~ msgid "No settings found"
-#~ msgstr "Ingen indstillinger fundet"
-
-#~ msgid ""
-#~ "Pie chart cannot mix positive and negative numbers. Try to change your "
-#~ "domain to only display positive results"
-#~ msgstr ""
-#~ "Cirkeldiagrammet kan ikke blande positive og negative tal. Prøv at ændre "
-#~ "dit domæne til kun at vise positive resultater"
-
-#~ msgid "Try searching for another keyword"
-#~ msgstr "Prøv at søge efter et andet nøgleord"
-
-#~ msgid "props.placeholder"
-#~ msgstr "props.placeholder"

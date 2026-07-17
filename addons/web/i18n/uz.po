@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-21 05:29+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/web/uz/"
@@ -25,6 +25,21 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: web
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+
+#. module: web
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -895,13 +910,6 @@ msgstr "Barchasi"
 #, fuzzy
 msgid "All Apps"
 msgstr "Barcha ilovalar"
-
-#. module: web
-#. odoo-javascript
-#: code:addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.js:0
-#, fuzzy
-msgid "All day"
-msgstr "Kun bo‘yi"
 
 #. module: web
 #. odoo-javascript
@@ -31554,111 +31562,3 @@ msgstr ""
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "空"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Memory limit (in bytes)"
-#~ msgstr "Xotira chegarasi (baytlarda)"
-
-#, fuzzy
-#~ msgid "Memory profile"
-#~ msgstr "Xotira profili"
-
-#, fuzzy
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Soliq identifikatsiya raqami. Bu yerdagi qiymatlar mamlakat formati "
-#~ "asosida tekshiriladi. Hamkorning soliqqa tortilmasligini ko‘rsatish uchun "
-#~ "'/' belgisidan foydalanishingiz mumkin."
-
-#, fuzzy
-#~ msgid "Custom"
-#~ msgstr "Maxsus"
-
-#, fuzzy
-#~ msgid "Hue"
-#~ msgstr "Rang tusi"
-
-#, fuzzy
-#~ msgid "Kanban: no action for type: %(type)s"
-#~ msgstr "Kanban: %(type)s turi uchun hech qanday harakat yo‘q"
-
-#, fuzzy
-#~ msgid "Model Record Rules"
-#~ msgstr "Model yozuv qoidalari"
-
-#, fuzzy
-#~ msgid "Opacity"
-#~ msgstr "Shaffoflik"
-
-#, fuzzy
-#~ msgid "Record Rules"
-#~ msgstr "Yozuv qoidalari"
-
-#, fuzzy
-#~ msgid "Reset"
-#~ msgstr "Asliga qaytarish"
-
-#, fuzzy
-#~ msgid "Saturation and brightness color picker."
-#~ msgstr "To‘yinganlik va yorqinlik rang tanlagichi"
-
-#, fuzzy
-#~ msgid "Saturation: %(saturationLvl)s %. Brightness: %(brightnessLvl)s %"
-#~ msgstr "To‘yinganlik: %(saturationLvl)s%. Yorqinlik: %(brightnessLvl)s%"
-
-#, fuzzy
-#~ msgid "Solid"
-#~ msgstr "To‘liq"
-
-#, fuzzy
-#~ msgid ""
-#~ "Use up and down arrow keys to adapt the brightness. Use left and right "
-#~ "arrow keys to adapt the saturation. Press the Control or Command key at "
-#~ "the same time to have finer control."
-#~ msgstr ""
-#~ "Yorqinlikni moslashtirish uchun yuqoriga va pastga yo‘nalish tugmalaridan "
-#~ "foydalaning. To‘yinganlikni moslashtirish uchun chapga va o‘ngga "
-#~ "yo‘nalish tugmalaridan foydalaning. Aniqroq boshqaruvga ega bo‘lish uchun "
-#~ "bir vaqtning o‘zida Control yoki Command tugmasini bosing."
-
-#, fuzzy
-#~ msgid "hex"
-#~ msgstr "olti burchak"
-
-#, fuzzy
-#~ msgid "Autosave"
-#~ msgstr "Avto-saqlash"
-
-#, fuzzy
-#~ msgid ""
-#~ "If checked, the record will be saved immediately when the field is "
-#~ "modified."
-#~ msgstr ""
-#~ "Agar belgilansa, maydon o‘zgartirilishi bilan yozuv darhol saqlanadi."
-
-#, fuzzy
-#~ msgid "Invalid data"
-#~ msgstr "Noto‘g‘ri ma'lumotlar"
-
-#, fuzzy
-#~ msgid "No settings found"
-#~ msgstr "Sozlamalar topilmadi"
-
-#, fuzzy
-#~ msgid ""
-#~ "Pie chart cannot mix positive and negative numbers. Try to change your "
-#~ "domain to only display positive results"
-#~ msgstr ""
-#~ "Doiraviy diagrammada musbat va manfiy sonlarni aralashtirib bo‘lmaydi. "
-#~ "Faqat ijobiy natijalarni ko‘rsatish uchun domeningizni o‘zgartiring"
-
-#, fuzzy
-#~ msgid "Try searching for another keyword"
-#~ msgstr "Boshqa kalit so‘zni qidirib ko‘ring"
-
-#, fuzzy
-#~ msgid "props.placeholder"
-#~ msgstr "rekvizitlar.o‘rin to‘ldiruvchi"

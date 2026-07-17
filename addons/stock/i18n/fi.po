@@ -43,7 +43,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-20 01:57+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Finnish <https://translate.odoo.com/projects/odoo-master/"
@@ -54,6 +54,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Varasto"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4560,21 +4581,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Inventoitu määrä"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Varasto"
 
 #. module: stock
 #. odoo-python
@@ -11736,257 +11742,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Toimitustilaus (viite {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Valitse päivämäärä"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Sijainti-viivakoodi"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Tuoteluettelo Mixin"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Varastomäärän historia"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Demo Näytön nimi"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Lähetysten hallintajärjestelmä"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Odotettu toimitusaika:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Jos valittu, Odoo näyttää automaattisesti vastaanottoraportin (jos on "
-#~ "siirtoja, joille voidaan kohdentaa) varmistuksen yhteydessä."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Ei valittu %s tai toimitustilaus valittu"
-
-#~ msgid "Print Label"
-#~ msgstr "Tulosta tarra"
-
-#~ msgid "Reason"
-#~ msgstr "Syy"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Näytä vastaanottoraportti varmistuksessa"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Varaston vastaanoton raportti"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Tätä raporttia ei voi käyttää samaan aikaan, kun on tehty ja kun ei ole "
-#~ "tehty %s"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Kuljetusten hallinta: organisoi ajokalustosi tai kuljetusliikkeiden "
-#~ "pakkauksia."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Käytä vastaanottoraporttia"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Kaikkia tuotteita ei voitu varata. "
-#~ "Klikkaa \"Tarkista saatavuus\" -painiketta yrittääksesi varata tuotteita."
-
-#~ msgid "Check Availability"
-#~ msgstr "Tarkista saatavuus"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Lisää kuvaus klikkaamalla tai painamalla enteriä"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Laske toimituskulut ja lähetä DHL:llä"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Laske toimituskulut ja lähetä DHL:llä<br/>\n"
-#~ "                                      <strong>(siirry kohtaan "
-#~ "Aloitussivu&gt;Sovellukset asentaaksesi)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Laske kuljetuskustannukset ja lähetä Easypostilla"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Laske toimituskulut ja lähetä Envia.comin kautta"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Laske toimituskulut ja lähetä FedEx:llä"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Laske toimituskulut ja lähetä FedExillä<br/>\n"
-#~ "                                    <strong>(siirry kohtaan "
-#~ "Aloitussivu&gt;Sovellukset asentaaksesi)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Laske toimituskulut ja lähetä Sendcloudilla"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Laske toimituskustannukset ja lähetä Shiprocketin avulla"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Laske toimituskulut ja lähetä Starshipitillä"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Laske toimituskulut ja lähetä UPS:llä"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Laske toimituskulut ja lähetä UPS:llä<br/>\n"
-#~ "                                 <strong>(siirry kohtaan "
-#~ "Aloitussivu&gt;Sovellukset asentaaksesi)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Laske toimituskulut ja lähetä USPS:llä"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Laske toimituskulut ja lähetä USPS:llä<br/>\n"
-#~ "                                 <strong>(siirry kohtaan "
-#~ "Aloitussivu&gt;Sovellukset asentaaksesi)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Laske toimituskulut ja lähetä bpostilla"
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHL-liitin"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express Liitin"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Oletuspalautuksen nimi"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo Osoite ja nimi"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost Connector"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com Connector"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx Connector"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Sarjojen/erien luominen"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Tuo sarjat/erät"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Mikään ei tarkista käytettävyyttä."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Laita tämä asiakirja palautuspaketin sisälle.<br/>\n"
-#~ "                                Paketti on lähetettävä tähän osoitteeseen:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud-yhteys"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Logistiikkayhteydet"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket-liitin"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit-liitin"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Tekninen kenttä, jota käytetään laskettaessa, pitäisikö painike "
-#~ "\"Tarkista saatavuus\" näyttää."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS-liitin"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS-liitin"
-
-#~ msgid "Website Messages"
-#~ msgstr "Verkkosivun ilmoitukset"
-
-#~ msgid "Website communication history"
-#~ msgstr "Verkkosivun viestihistoria"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost Connector"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo erä- tai sarjanumero"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo Tuote"
-
-#~ msgid "Final Location"
-#~ msgstr "Lopullinen sijainti"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Toiminto tuo tuotteet välipaikkaan. Tämä toiminto on kuitenkin osa "
-#~ "toimintojen ketjua, joka tähtää lopulliseen paikkaan."
-
-#~ msgid "On hand:"
-#~ msgstr "Varastossa:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Todellinen määrä"

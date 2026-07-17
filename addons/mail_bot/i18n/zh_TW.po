@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-21 08:48+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -23,14 +23,24 @@ msgstr ""
 "X-Generator: Weblate 2026.6.1\n"
 
 #. module: mail_bot
+#: model:ir.module.module,summary:base.module_mail_bot
+msgid "Add OdooBot in discussions"
+msgstr "在討論中加入OdooBot"
+
+#. module: mail_bot
+#: model:ir.module.module,shortdesc:base.module_mail_bot
+msgid "OdooBot"
+msgstr "Odoo機器人"
+
+#. module: mail_bot
 #. odoo-python
 #: code:addons/mail_bot/models/mail_bot.py:0
 msgid ""
 "Aaaaaw that's really cute but, you know, bots don't work that way. You're "
 "too human for me! Let's keep it professional ❤️"
 msgstr ""
-"哈哈，那真的很可愛，但是，您知道，機器人不是這樣工作的。您對我來說太人性化了"
-"！讓我們保持專業 ❤️"
+"哈哈，那真的很可愛，但是，您知道，機器人不是這樣工作的。您對我來說太人性化"
+"了！讓我們保持專業 ❤️"
 
 #. module: mail_bot
 #: model:ir.model.fields.selection,name:mail_bot.selection__res_users__odoobot_state__disabled
@@ -201,8 +211,8 @@ msgid ""
 "(command_start)sstart the tour%(command_end)s."
 msgstr ""
 "對不起，我睏倦了——但也可能不是！或許我只是想隱藏自己對人類語言一知半解⋯⋯%"
-"(new_line)s如果你寫：%(command_start)sstart the tour%(command_end)s（開始導覽"
-"），我可以向你展示功能。"
+"(new_line)s如果你寫：%(command_start)sstart the tour%(command_end)s（開始導"
+"覽），我可以向你展示功能。"
 
 #. module: mail_bot
 #. odoo-python
@@ -241,12 +251,6 @@ msgid ""
 "conversation%(bold_end)s or type %(command_start)sstart the tour%"
 "(command_end)s to see it again. Enjoy exploring Odoo!"
 msgstr ""
-
-#. module: mail_bot
-#. odoo-python
-#: code:addons/mail_bot/models/mail_bot.py:0
-msgid "This is a temporary canned response to see how canned responses work."
-msgstr "這是一個臨時的預設回應，展示預設回應是如何運作。"
 
 #. module: mail_bot
 #. odoo-python

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-19 04:52+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Tồn kho"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4569,21 +4590,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Số lượng được kiểm kho"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Tồn kho"
 
 #. module: stock
 #. odoo-python
@@ -11757,221 +11763,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Lệnh giao hàng (Mã {{ object.name or 'không "
 "có' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Chọn ngày"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Mã vạch vị trí"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mixin danh mục sản phẩm"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Lịch sử số lượng tồn kho"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Tên hiển thị demo"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Hệ thống quản lý giao hàng"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Thời gian giao hàng dự kiến:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Nếu đánh dấu hộp kiểm này, Odoo sẽ tự động hiển thị báo cáo nhập kho (nếu "
-#~ "có các điều chuyển cần phân bổ) khi xác nhận."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Không có %s được chọn hoặc một lệnh giao hàng đã được chọn"
-
-#~ msgid "Print Label"
-#~ msgstr "In mã vạch"
-
-#~ msgid "Reason"
-#~ msgstr "Lý do"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Hiển thị báo cáo nhập kho khi xác nhận"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Báo cáo nhập kho"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Không thể đồng thời sử dụng báo cáo này cho %s đã hoàn tất hoặc chưa hoàn "
-#~ "tất."
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Quản lý vận chuyển: sắp xếp các kiện hàng trong đội xe hoặc đơn vị vận "
-#~ "chuyển."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Sử dụng báo cáo nhập kho"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Không thể đặt trước tất cả sản phẩm. Hãy "
-#~ "bấm nút \"Kiểm tra tình trạng còn hàng\" để đặt trước các sản phẩm."
-
-#~ msgid "Check Availability"
-#~ msgstr "Kiểm tra tình trạng còn hàng"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Nhấp hoặc nhấn enter để thêm mô tả"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Tính toán phí giao hàng và giao bằng DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Tính toán phí giao hàng và giao bằng FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Tính toán phí vận chuyển và vận chuyển bằng Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Tính toán phí giao hàng và giao bằng UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Tính toán phí giao hàng và giao bằng USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Tính toán phí giao hàng và giao bằng bpost"
-
-#~ msgid "DHL Connector"
-#~ msgstr "Đơn vị vận chuyển DHL"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "Đơn vị vận chuyển DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Tên phiếu trả hàng mặc định"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Tên và địa chỉ demo"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Đơn vị vận chuyển Easypost"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Đơn vị vận chuyển Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Đơn vị vận chuyển FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Tạo sê-ri/lô"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Nhập lô/sê-ri"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Không có gì để kiểm tra tình trạng còn hàng."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Vui lòng đặt tài liệu này vào trong bưu kiện trả hàng của bạn.<br/>\n"
-#~ "                                Bưu kiện phải được gửi về địa chỉ này:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Đơn vị vận chuyển Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Đơn vị vận chuyển"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Đơn vị vận chuyển Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Đơn vị vận chuyển Starshipit"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Trường kỹ thuật được sử dụng để tính toán xem nút \"Kiểm tra tình trạng "
-#~ "còn hàng\" có được hiển thị hay không."
-
-#~ msgid "UPS Connector"
-#~ msgstr "Đơn vị vận chuyển UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "Đơn vị vận chuyển USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "Thông báo trên trang web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Lịch sử trao đổi qua trang web"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Đơn vị vận chuyển bpost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Số lô/sê-ri demo"
-
-#~ msgid "Demo Product"
-#~ msgstr "Sản phẩm demo"
-
-#~ msgid "Final Location"
-#~ msgstr "Vị trí cuối cùng"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Hoạt động này đưa sản phẩm đến vị trí trung gian. Nhưng hoạt động này là "
-#~ "một phần của chuỗi hoạt động hướng tới vị trí cuối cùng."
-
-#~ msgid "On hand:"
-#~ msgstr "Hiện có:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Số lượng thực tế"

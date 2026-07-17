@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:41+0000\n"
 "PO-Revision-Date: 2026-06-21 15:24+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Arabic <https://translate.odoo.com/projects/odoo-master/"
@@ -22,6 +22,11 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: spreadsheet
+#: model:ir.module.module,shortdesc:base.module_spreadsheet
+msgid "Spreadsheet"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -5184,6 +5189,36 @@ msgstr ""
 #, fuzzy
 msgid "Go to %(label)s"
 msgstr "انتقل إلى %(label)s"
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Baseline records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key record"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to Key records"
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/chart/odoo_link/figure_component.js:0
+msgid "Go to link"
+msgstr ""
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13141,6 +13176,12 @@ msgstr "لا يمكن أن يكون اسم الورقة فارغاً."
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
+msgid "The sheet on which the range is defined is hidden."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
+#: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "The single period within life for which to calculate depreciation."
 msgstr "الفترة الواحدة ضمن المدة (life) التي يجب حساب الإهلاك لها."
@@ -16282,33 +16323,3 @@ msgstr "غدًا"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "بالأمس"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s نتائج في %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s نتائج مطابقة في النطاق %(range)s من %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s مطابق في كافة الأوراق"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "تغيير اللون"
-
-#~ msgid "Filters"
-#~ msgstr "عوامل التصفية"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "اليوم الأول من الشهر السابق للتاريخ."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "آخر يوم من الشهر بعد التاريخ."
-
-#~ msgid "Show Filters"
-#~ msgstr "إظهار عوامل التصفية"

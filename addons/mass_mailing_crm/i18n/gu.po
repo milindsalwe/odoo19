@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-20 09:01+0000\n"
+"POT-Creation-Date: 2026-07-16 14:27+0000\n"
 "PO-Revision-Date: 2018-10-08 06:49+0000\n"
 "Last-Translator: Martin Trigaux, 2018\n"
 "Language-Team: Gujarati (https://www.transifex.com/odoo/teams/41243/gu/)\n"
@@ -17,6 +17,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: mass_mailing_crm
+#: model:ir.module.module,summary:base.module_mass_mailing_crm
+msgid "Add lead / opportunities UTM info on mass mailing"
+msgstr ""
+
+#. module: mass_mailing_crm
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_crm
+msgid "Mass mailing on lead / opportunities"
+msgstr ""
+
+#. module: mass_mailing_crm
+#: model:ir.module.module,description:base.module_mass_mailing_crm
+msgid "UTM and mass mailing on lead / opportunities"
+msgstr ""
 
 #. module: mass_mailing_crm
 #: model_terms:ir.ui.view,arch_db:mass_mailing_crm.mailing_mailing_view_form

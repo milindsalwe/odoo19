@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:25+0000\n"
 "PO-Revision-Date: 2026-06-19 05:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -24,6 +24,29 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: html_editor
+#: model:ir.module.module,description:base.module_html_editor
+msgid ""
+"\n"
+"Html Editor\n"
+"==========================\n"
+"This addon provides an extensible, maintainable editor.\n"
+msgstr ""
+"\n"
+"Html 編輯工具\n"
+"==========================\n"
+"此附加元件提供一個可擴展、可維護的編輯器。\n"
+
+#. module: html_editor
+#: model:ir.module.module,summary:base.module_html_editor
+msgid "A Html Editor component and plugin system."
+msgstr ""
+
+#. module: html_editor
+#: model:ir.module.module,shortdesc:base.module_html_editor
+msgid "HTML Editor"
+msgstr "HTML 編輯工具"
 
 #. module: html_editor
 #. odoo-javascript
@@ -1222,6 +1245,11 @@ msgid "Justify"
 msgstr ""
 
 #. module: html_editor
+#: model:ir.model.fields.selection,name:html_editor.selection__html_editor_converter_test__selection_str__d
+msgid "La réponse D"
+msgstr ""
+
+#. module: html_editor
 #. odoo-javascript
 #: code:addons/html_editor/static/src/main/link/link_popover.xml:0
 msgid "Label"
@@ -1462,12 +1490,6 @@ msgid "No images found."
 msgstr "找不到圖片。"
 
 #. module: html_editor
-#. odoo-javascript
-#: code:addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml:0
-msgid "No pictograms found."
-msgstr "找不到象形圖示。"
-
-#. module: html_editor
 #. odoo-python
 #: code:addons/html_editor/controllers/main.py:0
 msgid "Non-internal users can only upload image."
@@ -1631,11 +1653,6 @@ msgstr "進度列"
 #: model:ir.model.fields.selection,name:html_editor.selection__html_editor_converter_test__selection_str__c
 msgid "Qu'est-ce qu'il fout ce maudit pancake, tabernacle ?"
 msgstr "Qu'est-ce qu'il fout ce maudit pancake, tabernacle ?"
-
-#. module: html_editor
-#: model:ir.model.fields.selection,name:html_editor.selection__html_editor_converter_test__selection_str__a
-msgid "Qu'il n'est pas arrivé à Toronto"
-msgstr "Qu'il n'est pas arrivé à Toronto"
 
 #. module: html_editor
 #: model:ir.model.fields.selection,name:html_editor.selection__html_editor_converter_test__selection_str__b
@@ -2366,12 +2383,6 @@ msgstr "翻譯中⋯"
 
 #. module: html_editor
 #. odoo-javascript
-#: code:addons/html_editor/static/src/main/media/media_dialog/icon_selector.xml:0
-msgid "Try searching with other keywords."
-msgstr "請嘗試使用其他關鍵字搜尋。"
-
-#. module: html_editor
-#. odoo-javascript
 #: code:addons/html_editor/static/src/main/table/table_menu.js:0
 msgid "Turn into header"
 msgstr ""
@@ -2747,52 +2758,3 @@ msgstr "WebSocket 訊息處理"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "Insert your signature"
-#~ msgstr "加入你的電子簽名。"
-
-#~ msgid "Remove Format"
-#~ msgstr "移除格式"
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "提供的網址無效"
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "如果無法顯示圖像，則「Alt tag」指定圖像的替代文本（連接速度慢，圖像遺失，"
-#~ "螢幕閱讀器......）。"
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr "'標題標籤' 當您移動鼠標到圖片上面懸停的時候顯示標記說明."
-
-#~ msgid "Click again to reset transformation"
-#~ msgstr "再按一下可重設變換"
-
-#~ msgid "Description"
-#~ msgstr "說明"
-
-#~ msgid "Edit media description"
-#~ msgstr "編輯媒體說明"
-
-#~ msgid "Set shape: Circle"
-#~ msgstr "設定形狀：圓形"
-
-#~ msgid "Set shape: Rounded"
-#~ msgstr "設定形狀：圓角"
-
-#~ msgid "Set shape: Shadow"
-#~ msgstr "設定形狀：陰影"
-
-#~ msgid "Set shape: Thumbnail"
-#~ msgstr "設定形狀：縮圖"
-
-#~ msgid "Tooltip"
-#~ msgstr "工具提示"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "轉換圖片（雙擊可重設）"
-
-#~ msgid "Select font style"
-#~ msgstr "選擇字型樣式"

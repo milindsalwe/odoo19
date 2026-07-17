@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:21+0000\n"
 "PO-Revision-Date: 2026-06-20 01:15+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Romanian <https://translate.odoo.com/projects/odoo-master/"
@@ -28,6 +28,18 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: crm_iap_mine
+#: model:ir.module.module,summary:base.module_crm_iap_mine
+msgid "Generate Leads/Opportunities based on country, industries, size, etc."
+msgstr ""
+"Generați pistele/opportunități pe baza țării, industriei, mărimea, etc."
+
+#. module: crm_iap_mine
+#: model:ir.module.module,shortdesc:base.module_crm_iap_mine
+#: model:ir.ui.menu,name:crm_iap_mine.crm_menu_lead_generation
+msgid "Lead Generation"
+msgstr "Generare Pistă"
 
 #. module: crm_iap_mine
 #. odoo-python
@@ -627,11 +639,6 @@ msgstr "Pistă"
 #: model:ir.model.fields,field_description:crm_iap_mine.field_crm_iap_lead_mining_request__lead_credits
 msgid "Lead Credits"
 msgstr "Credite piste"
-
-#. module: crm_iap_mine
-#: model:ir.ui.menu,name:crm_iap_mine.crm_menu_lead_generation
-msgid "Lead Generation"
-msgstr "Generare Pistă"
 
 #. module: crm_iap_mine
 #: model:ir.model.fields,field_description:crm_iap_mine.field_crm_lead__lead_mining_request_id

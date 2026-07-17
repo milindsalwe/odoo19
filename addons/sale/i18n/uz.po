@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-21 14:53+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/sale/"
@@ -25,6 +25,32 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+#, fuzzy
+msgid "Sales"
+msgstr "Sotishlar"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1855,12 +1881,6 @@ msgstr ""
 #, fuzzy
 msgid "Connect with your software!"
 msgstr "Dasturiy ta'minotingizga ulanish!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-#, fuzzy
-msgid "Connect your software"
-msgstr "Dasturingizni ulang"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4972,18 +4992,6 @@ msgid "Sale orders to cancel"
 msgstr "Bekor qilinishi kerak bo‘lgan sotish buyurtmalari"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#, fuzzy
-msgid "Sales"
-msgstr "Sotishlar"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 #, fuzzy
 msgid "Sales Advance Payment Invoice"
@@ -6829,12 +6837,6 @@ msgid "sale order"
 msgstr "sotish buyurtmasi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-#, fuzzy
-msgid "to create quotes automatically."
-msgstr "avtomatik ravishda takliflar yaratish uchun."
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 #, fuzzy
 msgid "to learn all the ways to connect your software with"
@@ -6845,12 +6847,6 @@ msgstr "dasturiy ta'minotingizni ulashning barcha usullarini o‘rganish uchun"
 #, fuzzy
 msgid "units"
 msgstr "birliklar"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-#, fuzzy
-msgid "with"
-msgstr "bilan"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6892,216 +6888,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#, fuzzy
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Sotuvlar ko‘rinishi</span>"
-
-#, fuzzy
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Hujjatni sotish doirasida mijozlaringiz bilan ulashish imkonini beradi. "
-#~ "Agar bu hujjatni sotish mijozi bilan ulashishni istamasangiz, uni bo‘sh "
-#~ "qoldiring. Taklif haqida: hujjat istalgan vaqtda mijozlarga yuboriladi va "
-#~ "ularga kirish mumkin bo‘ladi. Masalan, bu parametr mahsulot tavsifi "
-#~ "fayllarini ulashish uchun foydali bo‘lishi mumkin.  Buyurtmani "
-#~ "tasdiqlashda: hujjat mijozlarga yuboriladi va ularga kirish mumkin "
-#~ "bo‘ladi. Masalan, bu parametr foydalanuvchi qo‘llanmasi yoki elektron "
-#~ "tijoratda sotib olingan raqamli tarkibni ulashish uchun foydali bo‘lishi "
-#~ "mumkin. Taklif ichida: Hujjat taklif va sotish buyurtmasining PDF faylida "
-#~ "sarlavha sahifalari va taklif jadvali orasiga kiritiladi."
-
-#, fuzzy
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Narxlar ro‘yxati o‘zgardimi"
-
-#, fuzzy
-#~ msgid "Hidden"
-#~ msgstr "Yashirin"
-
-#, fuzzy
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr ""
-#~ "Agar narxlar ro‘yxatini o‘zgartirsangiz, faqat yangi qo‘shilgan "
-#~ "qatorlarga ta'sir qiladi."
-
-#, fuzzy
-#~ msgid "On confirmed order"
-#~ msgstr "Tasdiqlangan buyurtmada"
-
-#, fuzzy
-#~ msgid "On quote"
-#~ msgstr "Narx taklifida"
-
-#, fuzzy
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "Mahsulot narxlari %s narxlar ro‘yxatiga muvofiq qayta hisoblandi."
-
-#, fuzzy
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "Mahsulot narxlari qayta hisoblandi."
-
-#, fuzzy
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Ushbu narxlar ro‘yxati asosida barcha narxlarni qayta hisoblang"
-
-#, fuzzy
-#~ msgid "Sale : Visible at"
-#~ msgstr "Sotish: ko‘rinadi"
-
-#, fuzzy
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "Bu yangi narxlar ro‘yxati asosida barcha mahsulotlarning birlik narxini "
-#~ "yangilaydi."
-
-#, fuzzy
-#~ msgid "Update Prices"
-#~ msgstr "Narxlarni yangilash"
-
-#, fuzzy
-#~ msgid "Online payment"
-#~ msgstr "Onlayn to‘lov"
-
-#, fuzzy
-#~ msgid "Prepayment percentage"
-#~ msgstr "Oldindan to‘lov foizi"
-
-#, fuzzy
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Buyurtmani tasdiqlash uchun mijozdan onlayn to‘lovni so‘rang"
-
-#, fuzzy
-#~ msgid "Add a note"
-#~ msgstr "Izoh qo‘shish"
-
-#, fuzzy
-#~ msgid "Add a product"
-#~ msgstr "Mahsulot qo‘shish"
-
-#, fuzzy
-#~ msgid "Add a section"
-#~ msgstr "Bo‘lim qo‘shish"
-
-#, fuzzy
-#~ msgid "Add note"
-#~ msgstr "Izoh qo‘shish"
-
-#, fuzzy
-#~ msgid "Add product"
-#~ msgstr "Mahsulot qo‘shish"
-
-#, fuzzy
-#~ msgid "Add section"
-#~ msgstr "Bo‘lim qo‘shish"
-
-#, fuzzy
-#~ msgid "Automatic Invoice"
-#~ msgstr "Avtomatik hisob-faktura"
-
-#, fuzzy
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Yetkazib berilganlarni hisoblash"
-
-#, fuzzy
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Buyurtma qilinganlarni hisoblash"
-
-#, fuzzy
-#~ msgid "Online Payments"
-#~ msgstr "Onlayn to‘lovlar"
-
-#, fuzzy
-#~ msgid "Payment Methods"
-#~ msgstr "To‘lov usullari"
-
-#, fuzzy
-#~ msgid "Payment Providers"
-#~ msgstr "To‘lov provayderlari"
-
-#, fuzzy
-#~ msgid "Payment Tokens"
-#~ msgstr "To‘lov tokenlari"
-
-#, fuzzy
-#~ msgid "Payment Transactions"
-#~ msgstr "To‘lov tranzaksiyalari"
-
-#, fuzzy
-#~ msgid "Product Tags"
-#~ msgstr "Mahsulot teglari"
-
-#, fuzzy
-#~ msgid ""
-#~ "Some order lines are missing a product, you need to correct them before "
-#~ "going further."
-#~ msgstr ""
-#~ "Ayrim buyurtma qatorlarida mahsulot ko‘rsatilmagan, davom etishdan oldin "
-#~ "ularni tuzatishingiz kerak."
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "Veb-sayt xabarlari"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "Veb-sayt aloqa tarixi"
-
-#, fuzzy
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Moliyaviy holat o‘zgardimi"
-
-#, fuzzy
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr "Mahsulot soliqlari %s soliq pozitsiyasiga muvofiq qayta hisoblandi."
-
-#, fuzzy
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Ushbu soliq pozitsiyasi asosida barcha soliqlarni qayta hisoblang"
-
-#, fuzzy
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Bu hozirda tanlangan soliq pozitsiyasi asosida barcha soliqlarni "
-#~ "yangilaydi."
-
-#, fuzzy
-#~ msgid "Update Taxes"
-#~ msgstr "Soliqlarni yangilash"
-
-#, fuzzy
-#~ msgid "Communication history"
-#~ msgstr "Aloqa tarixi"
-
-#, fuzzy
-#~ msgid "Generate a Payment Link"
-#~ msgstr "To‘lov havolasini yaratish"
-
-#, fuzzy
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Taklifni yuborilgan deb belgilash"
-
-#, fuzzy
-#~ msgid "Print"
-#~ msgstr "Chop etish"
-
-#, fuzzy
-#~ msgid "Invoicing Journal"
-#~ msgstr "Hisob-kitob jurnali"

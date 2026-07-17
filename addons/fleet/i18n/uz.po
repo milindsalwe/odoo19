@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-22 17:45+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-21 20:01+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/fleet/"
@@ -25,6 +25,60 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: fleet
+#: model:ir.module.module,description:base.module_fleet
+msgid ""
+"\n"
+"Vehicle, leasing, insurances, cost\n"
+"==================================\n"
+"With this module, Odoo helps you managing all your vehicles, the\n"
+"contracts associated to those vehicle as well as services, costs\n"
+"and many other features necessary to the management of your fleet\n"
+"of vehicle(s)\n"
+"\n"
+"Main Features\n"
+"-------------\n"
+"* Add vehicles to your fleet\n"
+"* Manage contracts for vehicles\n"
+"* Reminder when a contract reach its expiration date\n"
+"* Add services, odometer values for all vehicles\n"
+"* Show all costs associated to a vehicle or to a type of service\n"
+"* Analysis graph for costs\n"
+msgstr ""
+"Transport vositasi, ijara, sug‘urta, xarajatlar "
+"==================================\n"
+"\n"
+"Ushbu modul yordamida Odoo sizning barcha transport vositalaringizni, ularga "
+"tegishli shartnomalarni, shuningdek, xizmatlar, xarajatlar va transport "
+"vositalar parkini boshqarish uchun zarur bo‘lgan boshqa ko‘plab "
+"xususiyatlarni samarali boshqarishingizga yordam beradi. Asosiy "
+"xususiyatlar\n"
+"-------------\n"
+"* Parkingizga yangi transport vositalarini qo‘shish\n"
+"* Transport vositalari uchun shartnomalarni boshqarish\n"
+"* Shartnoma muddati tugashidan oldin eslatma berish\n"
+"* Barcha transport vositalari uchun xizmatlar va odometr ko‘rsatkichlarini "
+"kiritish\n"
+"* Transport vositasi yoki xizmat turi bilan bog‘liq barcha xarajatlarni "
+"ko‘rsatish\n"
+"* Xarajatlarni tahlil qilish uchun grafiklar yaratish"
+
+#. module: fleet
+#: model:ir.module.module,shortdesc:base.module_fleet
+#: model:ir.ui.menu,name:fleet.fleet_vehicle_menu
+#: model:ir.ui.menu,name:fleet.fleet_vehicles
+#: model:ir.ui.menu,name:fleet.menu_root
+#: model:res.groups.privilege,name:fleet.res_groups_privilege_fleet
+#: model_terms:ir.ui.view,arch_db:fleet.res_config_settings_view_form
+#, fuzzy
+msgid "Fleet"
+msgstr "Avtoparklar"
+
+#. module: fleet
+#: model:ir.module.module,summary:base.module_fleet
+msgid "Manage your fleet and track car costs"
+msgstr "Avtoparkni boshqarish va avtomobil xarajatlarini kuzatish"
 
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
@@ -39,8 +93,8 @@ msgid ""
 "<span class=\"o_stat_value\">New</span>\n"
 "                                <span class=\"o_stat_text\">Vehicle</span>"
 msgstr ""
-"<span class=\"o_stat_value\">Yangi</span> <span class=\"o_stat_text\">"
-"Transport vositasi</span>"
+"<span class=\"o_stat_value\">Yangi</span> <span "
+"class=\"o_stat_text\">Transport vositasi</span>"
 
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_log_services_view_kanban
@@ -1006,6 +1060,7 @@ msgstr "Amortizatsiya va foizlar"
 
 #. module: fleet
 #: model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__description
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
 #, fuzzy
 msgid "Description"
 msgstr "Tavsif"
@@ -1274,16 +1329,6 @@ msgstr "Birinchi shartnoma sanasi"
 #, fuzzy
 msgid "Fiscality"
 msgstr "Soliq tizimi"
-
-#. module: fleet
-#: model:ir.ui.menu,name:fleet.fleet_vehicle_menu
-#: model:ir.ui.menu,name:fleet.fleet_vehicles
-#: model:ir.ui.menu,name:fleet.menu_root
-#: model:res.groups.privilege,name:fleet.res_groups_privilege_fleet
-#: model_terms:ir.ui.view,arch_db:fleet.res_config_settings_view_form
-#, fuzzy
-msgid "Fleet"
-msgstr "Avtoparklar"
 
 #. module: fleet
 #: model:ir.model,name:fleet.model_fleet_vehicle_cost_report
@@ -1586,7 +1631,8 @@ msgstr "Agar belgilangan bo‘lsa, yangi xabarlar e'tiboringizni talab qiladi"
 #: model:ir.model.fields,help:fleet.field_fleet_vehicle_model__message_has_error
 #, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr "Agar belgilangan bo‘lsa, ba'zi xabarlarda yetkazib berish xatosi mavjud"
+msgstr ""
+"Agar belgilangan bo‘lsa, ba'zi xabarlarda yetkazib berish xatosi mavjud"
 
 #. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_29
@@ -2092,23 +2138,10 @@ msgid "No data for odometer analysis"
 msgstr "Odometr tahlili uchun ma'lumotlar mavjud emas"
 
 #. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-#, fuzzy
-msgid "No plate"
-msgstr "Raqam yo‘q"
-
-#. module: fleet
 #: model:ir.model.fields.selection,name:fleet.selection__fleet_vehicle__service_activity__none
 #, fuzzy
 msgid "None"
 msgstr "Yo‘q"
-
-#. module: fleet
-#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
-#, fuzzy
-msgid "Note"
-msgstr "Eslatma"
 
 #. module: fleet
 #: model:ir.model.fields,field_description:fleet.field_fleet_vehicle_log_services__notes
@@ -2270,8 +2303,8 @@ msgid ""
 msgstr ""
 "Xat yuborishda tanlanadigan ixtiyoriy tarjima tili (ISO kodi). Agar "
 "belgilanmagan bo‘lsa, asosiy hamkorning tili ishlatiladi. Bu odatda tegishli "
-"tilni ta'minlaydigan to‘ldiruvchi ifoda bo‘lishi kerak, masalan {{ "
-"object.partner_id.lang }}."
+"tilni ta'minlaydigan to‘ldiruvchi ifoda bo‘lishi kerak, masalan "
+"{{ object.partner_id.lang }}."
 
 #. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_service_15
@@ -2557,18 +2590,6 @@ msgid "Resurface Rotors"
 msgstr "Rotorlarni silliqlashtirish"
 
 #. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "Review driver change"
-msgstr ""
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "Review driver change of %s and specify End date"
-msgstr ""
-
-#. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_39
 #, fuzzy
 msgid "Rotate Tires"
@@ -2611,13 +2632,6 @@ msgstr ""
 #, fuzzy
 msgid "Send"
 msgstr "Yuborish"
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-#, fuzzy
-msgid "Send Email"
-msgstr "Elektron xat yuborish"
 
 #. module: fleet
 #: model:ir.model,name:fleet.model_fleet_vehicle_send_mail
@@ -2890,13 +2904,6 @@ msgstr ""
 #: model:ir.model.constraint,message:fleet.constraint_fleet_vehicle_unique_license_plate
 msgid "The license plate must be unique"
 msgstr ""
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-#, fuzzy
-msgid "The odometer value cannot be lower than the previous one."
-msgstr "Odometr ko‘rsatkichi avvalgisidan past bo‘lishi mumkin emas."
 
 #. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_43
@@ -3278,9 +3285,10 @@ msgstr "Bajarilgan xizmat bilan bog‘liq boshqa ma'lumotlarni shu yerga yozing.
 
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
-#, fuzzy
-msgid "Write here any other information related to this vehicle"
-msgstr "Ushbu transport vositasiga oid boshqa ma'lumotlarni shu yerga yozing"
+msgid ""
+"Write here any other information related to this vehicle to show in salary "
+"configurator"
+msgstr ""
 
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_send_mail_view_form
@@ -3406,19 +3414,5 @@ msgstr "ushbu transport vositasi uchun odometr yozuvlarini ko‘rsatish"
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
 #, fuzzy
 msgid "show the services logs for this vehicle"
-msgstr "ushbu transport vositasi uchun xizmat ko‘rsatish yozuvlarini ko‘rsatish"
-
-#. module: fleet
-#. odoo-python
-#: code:addons/fleet/models/fleet_vehicle.py:0
-msgid "user_id"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "A trailer hitch is a device attached to a vehicle's chassis for towing "
-#~ "purposes,            such as pulling trailers, boats, or other vehicles."
-#~ msgstr ""
-#~ "Tirkama ilgagi - transport vositasining shassisiga o‘rnatilgan, "
-#~ "tirkamalar, qayiqlar yoki boshqa transport vositalarini tortish uchun "
-#~ "mo‘ljallangan qurilma."
+"ushbu transport vositasi uchun xizmat ko‘rsatish yozuvlarini ko‘rsatish"

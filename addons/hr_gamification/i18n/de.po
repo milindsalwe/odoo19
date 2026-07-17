@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:39+0000\n"
+"POT-Creation-Date: 2026-07-16 14:24+0000\n"
 "PO-Revision-Date: 2026-06-19 04:33+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: German <https://translate.odoo.com/projects/odoo-master/"
@@ -22,6 +22,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: hr_gamification
+#: model:ir.module.module,shortdesc:base.module_hr_gamification
+msgid "HR Gamification"
+msgstr "HR Gamification"
+
+#. module: hr_gamification
+#: model:ir.module.module,description:base.module_hr_gamification
+msgid ""
+"Use the HR resources for the gamification process.\n"
+"\n"
+"The HR officer can now manage challenges and badges.\n"
+"This allow the user to send badges to employees instead of simple users.\n"
+"Badge received are displayed on the user profile.\n"
+msgstr ""
+"Binden Sie ihre Mitarbeiter im Gamification-Prozess ein.\n"
+"\n"
+"Der Personalsachbearbeiter kann nun Herausforderungen und Abzeichen "
+"verwalten.\n"
+"Dies erlaubt es dem Benutzer Abzeichen an Mitarbeiter anstatt nur an "
+"Benutzer zu senden. Erhaltene Abzeichen werden im Benutzerprofil angezeigt.\n"
 
 #. module: hr_gamification
 #: model_terms:ir.actions.act_window,help:hr_gamification.goals_menu_groupby_action2
@@ -288,10 +309,3 @@ msgstr "Sie können sich selbst keine Abzeichen verleihen."
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr "am"
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "Für diesen Mitarbeiter gibt es noch keine Abzeichen.<br/>\n"
-#~ "                                Vergeben Sie das erste Abzeichen!"

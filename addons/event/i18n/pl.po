@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-21 00:17+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Polish <https://translate.odoo.com/projects/odoo-master/event/"
@@ -46,6 +46,47 @@ msgstr ""
 "(n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: event
+#: model:ir.module.module,description:base.module_event
+msgid ""
+"\n"
+"Organization and management of Events.\n"
+"======================================\n"
+"\n"
+"The event module allows you to efficiently organize events and all related "
+"tasks: planning, registration tracking,\n"
+"attendances, etc.\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Manage your Events and Registrations\n"
+"* Use emails to automatically confirm and send acknowledgments for any event "
+"registration\n"
+msgstr ""
+"\n"
+"Organizacja i zarządzanie wydarzeniami.\n"
+"======================================\n"
+"\n"
+"Moduł zdarzeń umożliwia sprawną organizację wydarzeń i wszystkich "
+"powiązanych zadań: planowanie, śledzenie rejestracji,\n"
+"uczestnictwo itp.\n"
+"\n"
+"Kluczowe cechy\n"
+"------------\n"
+"* Zarządzaj swoimi zdarzeniami i rejestracjami\n"
+"* Korzystaj z e-maili, aby automatycznie potwierdzać i wysyłać potwierdzenia "
+"dla każdej rejestracji wydarzenia\n"
+
+#. module: event
+#: model:ir.module.module,shortdesc:base.module_event
+msgid "Events Organization"
+msgstr "Organizacja Wydarzeń"
+
+#. module: event
+#: model:ir.module.module,summary:base.module_event
+msgid "Trainings, Conferences, Meetings, Exhibitions, Registrations"
+msgstr "Szkolenia, Konferencje, Spotkania, Wystawy, Rejestracje"
 
 #. module: event
 #: model:ir.model.fields,field_description:event.field_event_question__event_count
@@ -6691,18 +6732,3 @@ msgstr "jutro"
 #: model:mail.template,subject:event.event_reminder
 msgid "{{ object.event_id.name }}: {{ object.event_date_range }}"
 msgstr "{{ object.event_id.name }}: {{ object.event_date_range }}"
-
-#~ msgid "Continue"
-#~ msgstr "Kontynuuj"
-
-#~ msgid "Edit"
-#~ msgstr "Edytuj"
-
-#~ msgid "Ticket already scanned!"
-#~ msgstr "Bilet już był zeskanowany!"
-
-#~ msgid "Website Messages"
-#~ msgstr "Wiadomości"
-
-#~ msgid "Website communication history"
-#~ msgstr "Historia komunikacji"

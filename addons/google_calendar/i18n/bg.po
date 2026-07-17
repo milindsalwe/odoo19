@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-20 00:02+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Bulgarian <https://translate.odoo.com/projects/odoo-master/"
@@ -29,6 +29,12 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: google_calendar
+#: model:ir.module.module,shortdesc:base.module_google_calendar
+#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
+msgid "Google Calendar"
+msgstr "Календар на Google"
 
 #. module: google_calendar
 #. odoo-python
@@ -220,11 +226,6 @@ msgstr ""
 #, fuzzy
 msgid "Google"
 msgstr "Google"
-
-#. module: google_calendar
-#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
-msgid "Google Calendar"
-msgstr "Календар на Google"
 
 #. module: google_calendar
 #: model:ir.model,name:google_calendar.model_google_calendar_account_reset
@@ -449,9 +450,3 @@ msgstr ""
 msgid ""
 "you don't seem to have permission to modify this event on Google Calendar"
 msgstr ""
-
-#~ msgid "Confirm"
-#~ msgstr "Потвърждение"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Следваща синхронизация"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-11 13:54+0000\n"
+"POT-Creation-Date: 2026-07-16 14:18+0000\n"
 "PO-Revision-Date: 2025-11-18 03:22+0000\n"
 "Last-Translator: \"Junko Augias (juau)\" <juau@odoo.com>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-19/api_doc/"
@@ -19,6 +19,40 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.12.2\n"
+
+#. module: api_doc
+#: model:ir.module.module,description:base.module_api_doc
+msgid ""
+"\n"
+"Odoo Dynamic API Documentation\n"
+"==============================\n"
+"\n"
+"This module provides a dynamic documentation page for developpers at the\n"
+"/doc URL. The documentation is generated using the database to list the\n"
+"models and their fields and methods. It also provides a playground to run\n"
+"the methods over HTTP, with examples in various programming languages.\n"
+msgstr ""
+"\n"
+"Odoo Dynamic API ドキュメント\n"
+"==============================\n"
+"\n"
+"このモジュールは、開発者向けに /doc URL で動的なドキュメントページを提供しま"
+"す。\n"
+"ドキュメントはデータベースを使用して生成され、モデルとそのフィールドやメソッ"
+"ドを一覧表示します。\n"
+"また、HTTP経由でメソッドを実行できるプレイグラウンドを提供し、様々なプログラ"
+"ミング言語での使用例を示します。\n"
+
+#. module: api_doc
+#: model:ir.module.module,shortdesc:base.module_api_doc
+msgid "API Documentation"
+msgstr "APIドキュメント"
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/api_action.js:0
+msgid "API Key Wizard"
+msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -33,15 +67,15 @@ msgstr "添付"
 
 #. module: api_doc
 #. odoo-javascript
-#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
-msgid "Cancel"
-msgstr ""
-
-#. module: api_doc
-#. odoo-javascript
 #: code:addons/api_doc/static/src/components/doc_request.xml:0
 msgid "Copied!"
 msgstr "コピーしました！"
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_model.xml:0
+msgid "Derived from _explanation attribute"
+msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -56,6 +90,12 @@ msgid "Deselect all"
 msgstr "すべての選択を解除"
 
 #. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
+msgid "Discard"
+msgstr ""
+
+#. module: api_doc
 #: model:ir.model.fields,field_description:api_doc.field_ir_attachment__display_name
 msgid "Display Name"
 msgstr "表示名"
@@ -65,18 +105,6 @@ msgstr "表示名"
 #: code:addons/api_doc/static/src/components/doc_request.xml:0
 msgid "Error"
 msgstr "エラー"
-
-#. module: api_doc
-#. odoo-javascript
-#: code:addons/api_doc/static/src/components/doc_model.xml:0
-msgid "Error while loading model"
-msgstr ""
-
-#. module: api_doc
-#. odoo-javascript
-#: code:addons/api_doc/static/src/doc_client.xml:0
-msgid "Error while loading models"
-msgstr ""
 
 #. module: api_doc
 #. odoo-javascript
@@ -96,6 +124,12 @@ msgstr "フィールド"
 #: code:addons/api_doc/static/src/doc_client.xml:0
 msgid "Find anything..."
 msgstr "検索ワードを入力..."
+
+#. module: api_doc
+#. odoo-javascript
+#: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0
+msgid "Generate a new API key here"
+msgstr ""
 
 #. module: api_doc
 #: model:ir.model.fields,field_description:api_doc.field_ir_attachment__id

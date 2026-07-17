@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:40+0000\n"
 "PO-Revision-Date: 2026-06-20 04:50+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
@@ -20,6 +20,25 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale_project
+#: model:ir.module.module,description:base.module_sale_project
+msgid ""
+"\n"
+"Allows to create task from your sales order\n"
+"=============================================\n"
+"This module allows to generate a project/task from sales orders.\n"
+msgstr ""
+
+#. module: sale_project
+#: model:ir.module.module,shortdesc:base.module_sale_project
+msgid "Sales - Project"
+msgstr ""
+
+#. module: sale_project
+#: model:ir.module.module,summary:base.module_sale_project
+msgid "Task Generation from Sales Orders"
+msgstr ""
 
 #. module: sale_project
 #. odoo-python
@@ -985,53 +1004,3 @@ msgstr "delivered_manual"
 #: code:addons/sale_project/models/sale_order.py:0
 msgid "sale_line_id"
 msgstr "sale_line_id"
-
-#~ msgid "Create a customer invoice"
-#~ msgstr "Crear una factura de cliente"
-
-#~ msgid "Create a vendor bill"
-#~ msgstr "Crear una factura de proveedor"
-
-#~ msgid ""
-#~ "Create invoices, register payments and keep track of the discussions with "
-#~ "your customers."
-#~ msgstr ""
-#~ "Crea facturas, registra pagos y lleva el seguimiento de las "
-#~ "conversaciones con tus clientes."
-
-#~ msgid ""
-#~ "Create invoices, register payments and keep track of the discussions with "
-#~ "your vendors."
-#~ msgstr ""
-#~ "Cree facturas, registra pagos y lleve el seguimiento de las "
-#~ "conversaciones con sus proveedores."
-
-#~ msgid "%(name)s's Real Margins"
-#~ msgstr "Márgenes reales de %(name)s"
-
-#~ msgid "Create Sales Order"
-#~ msgstr "Crear orden de venta"
-
-#~ msgid "Real Margin"
-#~ msgstr "Margen real"
-
-#~ msgid "Real Margins"
-#~ msgstr "Márgenes reales"
-
-#~ msgid "Revenues (Time & Material)"
-#~ msgstr "Ingresos (tiempo y material)"
-
-#~ msgid "Timesheets (Fixed Price)"
-#~ msgstr "Registro de horas (precio fijo)"
-
-#~ msgid "Timesheets (Non-Billable)"
-#~ msgstr "Registro de horas (no facturable)"
-
-#~ msgid "Timesheets (Manual) "
-#~ msgstr "Registro de horas (manual)"
-
-#~ msgid "Timesheets (Milestones)"
-#~ msgstr "Registro de horas (objetivos)"
-
-#~ msgid "Timesheets (Time & Materials)"
-#~ msgstr "Registro de horas (tiempo y materiales)"

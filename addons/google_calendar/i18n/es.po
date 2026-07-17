@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:23+0000\n"
 "PO-Revision-Date: 2026-06-20 05:05+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish <https://translate.odoo.com/projects/odoo-master/"
@@ -22,6 +22,12 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: google_calendar
+#: model:ir.module.module,shortdesc:base.module_google_calendar
+#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
+msgid "Google Calendar"
+msgstr "Google Calendar"
 
 #. module: google_calendar
 #. odoo-python
@@ -214,11 +220,6 @@ msgstr "Regla de recurrencia de evento"
 #: code:addons/google_calendar/static/src/views/google_calendar/google_calendar_controller.xml:0
 msgid "Google"
 msgstr "Google"
-
-#. module: google_calendar
-#: model_terms:ir.ui.view,arch_db:google_calendar.view_users_form
-msgid "Google Calendar"
-msgstr "Google Calendar"
 
 #. module: google_calendar
 #: model:ir.model,name:google_calendar.model_google_calendar_account_reset
@@ -445,33 +446,3 @@ msgid ""
 "you don't seem to have permission to modify this event on Google Calendar"
 msgstr ""
 "parece que no tiene permiso para modificar este evento en Google Calendar"
-
-#~ msgid "Confirm"
-#~ msgstr "Confirmar"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Eliminar de Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Eliminar de ambos"
-
-#~ msgid "Delete from the current Google Calendar account"
-#~ msgstr "Eliminar de la cuenta actual de Google Calendar"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Déjelos intactos"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Siguiente sincronización"
-
-#~ msgid "Reset Google Calendar Account"
-#~ msgstr "Restablecer cuenta de Google Calendar"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Sincronizar todos los eventos existentes"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Sincronizar únicamente los eventos nuevos"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Eventos existentes del usuario"

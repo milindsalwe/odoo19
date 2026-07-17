@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:35+0000\n"
 "PO-Revision-Date: 2026-06-21 07:23+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Romanian <https://translate.odoo.com/projects/odoo-master/"
@@ -28,6 +28,35 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: product
+#: model:ir.module.module,description:base.module_product
+msgid ""
+"\n"
+"This is the base module for managing products and pricelists in Odoo.\n"
+"========================================================================\n"
+"\n"
+"Products support variants, different pricing methods, vendors information,\n"
+"make to stock/order, different units of measure, packaging and properties.\n"
+"\n"
+"Pricelists support:\n"
+"-------------------\n"
+"    * Multiple-level of discount (by product, category, quantities)\n"
+"    * Compute price based on different criteria:\n"
+"        * Other pricelist\n"
+"        * Cost price\n"
+"        * List price\n"
+"        * Vendor price\n"
+"\n"
+"Pricelists preferences by product and/or partners.\n"
+"\n"
+"Print product labels with barcode.\n"
+msgstr ""
+
+#. module: product
+#: model:ir.module.module,shortdesc:base.module_product
+msgid "Products & Pricelists"
+msgstr ""
 
 #. module: product
 #: model:ir.model.fields,field_description:product.field_product_pricelist_item__product_variant_count
@@ -5526,33 +5555,3 @@ msgstr "la"
 #: code:addons/product/static/src/js/pricelist_report/product_pricelist_report.xml:0
 msgid "xlsx"
 msgstr "xlsx"
-
-#~ msgid "Attached To"
-#~ msgstr "Atașat la"
-
-#~ msgid "Creation"
-#~ msgstr "Creare"
-
-#~ msgid "Document"
-#~ msgstr "Document"
-
-#~ msgid "History"
-#~ msgstr "Istoric"
-
-#~ msgid "Image is a link"
-#~ msgstr "Imaginea este un link"
-
-#~ msgid "on"
-#~ msgstr "pe"
-
-#~ msgid "<strong>Qty: </strong>"
-#~ msgstr "<strong>Cant: </strong>"
-
-#~ msgid "Eco-friendly Wooden Chair"
-#~ msgstr "Scaun din lemn ecologic"
-
-#~ msgid "Package Type A"
-#~ msgstr "Tip ambalaj A"
-
-#~ msgid "Price:"
-#~ msgstr "Preț:"

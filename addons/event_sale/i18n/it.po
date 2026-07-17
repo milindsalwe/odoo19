@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:22+0000\n"
 "PO-Revision-Date: 2026-06-21 06:31+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Italian <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,49 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: event_sale
+#: model:ir.module.module,description:base.module_event_sale
+msgid ""
+"\n"
+"Creating registration with sales orders.\n"
+"========================================\n"
+"\n"
+"This module allows you to automate and connect your registration creation "
+"with\n"
+"your main sale flow and therefore, to enable the invoicing feature of "
+"registrations.\n"
+"\n"
+"It defines a new kind of service products that offers you the possibility "
+"to\n"
+"choose an event category associated with it. When you encode a sales order "
+"for\n"
+"that product, you will be able to choose an existing event of that category "
+"and\n"
+"when you confirm your sales order it will automatically create a "
+"registration for\n"
+"this event.\n"
+msgstr ""
+"\n"
+"Creazione di iscrizioni con gli ordini di vendita.\n"
+"========================================\n"
+"\n"
+"Questo modulo consente di automatizzare e collegare il processo di creazione "
+"delle iscrizioni al\n"
+"processo di vendita e quindi di attivare la funzionalità di fatturazione "
+"delle iscrizioni.\n"
+"\n"
+"Definisce un nuovo tipo di prodotti servizio con la possibilità di \n"
+"associare una categoria evento. Quando si crea un ordine di vendita per\n"
+"questo prodotto, si ha la possibilità di scegliere un evento di questa "
+"categoria e\n"
+"quando l'ordine di vendita sarà confermato, l'iscrizione a questo evento "
+"sarà automaticamente creata.\n"
+
+#. module: event_sale
+#: model:ir.module.module,shortdesc:base.module_event_sale
+msgid "Events Sales"
+msgstr "Vendite eventi"
 
 #. module: event_sale
 #: model_terms:ir.ui.view,arch_db:event_sale.event_registration_change_exception
@@ -362,8 +405,8 @@ msgstr ""
 #: code:addons/event_sale/wizard/event_configurator.py:0
 msgid "Invalid ticket choice \"%(ticket_name)s\" for event \"%(event_name)s\"."
 msgstr ""
-"Scelta biglietto non valida \"%(ticket_name)s\" per l'evento \"%(event_name)"
-"s\"."
+"Scelta biglietto non valida \"%(ticket_name)s\" per l'evento \"%"
+"(event_name)s\"."
 
 #. module: event_sale
 #: model:ir.model.fields,field_description:event_sale.field_event_sale_report__invoice_partner_id
@@ -686,8 +729,8 @@ msgstr "Prossimi/In corso"
 #: model_terms:ir.ui.view,arch_db:event_sale.event_configurator_view_form
 msgid "We could not find a matching event ticket for this product. <br/>"
 msgstr ""
-"Non è stato possibile trovare un biglietto evento corrispondente al "
-"prodotto.<br/>"
+"Non è stato possibile trovare un biglietto evento corrispondente al prodotto."
+"<br/>"
 
 #. module: event_sale
 #: model_terms:ir.ui.view,arch_db:event_sale.event_registration_change_exception

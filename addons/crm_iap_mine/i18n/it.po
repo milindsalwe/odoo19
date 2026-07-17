@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-07 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:21+0000\n"
 "PO-Revision-Date: 2026-06-21 18:50+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Italian <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,18 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: crm_iap_mine
+#: model:ir.module.module,summary:base.module_crm_iap_mine
+msgid "Generate Leads/Opportunities based on country, industries, size, etc."
+msgstr ""
+"Genera lead/opportunità in base alla nazione, settore, dimensione ecc..."
+
+#. module: crm_iap_mine
+#: model:ir.module.module,shortdesc:base.module_crm_iap_mine
+#: model:ir.ui.menu,name:crm_iap_mine.crm_menu_lead_generation
+msgid "Lead Generation"
+msgstr "Generazione lead"
 
 #. module: crm_iap_mine
 #. odoo-python
@@ -54,10 +66,10 @@ msgid ""
 msgstr ""
 "<div style=\"margin: 0px; padding: 0px;\">\n"
 "    <p>Buongiorno,</p>\n"
-"   <p> i crediti del conto IAP per la generazione di contatti sono "
-"terminati.<br/>\n"
-"    Il conto può essere ricaricato dalle impostazioni dell'applicazione "
-"CRM.<br/></p>\n"
+"   <p> i crediti del conto IAP per la generazione di contatti sono terminati."
+"<br/>\n"
+"    Il conto può essere ricaricato dalle impostazioni dell'applicazione CRM."
+"<br/></p>\n"
 "   <p> Cordiali saluti,</p>\n"
 "    <p>Odoo S.A.</p>\n"
 "</div>"
@@ -473,7 +485,8 @@ msgstr "Genera lead"
 #. odoo-python
 #: code:addons/crm_iap_mine/models/crm_iap_lead_mining_request.py:0
 msgid "Generate new leads based on their country, industry, size, etc."
-msgstr "Genera nuovi lead in base alla loro nazione, settore, dimensione ecc..."
+msgstr ""
+"Genera nuovi lead in base alla loro nazione, settore, dimensione ecc..."
 
 #. module: crm_iap_mine
 #: model:ir.model.fields,field_description:crm_iap_mine.field_crm_iap_lead_mining_request__lead_ids
@@ -633,11 +646,6 @@ msgid "Lead Credits"
 msgstr "Crediti lead"
 
 #. module: crm_iap_mine
-#: model:ir.ui.menu,name:crm_iap_mine.crm_menu_lead_generation
-msgid "Lead Generation"
-msgstr "Generazione lead"
-
-#. module: crm_iap_mine
 #: model:ir.model.fields,field_description:crm_iap_mine.field_crm_lead__lead_mining_request_id
 #: model_terms:ir.ui.view,arch_db:crm_iap_mine.crm_iap_lead_mining_request_view_search
 msgid "Lead Mining Request"
@@ -680,8 +688,8 @@ msgstr ""
 #: code:addons/crm_iap_mine/static/src/js/tours/crm_iap_lead.js:0
 msgid "Looking for more opportunities?<br>Try the <b>Lead Generation</b> tool."
 msgstr ""
-"Sei alla ricerca di nuove opportunità? <br> Prova lo strumento di <b>"
-"Generazione di lead</b>."
+"Sei alla ricerca di nuove opportunità? <br> Prova lo strumento di "
+"<b>Generazione di lead</b>."
 
 #. module: crm_iap_mine
 #: model:crm.iap.lead.industry,name:crm_iap_mine.crm_iap_mine_industry_35

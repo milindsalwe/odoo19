@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-22 00:49+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Azerbaijani <https://translate.odoo.com/projects/odoo-master/"
@@ -23,6 +23,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Satışlar"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1709,11 +1734,6 @@ msgstr ""
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
-msgstr ""
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
 msgstr ""
 
 #. module: sale
@@ -4437,17 +4457,6 @@ msgid "Sale orders to cancel"
 msgstr "Ləğv olunmalı Satış sifarişləri"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Satışlar"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Satış üçün əvvəlcədən ödəmə fakturası"
@@ -6060,11 +6069,6 @@ msgid "sale order"
 msgstr "satış sifarişi"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr ""
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr ""
@@ -6073,11 +6077,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "vahidlər"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "ilə"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6117,168 +6116,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Satış görünümlüyü</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Sənədi satış çərçivəsində müştərilərinizlə paylaşmağa imkan verir.\n"
-#~ "Bu sənədi satış müştərisi ilə bölüşmək istəmirsinizsə, onu boş qoyun.\n"
-#~ "Sitat üzrə: sənəd istənilən vaxt müştərilərə göndəriləcək və müştərilər "
-#~ "tərəfindən əlçatan olacaq.\n"
-#~ "məs. bu seçim Məhsul təsviri fayllarını paylaşmaq üçün faydalı ola "
-#~ "bilər.\n"
-#~ "Sifariş təsdiqləndikdə: sənəd müştərilərə göndəriləcək və müştərilər "
-#~ "tərəfindən əlçatan olacaq.\n"
-#~ "məs. bu seçim İstifadəçi Təlimatını və ya e-ticarətdən alınmış rəqəmsal "
-#~ "məzmunu paylaşmaq üçün faydalı ola bilər. \n"
-#~ "Daxili təklif: Sənəd başlıq səhifələri və qiymət cədvəli arasında təklif "
-#~ "və satış sifarişinin pdf-ə daxil ediləcək. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Qiymət Siyahısı Dəyişib"
-
-#~ msgid "Hidden"
-#~ msgstr "Gizli"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr ""
-#~ "Qiymət siyahısını dəyişdirsəniz, yalnız yeni əlavə edilmiş xətlər "
-#~ "təsirlənəcək."
-
-#~ msgid "On confirmed order"
-#~ msgstr "Təsdiqlənmiş sifarişlə"
-
-#~ msgid "On quote"
-#~ msgstr "Təkif üzrə"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr ""
-#~ "Məhsul qiymətləri %s qiymət siyahısına uyğun olaraq yenidən hesablanıb."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "Məhsulların qiymətləri yenidən hesablanıb."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Bu qiymət siyahısı əsasında bütün qiymətləri yenidən hesablayın"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Satılır: Görünür"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "Bu, yeni qiymət siyahısı əsasında bütün məhsulların vahid qiymətini "
-#~ "yeniləyəcək."
-
-#~ msgid "Update Prices"
-#~ msgstr "Qiymətləri Yeniləyin"
-
-#~ msgid "Online payment"
-#~ msgstr "Onlayn ödəniş"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "İlkin ödəniş faizi"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Sifarişi təsdiqləmək üçün müştəridən onlayn ödəniş tələb edin."
-
-#~ msgid "Add a note"
-#~ msgstr "Yeni qeyd əlavə edin"
-
-#~ msgid "Add a product"
-#~ msgstr "Məhsul əlavə et"
-
-#~ msgid "Add a section"
-#~ msgstr "Bölmə əlavə et"
-
-#~ msgid "Add note"
-#~ msgstr "Qeydlər əlavə edin"
-
-#~ msgid "Add product"
-#~ msgstr "Məhsul əlavə edin"
-
-#~ msgid "Add section"
-#~ msgstr "Bölmə əlavə edin"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Avtomatik faktura"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Çatdırılanı faktura"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Sifariş olunan faktura"
-
-#~ msgid "Online Payments"
-#~ msgstr "Onlayn ödənişlər"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Ödəniş Üsulları"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Ödəniş Provayderləri"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Ödəniş Tokenləri"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Ödəniş Əməliyyatları"
-
-#~ msgid "Product Tags"
-#~ msgstr "Məhsul Etiketləri"
-
-#~ msgid "Website Messages"
-#~ msgstr "Veb sayt Mesajları"
-
-#~ msgid "Website communication history"
-#~ msgstr "Veb saytın kommunikasiya tarixçəsi"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Fiskal Mövqeyi Dəyişdi"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr ""
-#~ "Məhsul vergiləri %s fiskal mövqeyinə uyğun olaraq yenidən hesablanıb."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Bu fiskal mövqeyə əsasən bütün vergiləri yenidən hesablayın"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Bu, hazırda seçilmiş fiskal mövqeyə əsasən bütün vergiləri yeniləyəcək."
-
-#~ msgid "Update Taxes"
-#~ msgstr "Vergiləri yeniləyin"
-
-#~ msgid "Communication history"
-#~ msgstr "Kommunikasiya tarixçəsi"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Ödəniş Linki yaradın"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Təklifi Göndərilmiş et"
-
-#~ msgid "Print"
-#~ msgstr "Çap edin"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Faktura jurnalı"

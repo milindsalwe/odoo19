@@ -43,7 +43,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-20 23:20+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Finnish <https://translate.odoo.com/projects/odoo-master/web/"
@@ -54,6 +54,21 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: web
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+
+#. module: web
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -835,12 +850,6 @@ msgstr "Kaikki"
 #: code:addons/web/static/src/webclient/navbar/navbar.xml:0
 msgid "All Apps"
 msgstr "Kaikki sovellukset"
-
-#. module: web
-#. odoo-javascript
-#: code:addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.js:0
-msgid "All day"
-msgstr "Koko päivä"
 
 #. module: web
 #. odoo-javascript
@@ -27395,87 +27404,3 @@ msgstr ""
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "空"
 msgstr ""
-
-#~ msgid "Memory limit (in bytes)"
-#~ msgstr "Muistiraja (tavua)"
-
-#~ msgid "Memory profile"
-#~ msgstr "Muistiprofiili"
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Verotunniste. Tässä olevat arvot validoidaan maamuodon perusteella. Voit "
-#~ "käyttää '/'-merkkiä osoittaaksesi, että kumppani ei ole verovelvollinen."
-
-#~ msgid "Custom"
-#~ msgstr "Räätälöi"
-
-#~ msgid "Hue"
-#~ msgstr "Sävy"
-
-#~ msgid "Kanban: no action for type: %(type)s"
-#~ msgstr "Kanban: ei toimintoa tyypille: %(type)s"
-
-#~ msgid "Model Record Rules"
-#~ msgstr "Mallirekisterisäännöt"
-
-#~ msgid "Opacity"
-#~ msgstr "Läpinäkyvyys"
-
-#~ msgid "Record Rules"
-#~ msgstr "Tietuesäännöt"
-
-#~ msgid "Reset"
-#~ msgstr "Palauta"
-
-#~ msgid "Saturation and brightness color picker."
-#~ msgstr "Kylläisyyden ja kirkkauden värivalitsin."
-
-#~ msgid "Saturation: %(saturationLvl)s %. Brightness: %(brightnessLvl)s %"
-#~ msgstr "Kylläisyys:%(saturationLvl)s%. Kirkkaus:%(brightnessLvl)s%"
-
-#~ msgid "Solid"
-#~ msgstr "Kiinteä"
-
-#~ msgid ""
-#~ "Use up and down arrow keys to adapt the brightness. Use left and right "
-#~ "arrow keys to adapt the saturation. Press the Control or Command key at "
-#~ "the same time to have finer control."
-#~ msgstr ""
-#~ "Säädä kirkkautta ylös- ja alas-nuolinäppäimillä. Säädä kylläisyyttä vasen–"
-#~ "oikea-nuolinäppäimillä. Painamalla Ctrl- tai Command-näppäintä "
-#~ "samanaikaisesti voit tehdä hienosäätöjä."
-
-#~ msgid "hex"
-#~ msgstr "hex"
-
-#~ msgid "Autosave"
-#~ msgstr "Automaattinen tallennus"
-
-#~ msgid ""
-#~ "If checked, the record will be saved immediately when the field is "
-#~ "modified."
-#~ msgstr "Jos valittu, tietue tallennetaan heti, kun kenttää muokataan."
-
-#~ msgid "Invalid data"
-#~ msgstr "Virheellistä dataa"
-
-#~ msgid "No settings found"
-#~ msgstr "Asetuksia ei löytynyt"
-
-#~ msgid ""
-#~ "Pie chart cannot mix positive and negative numbers. Try to change your "
-#~ "domain to only display positive results"
-#~ msgstr ""
-#~ "Ympyrädiagrammi ei pysty sekoittamaan positiivisia ja negatiivisia "
-#~ "arvoja. Yritä muuttaa hakukriteereitäsi jotta esitetään ainoastaan "
-#~ "positiivisia arvoja"
-
-#~ msgid "Try searching for another keyword"
-#~ msgstr "Kokeile hakea toisella avainsanalla"
-
-#~ msgid "props.placeholder"
-#~ msgstr "props.placeholder"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~15.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:28+0000\n"
 "PO-Revision-Date: 2026-06-21 14:29+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Thai <https://translate.odoo.com/projects/odoo-master/"
@@ -25,6 +25,21 @@ msgstr ""
 "X-Generator: Weblate 2026.6.1\n"
 
 #. module: mass_mailing_sale
+#: model:ir.module.module,summary:base.module_mass_mailing_sale
+msgid "Add sale order UTM info on mass mailing"
+msgstr "เพิ่มข้อมูล UTM ของใบสั่งขายในการส่งจดหมายกลุ่ม"
+
+#. module: mass_mailing_sale
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_sale
+msgid "Mass mailing on sale orders"
+msgstr "การส่งจดหมายจำนวนมาก"
+
+#. module: mass_mailing_sale
+#: model:ir.module.module,description:base.module_mass_mailing_sale
+msgid "UTM and mass mailing on sale orders"
+msgstr "UTM และการส่งจดหมายกลุ่มตามคำสั่งซื้อขาย"
+
+#. module: mass_mailing_sale
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_aside
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_card
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_columns
@@ -33,8 +48,8 @@ msgid ""
 "<font style=\"color: rgb(108, 117, 125)\">Click on this block, then select "
 "products using the panel on the right.</font>"
 msgstr ""
-"<font style=\"color: rgb(108, 117, 125)\">คลิกที่บล็อกนี้ จากนั้นเลือกสินค้าโดยใช้แผงควบคุ"
-"มทางด้านขวา</font>"
+"<font style=\"color: rgb(108, 117, 125)\">คลิกที่บล็อกนี้ "
+"จากนั้นเลือกสินค้าโดยใช้แผงควบคุมทางด้านขวา</font>"
 
 #. module: mass_mailing_sale
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_aside
@@ -59,8 +74,8 @@ msgstr ""
 "<strong>$20</strong>\n"
 "                                        <span class=\"h4-fs\">\n"
 "                                            <s>\n"
-"                                                <font style=\"color: rgb"
-"(108, 117, 125)\">$25</font>\n"
+"                                                <font style=\"color: "
+"rgb(108, 117, 125)\">$25</font>\n"
 "                                            </s>\n"
 "                                        </span>"
 
@@ -212,8 +227,8 @@ msgid ""
 "Quotations will appear here once your customers add products to their Carts "
 "or when your sales reps assign this mailing."
 msgstr ""
-"ใบเสนอราคาจะแสดงขึ้นที่นี่ เมื่อลูกค้าของคุณเพิ่มสินค้าลงในตะกร้าสินค้าหรือเมื่อตัวแทนฝ่ายขายของคุณมอ"
-"บหมายการจัดส่งทางไปรษณีย์นี้"
+"ใบเสนอราคาจะแสดงขึ้นที่นี่ "
+"เมื่อลูกค้าของคุณเพิ่มสินค้าลงในตะกร้าสินค้าหรือเมื่อตัวแทนฝ่ายขายของคุณมอบหมายการจัดส่งทางไปรษณีย์นี้"
 
 #. module: mass_mailing_sale
 #: model:ir.model.fields.selection,name:mass_mailing_sale.selection__utm_campaign__ab_testing_winner_selection__sale_invoiced_amount

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:43+0000\n"
 "PO-Revision-Date: 2026-06-20 00:15+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://translate.odoo.com/projects/odoo-master/web/"
@@ -23,6 +23,21 @@ msgstr ""
 "n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: web
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+
+#. module: web
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr ""
 
 #. module: web
 #. odoo-javascript
@@ -803,12 +818,6 @@ msgstr "Все"
 #: code:addons/web/static/src/webclient/navbar/navbar.xml:0
 msgid "All Apps"
 msgstr "Все приложения"
-
-#. module: web
-#. odoo-javascript
-#: code:addons/web/static/src/views/calendar/calendar_common/calendar_common_popover.js:0
-msgid "All day"
-msgstr "Весь день"
 
 #. module: web
 #. odoo-javascript
@@ -27326,59 +27335,3 @@ msgstr ""
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "空"
 msgstr ""
-
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Идентификационный номер налогоплательщика. Значения будут проверены в "
-#~ "соответствии с форматом страны. Используйте '/', чтобы указать, что "
-#~ "партнер не облагается налогом."
-
-#~ msgid "Custom"
-#~ msgstr "Пользовательский"
-
-#~ msgid "Hue"
-#~ msgstr "Оттенок"
-
-#~ msgid "Kanban: no action for type: %(type)s"
-#~ msgstr "Канбан: нет действия для типа: %(type)s"
-
-#~ msgid "Model Record Rules"
-#~ msgstr "Правила записи модели"
-
-#~ msgid "Record Rules"
-#~ msgstr "Правила записи"
-
-#~ msgid "Reset"
-#~ msgstr "Сбросить"
-
-#~ msgid "Solid"
-#~ msgstr "Сплошная"
-
-#~ msgid "hex"
-#~ msgstr "шестнадцатеричный"
-
-#~ msgid "Autosave"
-#~ msgstr "Автосохранение"
-
-#~ msgid ""
-#~ "If checked, the record will be saved immediately when the field is "
-#~ "modified."
-#~ msgstr ""
-#~ "Если отмечено, запись будет сохранена немедленно при изменении поля."
-
-#~ msgid "Invalid data"
-#~ msgstr "Недопустимые данные"
-
-#~ msgid ""
-#~ "Pie chart cannot mix positive and negative numbers. Try to change your "
-#~ "domain to only display positive results"
-#~ msgstr ""
-#~ "Круговая диаграмма не может одновременно отображать положительные и "
-#~ "отрицательные числа. Попробуйте изменить диапазон данных так, чтобы "
-#~ "показывались только положительные значения"
-
-#~ msgid "props.placeholder"
-#~ msgstr "props.placeholder"

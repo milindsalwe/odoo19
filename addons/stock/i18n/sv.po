@@ -27,7 +27,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:42+0000\n"
 "PO-Revision-Date: 2026-06-21 14:42+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Swedish <https://translate.odoo.com/projects/odoo-master/"
@@ -38,6 +38,27 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: stock
+#: model:ir.actions.server,name:stock.action_view_inventory_tree
+#: model:ir.actions.server,name:stock.action_view_quants
+#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
+#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
+#: model:ir.module.module,shortdesc:base.module_stock
+#: model:ir.ui.menu,name:stock.menu_stock_root
+#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
+#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:stock.view_move_search
+#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
+#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
+#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
+msgid "Inventory"
+msgstr "Lager"
+
+#. module: stock
+#: model:ir.module.module,summary:base.module_stock
+msgid "Manage your stock and logistics activities"
+msgstr ""
 
 #. module: stock
 #. odoo-python
@@ -4475,21 +4496,6 @@ msgstr "Ogiltig regelkonfiguration, följande regel orsakar en ändlös loop: %s
 #: model:ir.model.fields,field_description:stock.field_stock_quant__inventory_quantity_auto_apply
 msgid "Inventoried Quantity"
 msgstr "Inventerad kvantitet"
-
-#. module: stock
-#: model:ir.actions.server,name:stock.action_view_inventory_tree
-#: model:ir.actions.server,name:stock.action_view_quants
-#: model:ir.model.fields,field_description:stock.field_stock_move__is_inventory
-#: model:ir.model.fields,field_description:stock.field_stock_move_line__is_inventory
-#: model:ir.ui.menu,name:stock.menu_stock_root
-#: model:res.groups.privilege,name:stock.res_groups_privilege_inventory
-#: model_terms:ir.ui.view,arch_db:stock.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:stock.view_move_search
-#: model_terms:ir.ui.view,arch_db:stock.view_partner_stock_form
-#: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
-#: model_terms:ir.ui.view,arch_db:stock.view_stock_quant_pivot
-msgid "Inventory"
-msgstr "Lager"
 
 #. module: stock
 #. odoo-python
@@ -11635,233 +11641,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} Leveransorder (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Välj ditt datum"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Plats Streckkod"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Produktkatalog Mixin"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Historik över lagerkvantitet"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAMN"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUKT_DISPLAY_NAMN"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Demo Display Namn"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "System för hantering av sändningar"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Förväntad leverans:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Om denna kryssruta är markerad kommer Odoo automatiskt att visa "
-#~ "mottagningsrapporten (om det finns flyttar att fördela till) vid "
-#~ "validering."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Ingen %s vald eller en leveransorder vald"
-
-#~ msgid "Print Label"
-#~ msgstr "Skriv ut etikett"
-
-#~ msgid "Reason"
-#~ msgstr "Anledning"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Visa mottagningsrapport vid validering"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Rapport om mottagande av aktier"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Denna rapport kan inte användas för done och not done %s på samma gång"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Transporthantering: organisera förpackningar i din flotta eller "
-#~ "transportörer."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Använd mottagningsrapport"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Alla produkter kunde inte reserveras. "
-#~ "Klicka på knappen \"Kontrollera tillgänglighet\" för att försöka "
-#~ "reservera produkter."
-
-#~ msgid "Check Availability"
-#~ msgstr "Kontrollera tillgänglighet"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Klicka eller tryck på Enter för att lägga till en beskrivning"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Beräkna leveranskostnad och skicka med DHL"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Beräkna fraktkostnader och skicka med DHL<br/>\n"
-#~ "                                    <strong>(Gå till Hem > Appar för att "
-#~ "installera.)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Beräkna fraktkostnad och skicka med Easypost"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Beräkna leveranskostnad och skicka med FedEx"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Beräkna leveranskostnad och skicka med Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Beräkna fraktkostnader och skicka med Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Beräkna fraktkostnader och skicka med Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Beräkna leveranskostnad och skicka med UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Beräkna leveranskostnad och skicka med USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Beräkna leveranskostnad och skicka med bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express kontakt"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Standard Returnamn"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demoadress och namn"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Anslutning för Easypost"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Anslutning för FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Generera serier/lotter"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Importera serier/partier"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Ingenting att att kontrollera tillgängligheten för."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Vänligen lägg detta dokument i ditt returpaket.<br/>\n"
-#~ "                                Ditt paket måste skickas till den här "
-#~ "adressen:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud Connector"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Fraktkopplingar"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Anslutning för skeppsrobotar"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit Anslutning"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Tekniskt fält använt för att beräkna om knappen \"Kontrollera "
-#~ "tillgänglighet\" borde visas."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS Connector"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS Connector"
-
-#~ msgid "Website Messages"
-#~ msgstr "Webbplatsmeddelanden"
-
-#~ msgid "Website communication history"
-#~ msgstr "Webbplatsens kommunikationshistorik"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost-anslutning"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo parti/SN"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo produkt"
-
-#~ msgid "Final Location"
-#~ msgstr "Slutlig placering"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Verksamheten för produkterna till den mellanliggande platsen, men denna "
-#~ "verksamhet är en del av en kedja av verksamheter som är inriktade på den "
-#~ "slutliga platsen."
-
-#~ msgid "On hand:"
-#~ msgstr "I lager:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Verkligt antal"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-18 22:33+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Danish <https://translate.odoo.com/projects/odoo-master/sale/"
@@ -25,6 +25,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Salg"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1718,11 +1743,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "Opret forbindelse til din software!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr "Opret forbindelse med software"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4441,17 +4461,6 @@ msgid "Sale orders to cancel"
 msgstr "Salgsordrer til annullering"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Salg"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Salgsfaktura på forudbetaling"
@@ -6059,11 +6068,6 @@ msgid "sale order"
 msgstr "salgsordre"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr "for at oprette tilbud automatisk."
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr "for at lære om alle muligheder for at integrere din software med"
@@ -6072,11 +6076,6 @@ msgstr "for at lære om alle muligheder for at integrere din software med"
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "enheder"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "med"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6116,172 +6115,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Salgssynlighed</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Gør det muligt at dele dokumentet med dine kunder i forbindelse med et "
-#~ "salg.\n"
-#~ "Lad feltet stå tomt, hvis du ikke ønsker at dele dokumentet med kunden.\n"
-#~ "På tilbud: Dokumentet bliver sendt til kunden og vil være tilgængeligt "
-#~ "for dem til enhver tid.\n"
-#~ "Eksempel: Denne mulighed er nyttig til at dele produktbeskrivelsesfiler.\n"
-#~ "På ordrebekræftelse: Dokumentet sendes til kunden og er tilgængeligt for "
-#~ "dem.\n"
-#~ "Eksempel: Her kan det være praktisk at dele brugervejledninger eller "
-#~ "digitalt indhold købt via e-handel.\n"
-#~ "På tilbuddet: Dokumentet indsættes i tilbuds-PDF’en mellem sidehovedet og "
-#~ "tilbudstabellen, både i tilbuddet og på salgsordren. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Har prisliste ændret"
-
-#~ msgid "Hidden"
-#~ msgstr "Skjult"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr "Hvis du redigerer prislisten, påvirker det kun nye linjer."
-
-#~ msgid "On confirmed order"
-#~ msgstr "På bekræftet ordre"
-
-#~ msgid "On quote"
-#~ msgstr "På tilbud"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "Produktpriser er blevet genberegnet ud fra prislisten %s."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "Produktpriserne er blevet genberegnet."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Genberegn alle priser baseret på denne prisliste"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Salg: Synlig hos"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "Dette opdaterer enhedsprisen på alle produkter ud fra den nye prisliste."
-
-#~ msgid "Update Prices"
-#~ msgstr "Opdatér priser"
-
-#~ msgid "Online payment"
-#~ msgstr "Online betaling"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Forudbetalingsprocent"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Anmod kunden om en onlinebetaling for at bekræfte ordren."
-
-#~ msgid "Add a note"
-#~ msgstr "Tilføj et notat"
-
-#~ msgid "Add a product"
-#~ msgstr "Tilføj et produkt"
-
-#~ msgid "Add a section"
-#~ msgstr "Tilføj en sektion"
-
-#~ msgid "Add note"
-#~ msgstr "Tilføj note"
-
-#~ msgid "Add product"
-#~ msgstr "Tilføj produkt"
-
-#~ msgid "Add section"
-#~ msgstr "Tilføj sektion"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Automatisk faktura"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Fakturér leverede varer/services"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Fakturér bestilte varer/services"
-
-#~ msgid "Online Payments"
-#~ msgstr "Online betalinger"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Betalingsformer"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Betalingsudbydere"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Betalingstokens"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Betalingstransaktioner"
-
-#~ msgid "Product Tags"
-#~ msgstr "Produkt-tags"
-
-#~ msgid ""
-#~ "Some order lines are missing a product, you need to correct them before "
-#~ "going further."
-#~ msgstr ""
-#~ "Der mangler produkter på nogle ordrelinjer. Korrigér dem, inden du "
-#~ "fortsætter."
-
-#~ msgid "Website Messages"
-#~ msgstr "Beskeder fra hjemmesiden"
-
-#~ msgid "Website communication history"
-#~ msgstr "Hjemmesidens kommunikationshistorik"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Har skatteposition ændret"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr ""
-#~ "Momsen på produktet er blevet justeret i henhold til skattepositionerne "
-#~ "%s."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Genberegn al moms baseret på denne skatteposition"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr ""
-#~ "Dette vil opdatere al moms ud fra den aktuelt valgte skatteposition."
-
-#~ msgid "Update Taxes"
-#~ msgstr "Opdatér moms"
-
-#~ msgid "Communication history"
-#~ msgstr "Kommunikationshistorik"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Generér et betalingslink"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Markér tilbud som sendt"
-
-#~ msgid "Print"
-#~ msgstr "Udskriv"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Faktureringsjournal"

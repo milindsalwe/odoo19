@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:36+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-19 05:54+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -19,6 +19,25 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mail_plugin
+#: model:ir.module.module,summary:base.module_mail_plugin
+msgid "Allows integration with mail plugins."
+msgstr "メールプラグインとの統合を可能にします。"
+
+#. module: mail_plugin
+#: model:ir.module.module,description:base.module_mail_plugin
+msgid ""
+"Integrate Odoo with your mailbox, get information about contacts directly "
+"inside your mailbox, log content of emails as internal notes"
+msgstr ""
+"Odooとメールボックスを統合し、メールボックス内の連絡先情報を直接取得、メール"
+"の内容を内部メモとして記録します。"
+
+#. module: mail_plugin
+#: model:ir.module.module,shortdesc:base.module_mail_plugin
+msgid "Mail Plugin"
+msgstr "メールプラグイン"
 
 #. module: mail_plugin
 #. odoo-python
@@ -54,7 +73,8 @@ msgstr "許可"
 msgid ""
 "Attachments could not be logged in Odoo because their total size exceeded "
 "the allowed maximum."
-msgstr "添付ファイルの合計サイズが許容上限を超えたため、Odooに記録できませんでした。"
+msgstr ""
+"添付ファイルの合計サイズが許容上限を超えたため、Odooに記録できませんでした。"
 
 #. module: mail_plugin
 #. odoo-python
@@ -191,6 +211,12 @@ msgstr "以下から記録"
 #: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
 msgid "New Person"
 msgstr "新規連絡先"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "No contact found."
+msgstr ""
 
 #. module: mail_plugin
 #. odoo-javascript

@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-16 14:38+0000\n"
 "PO-Revision-Date: 2026-06-21 14:55+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Estonian <https://translate.odoo.com/projects/odoo-master/"
@@ -43,6 +43,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: sale
+#: model:ir.module.module,description:base.module_sale
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+msgid "Sales"
+msgstr "Müük"
+
+#. module: sale
+#: model:ir.module.module,summary:base.module_sale
+msgid "Sales internal machinery"
+msgstr ""
 
 #. module: sale
 #. odoo-javascript
@@ -1727,11 +1752,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "Connect with your software!"
 msgstr "Ühenda oma tarkvaraga!"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "Connect your software"
-msgstr "Ühenda oma tarkvara"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
@@ -4447,17 +4467,6 @@ msgid "Sale orders to cancel"
 msgstr "Müügitellimused tühistamiseks"
 
 #. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-msgid "Sales"
-msgstr "Müük"
-
-#. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
 msgstr "Müügi ettemaksuarve"
@@ -6061,11 +6070,6 @@ msgid "sale order"
 msgstr "müügitellimus"
 
 #. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "to create quotes automatically."
-msgstr "et luua pakkumisi automaatselt."
-
-#. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_template
 msgid "to learn all the ways to connect your software with"
 msgstr "et õppida kõiki võimalusi, kuidas ühendada teie tarkvara"
@@ -6074,11 +6078,6 @@ msgstr "et õppida kõiki võimalusi, kuidas ühendada teie tarkvara"
 #: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
 msgid "units"
 msgstr "ühikud"
-
-#. module: sale
-#: model_terms:ir.ui.view,arch_db:sale.report_saleorder_document
-msgid "with"
-msgstr "koos"
 
 #. module: sale
 #: model_terms:ir.ui.view,arch_db:sale.sale_order_portal_pay_modal
@@ -6118,167 +6117,3 @@ msgid ""
 "'Quotation' or 'Order' }} {{ object.name or 'n/a' }} "
 "{{ object.client_order_ref and ('(' + object.client_order_ref + ')') or '' }}"
 msgstr ""
-
-#~ msgid "<span>Sales visibility</span>"
-#~ msgstr "<span>Müügi nähtavus</span>"
-
-#~ msgid ""
-#~ "Allows you to share the document with your customers within a sale.\n"
-#~ "Leave it empty if you don't want to share this document with sales "
-#~ "customer.\n"
-#~ "On quote: the document will be sent to and accessible by customers at any "
-#~ "time.\n"
-#~ "e.g. this option can be useful to share Product description files.\n"
-#~ "On order confirmation: the document will be sent to and accessible by "
-#~ "customers.\n"
-#~ "e.g. this option can be useful to share User Manual or digital content "
-#~ "bought on ecommerce. \n"
-#~ "Inside quote: The document will be included in the pdf of the quotation "
-#~ "and sale order between the header pages and the quote table. "
-#~ msgstr ""
-#~ "Võimaldab teil jagada dokumenti selle müügiga seotud klientidega.\n"
-#~ "Jäta tühjaks, kui sa ei soovi seda dokumenti kliendiga jagada.\n"
-#~ "Pakkumine: dokument saadetakse ja on klientidele igal hetkel "
-#~ "kättesaadav .\n"
-#~ "nt. see valik on kasulik, kui soovid tooteinfo faile kliendiga jagada.\n"
-#~ "Kinnitatud tellimus: dokument saadetakse ja on klientidele vaatamiseks "
-#~ "kättesaadav.\n"
-#~ "nt. see valik on kasulik, kui soovid kasutusjuhendit kliendiga jagada.\n"
-#~ "Pakkumise sees: dokument lisatakse pakkumise PDF faili päise ja pakkumise "
-#~ "osa vahele. "
-
-#~ msgid "Has Pricelist Changed"
-#~ msgstr "Hinnakiri on muutunud"
-
-#~ msgid "Hidden"
-#~ msgstr "Peidetud"
-
-#~ msgid ""
-#~ "If you change the pricelist, only newly added lines will be affected."
-#~ msgstr "Kui muudate hinnakirja, mõjutab see ainult äsja lisatud ridu."
-
-#~ msgid "On confirmed order"
-#~ msgstr "Kinnitatud tellimusel"
-
-#~ msgid "On quote"
-#~ msgstr "Pakkumisel"
-
-#~ msgid "Product prices have been recomputed according to pricelist %s."
-#~ msgstr "Tootemaksud on ümber arvutatud vastavalt hinnakirjale %s."
-
-#~ msgid "Product prices have been recomputed."
-#~ msgstr "Tootehinnad on ümberarvutatud."
-
-#~ msgid "Recompute all prices based on this pricelist"
-#~ msgstr "Arvuta kõik maksud selle hinnakirja põhjal"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Müük: nähtav"
-
-#~ msgid ""
-#~ "This will update the unit price of all products based on the new "
-#~ "pricelist."
-#~ msgstr ""
-#~ "See uuendab kõiki toodete ühikuhindu uue määratud hinnakirja alusel."
-
-#~ msgid "Update Prices"
-#~ msgstr "Uuenda hindasid"
-
-#~ msgid "Online payment"
-#~ msgstr "Internetipõhine makse"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Ettemaksu protsent"
-
-#~ msgid "Request a online payment from the customer to confirm the order."
-#~ msgstr "Küsi kliendilt veebimakset tellimuse kinnitamiseks."
-
-#~ msgid "Add a note"
-#~ msgstr "Lisa märkus"
-
-#~ msgid "Add a product"
-#~ msgstr "Lisa toode"
-
-#~ msgid "Add a section"
-#~ msgstr "Lisa jaotis"
-
-#~ msgid "Add note"
-#~ msgstr "Lisa märkus"
-
-#~ msgid "Add product"
-#~ msgstr "Lisa toode"
-
-#~ msgid "Add section"
-#~ msgstr "Lisa jaotis"
-
-#~ msgid "Automatic Invoice"
-#~ msgstr "Automaatne arve"
-
-#~ msgid "Invoice what is delivered"
-#~ msgstr "Lisa arvele tarnitud kogused"
-
-#~ msgid "Invoice what is ordered"
-#~ msgstr "Lisa arvele tellitud kogused"
-
-#~ msgid "Online Payments"
-#~ msgstr "Internetipõhised maksed"
-
-#~ msgid "Payment Methods"
-#~ msgstr "Makseviisid"
-
-#~ msgid "Payment Providers"
-#~ msgstr "Makseteenuse pakkujad"
-
-#~ msgid "Payment Tokens"
-#~ msgstr "Maksejärgud"
-
-#~ msgid "Payment Transactions"
-#~ msgstr "Maksetehingud"
-
-#~ msgid "Product Tags"
-#~ msgstr "Tootesildid"
-
-#~ msgid ""
-#~ "Some order lines are missing a product, you need to correct them before "
-#~ "going further."
-#~ msgstr ""
-#~ "Mõnel tellimusreal on toode puudu, peate muutma need enne kui saate minna "
-#~ "edasi."
-
-#~ msgid "Website Messages"
-#~ msgstr "Veebilehe sõnumid"
-
-#~ msgid "Website communication history"
-#~ msgstr "Veebilehe suhtluse ajalugu"
-
-#~ msgid "Has Fiscal Position Changed"
-#~ msgstr "Finantspositsioon on muutunud"
-
-#~ msgid "Product taxes have been recomputed according to fiscal position %s."
-#~ msgstr "Tootemaksud on ümber arvutatud vastavalt finantspositsioonile %s."
-
-#~ msgid "Recompute all taxes based on this fiscal position"
-#~ msgstr "Arvuta kõik maksud selle finantspositsiooni põhjal"
-
-#~ msgid ""
-#~ "This will update all taxes based on the currently selected fiscal "
-#~ "position."
-#~ msgstr "See uuendab kõiki makse praegu valitud finantspositsiooni alusel."
-
-#~ msgid "Update Taxes"
-#~ msgstr "Uuenda maksusid"
-
-#~ msgid "Communication history"
-#~ msgstr "Suhtluse ajalugu"
-
-#~ msgid "Generate a Payment Link"
-#~ msgstr "Genereerige makse link"
-
-#~ msgid "Mark Quotation as Sent"
-#~ msgstr "Märgi pakkumine saadetuks"
-
-#~ msgid "Print"
-#~ msgstr "Prindi"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Arvete andmik"

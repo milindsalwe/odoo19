@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-16 14:26+0000\n"
 "PO-Revision-Date: 2026-06-21 09:31+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
@@ -23,6 +23,16 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : ((n != 0 && n % "
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
+
+#. module: mail_bot
+#: model:ir.module.module,summary:base.module_mail_bot
+msgid "Add OdooBot in discussions"
+msgstr "Adicione o OdooBot nas discussões"
+
+#. module: mail_bot
+#: model:ir.module.module,shortdesc:base.module_mail_bot
+msgid "OdooBot"
+msgstr "OdooBot"
 
 #. module: mail_bot
 #. odoo-python
@@ -59,8 +69,8 @@ msgid ""
 "Great! You can customize %(bold_start)scanned responses%(bold_end)s in the "
 "Discuss app."
 msgstr ""
-"Ótimo! Você pode personalizar %(bold_start)srespostas predefinidas%(bold_end)"
-"s no aplicativo Mensagens."
+"Ótimo! Você pode personalizar %(bold_start)srespostas predefinidas%"
+"(bold_end)s no aplicativo Mensagens."
 
 #. module: mail_bot
 #. odoo-python
@@ -222,9 +232,9 @@ msgid ""
 "him%(bold_end)s. Write %(command_start)s@OdooBot%(command_end)s and select "
 "me."
 msgstr ""
-"Desculpa, não estou ouvindo. Para chamar a atenção de alguém, %(bold_start)"
-"smencione a pessoa%(bold_end)s. Escreva %(command_start)s@OdooBot%"
-"(command_end)s e me selecione."
+"Desculpa, não estou ouvindo. Para chamar a atenção de alguém, %"
+"(bold_start)smencione a pessoa%(bold_end)s. Escreva %"
+"(command_start)s@OdooBot%(command_end)s e me selecione."
 
 #. module: mail_bot
 #. odoo-python
@@ -259,14 +269,6 @@ msgstr ""
 #. module: mail_bot
 #. odoo-python
 #: code:addons/mail_bot/models/mail_bot.py:0
-msgid "This is a temporary canned response to see how canned responses work."
-msgstr ""
-"Esta é uma resposta predefinida temporária para mostrar como as respostas "
-"automáticas funcionam."
-
-#. module: mail_bot
-#. odoo-python
-#: code:addons/mail_bot/models/mail_bot.py:0
 msgid ""
 "To %(bold_start)ssend an attachment%(bold_end)s, click on the %"
 "(paperclip_icon)s icon and select a file."
@@ -297,8 +299,8 @@ msgid ""
 msgstr ""
 "Infelizmente, sou apenas um bot 😞 Não entendo! Se precisar de ajuda para "
 "descobrir nosso produto, confira%(document_link_start)snossa documentação%"
-"(document_link_end)s ou %(slides_link_start)snossos vídeos%(slides_link_end)"
-"s."
+"(document_link_end)s ou %(slides_link_start)snossos vídeos%"
+"(slides_link_end)s."
 
 #. module: mail_bot
 #: model:ir.model,name:mail_bot.model_res_users
