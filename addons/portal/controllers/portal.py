@@ -400,7 +400,7 @@ class CustomerPortal(Controller):
                 commercial_fields_warning = self.env._(
                     "The company billing details can only be updated on the company account."
                 )
-            else:
+            elif not current_partner.vat:
                 vat_warning = self.env._(
                     "Updating VAT number is not allowed once document(s) have been issued for your"
                     " account. Please contact us directly for this operation."
@@ -697,11 +697,11 @@ class CustomerPortal(Controller):
 
             # Prevent changing commercial fields on sub-addresses, as they are expected to match
             # commercial partner values, and would be reset if modified on the commercial partner.
-            can_edit_commercial_fields = (
+            is_individual_address = (
                 not current_partner
-                or (partner_sudo == current_partner and current_partner._can_edit_commercial_fields())
+                or (partner_sudo == current_partner and current_partner._is_individual_contact())
             )
-            if not can_edit_commercial_fields:
+            if not is_individual_address:
                 commercial_fields = partner_sudo._commercial_fields()
                 # The additional_identifiers field need to be handled separately, as it has multiple
                 # values handled differently on the partner.
@@ -744,7 +744,7 @@ class CustomerPortal(Controller):
                 'vat' in address_values
                 and partner_sudo.vat
                 and address_values['vat'] != partner_sudo.vat
-                and not can_edit_commercial_fields
+                and partner_sudo._has_confirm_documents()
             ):
                 invalid_fields.add('vat')
                 error_messages.append(_(
@@ -753,7 +753,7 @@ class CustomerPortal(Controller):
                 ))
         else:
             # We're creating a new address, it'll only be the main address of public customers
-            can_edit_commercial_fields = not current_partner
+            is_individual_address = not current_partner
 
         # Validate the email.
         if address_values.get('email') and not single_email_re.match(address_values['email']):
@@ -792,7 +792,7 @@ class CustomerPortal(Controller):
             required_field_set |= self.env["res.partner"]._get_mandatory_billing_address_fields(
                 country, **kwargs
             )
-            if not can_edit_commercial_fields:
+            if not is_individual_address:
                 commercial_fields = ResPartnerSudo._commercial_fields()
                 for fname in commercial_fields:
                     if fname in required_field_set and fname not in address_values:

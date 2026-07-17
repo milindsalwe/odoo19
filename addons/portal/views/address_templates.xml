@@ -217,7 +217,7 @@
                         id="o_vat"
                         name="vat"
                         t-att-value="current_partner.vat"
-                        t-att-readonly="'1' if not can_edit_commercial_fields else None"
+                        t-att-readonly="'1' if vat_warning else None"
                         class="form-control"
                     />
                     <div
