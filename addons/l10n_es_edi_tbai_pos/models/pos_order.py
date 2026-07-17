@@ -1,5 +1,4 @@
 from odoo import api, fields, models
-from odoo.addons.l10n_es_edi_tbai.models.account_move import TBAI_REFUND_REASONS
 from odoo.exceptions import UserError
 
 
@@ -38,8 +37,14 @@ class PosOrder(models.Model):
         related="company_id.l10n_es_tbai_is_enabled",
     )
 
-    l10n_es_tbai_refund_reason = fields.Selection(
-        selection=TBAI_REFUND_REASONS,
+    l10n_es_invoice_type = fields.Selection(
+        selection=[
+            ('R1', "R1: Art. 80.1, 80.2, 80.6 and rights founded error"),
+            ('R2', "R2: Art. 80.3"),
+            ('R3', "R3: Art. 80.4"),
+            ('R4', "R4: Art. 80 - other"),
+            ('R5', "R5: Factura rectificativa en facturas simplificadas"),
+        ],
         string="Invoice Refund Reason Code (TicketBai)",
         help="BOE-A-1992-28740. Ley 37/1992, de 28 de diciembre, del Impuesto sobre el "
         "Valor Añadido. Artículo 80. Modificación de la base imponible.",
@@ -104,10 +109,10 @@ class PosOrder(models.Model):
         if len(set(mapped_tbai_req)) > 1:
             raise UserError(self.env._("You cannot mix orders that require TicketBAI with those that don't."))
         if mapped_tbai_req[0]:
-            refund_reasons = set(self.mapped('l10n_es_tbai_refund_reason'))
+            refund_reasons = set(self.mapped('l10n_es_invoice_type'))
             if len(refund_reasons) > 1:
                 raise UserError(self.env._("You cannot consolidate orders with different TicketBAI refund reasons."))
-            vals['l10n_es_tbai_refund_reason'] = refund_reasons.pop()
+            vals['l10n_es_invoice_type'] = refund_reasons.pop()
 
         return vals
 

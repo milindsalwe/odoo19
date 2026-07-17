@@ -8,14 +8,6 @@ from markupsafe import Markup
 from odoo import _, api, fields, models
 from odoo.exceptions import LockError, UserError
 
-TBAI_REFUND_REASONS = [
-    ('R1', "R1: Art. 80.1, 80.2, 80.6 and rights founded error"),
-    ('R2', "R2: Art. 80.3"),
-    ('R3', "R3: Art. 80.4"),
-    ('R4', "R4: Art. 80 - other"),
-    ('R5', "R5: Factura rectificativa en facturas simplificadas"),
-]
-
 
 class AccountMove(models.Model):
     _inherit = 'account.move'
@@ -68,13 +60,6 @@ class AccountMove(models.Model):
         compute='_compute_l10n_es_tbai_is_required',
     )
 
-    l10n_es_tbai_refund_reason = fields.Selection(
-        selection=TBAI_REFUND_REASONS,
-        string="Invoice Refund Reason Code (TicketBai)",
-        help="BOE-A-1992-28740. Ley 37/1992, de 28 de diciembre, del Impuesto sobre el "
-        "Valor Añadido. Artículo 80. Modificación de la base imponible.",
-        copy=False,
-    )
     l10n_es_tbai_original_invoice_date = fields.Date(
         string="Original Invoice Date (TicketBAI)",
         copy=False,
@@ -114,6 +99,20 @@ class AccountMove(models.Model):
                 )
                 and any(not line._l10n_es_tbai_is_ignored() for line in move.invoice_line_ids)
             )
+
+    @api.depends('l10n_es_tbai_is_required', 'invoice_line_ids.tax_ids.l10n_es_type')
+    def _compute_l10n_es_invoice_type(self):
+        # EXTENDS l10n_es account.move
+        super()._compute_l10n_es_invoice_type()
+        for move in self:
+            # Only auto-adjust while the value is still at its generic default: never override an
+            # explicit user choice (same guard pattern as the base F2/R5-for-simplified compute).
+            if move.l10n_es_tbai_is_required and move.move_type == 'in_invoice' and move.l10n_es_invoice_type in (False, 'F1'):
+                reagyp = move.invoice_line_ids.tax_ids.filtered(lambda t: t.l10n_es_type == 'sujeto_agricultura')
+                if reagyp:
+                    move.l10n_es_invoice_type = 'F6'
+                elif move._l10n_es_is_dua():
+                    move.l10n_es_invoice_type = 'F5'
 
     @api.depends('l10n_es_tbai_post_document_id.chain_index')
     def _compute_show_reset_to_draft_button(self):
@@ -326,7 +325,7 @@ class AccountMove(models.Model):
         fallback_refunded_name = self.l10n_es_original_invoice_credited
         return {
             'is_refund': self.move_type == 'out_refund',
-            'refund_reason': self.l10n_es_tbai_refund_reason,
+            'refund_reason': self.l10n_es_invoice_type,
             'refunded_doc': reversed_entry.l10n_es_tbai_post_document_id,
             'refunded_doc_invoice_date': reversed_entry.invoice_date if reversed_entry else self.l10n_es_tbai_original_invoice_date,
             'refunded_name': reversed_entry.name if reversed_entry else fallback_refunded_name,
@@ -341,20 +340,13 @@ class AccountMove(models.Model):
             **self._l10n_es_tbai_get_vendor_bill_tax_values(),
         }
 
-        reagyp = self.invoice_line_ids.tax_ids.filtered(lambda t: t.l10n_es_type == 'sujeto_agricultura')
-
         regime_code = self.env['account.tax']._l10n_es_regime_code_aeat(self.l10n_es_regime_code) or '01'
         values['regime_key'] = [regime_code]
         # Credit notes (factura rectificativa)
         if values['is_refund']:
-            values['refund_reason'] = self.l10n_es_tbai_refund_reason
+            values['refund_reason'] = self.l10n_es_invoice_type
             values['credit_note_invoices'] = self.reversed_entry_id | self.l10n_es_tbai_reversed_ids
-        if reagyp:
-            values['tipofactura'] = 'F6'
-        elif self._l10n_es_is_dua():
-            values['tipofactura'] = 'F5'
-        else:
-            values['tipofactura'] = 'F1'
+        values['tipofactura'] = self.l10n_es_invoice_type
         return values
 
     def _l10n_es_tbai_get_vendor_bill_tax_values(self):
