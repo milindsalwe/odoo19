@@ -2,17 +2,18 @@
 
 import json
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime, time, timedelta
 from uuid import uuid4
+from zoneinfo import ZoneInfo
 
 from babel.dates import format_date
 
 import odoo.release
 from odoo import SUPERUSER_ID, Command, _, api, fields, models, tools
 from odoo.exceptions import AccessError, UserError, ValidationError
+from odoo.fields import Domain
 from odoo.http import request
 from odoo.tools import SQL, convert
-from odoo.fields import Domain
 from odoo.tools.misc import get_lang
 
 DEFAULT_LIMIT_LOAD_PRODUCT = 5000
@@ -83,6 +84,17 @@ class PosConfig(models.Model):
         help="The default customer used in PoS session closing",
         required=True,
         check_company=True)
+    session_closing_mode = fields.Selection(
+        [('daily', 'Daily'), ('closing', 'At closing')],
+        string='Closing Mode',
+        default='daily',
+        readonly=True,
+    )
+    session_closing_daily_hour = fields.Float(
+        string='Daily Closing Hour',
+        default=23.0,
+        help="The hour at which the session will be automatically closed when the closing mode is set to 'Daily'.",
+    )
     currency_id = fields.Many2one('res.currency', compute='_compute_currency', store=True, compute_sudo=True, string="Currency")
     order_seq_id = fields.Many2one('ir.sequence', string='Order Sequence', readonly=True, copy=False)
     order_backend_seq_id = fields.Many2one('ir.sequence', string='Order Backend Sequence', readonly=True, copy=False)
@@ -724,6 +736,22 @@ class PosConfig(models.Model):
     def _compute_local_data_integrity(self):
         self.last_data_change = self.env.cr.now()
 
+    @api.model
+    def _convert_closing_hour_to_utc(self, closing_hour):
+        if closing_hour is None:
+            return None
+
+        user_tz = ZoneInfo(self.env.user.tz or 'UTC')
+        current_date = datetime.now(user_tz).date()
+        formatted_time = time(hour=int(closing_hour), minute=int((closing_hour % 1) * 60))
+        closing_time = datetime.combine(current_date, formatted_time)
+
+        # Localize the naive datetime to the user's tz, THEN convert
+        closing_time = closing_time.replace(tzinfo=user_tz)
+        closing_time_utc = closing_time.astimezone(ZoneInfo('UTC'))
+
+        return closing_time_utc.hour + closing_time_utc.minute / 60.0
+
     def write(self, vals):
         if 'iface_tipproduct' in vals and not vals['iface_tipproduct']:
             vals['tip_product_id'] = False
@@ -736,6 +764,10 @@ class PosConfig(models.Model):
         self._reset_default_on_vals(vals)
         if ('use_order_printer' in vals and not vals['use_order_printer']):
             vals['preparation_printer_ids'] = [fields.Command.clear()]
+
+        if 'session_closing_daily_hour' in vals and vals['session_closing_daily_hour'] is not None:
+            # Transform closing hour to UTC time, since the field is stored in UTC time.
+            vals['session_closing_daily_hour'] = self._convert_closing_hour_to_utc(vals['session_closing_daily_hour'])
 
         bypass_payment_method_ids_forbidden_change = self.env.context.get('bypass_payment_method_ids_forbidden_change', False)
 
