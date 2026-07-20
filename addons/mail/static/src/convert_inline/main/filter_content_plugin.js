@@ -24,6 +24,7 @@ const ALLOWED_CSS_DISPLAY_VALUES = new Set(["block", "inline", "inline-block", "
 // TODO EGGMAIL: investigate if some more node should bypass the invisible rule
 const ALLOWED_IF_INVISIBLE_ELEMENT = new Set(["BR", "T"]);
 const { DESKTOP, MOBILE } = DIMENSIONS;
+const BLOCKED_POSITION_VALUES = new Set(["absolute", "sticky", "fixed"]);
 
 export class FilterContentPlugin extends Plugin {
     static id = "filterContent";
@@ -44,7 +45,10 @@ export class FilterContentPlugin extends Plugin {
         element_layout_analysis_processors: withSequence(1, this.analyzeElementLayout.bind(this)),
         style_rules_processors: [[this.provideStyleRules.bind(this), FilterContentPlugin.id]],
         is_blocked_rule_selector_predicates: this.blockUserContextSelectors.bind(this),
-        should_discard_reference_node_predicates: this.isInvisible.bind(this),
+        should_discard_reference_node_predicates: [
+            this.isInvisible.bind(this),
+            this.isPositionAbsolute.bind(this),
+        ],
         reference_node_tag_name_processors: this.defineEffectiveTagName.bind(this),
     };
 
@@ -118,12 +122,12 @@ export class FilterContentPlugin extends Plugin {
             when: ({ attributeName, referenceNode }) =>
                 referenceNode.nodeName === "T" && !attributeName.startsWith("t-"),
         });
+        rules.block("srcset");
     }
 
     provideStyleRules(rules) {
         this.genericMiscStyleRules(rules);
         this.genericTextAndFontStyleRules(rules);
-        this.genericBackgroundStyleRules(rules);
         this.genericLayoutStyleRules(rules);
         this.genericTableStyleRules(rules);
     }
@@ -172,11 +176,6 @@ export class FilterContentPlugin extends Plugin {
         rules.allow("color");
     }
 
-    genericBackgroundStyleRules(rules) {
-        // TODO EGGMAIL: maybe not restrictive enough
-        rules.allow(/^background(-.*)?$/);
-    }
-
     genericLayoutStyleRules(rules) {
         rules.allow("display", {
             when: ({ propertyValue }) => ALLOWED_CSS_DISPLAY_VALUES.has(propertyValue),
@@ -220,6 +219,15 @@ export class FilterContentPlugin extends Plugin {
             rect[isBlock ? "height" : "width"] === 0 &&
             (referenceNode.nodeType !== Node.ELEMENT_NODE || !this.hasVisibleBorder(referenceNode))
         ) {
+            return true;
+        }
+    }
+
+    isPositionAbsolute(referenceNode) {
+        if (referenceNode.nodeType !== Node.ELEMENT_NODE) {
+            return;
+        }
+        if (BLOCKED_POSITION_VALUES.has(this.getStylePropertyValue(referenceNode, "position"))) {
             return true;
         }
     }

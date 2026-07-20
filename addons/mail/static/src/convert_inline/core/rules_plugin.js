@@ -17,7 +17,7 @@ export class RulesPlugin extends Plugin {
     ];
     resources = {
         on_layout_dimensions_updated_handlers: this.onLayoutDimensionsUpdated.bind(this),
-        on_will_load_reference_content_handlers: this.specifyRules.bind(this),
+        on_will_start_conversion_handlers: this.specifyRules.bind(this),
     };
 
     setup() {

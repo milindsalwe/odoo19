@@ -277,6 +277,7 @@ export class MassMailingHtmlField extends HtmlField {
             record: this.props.record,
             mobileBreakpoint: "md",
             onEditorReady: () => this.commitChanges(),
+            measureReference: this.converter.measureReference,
         };
     }
 
@@ -292,6 +293,7 @@ export class MassMailingHtmlField extends HtmlField {
         return {
             ...config,
             onEditorReady: () => this.commitChanges(),
+            measureReference: this.converter.measureReference,
             Plugins: [
                 ...MAIN_EDITOR_PLUGINS,
                 ...DYNAMIC_FIELD_PLUGINS,
@@ -412,7 +414,7 @@ export class MassMailingHtmlField extends HtmlField {
      * @override
      */
     savePendingImages(content) {
-        return this.editor.shared["imageEmailFormat"].sanitizeImages(content);
+        return this.editor.shared.emailImageFormat.sanitizeImages(content);
     }
 
     /**

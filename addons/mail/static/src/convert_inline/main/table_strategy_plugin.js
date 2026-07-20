@@ -569,7 +569,14 @@ export class TableStrategyPlugin extends Plugin {
                 "root",
                 parentEmailNode
             );
-            parentEmailNode.layout.setAttributes(layout.getRef(), refName);
+            const ref = layout.getRef();
+            const styleInfo = ref.style;
+            // TODO EGGMAIL: handle the following properly with rules, evaluate
+            // what other properties should be removed
+            // Only the resulting layout (from parentEmailNode) can determine
+            // the display mode.
+            styleInfo.removeProperty("display");
+            parentEmailNode.layout.setAttributes(ref, refName);
             return true;
         }
     }
