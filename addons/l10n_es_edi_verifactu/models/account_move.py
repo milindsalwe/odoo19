@@ -284,7 +284,14 @@ class AccountMove(models.Model):
     def _reverse_moves(self, default_values_list=None, cancel=False):
         default_values_list = default_values_list or [{}] * len(self)
         for move, default_values in zip(self, default_values_list):
-            if move.l10n_es_edi_verifactu_substitution_move_ids:
+            # `cancel` is True exactly when this reversal is the cancellation half of a "modify"
+            # (substitution) flow (see account.move.reversal.reverse_moves()/modify_moves()). We
+            # can't check `move.l10n_es_edi_verifactu_substitution_move_ids` here instead: that
+            # relationship is only established afterwards, when the wizard creates the actual
+            # substituting invoice via `_modify_default_reverse_values` — it's always empty at
+            # this point. A substitution's cancellation record keeps the original's invoice type
+            # (F1/F2), it isn't classified as a rectificativa (R1-R5).
+            if cancel:
                 default_values['l10n_es_invoice_type'] = 'F2' if move.l10n_es_is_simplified else 'F1'
         return super()._reverse_moves(
             default_values_list=default_values_list,

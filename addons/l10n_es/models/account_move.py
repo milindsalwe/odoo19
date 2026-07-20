@@ -60,6 +60,7 @@ class AccountMove(models.Model):
                     and currency_id.compare_amounts(abs(move.amount_total_signed), move.company_id.l10n_es_simplified_invoice_limit) <= 0
                     and move.commercial_partner_id.country_id in self.env.ref('base.europe').country_ids
                 )
+                or (move.l10n_es_invoice_type in ('F2', 'R5'))
             )
 
     def _l10n_es_is_dua(self):
@@ -104,7 +105,7 @@ class AccountMove(models.Model):
     # balance-negating `write()` that `_reverse_moves()` performs on `line_ids` right after creating
     # the reversal move) — without this guard, such a spurious recompute would silently discard an
     # explicitly chosen value.
-    @api.depends('move_type', 'l10n_es_is_simplified')
+    @api.depends('move_type', 'l10n_es_is_simplified', 'invoice_line_ids.tax_ids.l10n_es_type')
     def _compute_l10n_es_invoice_type(self):
         for move in self:
             if move.move_type in ('out_invoice', 'in_invoice'):
@@ -112,6 +113,15 @@ class AccountMove(models.Model):
                     move.l10n_es_invoice_type = 'F2'
                 elif move.l10n_es_invoice_type in (False, 'F2'):
                     move.l10n_es_invoice_type = 'F1'
+                # Vendor bills under the REAGYP or DUA regimes must be classified F6/F5
+                # respectively. Same guard as above: only auto-adjust while still at the generic
+                # default, never override an explicit user choice.
+                if move.move_type == 'in_invoice' and move.l10n_es_invoice_type in (False, 'F1'):
+                    reagyp = move.invoice_line_ids.tax_ids.filtered(lambda t: t.l10n_es_type == 'sujeto_agricultura')
+                    if reagyp:
+                        move.l10n_es_invoice_type = 'F6'
+                    elif move._l10n_es_is_dua():
+                        move.l10n_es_invoice_type = 'F5'
             elif move.move_type in ('out_refund', 'in_refund'):
                 if move.l10n_es_is_simplified:
                     move.l10n_es_invoice_type = 'R5'
@@ -133,12 +143,19 @@ class AccountMove(models.Model):
     def _l10n_es_regime_representative_tax(self):
         """
         Return the tax whose VAT regime code/applicability represents this move.
+
+        A "recargo de equivalencia" tax always accompanies a main VAT tax on the same line rather
+        than being used alone; when one is present anywhere on the move it takes priority, since
+        it means the whole operation falls under that regime (e.g. VeriFactu's '18_iva'/'18_igic'
+        codes) — not just the specific line it's charged on.
         """
         self.ensure_one()
+        product_lines = self.invoice_line_ids.filtered(lambda line: line.display_type == 'product')
+        recargo_tax = product_lines.tax_ids.filtered(lambda tax: tax.l10n_es_type == 'recargo')
+        if recargo_tax:
+            return recargo_tax[0]
         return next(
-            (t for line in self.invoice_line_ids
-             if line.display_type == 'product'
-             for t in line.tax_ids),
+            (t for line in product_lines for t in line.tax_ids),
             self.env['account.tax']
         )
 

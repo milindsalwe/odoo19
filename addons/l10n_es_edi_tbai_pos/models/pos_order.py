@@ -200,6 +200,9 @@ class PosOrder(models.Model):
             **self._l10n_es_tbai_get_credit_note_values(),
             'origin': 'manual',
             'taxes': self.lines.tax_ids,
+            # POS orders don't carry their own `l10n_es_regime_code` (unlike account.move); reuse
+            # the same generic heuristic account.move still relies on for OSS detection.
+            'regime_code': self.lines.tax_ids._l10n_es_get_regime_code(),
             'rate': self.currency_rate,
             'base_lines': base_lines,
         }
