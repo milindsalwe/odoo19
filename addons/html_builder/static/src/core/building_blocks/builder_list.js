@@ -3,18 +3,23 @@ import { BuilderComponent } from "@html_builder/core/building_blocks/builder_com
 import { BuilderListDialog } from "@html_builder/core/building_blocks/builder_list_dialog";
 import { useBuilderComponent, useInputBuilderComponent } from "@html_builder/core/utils";
 import { isSmallInteger } from "@html_builder/utils/utils";
-import { Component, onWillUpdateProps, onPatched, props, t, xml, proxy } from "@odoo/owl";
+import {
+    Component,
+    onWillUpdateProps,
+    onMounted,
+    onPatched,
+    props,
+    t,
+    xml,
+    proxy,
+} from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";
 import { SelectMenu } from "@web/core/select_menu/select_menu";
 import { useSortable } from "@web/core/utils/sortable_owl";
 import { useService } from "@web/core/utils/hooks";
 import { useThrottleForAnimation } from "@web/core/utils/timing";
 import { localeCompare } from "@web/core/l10n/utils";
-import {
-    computeReorderMove,
-    dispatchReorderKey,
-    useReorderFocusRestore,
-} from "@html_builder/utils/keyboard_reorder";
+import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 
 /**
  * Focus the last added input item to a list container.
@@ -23,10 +28,11 @@ import {
  */
 export function useAutoFocusNewItem(refName) {
     const ref = useRef(refName);
+    const getRowEls = () => ref.el?.querySelectorAll(".o_row_draggable") || [];
     let nbRow = 0;
     function autofocus() {
         const prevSize = nbRow;
-        const rowEls = ref.el?.querySelectorAll(".o_row_draggable") || [];
+        const rowEls = getRowEls();
         nbRow = rowEls.length;
         if (nbRow <= prevSize) {
             return;
@@ -40,6 +46,11 @@ export function useAutoFocusNewItem(refName) {
             }
         }
     }
+    // The rows already there at mount are not new items: without this baseline
+    // the first patch compares them against 0 and focuses the last one.
+    onMounted(() => {
+        nbRow = getRowEls().length;
+    });
     onPatched(autofocus);
 }
 
@@ -133,27 +144,24 @@ export class BuilderList extends Component {
     }
 
     setupSortable() {
-        // After a keyboard-triggered reorder, move focus to the drag-handle
-        // button now sitting at the moved row's new index. We restore by index
-        // (not by _id): for DOM-backed lists the action's getValue() omits _id,
-        // so formatRawValue reassigns _id by position and t-key stays stable,
-        // meaning Owl reuses the <tr> nodes in place — the focused button never
-        // moves with its content. The reorder may re-create this component, so
-        // the pending index is persisted by editing element (see the hook).
-        //
-        // Registered here rather than in setup() so the hook lands on the
-        // SortableContainer scope (this method runs from its setup): the rows
-        // are its slot content, so it — not BuilderList — is the component that
-        // re-renders when `state.value` changes and gets patched once the moved
-        // row is in the DOM.
-        this.reorderFocus = useReorderFocusRestore({
-            getPersistKey: () => this.env.getEditingElement?.(),
-            getHandle: (index) =>
-                this.tableRef.el
-                    ?.querySelectorAll(".o_row_draggable")
-                    [index]?.querySelector(".o_handle_cell button"),
-        });
         if (this.props.sortable) {
+            // The arrow keys reorder the rows through reorderItem, the primitive
+            // used by onDrop below. The focus is restored by index and not by
+            // _id, because formatRawValue reassigns the _id by position for the
+            // dom-backed lists: the t-key does not change, so Owl reuses the
+            // <tr> in place and the focused button stays where it is.
+            // Called from the setup of SortableContainer, so the hook is bound
+            // to it: the rows are its slot content, hence it is the component
+            // patched once the moved row is in the dom.
+            this.keyboardReorder = useKeyboardReorder({
+                getList: () => this.cappedItems.map((item) => item._id),
+                insertAfter: (itemId, previousId) => this.reorderItem(itemId, previousId),
+                getFocusToken: (itemId, move) => move.newIndex,
+                getHandle: (index) =>
+                    this.tableRef.el
+                        ?.querySelectorAll(".o_row_draggable")
+                        [index]?.querySelector(".o_handle_cell button"),
+            });
             useSortable({
                 enable: () => this.props.sortable,
                 ref: this.tableRef,
@@ -167,47 +175,6 @@ export class BuilderList extends Component {
                 },
             });
         }
-    }
-
-    /**
-     * Handles keyboard ↑/↓ on the drag-handle button to reorder rows.
-     * Locates the focused <tr> and its siblings, then delegates all
-     * array mutations to the existing reorderItem method — the same
-     * path used by drag-and-drop's onDrop callback.
-     *
-     * ↑ (ArrowUp):   move the row above its previous sibling.
-     * ↓ (ArrowDown): move the row below its next sibling.
-     *
-     * @param {KeyboardEvent} ev
-     * @param {string} itemId  The _id of the item whose handle was focused.
-     */
-    onHandleKeyDown(ev, itemId) {
-        dispatchReorderKey(ev, {
-            onMove: (direction) => this.moveItemByKeyboard(itemId, direction),
-        });
-    }
-
-    /**
-     * Moves the row up (-1) or down (+1) by delegating to reorderItem — the
-     * same path used by drag-and-drop's onDrop. reorderItem(id, previousId)
-     * inserts the row after previousId (undefined => becomes first).
-     *
-     * @param {string} itemId
-     * @param {-1|1} direction
-     */
-    moveItemByKeyboard(itemId, direction) {
-        const trEl = this.tableRef.el.querySelector(`tr[data-id="${itemId}"]`);
-        if (!trEl) {
-            return;
-        }
-        const siblings = [...trEl.parentElement.children];
-        // reorderItem(id, previousId) inserts the row *after* previousId.
-        const move = computeReorderMove(siblings, siblings.indexOf(trEl), direction);
-        if (!move) {
-            return;
-        }
-        this.reorderFocus.setPendingFocus(move.newIndex);
-        this.reorderItem(itemId, move.prev?.dataset.id);
     }
 
     loadMoreItems() {

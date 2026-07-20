@@ -4,11 +4,7 @@ import { useDomState } from "@html_builder/core/utils";
 import { onWillStart, proxy } from "@odoo/owl";
 import { registry } from "@web/core/registry";
 import { useSortable } from "@web/core/utils/sortable_owl";
-import {
-    computeReorderMove,
-    dispatchReorderKey,
-    useReorderFocusRestore,
-} from "@html_builder/utils/keyboard_reorder";
+import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 
 export class SocialMediaLinks extends BaseOptionComponent {
     static id = "social_media_links";
@@ -18,8 +14,7 @@ export class SocialMediaLinks extends BaseOptionComponent {
     setup() {
         super.setup();
 
-        const { reorderSocialMediaLink, prefillSocialMediaLinks } =
-            this.dependencies.socialMediaOptionPlugin;
+        const { prefillSocialMediaLinks } = this.dependencies.socialMediaOptionPlugin;
         onWillStart(async () => {
             // Prefill placeholder social media links for existing static
             // content (e.g., footer snippets) that are not added via drag and
@@ -44,10 +39,13 @@ export class SocialMediaLinks extends BaseOptionComponent {
         // hack to trigger the rebuild
         this.reorderTriggered = proxy({ trigger: 0 });
 
-        // Re-focus the moved link's handle after the rebuild re-creates the
-        // <tr>. The instance survives the reorder, so no persist key is needed;
-        // the link's stable id is used to locate the handle.
-        this.reorderFocus = useReorderFocusRestore({
+        // The arrow keys reorder the links through moveLink, the primitive used
+        // by onDrop below. `this.ids` is rebuilt by computeItems on each render,
+        // so it holds the order shown by the panel, and the moved link keeps its
+        // id, which is enough to find its handle again once the <tr> is created.
+        this.keyboardReorder = useKeyboardReorder({
+            getList: () => this.ids,
+            insertAfter: (id, previousId) => this.moveLink(id, previousId),
             getHandle: (id) => this.rootRef.el?.querySelector(`tr[data-id="${id}"] .o_drag_handle`),
         });
 
@@ -58,39 +56,40 @@ export class SocialMediaLinks extends BaseOptionComponent {
             cursor: "grabbing",
             placeholderClasses: ["d-table-row"],
 
-            onDrop: ({ next, element }) => {
-                const elId = parseInt(element.dataset.id);
-                const nextId = next?.dataset.id;
-
-                const oldIdx = this.ids.findIndex((id) => id === elId);
-                this.ids.splice(oldIdx, 1);
-                const oldNext = this.ids
-                    .slice(oldIdx)
-                    .find((i) => this.idsElMap.get(i)?.isConnected);
-                let idx = this.ids.findIndex((id) => id == nextId);
-                if (0 <= idx) {
-                    this.ids.splice(idx, 0, elId);
-                } else {
-                    idx = this.ids.length;
-                    this.ids.push(elId);
-                }
-                const newNext = this.ids
-                    .slice(idx + 1)
-                    .find((i) => this.idsElMap.get(i)?.isConnected);
-
-                if (this.idsElMap.get(elId)?.isConnected && oldNext !== newNext) {
-                    reorderSocialMediaLink({
-                        editingElement: this.env.getEditingElement(),
-                        element: this.idsElMap.get(elId),
-                        elementAfter: this.idsElMap.get(newNext),
-                    });
-                    this.dependencies.history.commit();
-                }
-
-                // hack to trigger the rebuild
-                this.reorderTriggered.trigger++;
+            onDrop: ({ previous, element }) => {
+                this.moveLink(parseInt(element.dataset.id), previous?.dataset.id ?? null);
             },
         });
+    }
+
+    /**
+     * Moves a link after another one, updating the order of the panel and, if
+     * the link is in the dom, of the links. Used by the drag and drop and by
+     * the keyboard.
+     *
+     * @param {number} elId
+     * @param {number|null} previousId null = the link becomes first
+     */
+    moveLink(elId, previousId) {
+        const oldIdx = this.ids.indexOf(elId);
+        this.ids.splice(oldIdx, 1);
+        const oldNext = this.ids.slice(oldIdx).find((i) => this.idsElMap.get(i)?.isConnected);
+        // Land right after previousId, or first if there is nothing before it.
+        const newIdx = previousId === null ? 0 : this.ids.indexOf(previousId) + 1;
+        this.ids.splice(newIdx, 0, elId);
+        const newNext = this.ids.slice(newIdx + 1).find((i) => this.idsElMap.get(i)?.isConnected);
+
+        if (this.idsElMap.get(elId)?.isConnected && oldNext !== newNext) {
+            this.dependencies.socialMediaOptionPlugin.reorderSocialMediaLink({
+                editingElement: this.env.getEditingElement(),
+                element: this.idsElMap.get(elId),
+                elementAfter: this.idsElMap.get(newNext),
+            });
+            this.dependencies.history.commit();
+        }
+
+        // hack to trigger the rebuild
+        this.reorderTriggered.trigger++;
     }
 
     /**
@@ -135,53 +134,6 @@ export class SocialMediaLinks extends BaseOptionComponent {
         }
 
         return items;
-    }
-
-    /**
-     * Reorders a social media link with the keyboard when its drag handle is
-     * focused, mirroring the drag-and-drop `onDrop` path.
-     *
-     * ↑ (ArrowUp):   move the link above its previous sibling.
-     * ↓ (ArrowDown): move the link below its next sibling.
-     *
-     * @param {KeyboardEvent} ev
-     * @param {SocialMediaLinkItem} item The item whose handle is focused.
-     */
-    onHandleKeyDown(ev, item) {
-        dispatchReorderKey(ev, {
-            onMove: (direction) => this.moveLinkByKeyboard(item, direction),
-        });
-    }
-
-    /**
-     * Moves the link up (-1) or down (+1) via reorderSocialMediaLink — the same
-     * path as drag-and-drop's onDrop — then triggers the rebuild.
-     *
-     * @param {SocialMediaLinkItem} item
-     * @param {-1|1} direction
-     */
-    moveLinkByKeyboard(item, direction) {
-        const editingElement = this.env.getEditingElement();
-        const links = [...editingElement.querySelectorAll(":scope > a[href]")];
-        const element = this.idsElMap.get(item.id);
-        // reorderSocialMediaLink inserts `element` before `elementAfter`
-        // (undefined => appended, i.e. becomes the last link).
-        const move = computeReorderMove(links, element ? links.indexOf(element) : -1, direction);
-        if (!move) {
-            return;
-        }
-        this.dependencies.socialMediaOptionPlugin.reorderSocialMediaLink({
-            editingElement,
-            element,
-            elementAfter: move.next,
-        });
-        this.dependencies.history.commit();
-
-        // The moved link keeps its stable id, so its handle can be re-focused.
-        this.reorderFocus.setPendingFocus(item.id);
-
-        // hack to trigger the rebuild
-        this.reorderTriggered.trigger++;
     }
 }
 

@@ -11,11 +11,7 @@ import { AddPageDialog } from "@website/components/dialog/add_page_dialog";
 import { isAbsoluteURLInCurrentDomain } from "@html_editor/utils/url";
 import { useDebounced } from "@web/core/utils/timing";
 import { KeepLast } from "@web/core/utils/concurrency";
-import {
-    computeReorderMove,
-    dispatchReorderKey,
-    useReorderFocusRestore,
-} from "@html_builder/utils/keyboard_reorder";
+import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 
 function urlToCheck(url) {
     let relativeUrl = false;
@@ -171,8 +167,7 @@ class MenuRow extends Component {
         edit: Function,
         delete: Function,
         createPage: Function,
-        move: Function,
-        nest: Function,
+        onHandleKeyDown: Function,
     };
     static components = {
         MenuRow,
@@ -191,18 +186,13 @@ class MenuRow extends Component {
     }
 
     /**
-     * Handles keyboard navigation on the drag handle:
-     *   ↑ / ↓  — move the item up or down within its sibling list.
-     *   →       — nest: make the item the last child of its previous sibling.
-     *   ←       — un-nest: promote the item to be the next sibling of its parent.
+     * On the drag handle, up/down move the item among its siblings, right nests
+     * it into its previous sibling and left un-nests it out of its parent.
+     *
      * @param {KeyboardEvent} ev
      */
     onDragHandleKeyDown(ev) {
-        const menuId = this.props.menu.fields["id"];
-        dispatchReorderKey(ev, {
-            onMove: (direction) => this.props.move(menuId, direction),
-            onNest: (direction) => this.props.nest(menuId, direction),
-        });
+        this.props.onHandleKeyDown(ev, this.props.menu.fields["id"]);
     }
 }
 
@@ -221,13 +211,29 @@ export class EditMenuDialog extends Component {
 
         this.menuEditor = useRef("menu-editor");
 
-        // Re-focus the moved item's drag handle after a keyboard reorder. A
-        // nest/un-nest moves the row into a different parent MenuRow's list, so
-        // Owl re-creates its DOM and focus is lost; restoring by menu id (which
-        // is stable) re-focuses the handle once the row is rendered again.
-        this.reorderFocus = useReorderFocusRestore({
+        // The arrow keys reorder the menus through _moveMenu, the primitive used
+        // by the drag and drop. A menu moves within its own sibling list, hence
+        // the id given to getList. A nest or un-nest moves the row to another
+        // parent, so Owl re-creates its dom and the focus is lost: the menu id
+        // does not change, which is enough to find the handle again.
+        this.keyboardReorder = useKeyboardReorder({
+            getList: (menuId) => {
+                const liEl = this._getLiForMenuId(menuId);
+                return liEl
+                    ? [...liEl.parentElement.children].map((el) => this._getMenuIdForElement(el))
+                    : [];
+            },
+            insertAfter: (menuId, previousMenuId) => {
+                const liEl = this._getLiForMenuId(menuId);
+                this._moveMenuAndRender({
+                    element: liEl,
+                    parent: liEl.parentElement.closest("li") || null,
+                    previous: previousMenuId === null ? null : this._getLiForMenuId(previousMenuId),
+                });
+            },
+            onNest: (menuId, direction) => this.keyboardNestMenu(menuId, direction),
             getHandle: (menuId) =>
-                this.menuEditor.el?.querySelector(
+                this.menuEditor.el.querySelector(
                     `li[data-menu-id="${menuId}"] > .input-group > .oi-draggable`
                 ),
         });
@@ -338,58 +344,32 @@ export class EditMenuDialog extends Component {
     }
 
     /**
-     * Helper: returns the &lt;li&gt; DOM element for the given menuId within the editor.
+     * _moveMenu only updates the data model. The drag and drop has the sortable
+     * library to move the dom, but a keyboard move has to render itself.
+     *
+     * @param {Object} move given to _moveMenu
+     */
+    _moveMenuAndRender(move) {
+        this._moveMenu(move);
+        this.render(true);
+    }
+
+    /**
      * @param {number|string} menuId
-     * @returns {HTMLElement|null}
+     * @returns {HTMLElement|null} the <li> of the menu, in the editor
      */
     _getLiForMenuId(menuId) {
         return this.menuEditor.el.querySelector(`li[data-menu-id="${menuId}"]`);
     }
 
     /**
-     * Moves a menu item up (-1) or down (+1) within its sibling list via keyboard (↑/↓).
-     * Locates the appropriate DOM siblings and delegates all data-model mutations
-     * to the existing _moveMenu method (the same path used by drag-and-drop).
+     * Nests or un-nests a menu with the keyboard, delegating the changes of the
+     * data model to _moveMenu, like the drag and drop does. The guards are the
+     * ones _isAllowedMove enforces while dragging.
      *
      * @param {number|string} menuId
-     * @param {-1|1} direction  -1 = move up, +1 = move down
-     */
-    keyboardMoveMenu(menuId, direction) {
-        const liEl = this._getLiForMenuId(menuId);
-        if (!liEl) {
-            return;
-        }
-        const siblings = [...liEl.parentElement.children];
-        // _moveMenu places `element` *after* `previous` in the target parent.
-        const move = computeReorderMove(siblings, siblings.indexOf(liEl), direction);
-        if (!move) {
-            return;
-        }
-        const parentLi = liEl.parentElement.closest("li") || null;
-        this.reorderFocus.setPendingFocus(menuId);
-        this._moveMenu({ element: liEl, parent: parentLi, previous: move.prev });
-        // _moveMenu only updates the data model; unlike drag-and-drop there is
-        // no sortable library to move the DOM, and reassigning `children`
-        // doesn't repaint the tree, so force a re-render to reorder the rows.
-        this.render(true);
-    }
-
-    /**
-     * Nests (+1, →) or un-nests (-1, ←) a menu item via keyboard.
-     * Locates the appropriate DOM context and delegates all data-model mutations
-     * to the existing _moveMenu method (the same path used by drag-and-drop).
-     * Guards mirror those enforced by _isAllowedMove during drag.
-     *
-     * ArrowRight (direction = +1): become the last child of the previous sibling.
-     *   Blocked when there is no previous sibling, the previous sibling is a
-     *   mega-menu, the item has children (would exceed maxLevels=2), or the
-     *   item being moved is itself a mega-menu.
-     *
-     * ArrowLeft (direction = -1): promote out of current parent to become
-     *   its next sibling. Blocked when already at root level.
-     *
-     * @param {number|string} menuId
-     * @param {1|-1} direction  +1 = nest (→), -1 = un-nest (←)
+     * @param {1|-1} direction 1 = nest into the previous sibling, -1 = un-nest
+     *      out of the parent
      */
     keyboardNestMenu(menuId, direction) {
         const liEl = this._getLiForMenuId(menuId);
@@ -400,7 +380,7 @@ export class EditMenuDialog extends Component {
         const parentLi = parentUl.closest("li") || null;
 
         if (direction === 1) {
-            // ── → Nest: become last child of previous sibling ──────────────
+            // Nest: become the last child of the previous sibling.
             const siblings = [...parentUl.children];
             const index = siblings.indexOf(liEl);
             if (index <= 0) {
@@ -408,43 +388,30 @@ export class EditMenuDialog extends Component {
             }
             const prevSiblingLi = siblings[index - 1];
 
-            // Mirror _isAllowedMove: mega-menus can only live at root level.
-            if (liEl.dataset.isMegaMenu === "true") {
+            // A mega menu only lives at root level, and nothing goes into one.
+            if (liEl.dataset.isMegaMenu === "true" || prevSiblingLi.dataset.isMegaMenu === "true") {
                 return;
             }
-            // Mirror _isAllowedMove: cannot nest into a mega-menu.
-            if (prevSiblingLi.dataset.isMegaMenu === "true") {
-                return;
-            }
-            // Respect maxLevels=2: if the item already has children, nesting
-            // it would push descendants to depth 3.
-            if (liEl.querySelector(":scope > ul > li")) {
-                return;
-            }
-            // If the item is already nested (has a parent li) it sits at depth 2;
-            // nesting further would reach depth 3 and exceed maxLevels=2.
-            if (parentLi) {
+            // maxLevels=2: nesting a menu that has children, or that is already
+            // nested, would bring a menu to depth 3.
+            if (liEl.querySelector(":scope > ul > li") || parentLi) {
                 return;
             }
 
-            // previous = last child of prevSiblingLi (null → prepend / first child).
+            // Null when the previous sibling has no child yet.
             const prevSiblingUl = prevSiblingLi.querySelector(":scope > ul");
             const previous = prevSiblingUl ? prevSiblingUl.lastElementChild : null;
-            this.reorderFocus.setPendingFocus(menuId);
-            this._moveMenu({ element: liEl, parent: prevSiblingLi, previous });
-            this.render(true);
+            this.keyboardReorder.setPendingFocus(menuId);
+            this._moveMenuAndRender({ element: liEl, parent: prevSiblingLi, previous });
         } else {
-            // ── ← Un-nest: become next sibling of current parent ───────────
+            // Un-nest: become the next sibling of the parent.
             if (!parentLi) {
                 return; // already at root
             }
-            // grandParentLi is null when parentLi's parent is the root <ul>.
+            // Null when the parent is already at root level.
             const grandParentLi = parentLi.parentElement.closest("li") || null;
-            // _moveMenu with previous=parentLi places liEl right after its
-            // former parent in the grandparent's list.
-            this.reorderFocus.setPendingFocus(menuId);
-            this._moveMenu({ element: liEl, parent: grandParentLi, previous: parentLi });
-            this.render(true);
+            this.keyboardReorder.setPendingFocus(menuId);
+            this._moveMenuAndRender({ element: liEl, parent: grandParentLi, previous: parentLi });
         }
     }
 

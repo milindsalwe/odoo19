@@ -1,23 +1,21 @@
 import { onMounted, onPatched } from "@odoo/owl";
+import { localization } from "@web/core/l10n/localization";
 
 /**
- * Maps an arrow keydown on a drag handle to a reorder callback, taking care of
- * `preventDefault`/`stopPropagation`. The caller keeps its item-specific
- * closures — this only removes the duplicated key → direction dispatch.
- *
- *   ArrowUp / ArrowDown    -> onMove(-1 | +1)
- *   ArrowLeft / ArrowRight -> onNest(-1 | +1)   (only when `onNest` is given)
- *
- * When `onNest` is omitted, Left/Right are left untouched (default behavior).
+ * Maps an arrow keydown on a drag handle to a reorder callback: up/down call
+ * `onMove(-1|1)`, left/right call `onNest(-1|1)`. A key without a handler keeps
+ * its default behavior.
  *
  * @param {KeyboardEvent} ev
  * @param {Object} handlers
  * @param {(direction: -1|1) => void} handlers.onMove
- * @param {(direction: -1|1) => void} [handlers.onNest]
+ * @param {(direction: -1|1) => void} [handlers.onNest] only for trees
  */
-export function dispatchReorderKey(ev, { onMove, onNest } = {}) {
-    let handler;
-    let direction;
+function dispatchReorderKey(ev, { onMove, onNest } = {}) {
+    // Nesting follows the writing direction, like nested_sortable does while
+    // dragging: in RTL the children are indented the other way round.
+    const isRTL = localization.direction === "rtl";
+    let handler, direction;
     switch (ev.key) {
         case "ArrowUp":
             handler = onMove;
@@ -29,11 +27,11 @@ export function dispatchReorderKey(ev, { onMove, onNest } = {}) {
             break;
         case "ArrowLeft":
             handler = onNest;
-            direction = -1;
+            direction = isRTL ? 1 : -1;
             break;
         case "ArrowRight":
             handler = onNest;
-            direction = 1;
+            direction = isRTL ? -1 : 1;
             break;
     }
     if (!handler) {
@@ -45,26 +43,18 @@ export function dispatchReorderKey(ev, { onMove, onNest } = {}) {
 }
 
 /**
- * Computes a single-step (±1) keyboard move over an ordered list, returning the
- * target index and both neighbors of the moved item's destination slot.
- * Centralizes the off-by-one/off-by-two neighbor math that every consumer
- * otherwise re-derives by hand.
+ * Computes a single step (±1) of the item at `index` in `list`. Every reorder
+ * primitive inserts an item after another one, like the drag libraries whose
+ * `onDrop` gives a `previous` that is null when dropped first, so only that
+ * neighbor is returned.
  *
- * The caller picks the neighbor its reorder primitive consumes:
- *   - `prev`: the element the moved item ends up right *after* (`null` => it
- *     becomes first). e.g. reorderItem(id, prevId), _moveMenu({ previous }).
- *   - `next`: the element the moved item ends up right *before* (`undefined` =>
- *     it becomes last). e.g. reorderSocialMediaLink({ elementAfter }),
- *     moveMedia(nextPlatform).
- *
- * @param {Array} list Ordered items (DOM nodes, ids, platforms — anything).
- * @param {number} index Current index of the moved item; `< 0` => not found.
- * @param {-1|1} direction -1 = up/prev, +1 = down/next.
- * @returns {{ newIndex: number, prev: any, next: any }|null} `null` when the
- *   move would fall out of bounds (or the item was not found), so callers can
- *   early-return.
+ * @param {Array} list ordered items (nodes, ids, platforms...)
+ * @param {number} index index of the moved item, `< 0` if not found
+ * @param {-1|1} direction -1 = up, 1 = down
+ * @returns {{ newIndex: number, prev: any }|null} `prev` is the item the moved
+ *      one ends up after (null = it becomes first), or null if out of bounds
  */
-export function computeReorderMove(list, index, direction) {
+function computeReorderMove(list, index, direction) {
     if (index < 0) {
         return null;
     }
@@ -72,54 +62,31 @@ export function computeReorderMove(list, index, direction) {
     if (newIndex < 0 || newIndex >= list.length) {
         return null;
     }
-    // Neighbors of the moved item at its destination slot:
-    //   prev = element it ends up right after  (null      => becomes first)
-    //   next = element it ends up right before (undefined => becomes last)
-    const prev = direction === -1 ? (newIndex > 0 ? list[newIndex - 1] : null) : list[newIndex];
-    const next = direction === -1 ? list[newIndex] : list[newIndex + 1];
-    return { newIndex, prev, next };
+    const prev = (direction === -1 ? list[newIndex - 1] : list[newIndex]) ?? null;
+    return { newIndex, prev };
 }
 
-// Pending focus tokens for reorders that destroy/re-create the component. Keyed
-// by a stable object (e.g. the editing element) provided via `getPersistKey`.
-const pendingFocusByKey = new WeakMap();
-
 /**
- * Re-focuses a drag handle after a keyboard reorder that rebuilds the DOM.
- * Call `setPendingFocus(token)` when triggering the reorder; the handle
- * returned by `getHandle(token)` is focused on the next mount/patch, once it
- * exists in the DOM (so an intermediate re-render can't drop the request).
+ * Re-focuses a drag handle after a reorder that rebuilt the DOM: call
+ * `setPendingFocus(token)` when triggering the reorder, and `getHandle(token)`
+ * is focused on the next mount/patch where it exists, so an intermediate render
+ * cannot drop the request.
  *
  * @param {Object} options
- * @param {(token: any) => (HTMLElement|null|undefined)} options.getHandle
- *   Given a token passed to `setPendingFocus`, return the handle element to
- *   focus (or a falsy value to keep waiting for a later render).
- * @param {() => object} [options.getPersistKey] Return a stable object (e.g.
- *   the editing element) when the reorder can destroy/re-create the component,
- *   so the pending token survives across instances. Omit when the instance
- *   survives its own reorder.
+ * @param {(token: any) => (HTMLElement|null|undefined)} options.getHandle the
+ *      handle to focus, falsy to wait for a later render
  * @returns {{ setPendingFocus: (token: any) => void }}
  */
-export function useReorderFocusRestore({ getHandle, getPersistKey } = {}) {
+function useReorderFocusRestore({ getHandle }) {
     let pendingToken = null;
 
-    const readPending = () =>
-        getPersistKey ? pendingFocusByKey.get(getPersistKey()) : pendingToken;
-    const clearPending = () => {
-        if (getPersistKey) {
-            pendingFocusByKey.delete(getPersistKey());
-        } else {
-            pendingToken = null;
-        }
-    };
     const restore = () => {
-        const token = readPending();
-        if (token === undefined || token === null) {
+        if (pendingToken === null || pendingToken === undefined) {
             return;
         }
-        const handleEl = getHandle(token);
+        const handleEl = getHandle(pendingToken);
         if (handleEl) {
-            clearPending();
+            pendingToken = null;
             handleEl.focus();
         }
     };
@@ -129,14 +96,58 @@ export function useReorderFocusRestore({ getHandle, getPersistKey } = {}) {
 
     return {
         setPendingFocus(token) {
-            if (getPersistKey) {
-                const key = getPersistKey();
-                if (key) {
-                    pendingFocusByKey.set(key, token);
-                }
-            } else {
-                pendingToken = token;
-            }
+            pendingToken = token;
+        },
+    };
+}
+
+/**
+ * Wires the arrow keys of a drag handle to the reorder primitive of a module:
+ * read the ordered tokens, step the focused one by ±1, move it, then re-focus
+ * its handle.
+ *
+ * @param {Object} options
+ * @param {(token: any) => any[]} options.getList ordered tokens (ids,
+ *      platforms...) among which `token` moves; receives the moved token, for
+ *      the trees whose sibling list depends on it
+ * @param {(token: any, prev: any) => void} options.insertAfter moves `token`
+ *      after `prev` (null = it becomes first), e.g. `reorderItem(id, previousId)`
+ * @param {(token: any) => (HTMLElement|null|undefined)} options.getHandle see
+ *      useReorderFocusRestore
+ * @param {(token: any, move: Object) => any} [options.getFocusToken] token to
+ *      re-focus, if not the moved one (e.g. a row index)
+ * @param {(token: any, direction: -1|1) => void} [options.onNest] left/right
+ *      handler, for the trees
+ * @returns {{ onHandleKeyDown: (ev: KeyboardEvent, token: any) => void,
+ *      setPendingFocus: (token: any) => void }} `setPendingFocus` is only for
+ *      the moves this hook does not drive itself (e.g. a nest)
+ */
+export function useKeyboardReorder({
+    getList,
+    insertAfter,
+    getHandle,
+    getFocusToken,
+    onNest,
+}) {
+    const reorderFocus = useReorderFocusRestore({ getHandle });
+
+    function moveByKeyboard(token, direction) {
+        const list = getList(token);
+        const move = computeReorderMove(list, list.indexOf(token), direction);
+        if (!move) {
+            return;
+        }
+        reorderFocus.setPendingFocus(getFocusToken ? getFocusToken(token, move) : token);
+        insertAfter(token, move.prev);
+    }
+
+    return {
+        setPendingFocus: reorderFocus.setPendingFocus,
+        onHandleKeyDown(ev, token) {
+            dispatchReorderKey(ev, {
+                onMove: (direction) => moveByKeyboard(token, direction),
+                onNest: onNest && ((direction) => onNest(token, direction)),
+            });
         },
     };
 }
