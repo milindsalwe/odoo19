@@ -186,9 +186,6 @@ class MenuRow extends Component {
     }
 
     /**
-     * On the drag handle, up/down move the item among its siblings, right nests
-     * it into its previous sibling and left un-nests it out of its parent.
-     *
      * @param {KeyboardEvent} ev
      */
     onDragHandleKeyDown(ev) {
@@ -211,11 +208,8 @@ export class EditMenuDialog extends Component {
 
         this.menuEditor = useRef("menu-editor");
 
-        // The arrow keys reorder the menus through _moveMenu, the primitive used
-        // by the drag and drop. A menu moves within its own sibling list, hence
-        // the id given to getList. A nest or un-nest moves the row to another
-        // parent, so Owl re-creates its dom and the focus is lost: the menu id
-        // does not change, which is enough to find the handle again.
+        // Up/down reorder within siblings; left/right un-nest/nest. A nest or
+        // un-nest re-creates the row's DOM, so focus is restored by menu id.
         this.keyboardReorder = useKeyboardReorder({
             getList: (menuId) => {
                 const liEl = this._getLiForMenuId(menuId);
@@ -274,7 +268,9 @@ export class EditMenuDialog extends Component {
                 element.style.marginLeft =
                     parent && element.parentElement === this.menuEditor.el ? "2rem" : "";
             },
-            preventDrag: (el) => el.querySelector(":scope > button"),
+            // Prevent starting a drag from the action buttons (edit, delete),
+            // but not from the drag handle itself, which is also a button.
+            preventDrag: (el) => el.querySelector(":scope > button:not(.oi-draggable)"),
         });
     }
 
@@ -344,10 +340,10 @@ export class EditMenuDialog extends Component {
     }
 
     /**
-     * _moveMenu only updates the data model. The drag and drop has the sortable
-     * library to move the dom, but a keyboard move has to render itself.
+     * Like _moveMenu but also triggers a render (the sortable library handles
+     * the DOM for drag-and-drop moves; keyboard moves must do it explicitly).
      *
-     * @param {Object} move given to _moveMenu
+     * @param {Object} move
      */
     _moveMenuAndRender(move) {
         this._moveMenu(move);
@@ -356,63 +352,77 @@ export class EditMenuDialog extends Component {
 
     /**
      * @param {number|string} menuId
-     * @returns {HTMLElement|null} the <li> of the menu, in the editor
+     * @returns {HTMLElement|null}
      */
     _getLiForMenuId(menuId) {
         return this.menuEditor.el.querySelector(`li[data-menu-id="${menuId}"]`);
     }
 
     /**
-     * Nests or un-nests a menu with the keyboard, delegating the changes of the
-     * data model to _moveMenu, like the drag and drop does. The guards are the
-     * ones _isAllowedMove enforces while dragging.
+     * Nests (right arrow) or un-nests (left arrow) a menu item, applying the
+     * same constraints as _isAllowedMove enforces during drag-and-drop.
      *
      * @param {number|string} menuId
-     * @param {1|-1} direction 1 = nest into the previous sibling, -1 = un-nest
-     *      out of the parent
+     * @param {1|-1} direction 1 = nest, -1 = un-nest
      */
     keyboardNestMenu(menuId, direction) {
         const liEl = this._getLiForMenuId(menuId);
         if (!liEl) {
             return;
         }
-        const parentUl = liEl.parentElement;
-        const parentLi = parentUl.closest("li") || null;
-
-        if (direction === 1) {
-            // Nest: become the last child of the previous sibling.
-            const siblings = [...parentUl.children];
-            const index = siblings.indexOf(liEl);
-            if (index <= 0) {
-                return; // no previous sibling to nest into
-            }
-            const prevSiblingLi = siblings[index - 1];
-
-            // A mega menu only lives at root level, and nothing goes into one.
-            if (liEl.dataset.isMegaMenu === "true" || prevSiblingLi.dataset.isMegaMenu === "true") {
-                return;
-            }
-            // maxLevels=2: nesting a menu that has children, or that is already
-            // nested, would bring a menu to depth 3.
-            if (liEl.querySelector(":scope > ul > li") || parentLi) {
-                return;
-            }
-
-            // Null when the previous sibling has no child yet.
-            const prevSiblingUl = prevSiblingLi.querySelector(":scope > ul");
-            const previous = prevSiblingUl ? prevSiblingUl.lastElementChild : null;
-            this.keyboardReorder.setPendingFocus(menuId);
-            this._moveMenuAndRender({ element: liEl, parent: prevSiblingLi, previous });
-        } else {
-            // Un-nest: become the next sibling of the parent.
-            if (!parentLi) {
-                return; // already at root
-            }
-            // Null when the parent is already at root level.
-            const grandParentLi = parentLi.parentElement.closest("li") || null;
-            this.keyboardReorder.setPendingFocus(menuId);
-            this._moveMenuAndRender({ element: liEl, parent: grandParentLi, previous: parentLi });
+        const move = direction === 1 ? this._getNestMove(liEl) : this._getUnnestMove(liEl);
+        if (!move) {
+            return;
         }
+        this.keyboardReorder.setPendingFocus(menuId);
+        this._moveMenuAndRender(move);
+    }
+
+    /**
+     * Nest a menu as the last child of its previous sibling.
+     *
+     * @param {HTMLElement} liEl
+     * @returns {Object|null} move for _moveMenu, or null if the nest is not allowed
+     */
+    _getNestMove(liEl) {
+        const siblings = [...liEl.parentElement.children];
+        const prevSiblingLi = siblings[siblings.indexOf(liEl) - 1];
+        // Not allowed with no previous sibling, a mega menu (root only), or
+        // when it would reach depth 3 (maxLevels=2: liEl has children or is
+        // nested).
+        if (
+            !prevSiblingLi ||
+            liEl.dataset.isMegaMenu === "true" ||
+            prevSiblingLi.dataset.isMegaMenu === "true" ||
+            liEl.querySelector(":scope > ul > li") ||
+            liEl.parentElement.closest("li")
+        ) {
+            return null;
+        }
+        const prevSiblingUl = prevSiblingLi.querySelector(":scope > ul");
+        return {
+            element: liEl,
+            parent: prevSiblingLi,
+            previous: prevSiblingUl?.lastElementChild || null,
+        };
+    }
+
+    /**
+     * Un-nest a menu to become the next sibling of its parent.
+     *
+     * @param {HTMLElement} liEl
+     * @returns {Object|null} move for _moveMenu, or null if already at root
+     */
+    _getUnnestMove(liEl) {
+        const parentLi = liEl.parentElement.closest("li");
+        if (!parentLi) {
+            return null;
+        }
+        return {
+            element: liEl,
+            parent: parentLi.parentElement.closest("li") || null,
+            previous: parentLi,
+        };
     }
 
     addMenu(isMegaMenu) {

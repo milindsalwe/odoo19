@@ -1,12 +1,12 @@
 import { useRef } from "@web/owl2/utils";
 import { BaseOptionComponent } from "@html_builder/core/base_option_component";
 import { useDomState } from "@html_builder/core/utils";
+import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 import { onWillStart } from "@odoo/owl";
 import { useSortable } from "@web/core/utils/sortable_owl";
 import { user } from "@web/core/user";
 import { ResCompanyUpdateDialog } from "../components/company_update_dialog";
 import { registry } from "@web/core/registry";
-import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 
 export class SocialMediaLinks extends BaseOptionComponent {
     static id = "social_media_links";
@@ -83,9 +83,6 @@ export class SocialMediaLinks extends BaseOptionComponent {
                 companyId: editingElement.dataset.companyId,
             };
         });
-        // The arrow keys reorder the links through moveMedia, the primitive used
-        // by onDrop below. The moved link keeps its platform, which is enough to
-        // find its handle again after the rebuild.
         this.keyboardReorder = useKeyboardReorder({
             getList: () => this.domState.medias.map(([platform]) => platform),
             insertAfter: (platform, previousPlatform) => this.moveMedia(platform, previousPlatform),
@@ -111,11 +108,10 @@ export class SocialMediaLinks extends BaseOptionComponent {
     }
 
     /**
-     * Moves a media after another one, updating the order of the panel and of
-     * the links. Used by the drag and drop and by the keyboard.
+     * Moves a media after another one in the panel and in the DOM.
      *
      * @param {string} elementPlatform
-     * @param {string|null} previousPlatform null = the media becomes first
+     * @param {string|null} previousPlatform null = becomes first
      */
     moveMedia(elementPlatform, previousPlatform) {
         const index = this.getIndex(elementPlatform, false);
@@ -126,8 +122,7 @@ export class SocialMediaLinks extends BaseOptionComponent {
             return;
         }
 
-        // Only the active medias have a link, so skip the inactive ones to find
-        // the link the moved one goes before.
+        // Skip inactive medias (no DOM link) to find the next active one.
         let nextIndex = insertIndex + 1;
         while (this.domState.medias[nextIndex] && !this.domState.medias[nextIndex][1].active) {
             nextIndex++;

@@ -3,6 +3,7 @@ import { BuilderComponent } from "@html_builder/core/building_blocks/builder_com
 import { BuilderListDialog } from "@html_builder/core/building_blocks/builder_list_dialog";
 import { useBuilderComponent, useInputBuilderComponent } from "@html_builder/core/utils";
 import { isSmallInteger } from "@html_builder/utils/utils";
+import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 import {
     Component,
     onWillUpdateProps,
@@ -19,7 +20,6 @@ import { useSortable } from "@web/core/utils/sortable_owl";
 import { useService } from "@web/core/utils/hooks";
 import { useThrottleForAnimation } from "@web/core/utils/timing";
 import { localeCompare } from "@web/core/l10n/utils";
-import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 
 /**
  * Focus the last added input item to a list container.
@@ -46,8 +46,7 @@ export function useAutoFocusNewItem(refName) {
             }
         }
     }
-    // The rows already there at mount are not new items: without this baseline
-    // the first patch compares them against 0 and focuses the last one.
+    // Baseline the count at mount so existing rows are not treated as new.
     onMounted(() => {
         nbRow = getRowEls().length;
     });
@@ -145,14 +144,9 @@ export class BuilderList extends Component {
 
     setupSortable() {
         if (this.props.sortable) {
-            // The arrow keys reorder the rows through reorderItem, the primitive
-            // used by onDrop below. The focus is restored by index and not by
-            // _id, because formatRawValue reassigns the _id by position for the
-            // dom-backed lists: the t-key does not change, so Owl reuses the
-            // <tr> in place and the focused button stays where it is.
-            // Called from the setup of SortableContainer, so the hook is bound
-            // to it: the rows are its slot content, hence it is the component
-            // patched once the moved row is in the dom.
+            // Focus is restored by row index rather than _id because
+            // formatRawValue reassigns _ids by position, so the t-key is stable
+            // and Owl reuses the <tr> in place.
             this.keyboardReorder = useKeyboardReorder({
                 getList: () => this.cappedItems.map((item) => item._id),
                 insertAfter: (itemId, previousId) => this.reorderItem(itemId, previousId),

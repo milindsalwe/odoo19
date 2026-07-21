@@ -1,10 +1,10 @@
 import { useRef } from "@web/owl2/utils";
 import { BaseOptionComponent } from "@html_builder/core/base_option_component";
 import { useDomState } from "@html_builder/core/utils";
+import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 import { onWillStart, proxy } from "@odoo/owl";
 import { registry } from "@web/core/registry";
 import { useSortable } from "@web/core/utils/sortable_owl";
-import { useKeyboardReorder } from "@html_builder/utils/keyboard_reorder";
 
 export class SocialMediaLinks extends BaseOptionComponent {
     static id = "social_media_links";
@@ -39,10 +39,6 @@ export class SocialMediaLinks extends BaseOptionComponent {
         // hack to trigger the rebuild
         this.reorderTriggered = proxy({ trigger: 0 });
 
-        // The arrow keys reorder the links through moveLink, the primitive used
-        // by onDrop below. `this.ids` is rebuilt by computeItems on each render,
-        // so it holds the order shown by the panel, and the moved link keeps its
-        // id, which is enough to find its handle again once the <tr> is created.
         this.keyboardReorder = useKeyboardReorder({
             getList: () => this.ids,
             insertAfter: (id, previousId) => this.moveLink(id, previousId),
@@ -63,18 +59,15 @@ export class SocialMediaLinks extends BaseOptionComponent {
     }
 
     /**
-     * Moves a link after another one, updating the order of the panel and, if
-     * the link is in the dom, of the links. Used by the drag and drop and by
-     * the keyboard.
+     * Moves a link after another one in the panel and in the DOM.
      *
      * @param {number} elId
-     * @param {number|null} previousId null = the link becomes first
+     * @param {number|null} previousId null = becomes first
      */
     moveLink(elId, previousId) {
         const oldIdx = this.ids.indexOf(elId);
         this.ids.splice(oldIdx, 1);
         const oldNext = this.ids.slice(oldIdx).find((i) => this.idsElMap.get(i)?.isConnected);
-        // Land right after previousId, or first if there is nothing before it.
         const newIdx = previousId === null ? 0 : this.ids.indexOf(previousId) + 1;
         this.ids.splice(newIdx, 0, elId);
         const newNext = this.ids.slice(newIdx + 1).find((i) => this.idsElMap.get(i)?.isConnected);
@@ -88,7 +81,7 @@ export class SocialMediaLinks extends BaseOptionComponent {
             this.dependencies.history.commit();
         }
 
-        // hack to trigger the rebuild
+        // Hack to trigger the rebuild.
         this.reorderTriggered.trigger++;
     }
 
