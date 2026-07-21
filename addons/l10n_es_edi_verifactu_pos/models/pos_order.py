@@ -41,16 +41,16 @@ class PosOrder(models.Model):
         compute='_compute_l10n_es_edi_verifactu_qr_code',
     )
     l10n_es_invoice_type = fields.Selection(
-        selection=[
-            ('R1', "R1: Art 80.1 and 80.2 and error of law"),
-            ('R2', "R2: Art. 80.3"),
-            ('R3', "R3: Art. 80.4"),
-            ('R4', "R4: Rest"),
-            ('R5', "R5: Corrective invoices concerning simplified invoices"),
-        ],
+        selection="_l10n_es_refund_reason_selection",
         string="Veri*Factu Refund Reason",
+        help="BOE-A-1992-28740. Law 37/1992, of 28 December, on Value Added Tax. Article "
+             "80. Modification of the taxable base.",
         copy=False,
     )
+
+    @api.model
+    def _l10n_es_refund_reason_selection(self):
+        return self.env['account.move']._l10n_es_refund_reason_selection()
 
     @api.depends('state', 'l10n_es_edi_verifactu_state', 'l10n_es_edi_verifactu_document_ids',
                  'l10n_es_edi_verifactu_document_ids.state', 'l10n_es_edi_verifactu_document_ids.errors')

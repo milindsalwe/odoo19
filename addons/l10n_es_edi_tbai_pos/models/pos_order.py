@@ -38,18 +38,16 @@ class PosOrder(models.Model):
     )
 
     l10n_es_invoice_type = fields.Selection(
-        selection=[
-            ('R1', "R1: Art. 80.1, 80.2, 80.6 and rights founded error"),
-            ('R2', "R2: Art. 80.3"),
-            ('R3', "R3: Art. 80.4"),
-            ('R4', "R4: Art. 80 - other"),
-            ('R5', "R5: Factura rectificativa en facturas simplificadas"),
-        ],
+        selection="_l10n_es_refund_reason_selection",
         string="Invoice Refund Reason Code (TicketBai)",
-        help="BOE-A-1992-28740. Ley 37/1992, de 28 de diciembre, del Impuesto sobre el "
-        "Valor Añadido. Artículo 80. Modificación de la base imponible.",
+        help="BOE-A-1992-28740. Law 37/1992, of 28 December, on Value Added Tax. Article "
+        "80. Modification of the taxable base.",
         copy=False,
     )
+
+    @api.model
+    def _l10n_es_refund_reason_selection(self):
+        return self.env['account.move']._l10n_es_refund_reason_selection()
 
     # -------------------------------------------------------------------------
     # COMPUTE METHODS

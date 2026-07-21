@@ -22,7 +22,9 @@ class AccountMove(models.Model):
     l10n_es_invoice_type = fields.Selection(selection='l10n_es_invoice_type_selection',
                                             compute='_compute_l10n_es_invoice_type',
                                             store=True, readonly=False,
-                                            copy=False)
+                                            copy=False,
+                                            help="BOE-A-1992-28740. Law 37/1992, of 28 December, on Value "
+                                                 "Added Tax. Article 80. Modification of the taxable base.")
 
     l10n_es_available_regime_codes = fields.Char(
         string="Available VAT Regime Codes",
@@ -68,6 +70,16 @@ class AccountMove(models.Model):
         return any(t.l10n_es_type == 'dua' for t in self.invoice_line_ids.tax_ids.flatten_taxes_hierarchy())
 
     @api.model
+    def _l10n_es_refund_reason_selection(self):
+        return [
+            ('R1', "R1: Art. 80.1, 80.2, 80.6 and rights founded error"),
+            ('R2', "R2: Art. 80.3"),
+            ('R3', "R3: Art. 80.4"),
+            ('R4', "R4: Art. 80 - other"),
+            ('R5', "R5: Corrective invoice for simplified invoices"),
+        ]
+
+    @api.model
     def l10n_es_invoice_type_selection(self):
         return sorted([
             ('F1', 'F1 Factura'),
@@ -76,11 +88,7 @@ class AccountMove(models.Model):
             ('F5', 'F5 Importaciones (DUA)'),
             ('F6', 'F6 Justificantes Contables'),
             ('LC', 'LC Aduanas'),
-            ('R1', 'R1'),
-            ('R2', 'R2'),
-            ('R3', 'R3'),
-            ('R4', 'R4'),
-            ('R5', 'R5'),
+            *self._l10n_es_refund_reason_selection()
         ])
 
     @api.depends('move_type')

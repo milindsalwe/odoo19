@@ -120,7 +120,8 @@ msgstr ""
 #. module: l10n_es
 #. odoo-python
 #: code:addons/l10n_es/models/account_tax.py:0
-msgid "14 - Pending VAT — public works certifications (public administrations)"
+msgid ""
+"14 - Pending VAT — public works certifications (public administrations)"
 msgstr ""
 
 #. module: l10n_es
@@ -168,6 +169,21 @@ msgstr ""
 #. module: l10n_es
 #: model:ir.model.fields.selection,name:l10n_es.selection__account_tax__l10n_es_exempt_reason__e5
 msgid "Art. 25"
+msgstr ""
+
+#. module: l10n_es
+#: model:ir.model.fields,field_description:l10n_es.field_account_bank_statement_line__l10n_es_available_regime_codes
+#: model:ir.model.fields,field_description:l10n_es.field_account_move__l10n_es_available_regime_codes
+#: model:ir.model.fields,field_description:l10n_es.field_account_tax__l10n_es_available_regime_codes
+msgid "Available VAT Regime Codes"
+msgstr ""
+
+#. module: l10n_es
+#: model:ir.model.fields,help:l10n_es.field_account_bank_statement_line__l10n_es_invoice_type
+#: model:ir.model.fields,help:l10n_es.field_account_move__l10n_es_invoice_type
+msgid ""
+"BOE-A-1992-28740. Law 37/1992, of 28 December, on Value Added Tax. Article "
+"80. Modification of the taxable base."
 msgstr ""
 
 #. module: l10n_es
@@ -288,6 +304,17 @@ msgid "Ignore even the base amount"
 msgstr ""
 
 #. module: l10n_es
+#: model_terms:ir.ui.view,arch_db:l10n_es.view_move_form_inherit
+msgid "Invoice Type"
+msgstr ""
+
+#. module: l10n_es
+#: model:ir.model.fields,field_description:l10n_es.field_account_bank_statement_line__l10n_es_invoice_type_available
+#: model:ir.model.fields,field_description:l10n_es.field_account_move__l10n_es_invoice_type_available
+msgid "Invoice Types Available"
+msgstr ""
+
+#. module: l10n_es
 #: model:ir.model.fields,field_description:l10n_es.field_account_bank_statement_line__l10n_es_is_simplified
 #: model:ir.model.fields,field_description:l10n_es.field_account_move__l10n_es_is_simplified
 msgid "Is Simplified"
@@ -296,6 +323,12 @@ msgstr ""
 #. module: l10n_es
 #: model:ir.model,name:l10n_es.model_account_move
 msgid "Journal Entry"
+msgstr ""
+
+#. module: l10n_es
+#: model:ir.model.fields,field_description:l10n_es.field_account_bank_statement_line__l10n_es_invoice_type
+#: model:ir.model.fields,field_description:l10n_es.field_account_move__l10n_es_invoice_type
+msgid "L10N Es Invoice Type"
 msgstr ""
 
 #. module: l10n_es
@@ -395,6 +428,34 @@ msgid "Sujeto o ISP intracomunitario"
 msgstr ""
 
 #. module: l10n_es
+#: model:ir.model,name:l10n_es.model_account_tax
+msgid "Tax"
+msgstr ""
+
+#. module: l10n_es
 #: model:ir.model.fields,field_description:l10n_es.field_account_tax__l10n_es_type
 msgid "Tax Type (Spain)"
+msgstr ""
+
+#. module: l10n_es
+#: model:ir.model.fields,help:l10n_es.field_account_bank_statement_line__l10n_es_available_regime_codes
+#: model:ir.model.fields,help:l10n_es.field_account_move__l10n_es_available_regime_codes
+#: model:ir.model.fields,help:l10n_es.field_account_tax__l10n_es_available_regime_codes
+msgid ""
+"Technical field to enable a dynamic selection of the field \"VAT Regime "
+"Code\""
+msgstr ""
+
+#. module: l10n_es
+#: model:ir.model.fields,field_description:l10n_es.field_account_bank_statement_line__l10n_es_regime_code
+#: model:ir.model.fields,field_description:l10n_es.field_account_move__l10n_es_regime_code
+#: model:ir.model.fields,field_description:l10n_es.field_account_tax__l10n_es_regime_code
+msgid "VAT Regime Code"
+msgstr ""
+
+#. module: l10n_es
+#: model:ir.model.fields,field_description:l10n_es.field_account_bank_statement_line__l10n_es_regime_code_additional
+#: model:ir.model.fields,field_description:l10n_es.field_account_move__l10n_es_regime_code_additional
+#: model:ir.model.fields,field_description:l10n_es.field_account_tax__l10n_es_regime_code_additional
+msgid "VAT Regime Code (Additional)"
 msgstr ""
