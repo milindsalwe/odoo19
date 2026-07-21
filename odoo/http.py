@@ -486,6 +486,7 @@ class Stream:
     immutable = False
     size = None
     public = False
+    robots_noindex = False
 
     def __init__(self, **kwargs):
         # Remove class methods from the instances
@@ -673,6 +674,8 @@ class Stream:
                 res.headers['Content-Length'] = '0'
 
         res.headers['X-Content-Type-Options'] = 'nosniff'
+        if self.robots_noindex:
+            res.headers['X-Robots-Tag'] = 'noindex'
 
         if content_security_policy:  # see also Application.set_csp()
             res.headers['Content-Security-Policy'] = content_security_policy

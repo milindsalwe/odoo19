@@ -197,6 +197,28 @@ class TestControllers(tests.HttpCase):
         self.assertEqual(res.status_code, 200)
         self.assertEqual(res.text, "{'message': 'Succeeded'}")
 
+    def test_07_image_x_robots_tag(self):
+        """ A website record image is served with the `X-Robots-Tag: noindex`
+        header so search engines do not index the raw image URL. A real image
+        is set so the record (not the placeholder) is streamed. """
+        one_pixel_png = (
+            'iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAYAAADgzO9IAAAAJElEQVQI'
+            'mWP4/b/qPzbM8Pt/1X8GBgaEAJTNgFcHXqOQMV4dAMmObXXo1/BqAAAA'
+            'AElFTkSuQmCC'
+        )
+        partner = self.env['res.partner'].create({
+            'name': "Jack O'Neill",
+            'image_1920': one_pixel_png,
+            'website_published': True,
+        })
+
+        res = self.url_open(f'/web/image/res.partner/{partner.id}/image_128')
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual(
+            res.headers.get('X-Robots-Tag'), 'noindex',
+            "Website record images must carry X-Robots-Tag: noindex",
+        )
+
     def test_website_force_domain_redirect(self):
         """
         Test that /website/force/{website.id} redirects domain correctly
