@@ -270,7 +270,7 @@ class ProductTemplate(models.Model):
     @api.depends(
         "is_storable",
         "allow_out_of_stock_order",
-        "website_id.unpublish_out_of_stock",
+        "company_id.unpublish_out_of_stock",
         "product_variant_ids.qty_available",
         "product_variant_ids.outgoing_qty",
     )
@@ -283,33 +283,32 @@ class ProductTemplate(models.Model):
         for template in self:
             if not template.id or not template.is_storable:
                 continue
+            company = template.company_id or self.env.company
+            if not company.unpublish_out_of_stock:
+                continue
             if template.website_id:
-                if not template.website_id.unpublish_out_of_stock:
-                    continue
                 websites = template.website_id
             else:
-                websites = (
-                    self.env["website"].sudo().search([("unpublish_out_of_stock", "=", True)])
-                )
+                websites = self.env["website"].sudo().search([("company_id", "=", company.id)])
                 if not websites:
                     continue
             variants = template.product_variant_ids.filtered("active")
             sold_out = bool(variants) and all(
-                variant.with_context(website_id=website.id)._is_sold_out()
-                for website in websites
+                all(
+                    variant.with_context(website_id=website.id)._is_sold_out()
+                    for website in websites
+                )
                 for variant in variants
             )
-            if (
-                sold_out
-                and template.is_published
-                and not (
+            if template.is_published:
+                manually_republished = (
                     template.auto_unpublished_date
                     and template.publish_date > template.auto_unpublished_date
                 )
-            ):
-                template.is_published = False
-                template.auto_unpublished_date = fields.Datetime.now()
-            elif not sold_out and template.auto_unpublished_date:
+                if not manually_republished and sold_out:
+                    template.is_published = False
+                    template.auto_unpublished_date = fields.Datetime.now()
+            elif template.auto_unpublished_date and not sold_out:
                 template.is_published = True
                 template.auto_unpublished_date = False
 

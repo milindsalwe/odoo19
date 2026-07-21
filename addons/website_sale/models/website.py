@@ -248,12 +248,6 @@ class Website(models.Model):
 
     prevent_sale = fields.Boolean(string="Hide Add To Cart")
 
-    unpublish_out_of_stock = fields.Boolean(
-        string="Unpublish Out-of-Stock Products",
-        help="Automatically unpublish products when all variants go out of stock, and republish"
-        " when stock is restored.",
-    )
-
     prevent_sale_for = fields.Selection(
         string="Prevent Sale For",
         selection=[

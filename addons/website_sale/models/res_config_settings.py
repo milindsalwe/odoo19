@@ -75,7 +75,7 @@ class ResConfigSettings(models.TransientModel):
     )
     unpublish_out_of_stock = fields.Boolean(
         string="Unpublish Out-of-Stock Products",
-        related="website_id.unpublish_out_of_stock",
+        related="company_id.unpublish_out_of_stock",
         readonly=False,
     )
     default_available_threshold = fields.Float(
