@@ -213,7 +213,7 @@ class AccountMove(models.Model):
             'delivery_date': self.delivery_date,
             'description': self.invoice_origin[:500] if self.invoice_origin else None,
             'invoice_date': self.invoice_date,
-            'is_simplified': self.l10n_es_is_simplified,
+            'is_simplified': self.l10n_es_invoice_type in ('F2', 'R5'),
             'move_type': move_type,
             'verifactu_move_type': verifactu_move_type,
             'sign': -1 if move_type == 'out_refund' else 1,
@@ -292,7 +292,7 @@ class AccountMove(models.Model):
             # this point. A substitution's cancellation record keeps the original's invoice type
             # (F1/F2), it isn't classified as a rectificativa (R1-R5).
             if cancel:
-                default_values['l10n_es_invoice_type'] = 'F2' if move.l10n_es_is_simplified else 'F1'
+                default_values['l10n_es_invoice_type'] = 'F2' if move.l10n_es_invoice_type in ('F2', 'R5') else 'F1'
         return super()._reverse_moves(
             default_values_list=default_values_list,
             cancel=cancel,

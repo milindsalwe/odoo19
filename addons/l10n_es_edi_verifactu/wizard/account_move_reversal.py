@@ -13,5 +13,5 @@ class AccountMoveReversal(models.TransientModel):
         # plain credit note's 'I') — it needs the same R4/R5 invoice type as any other correction,
         # which the base compute never assigns on its own since it never treats an 'out_invoice' as
         # a correction.
-        values['l10n_es_invoice_type'] = 'R5' if origin_move.l10n_es_is_simplified else 'R4'
+        values['l10n_es_invoice_type'] = 'R5' if origin_move.l10n_es_invoice_type in ('F2', 'R5') else 'R4'
         return values

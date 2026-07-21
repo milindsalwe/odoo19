@@ -258,7 +258,7 @@ class AccountMove(models.Model):
         values = {
             'is_sale': self.is_sale_document(),
             'partner': self.commercial_partner_id,
-            'is_simplified': self.l10n_es_is_simplified,
+            'is_simplified': self.l10n_es_invoice_type in ('F2', 'R5'),
             'delivery_date': self.delivery_date if self.delivery_date != fields.Datetime.today() else None,
             **self._l10n_es_tbai_get_attachment_values(cancel),
         }

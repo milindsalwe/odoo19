@@ -41,6 +41,34 @@ class TestEdiXmls(TestEsEdiCommon):
     def _mock_sii_webservice_batch(self, document, communication_type, info_list):
         return {doc: (True, {'csv': 'MOCK_CSV', 'response_message': 'Correcto'}) for doc in document}
 
+    def test_invoice_type_reverts_to_f1_when_growing_past_simplified_limit(self):
+        """A simplified invoice (F2) for a VAT-registered EU customer must revert to F1 once it
+        grows past the simplified-invoice limit."""
+        invoice = self._create_invoice_es(
+            partner_id=self.partner_a.id,  # BE, has a VAT number
+            invoice_line_ids=[{'price_unit': 100.0, 'tax_ids': [Command.set(self._get_tax_by_xml_id('s_iva21b').ids)]}],
+            l10n_es_invoice_type='F2',
+        )
+        self.assertEqual(invoice.l10n_es_invoice_type, 'F2')
+
+        invoice.invoice_line_ids = [Command.create({
+            'product_id': self.product_a.id,
+            'price_unit': 1000.0,
+            'tax_ids': [Command.set(self._get_tax_by_xml_id('s_iva21b').ids)],
+        })]
+        self.assertEqual(invoice.l10n_es_invoice_type, 'F1')
+
+    def test_invoice_type_manual_value_not_overridden_without_country(self):
+        """A manually-set refund reason for a customer with no country set (so the VAT/amount
+        heuristic never applies at all) must not be touched, regardless of amount."""
+        refund = self._create_invoice_es(
+            move_type='out_refund',
+            partner_id=self.partner_b.id,  # has a VAT number but no country_id set
+            invoice_line_ids=[{'price_unit': 1000.0, 'tax_ids': [Command.set(self._get_tax_by_xml_id('s_iva21b').ids)]}],
+            l10n_es_invoice_type='R1',
+        )
+        self.assertEqual(refund.l10n_es_invoice_type, 'R1')
+
     def test_sii_send_batches_multiple_documents(self):
         invoice_1 = self._create_invoice_es(
             partner_id=self.partner_b.id,

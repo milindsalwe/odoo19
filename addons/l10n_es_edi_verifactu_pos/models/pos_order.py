@@ -273,13 +273,12 @@ class PosOrder(models.Model):
 
         if len(self) > 1:
             raise UserError(_("With Veri*Factu enabled, POS orders cannot be consolidated into one invoice."))
-        # `l10n_es_invoice_type` on pos.order only ever holds a refund reason (R1-R5). Only carry it
-        # over for refunds; for a regular sale, leave it unset so account.move computes F1/F2 itself.
-        if self.l10n_es_invoice_type:
-            res['l10n_es_invoice_type'] = self.l10n_es_invoice_type
-        # There is no reason to create a simplified invoice instead of just creating an order.
-        # (Currently "simplified" basically just removes the partner information.)
-        res['l10n_es_is_simplified'] = False
+        # `l10n_es_invoice_type` on pos.order only ever holds a refund reason (R1-R5); carry it over
+        # for refunds (`_process_saved_order` already requires it to be set in that case). For a
+        # regular sale, force F1 explicitly instead of leaving it for account.move to guess — there
+        # is no reason to create a simplified invoice instead of just creating an order (currently
+        # "simplified" basically just removes the partner information).
+        res['l10n_es_invoice_type'] = self.l10n_es_invoice_type or 'F1'
 
         return res
 

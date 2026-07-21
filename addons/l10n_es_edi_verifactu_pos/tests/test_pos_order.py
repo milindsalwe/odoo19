@@ -205,7 +205,7 @@ class TestL10nEsEdiVerifactuPosOrder(TestL10nEsEdiVerifactuPosCommon):
         self.assertTrue(invoice)
         self.assertRecordValues(invoice, [{
             'partner_id': self.partner_b.id,
-            'l10n_es_is_simplified': False,
+            'l10n_es_invoice_type': 'F1',
         }])
 
         # The Veri*Factu document was created for the invoice and not the document

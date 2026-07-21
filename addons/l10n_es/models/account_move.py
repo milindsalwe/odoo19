@@ -11,9 +11,6 @@ class AccountMove(models.Model):
         'credit_note': ['R1', 'R2', 'R3', 'R4', 'R5'],
     }
 
-    l10n_es_is_simplified = fields.Boolean("Is Simplified",
-                                           compute="_compute_l10n_es_is_simplified", readonly=False, store=True)
-
     l10n_es_original_invoice_credited = fields.Char(string='Original Invoice Credited', store=False)
 
     l10n_es_invoice_type_available = fields.Char(string='Invoice Types Available',
@@ -45,25 +42,6 @@ class AccountMove(models.Model):
         readonly=False,
         store=True,
     )
-
-    # Note: We depend on 'line_ids.balance' instead of 'amount_total_signed' directly.
-    # Otherwise the field is recomputed when the 'state' changes (since 'amount_total_signed' depends on it);
-    # the recomputation would i.e. happen when confirming the invoice and override any manual edits of the field.
-    @api.depends('partner_id', 'line_ids.balance')
-    def _compute_l10n_es_is_simplified(self):
-        simplified_partner = self.env.ref('l10n_es.partner_simplified', raise_if_not_found=False)
-        for move in self:
-            currency_id = move.currency_id or move.company_id.currency_id
-            move.l10n_es_is_simplified = (move.country_code == 'ES') and (
-                (not move.partner_id and move.move_type in ('in_receipt', 'out_receipt'))
-                or (simplified_partner and move.partner_id == simplified_partner)
-                or (move.move_type in ('out_invoice', 'out_refund')
-                    and not move.commercial_partner_id.vat
-                    and currency_id.compare_amounts(abs(move.amount_total_signed), move.company_id.l10n_es_simplified_invoice_limit) <= 0
-                    and move.commercial_partner_id.country_id in self.env.ref('base.europe').country_ids
-                )
-                or (move.l10n_es_invoice_type in ('F2', 'R5'))
-            )
 
     def _l10n_es_is_dua(self):
         self.ensure_one()
@@ -104,22 +82,58 @@ class AccountMove(models.Model):
             else:
                 move.l10n_es_invoice_type_available = ''
 
-    # Note: F2/R5 are mandatory whenever the move is simplified, so a change of
-    # 'l10n_es_is_simplified' to True always forces the value. When it is False however, we only
-    # normalize the value if it is currently missing or no longer valid (F2/R5); any other value
-    # (F1/F4/F5/F6/LC, R1/R2/R3/R4) is left untouched, whether it was picked manually (e.g. a refund
-    # reason chosen through the reversal wizard) or already correct. This matters because
-    # 'l10n_es_is_simplified' can be recomputed to the *same* value for unrelated reasons (e.g. the
-    # balance-negating `write()` that `_reverse_moves()` performs on `line_ids` right after creating
-    # the reversal move) — without this guard, such a spurious recompute would silently discard an
-    # explicitly chosen value.
-    @api.depends('move_type', 'l10n_es_is_simplified', 'invoice_line_ids.tax_ids.l10n_es_type')
+    # 'l10n_es_invoice_type' hinges on two legal criteria: whether the customer is identified (has a
+    # VAT number) and whether the taxable amount stays under the simplified-invoice limit. For
+    # Spanish customer invoices/refunds we force the value in both directions:
+    #   * no VAT and under the limit -> the move must be simplified (F2/R5);
+    #   * VAT and over the limit      -> the move cannot be simplified, normalise back to F1/R4.
+    # In the ambiguous middle (VAT under the limit, or no VAT over the limit) we keep whatever value
+    # is already set, only picking a default (on VAT presence) when none is. When normalising *out*
+    # of the simplified zone we only replace a stale simplified default (F2/R5); a deliberate
+    # document type or refund reason (F4/F5/F6/LC, R1/R2/R3) is never overridden.
+    #
+    # 'amount_total_signed' is a dependency on purpose: the limit check must be re-evaluated
+    # whenever the total changes, including once the move is confirmed. This is what lets the type
+    # flip back from F2 to F1 when an invoice legitimately grows past the limit.
+    @api.depends('move_type', 'partner_id', 'line_ids.balance',
+                 'invoice_line_ids.tax_ids.l10n_es_type', 'amount_total_signed')
     def _compute_l10n_es_invoice_type(self):
+        simplified_partner = self.env.ref('l10n_es.partner_simplified', raise_if_not_found=False)
+        europe = self.env.ref('base.europe')
         for move in self:
+            if move.state == 'posted' and move.l10n_es_invoice_type:
+                continue
+
+            currency = move.currency_id or move.company_id.currency_id
+            is_spain = move.country_code == 'ES'
+
+            # Signals that mark the move simplified regardless of amount/VAT, for every move type.
+            explicit_simplified = is_spain and (
+                (not move.partner_id and move.move_type in ('in_receipt', 'out_receipt'))
+                or (simplified_partner and move.partner_id == simplified_partner)
+            )
+
+            # VAT + amount-limit verdict, sale side only: True -> must be simplified,
+            # False -> cannot be simplified, None -> ambiguous (keep/default).
+            vat_amount_verdict = None
+            if (is_spain and move.move_type in ('out_invoice', 'out_refund')
+                    and move.commercial_partner_id.country_id in europe.country_ids):
+                has_vat = bool(move.commercial_partner_id.vat)
+                under_limit = currency.compare_amounts(
+                    abs(move.amount_total_signed), move.company_id.l10n_es_simplified_invoice_limit) <= 0
+                if not has_vat and under_limit:
+                    vat_amount_verdict = True
+                elif has_vat and not under_limit:
+                    vat_amount_verdict = False
+
             if move.move_type in ('out_invoice', 'in_invoice'):
-                if move.l10n_es_is_simplified:
+                if explicit_simplified or vat_amount_verdict:
                     move.l10n_es_invoice_type = 'F2'
-                elif move.l10n_es_invoice_type in (False, 'F2'):
+                elif vat_amount_verdict is False and move.l10n_es_invoice_type in (False, 'F2'):
+                    move.l10n_es_invoice_type = 'F1'
+                elif move.move_type == 'out_invoice' and not move.l10n_es_invoice_type:
+                    move.l10n_es_invoice_type = 'F1' if move.commercial_partner_id.vat else 'F2'
+                elif move.move_type == 'in_invoice' and not move.l10n_es_invoice_type:
                     move.l10n_es_invoice_type = 'F1'
                 # Vendor bills under the REAGYP or DUA regimes must be classified F6/F5
                 # respectively. Same guard as above: only auto-adjust while still at the generic
@@ -131,10 +145,20 @@ class AccountMove(models.Model):
                     elif move._l10n_es_is_dua():
                         move.l10n_es_invoice_type = 'F5'
             elif move.move_type in ('out_refund', 'in_refund'):
-                if move.l10n_es_is_simplified:
+                if explicit_simplified or vat_amount_verdict:
                     move.l10n_es_invoice_type = 'R5'
-                elif move.l10n_es_invoice_type in (False, 'R5'):
+                elif vat_amount_verdict is False and move.l10n_es_invoice_type in (False, 'R5'):
                     move.l10n_es_invoice_type = 'R4'
+                elif move.move_type == 'out_refund' and not move.l10n_es_invoice_type:
+                    move.l10n_es_invoice_type = 'R4' if move.commercial_partner_id.vat else 'R5'
+                elif move.move_type == 'in_refund' and not move.l10n_es_invoice_type:
+                    move.l10n_es_invoice_type = 'R4'
+            elif move.move_type in ('out_receipt', 'in_receipt'):
+                # Receipts don't have a legal invoice type of their own; 'F2' is only kept here so
+                # consumers (e.g. the VAT record books) can tell a simplified one from the rest the
+                # same way they do for actual invoices, via 'l10n_es_invoice_type in (F2, R5)'.
+                move.l10n_es_invoice_type = 'F2' if (
+                    explicit_simplified or move.l10n_es_invoice_type in ('F2', 'R5')) else False
             else:
                 move.l10n_es_invoice_type = False
 
@@ -188,6 +212,8 @@ class AccountMove(models.Model):
     )
     def _compute_l10n_es_regime_codes(self):
         for move in self:
+            if move.state == 'posted' and move.l10n_es_regime_code:
+                continue
             tax = move._l10n_es_regime_representative_tax()
             move.l10n_es_regime_code = tax.l10n_es_regime_code or False
             move.l10n_es_regime_code_additional = tax.l10n_es_regime_code_additional or False
@@ -195,7 +221,7 @@ class AccountMove(models.Model):
     def _reverse_moves(self, default_values_list=None, cancel=False):
         default_values_list = default_values_list or [{}] * len(self)
         for move, default_values in zip(self, default_values_list):
-            is_simplified = move.l10n_es_is_simplified
+            is_simplified = move.l10n_es_invoice_type in ('F2', 'R5')
             default_values.setdefault('l10n_es_invoice_type', 'R5' if is_simplified else 'R4')
         return super()._reverse_moves(
             default_values_list=default_values_list,
