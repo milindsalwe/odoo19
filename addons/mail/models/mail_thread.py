@@ -4406,12 +4406,26 @@ class MailThread(models.AbstractModel):
             return ooo_messages
 
         # limit number of real author / recipient exchanges to 1 every 4 days
-        sent_su = self.env['mail.message'].sudo().search([
+        base_domain = Domain([
             ('author_id', 'in', ooo_users.partner_id.ids),
             ('message_type', '=', 'out_of_office'),
-            '|', ('partner_ids', 'in', recipient.ids), ('outgoing_email_to', '=', email_to),
             ('date', '>=', '-4d'),
         ])
+
+        recipient_domains = []
+        if recipient:
+            recipient_domains.append(Domain([('partner_ids', 'in', recipient.ids)]))
+
+        if email_to:
+            recipient_domains.append(Domain([('outgoing_email_to', '=', email_to)]))
+
+        if len(recipient_domains) == 2:
+            target_recipient_domain = Domain.OR(recipient_domains)
+        elif recipient_domains:
+            target_recipient_domain = Domain(recipient_domains)
+
+        final_domain = Domain.AND([base_domain, target_recipient_domain])
+        sent_su = self.env['mail.message'].sudo().search(final_domain)
         already_mailed = sent_su.author_id
 
         # finally send OOO messages
