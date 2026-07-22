@@ -13,12 +13,6 @@ class TestSelfOrderMobile(SelfOrderCommonTest, OnlinePaymentCommon):
 
     _test_user_groups = None  # FIXME list needed groups
 
-    def _fake_online_payment(self, pos_order_id, access_token, expected_payment_provider_id, exit_route=None, confirmation_page=True):
-        res = super()._fake_online_payment(pos_order_id, access_token, expected_payment_provider_id, exit_route=exit_route, confirmation_page=confirmation_page)
-        # Post-process through the cron, as _update_transaction() bypasses the processing
-        self.env.ref('payment.post_processing_cron').method_direct_trigger()
-        return res
-
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
