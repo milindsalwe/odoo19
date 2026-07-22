@@ -32,11 +32,13 @@ class TestStockNotificationProduct(WebsiteSaleStockCommon, HttpCase):
 
         website = self.env['website'].get_current_website()
         website.company_id.partner_id.email = "test@test.com"
+        website.show_line_subtotals_tax_selection = "tax_included"
         with self.setup_cron_env() as env:
             env['product.product']._send_availability_email()
 
         emails = self.env['mail.mail'].search([('email_to', '=', partner.email_formatted)])
         self.assertEqual(emails[0].subject, "Macbook Pro is back in stock")
+        self.assertIn('$\xa0<span class="oe_currency_value">115.00</span>\n', emails[0].body_html)
         self.assertFalse(self.macbook._has_stock_notification(partner))
 
     @contextmanager
