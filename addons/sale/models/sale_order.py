@@ -2726,7 +2726,8 @@ class SaleOrder(models.Model):
         :return: Whether the order is awaiting an additional split payment.
         :rtype: bool
         """
-        self.ensure_one()
+        if self:
+            self.ensure_one()
         last_tx = self.get_portal_last_transaction()
         return bool(last_tx and last_tx.state == "done" and not self._is_paid())
 

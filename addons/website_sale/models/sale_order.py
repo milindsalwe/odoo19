@@ -532,6 +532,13 @@ class SaleOrder(models.Model):
         """
         if self:
             self.ensure_one()
+        if self._is_awaiting_split_payment():
+            return {
+                "warning": self.env._(
+                    "Your order cannot be modified while a split payment is in progress."
+                    "Please complete your payment on /shop/payment."
+                )
+            }
 
         self = self.with_company(self.company_id)  # noqa: PLW0642
 
@@ -679,6 +686,11 @@ class SaleOrder(models.Model):
     def _create_new_cart_line(self, product_id, quantity, uom_id, **kwargs):
         if quantity <= 0.0:
             return self.env["sale.order.line"]
+
+        if self._is_awaiting_split_payment():
+            raise UserError(
+                self.env._("Your order cannot be modified while a split payment is in progress.")
+            )
 
         line = self.env["sale.order.line"].create(
             self._prepare_order_line_values(product_id, quantity, uom_id, **kwargs)
