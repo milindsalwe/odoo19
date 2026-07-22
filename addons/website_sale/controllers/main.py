@@ -191,7 +191,13 @@ class WebsiteSale(payment_portal.PaymentPortal):
             return
 
         if not qs or qs.lower() in SHOP_PATH:
-            yield {"loc": SHOP_PATH}
+            products = env["product.template"].with_context(prefetch_fields=False).search(
+                Domain(env.website.sale_product_domain()))
+            products_lastmod = products._get_sitemap_lastmod_map()
+            page = {"loc": SHOP_PATH}
+            if products_lastmod:
+                page["lastmod"] = max(products_lastmod.values()).date()
+            yield page
 
         Category = env["product.public.category"]
         dom = sitemap_qs2dom(qs, f"{SHOP_PATH}/category", Category._rec_name)

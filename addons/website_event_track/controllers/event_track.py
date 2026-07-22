@@ -358,8 +358,20 @@ class EventTrackController(http.Controller):
     # TRACK PAGE VIEW
     # ------------------------------------------------------------
 
+    def sitemap_event_track(env, rule, qs):
+        slug = env['ir.http']._slug
+        events = env['event.event'].search(
+            env.website.website_domain() & Domain('website_track', '=', True))
+        tracks = env['event.track'].search(
+            [('event_id', 'in', events.ids), ('is_published', '=', True)])
+        tracks_lastmod = tracks._get_sitemap_lastmod_map()
+        for track in tracks:
+            loc = f'/event/{slug(track.event_id)}/track/{slug(track)}'
+            if not qs or qs.lower() in loc.lower():
+                yield {'loc': loc, 'lastmod': tracks_lastmod[track.id].date()}
+
     @http.route('''/event/<model("event.event", "[('website_track', '=', True)]"):event>/track/<model("event.track", "[('event_id', '=', event.id)]"):track>''',
-                type='http', auth="public", website=True, sitemap=True, sitemap_group="events", readonly=True)
+                type='http', auth="public", website=True, sitemap=sitemap_event_track, sitemap_group="events", readonly=True)
     def event_track_page(self, event, track, **options):
         track = self._fetch_track(track.id, allow_sudo=False)
 

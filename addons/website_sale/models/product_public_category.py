@@ -149,6 +149,18 @@ class ProductPublicCategory(models.Model):
                 category_slugs = [slug(cat) for cat in category.parents_and_self[-5:]]
                 category.website_url = f"{SHOP_PATH}/category/%s" % "/".join(category_slugs)
 
+    def _get_sitemap_lastmod_map(self):
+        res = super()._get_sitemap_lastmod_map()
+        for category, last in self.env["product.template"]._read_group(
+            [("public_categ_ids", "in", self.ids)],
+            groupby=["public_categ_ids"], aggregates=["write_date:max"],
+        ):
+            # public_categ_ids is m2m, so the groupby also yields categories a
+            # matched product happens to share but that aren't in self -> skip those.
+            if category.id in res:
+                res[category.id] = max(res[category.id], last)
+        return res
+
     @api.depends_context("company", "website_id")
     def _compute_has_published_products(self):
         has_published_products = self.search(

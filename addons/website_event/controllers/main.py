@@ -21,7 +21,12 @@ class WebsiteEventController(http.Controller):
 
     def sitemap_event(env, rule, qs):
         if not qs or qs.lower() in '/events':
-            yield {'loc': '/events'}
+            events = env['event.event'].search(env.website.website_domain() & Domain('is_published', '=', True))
+            events_lastmod = events._get_sitemap_lastmod_map()
+            page = {'loc': '/events'}
+            if events_lastmod:
+                page['lastmod'] = max(events_lastmod.values()).date()
+            yield page
 
     # ------------------------------------------------------------
     # EVENT LIST

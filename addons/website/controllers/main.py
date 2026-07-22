@@ -395,35 +395,41 @@ class Website(Home):
             for loc in locs:
                 groups[loc.get('group') or 'pages'].append(loc)
 
-            index_ids = []
-            for group in groups:
-                glocs = iter(groups[group])
+            index_entries = []
+            for group, group_locs in groups.items():
+                glocs = iter(group_locs)
                 chunk_no = 0
-                while True:
-                    values = {
-                        'locs': islice(glocs, 0, LOC_PER_SITEMAP),
+                while chunk_locs := list(islice(glocs, LOC_PER_SITEMAP)):
+                    urls = self.env.website._render_template('website.sitemap_locs', {
+                        'locs': chunk_locs,
                         'url_root': url_root[:-1],
-                    }
-                    urls = self.env.website._render_template('website.sitemap_locs', values)
-                    if not urls.strip():
-                        break
+                    })
                     content = self.env.website._render_template('website.sitemap_xml', {'content': urls})
                     chunk_no += 1
-                    suffix = '%s-%d' % (group, chunk_no)
-                    create_sitemap('%s-%s.xml' % (sitemap_base_url, suffix), content)
+                    suffix = f'{group}-{chunk_no}'
+                    create_sitemap(f'{sitemap_base_url}-{suffix}.xml', content)
+                    # Give this sub-sitemap a <lastmod> in the index only when every URL
+                    # in it is dated; a single undated URL -> omit it, so a change there
+                    # is never hidden behind a stale index date (the crawler re-fetches).
+                    dates = [d.date() if isinstance(d := loc.get('lastmod'), datetime.datetime) else d
+                             for loc in chunk_locs]
+                    chunk_lastmod = max(dates) if all(dates) else None
                     # TODO: Move current_website_id in template directly
-                    index_ids.append('%d-%s-%s' % (self.env.website.id, hashed_url_root, suffix))
+                    index_entries.append({
+                        'id': f'{self.env.website.id}-{hashed_url_root}-{suffix}',
+                        'lastmod': chunk_lastmod,
+                    })
 
-            if not index_ids:
+            if not index_entries:
                 return request.not_found()
 
             content = self.env.website._render_template('website.sitemap_index_xml', {
-                'pages': index_ids,
+                'sitemaps': index_entries,
                 # URLs inside the sitemap index have to be on the same
                 # domain as the sitemap index itself
                 'url_root': url_root,
             })
-            create_sitemap('%s.xml' % sitemap_base_url, content)
+            create_sitemap(f'{sitemap_base_url}.xml', content)
 
         return request.make_response(content, [('Content-Type', mimetype)])
 
