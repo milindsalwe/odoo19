@@ -100,6 +100,15 @@ class ResPartner(models.Model):
             "city",
         ]
 
+        # Add state_name in address fields even though it's not in `address_format` if country has
+        # states.
+        if (
+            "state_name" not in address_format_fields
+            and "state_code" not in address_format_fields
+            and country.state_ids
+        ):
+            address_format_fields.append("state_id")
+
         if country.zip_applicability == "not_applicable":
             address_format_fields.remove("zip")
 
