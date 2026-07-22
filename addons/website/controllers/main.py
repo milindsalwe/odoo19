@@ -686,7 +686,7 @@ class Website(Home):
                 text_variables.append(f'--o-cc{color_combination}-text:{text_color};')
         return ''.join(text_variables)
 
-    def _get_configurator_preview_overrides(self, palette, final_html):
+    def _get_configurator_preview_overrides(self, palette, final_html, is_dark=False):
         """Return the CSS variables injected into static configurator previews.
 
         The selected palette overrides the preview's base colors. Text color
@@ -697,6 +697,7 @@ class Website(Home):
             ``o-color-1`` to ``o-color-5``
         :param str final_html: static preview HTML used to read the original
             color-combination backgrounds
+        :param bool is_dark: whether the selected palette uses a dark base
         :return: style tag containing the configurator preview CSS variables
         :rtype: str
         """
@@ -706,11 +707,37 @@ class Website(Home):
             if color
         )
         root_variables += self._get_configurator_preview_color_combination_text_variables(final_html, palette)
+        dark_mode_overrides = ''
+        if is_dark:
+            root_variables += (
+                '--body-bg:var(--o-color-5);'
+                '--body-color:var(--o-color-4);'
+                '--o-cc1-bg:var(--o-color-5);'
+                '--o-cc1-text:var(--o-color-4);'
+            )
+            dark_mode_overrides = (
+                '#wrapwrap>main,#wrapwrap.o_footer_effect_enable>main{'
+                'background-color:var(--o-color-5);'
+                'color:var(--o-color-4);'
+                '}'
+                '.o_cc1,.navbar-light{'
+                '--background-color:var(--o-color-5);'
+                '--color:var(--o-color-4);'
+                '--o-cc-bg:var(--o-color-5);'
+                '--emphasis-color-rgb:255,255,255;'
+                'background-color:var(--o-color-5);'
+                'color:var(--o-color-4);'
+                '}'
+                '.o_cc1 .text-muted,.navbar-light .text-muted{'
+                'color:rgba(255,255,255,.7)!important;'
+                '}'
+            )
         # Chrome may show thin gaps between sections in scaled iframes. The
         # `.o_we_shape` and `section` rules overlap them to hide those gaps.
         return (
             '<style id="o_configurator_theme_preview_overrides">'
             f':root{{{root_variables}}}'
+            f'{dark_mode_overrides}'
             '.o_we_shape{top:-2px;bottom:-2px;}'
             'section{margin-top:-2px;}'
             '</style>'
@@ -750,6 +777,7 @@ class Website(Home):
         color3='',
         color4='',
         color5='',
+        is_dark='0',
         **kwargs,
     ):
         if not preview_url:
@@ -768,7 +796,11 @@ class Website(Home):
         final_html = self._apply_configurator_preview_images(final_html, theme_name, images_map)
         final_html = self._apply_configurator_preview_shape_colors(final_html, palette_map)
         # Add palette variables to make static previews reflect the current configurator selection.
-        preview_overrides = self._get_configurator_preview_overrides(palette, final_html)
+        preview_overrides = self._get_configurator_preview_overrides(
+            palette,
+            final_html,
+            is_dark=is_dark == '1',
+        )
         final_html = self._inject_configurator_preview_overrides(
             final_html,
             preview_url,

@@ -33,11 +33,6 @@ function runConfiguratorFlow(industrySearchText) {
             run: "click",
         },
         {
-            content: "Go to the next configurator step",
-            trigger: "button.o_configurator_next:not(:disabled)",
-            run: "click",
-        },
-        {
             id: "loader",
             content: "Loader should be shown",
             trigger: ".o_website_loader_container",

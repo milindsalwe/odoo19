@@ -46,11 +46,6 @@ registry.category("web_tour.tours").add("configurator_flow", {
             trigger: ".palette_card",
             run: "click",
         },
-        {
-            content: "Go to the next configurator step",
-            trigger: "button.o_configurator_next:not(:disabled)",
-            run: "click",
-        },
         // Online catalog screen
         {
             content: "Choose a shop page style",
