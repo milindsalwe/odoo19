@@ -19,7 +19,8 @@ from odoo.tools.date_utils import all_timezones
 from odoo.tools.translate import LazyGettext
 from odoo.tools.partner_identifiers import (
     ADDITIONAL_IDENTIFIERS_METADATA,
-    ALL_IDENTIFIERS_METADATA,
+    COMPANY_CATEGORIES,
+    INDIVIDUAL_CATEGORIES,
     TIN_METADATA,
     get_deduced_identifiers,
     get_tin_metadata_of_country,
@@ -1472,10 +1473,9 @@ class ResPartner(models.Model):
 
     @api.model
     def _get_all_identifiers_metadata(self):
-        """ Returns a dict with the metadata of the additional identifiers.
-        TO BE OVERRIDEN by modules that want to add or modify the default metadata.
-        """
-        return ALL_IDENTIFIERS_METADATA
+        """ Combined metadata of every identifier (tax IDs + additional identifiers), composed
+        from `_get_all_additional_identifiers_metadata` so localizations are picked up too. """
+        return {**TIN_METADATA, **self._get_all_additional_identifiers_metadata()}
 
     @api.model
     def _get_all_identifiers_metadata_by_scheme(self):
@@ -1504,6 +1504,31 @@ class ResPartner(models.Model):
     def _get_identifier_label(self, identifier_key):
         """Return the label of an identifier given its key."""
         return self._get_all_identifiers_metadata().get(identifier_key, {}).get('label', '')
+
+    @api.model
+    def _is_individual_identifier(self, identifier_key):
+        """ Whether the identifier represents an individual (e.g. a citizen number). """
+        return self._get_all_identifiers_metadata().get(identifier_key, {}).get('category') in INDIVIDUAL_CATEGORIES
+
+    @api.model
+    def _is_company_identifier(self, identifier_key):
+        """ Whether the identifier represents a company (a tax number or an enterprise number). """
+        return self._get_all_identifiers_metadata().get(identifier_key, {}).get('category') in COMPANY_CATEGORIES
+
+    @api.model
+    def _get_additional_identifiers_metadata_of_country(self, country_code, include_international=True, seq_min=0, seq_max=100):
+        """ Additional identifiers offered for `country_code`, narrowed by the `sequence` range;
+        with `include_international`, the country-agnostic identifiers (GS1, IBAN, ...) are included too. """
+        result = {}
+        for key, metadata in self._get_all_additional_identifiers_metadata().items():
+            if not seq_min <= metadata.get('sequence', 100) <= seq_max:
+                continue
+            if country_code not in (metadata.get('countries') or []) and not (
+                include_international and not metadata.get('countries')
+            ):
+                continue
+            result[key] = metadata
+        return result
 
     def _get_preferred_legal_entity_identifier_vals(self):
         """Return a dict {'scheme': scheme, 'value': value, ...metadata} of the preferred legal entity identifier for the given partner.

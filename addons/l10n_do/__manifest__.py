@@ -76,13 +76,13 @@ en Odoo):
     'website': 'https://www.odoo.com/documentation/latest/applications/finance/fiscal_localizations.html',
     'depends': [
         'account',
-        'l10n_latam_base',
+        'base_vat',
+        'contacts',
         'l10n_latam_invoice_document',
     ],
     'auto_install': ['account'],
     'data': [
         'data/account_tax_report_data.xml',
-        'data/l10n_latam_identification_type_data.xml',
         'data/l10n_latam_document_type_data.xml',
     ],
     'demo': [
