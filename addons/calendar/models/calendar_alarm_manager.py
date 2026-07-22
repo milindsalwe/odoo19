@@ -84,12 +84,13 @@ class CalendarAlarm_Manager(models.AbstractModel):
                 continue
             if future <= past:
                 continue
-            if after and past <= fields.Datetime.from_string(after):
+            notify_at = one_date - timedelta(minutes=alarm.duration_minutes)
+            if after and notify_at <= fields.Datetime.from_string(after):
                 continue
             result.append({
                 'alarm_id': alarm.id,
                 'event_id': event.id,
-                'notify_at': one_date - timedelta(minutes=alarm.duration_minutes),
+                'notify_at': notify_at,
             })
         return result
 
