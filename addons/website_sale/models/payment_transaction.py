@@ -17,19 +17,22 @@ class PaymentTransaction(models.Model):
         if self.sale_order_ids.website_id:
             if self.state in ["cancel", "error"]:
                 default_msg = self.env._("Payment was not successful, please try again.")
-                params = {"error_msg": self.state_message or default_msg}
+                params = {
+                    "payment_msg": self.state_message or default_msg,
+                    "payment_msg_type": "danger",
+                }
                 self.landing_route = f"/shop/payment?{urlencode(params)}"
-
-            if self.sale_order_ids._is_awaiting_split_payment():
-                # TODO-PDA check with BOJE if display is ok. Following the current checkout alerts.
-                self.sale_order_ids._add_success_alert(
-                    self.env._(
-                        "Your payment of %(formatted_amount)s is confirmed."
-                        " Continue your payment to confirm your order.",
+            # TODO-PDA add a if state in done, authorized, pending?
+            elif self.sale_order_ids._is_awaiting_split_payment():
+                params = {
+                    "payment_msg": self.env._(
+                        "Your payment of %(formatted_amount)s is confirmed.<br/>"
+                        "Continue your payment to confirm your order.",
                         formatted_amount=self.currency_id.format(self.amount),
-                    )
-                )
-                self.landing_route = "/shop/payment"
+                    ),
+                    "payment_msg_type": "success",
+                }
+                self.landing_route = f"/shop/payment?{urlencode(params)}"
 
     def _get_status_message(self, *, order=None, **kwargs):
         """Override of `payment` to add a custom message when the cart amount is different after
