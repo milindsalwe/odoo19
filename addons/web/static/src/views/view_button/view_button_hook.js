@@ -1,9 +1,9 @@
-import { useComponent, useEnv, useSubEnv } from "@web/owl2/utils";
-import { useService } from "@web/core/utils/hooks";
-import { evaluateExpr } from "@web/core/py_js/py";
 import { ConfirmationDialog } from "@web/core/confirmation_dialog/confirmation_dialog";
+import { evaluateExpr } from "@web/core/py_js/py";
+import { useService } from "@web/core/utils/hooks";
+import { useEnv, useSubEnv } from "@web/owl2/utils";
 
-import { status } from "@odoo/owl";
+import { useScope } from "@odoo/owl";
 
 export async function executeButtonCallback(el, fct) {
     let btns = [];
@@ -56,7 +56,7 @@ function undefinedAsTrue(val) {
 export function useViewButtons(ref, options = {}) {
     const action = useService("action");
     const dialog = useService("dialog");
-    const comp = useComponent();
+    const scope = useScope();
     const env = useEnv();
 
     // Resolve the ref to a getter returning the container element. It is
@@ -108,11 +108,7 @@ export function useViewButtons(ref, options = {}) {
                     context: params.context || {},
                     buttonContext,
                     onClose: async (onCloseInfo) => {
-                        if (
-                            !closeDialog &&
-                            status(comp) !== "destroyed" &&
-                            !onCloseInfo?.noReload
-                        ) {
+                        if (!closeDialog && !scope.isDestroyed() && !onCloseInfo?.noReload) {
                             await options.reload?.();
                         }
                     },
