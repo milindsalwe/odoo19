@@ -46,7 +46,7 @@ async function actionGetDrive(env, action, type) {
     } else if (type === "sign") {
         route += "/hw_l10n_eg_eta/sign";
         method = "set_signature_data";
-        key = "invoices";
+        key = "invoice_json";
     }
 
     const useLna = await initLNA(notification);

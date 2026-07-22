@@ -3,8 +3,10 @@ import base64
 import datetime
 import hashlib
 import json
+import requests
 
 from asn1crypto import cms, core, x509, algos, tsp
+from json import JSONDecodeError
 
 from odoo import models, fields
 from odoo.tools import BinaryBytes
@@ -25,27 +27,30 @@ class L10n_Eg_EdiThumbDrive(models.Model):
         'You can only have one thumb drive per user per company!',
     )
 
-    def action_sign_invoices(self, invoice_ids):
+    def _l10n_eg_edi_sign_invoice(self, invoice_json):
+        """This method generates signature for the invoice_json using the certificate and pin stored in the thumb drive.
+        It returns the signed invoice_json with the signature added to it."""
         self.ensure_one()
-        sign_host = self._get_host()
 
-        to_sign_dict = dict()
-        for invoice_id in invoice_ids:
-            eta_invoice = json.loads(invoice_id.l10n_eg_eta_json_doc_file.content)['request']
-            signed_attrs = self._generate_signed_attrs__(eta_invoice, invoice_id.l10n_eg_signing_time)
-            to_sign_dict[invoice_id.id] = base64.b64encode(signed_attrs.dump()).decode()
+        signed_attrs = self._generate_signed_attrs(invoice_json, fields.Datetime.now())
+        base_url = self.env['ir.config_parameter'].sudo().get_str('l10n_eg_eta.sign.host') or 'http://localhost:8069'
+        signing_url = f"{base_url}/hw_l10n_eg_eta/sign"
 
-        return {
-            'type': 'ir.actions.client',
-            'tag': 'action_post_sign_invoice',
-            'params': {
-                'sign_host': sign_host,
-                'access_token': self.access_token,
+        try:
+            response = requests.request(method='POST', url=signing_url, data={
                 'pin': self.pin,
-                'drive_id': self.id,
-                'invoices': json.dumps(to_sign_dict)
+                'access_token': self.access_token,
+                'invoice_json': json.dumps(signed_attrs),
+            })
+            sign_json = response.json()
+        except JSONDecodeError:
+            return {
+                'error': {'code': '000', 'message': self.env._('Error while signing invoice')},
             }
-        }
+        if sign_json.get('error'):
+            return sign_json
+
+        return self.set_signature_data(sign_json['data'])
 
     def action_set_certificate_from_usb(self):
         self.ensure_one()
@@ -71,20 +76,14 @@ class L10n_Eg_EdiThumbDrive(models.Model):
         self.certificate = BinaryBytes(base64.b64decode(certificate.encode()))
         return True
 
-    def set_signature_data(self, invoices):
+    def set_signature_data(self, invoice_json):
         """ This is called from the browser with the signed data from the local server """
-        invoices = json.loads(invoices)
-        for key, value in invoices.items():
-            invoice_id = self.env['account.move'].browse(int(key))
-            eta_invoice_json = json.loads(invoice_id.l10n_eg_eta_json_doc_file.content)
+        invoice = json.loads(invoice_json)
+        signature = self._generate_cades_bes_signature(invoice['invoice'], fields.Datetime.now(),
+                                                        base64.b64decode(invoice['sign']))
 
-            signature = self._generate_cades_bes_signature(eta_invoice_json['request'], invoice_id.l10n_eg_signing_time,
-                                                           base64.b64decode(value))
-
-            eta_invoice_json['request']['signatures'] = [{'signatureType': 'I', 'value': signature}]
-            invoice_id.l10n_eg_eta_json_doc_file = BinaryBytes(json.dumps(eta_invoice_json).encode())
-            invoice_id.l10n_eg_is_signed = True
-        return True
+        invoice['invoice']['signatures'] = [{'signatureType': 'I', 'value': signature}]
+        return invoice
 
     def _get_host(self):
         # It should be on the loopback address or with a fully valid https host
@@ -107,7 +106,7 @@ class L10n_Eg_EdiThumbDrive(models.Model):
                     canonical_str.append(self._serialize_for_signing(elem))
         return ''.join(canonical_str)
 
-    def _generate_signed_attrs__(self, eta_invoice, signing_time):
+    def _generate_signed_attrs(self, eta_invoice, signing_time):
         cert = x509.Certificate.load(self.certificate.content)
         data = hashlib.sha256(self._serialize_for_signing(eta_invoice).encode()).digest()
         return cms.CMSAttributes([
@@ -149,7 +148,7 @@ class L10n_Eg_EdiThumbDrive(models.Model):
             'signature_algorithm': algos.SignedDigestAlgorithm({
                 'algorithm': 'sha256_rsa'
             }),
-            'signed_attrs': self._generate_signed_attrs__(eta_invoice, signing_time)
+            'signed_attrs': self._generate_signed_attrs(eta_invoice, signing_time)
         }
         if signature:
             signer_info['signature'] = signature
