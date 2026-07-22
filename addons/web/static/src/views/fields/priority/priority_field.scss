@@ -10,3 +10,9 @@
         }
     }
 }
+
+@media (hover: none) {
+    .o_field_widget .o_priority > .o_priority_star.opacity-0 {
+        opacity: 1 !important;
+    }
+}

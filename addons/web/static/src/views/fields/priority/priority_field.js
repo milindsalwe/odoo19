@@ -10,6 +10,7 @@ export class PriorityField extends Component {
     static props = {
         ...standardFieldProps,
         withCommand: { type: Boolean, optional: true },
+        isListView: { type: Boolean, optional: true },
     };
 
     setup() {
@@ -73,6 +74,17 @@ export class PriorityField extends Component {
             label: currentValue === value ? this.options[0][1] : label,
         });
     }
+
+    getStarClass(valueIndex, emptyClass = "fa-star-o opacity-25 opacity-100-hover") {
+        const isFilled = valueIndex <= this.index;
+        if (isFilled) {
+            return "fa-star";
+        }
+        if (!this.props.isListView || (this.index === 0 && valueIndex === 1)) {
+            return emptyClass;
+        }
+        return "fa-star-o opacity-0 opacity-100-hover";
+    }
     /**
      * @param {string} value
      */
@@ -98,6 +110,7 @@ export const priorityField = {
         return {
             withCommand: viewType === "form",
             readonly: dynamicInfo.readonly,
+            isListView: viewType === "list",
         };
     },
 };
