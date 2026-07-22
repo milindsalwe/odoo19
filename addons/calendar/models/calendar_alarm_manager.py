@@ -82,8 +82,6 @@ class CalendarAlarm_Manager(models.AbstractModel):
         for alarm in event.alarm_ids:
             if alarm.alarm_type != alarm_type:
                 continue
-            if future <= past:
-                continue
             notify_at = one_date - timedelta(minutes=alarm.duration_minutes)
             if after and notify_at <= fields.Datetime.from_string(after):
                 continue
