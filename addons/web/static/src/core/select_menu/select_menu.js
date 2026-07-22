@@ -76,6 +76,7 @@ export const selectMenuProps = {
     onNavigated: t.function().optional(() => () => {}),
     onOpened: t.function().optional(() => () => {}),
     onClosed: t.function().optional(() => () => {}),
+    onPointerLeave: t.function().optional(() => () => {}),
     slots: t.object().optional(),
     disabled: t.boolean().optional(false),
     menuRef: t.function().optional(),

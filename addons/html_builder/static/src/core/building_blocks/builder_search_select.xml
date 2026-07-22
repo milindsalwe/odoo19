@@ -13,6 +13,7 @@
             class="'o-hb-searchSelect-wrapper min-w-0'"
             menuClass="'o-hb-select-dropdown o-hb-searchSelect-dropdown'"
             value="this.domState.selected"
+            onPointerLeave.bind="this.revert"
             onNavigated.bind="this.onNavigated"
             onOpened.bind="this.onOpened"
             setDefaultSearchText="false"

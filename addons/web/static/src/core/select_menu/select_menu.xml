@@ -107,7 +107,7 @@
         >
             <t t-if="this.props.slots and this.props.slots.choice" t-call-slot="choice" data="choice"/>
             <t t-else="">
-                <div class="text-truncate" t-out="choice.label" />
+                <div t-on-pointerleave="this.props.onPointerLeave" class="text-truncate" t-out="choice.label" />
             </t>
         </DropdownItem>
     </t>

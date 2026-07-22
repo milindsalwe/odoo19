@@ -1,159 +1,16 @@
 import { Component, onWillDestroy, props, t } from "@odoo/owl";
 import {
     getAllActionsAndOperations,
-    revertPreview,
     useBuilderComponent,
-    useCanTimeout,
+    useClickableBuilderComponent,
     useDependencyDefinition,
     useDomState,
-    useOperationWithReload,
-    useReloadAction,
-    useWithLoadingEffect,
     useActionInfo,
 } from "../utils";
 import { BuilderComponent } from "./builder_component";
 import { _t } from "@web/core/l10n/translation";
 import { useChildRef } from "@web/core/utils/hooks";
 import { SelectMenu } from "@web/core/select_menu/select_menu";
-
-function selectItemHasPreview(item, getAllActions) {
-    const getAction = item.env.editor.shared.builderActions.getAction;
-    for (const action of getAllActions()) {
-        if (action.actionId && getAction(action.actionId)?.preview === false) {
-            return false;
-        }
-    }
-    return (
-        item.props.preview === true ||
-        (item.props.preview === undefined && item.env.weContext.preview !== false)
-    );
-}
-
-export function useClickableSelectItem(item) {
-    const { getAllActions, callOperation, isApplied } = getAllActionsAndOperations(item);
-    const getAction = item.env.editor.shared.builderActions.getAction;
-
-    const { reload } = useReloadAction(getAllActions);
-    const applyOperation = item.env.editor.shared.history.makePreviewableAsyncOperation(callApply);
-
-    const operationWithReload = useOperationWithReload(callApply, reload);
-
-    const withLoadingEffect = useWithLoadingEffect(getAllActions);
-    const canTimeout = useCanTimeout(getAllActions);
-
-    const operation = {
-        commit: () => {
-            if (reload) {
-                callOperation(operationWithReload, {
-                    operationParams: {
-                        withLoadingEffect: withLoadingEffect,
-                        canTimeout: canTimeout,
-                    },
-                });
-            } else {
-                callOperation(applyOperation.commit, {
-                    operationParams: {
-                        withLoadingEffect: withLoadingEffect,
-                        canTimeout: canTimeout,
-                    },
-                });
-            }
-        },
-        preview: () => {
-            if (selectItemHasPreview(item, getAllActions)) {
-                callOperation(applyOperation.preview, {
-                    preview: true,
-                    operationParams: {
-                        cancellable: true,
-                        cancelPrevious: () => applyOperation.revert(),
-                        canTimeout: canTimeout,
-                    },
-                });
-            }
-        },
-    };
-
-    function clean(nextApplySpecs, isPreviewing) {
-        const proms = [];
-        for (const { actionId, actionParam, actionValue } of getAllActions()) {
-            for (const editingElement of item.env.getEditingElements()) {
-                let nextAction;
-                proms.push(
-                    getAction(actionId).clean?.({
-                        isPreviewing,
-                        editingElement,
-                        params: actionParam,
-                        value: actionValue,
-                        dependencyManager: item.env.dependencyManager,
-                        selectableContext: item.env.selectableContext,
-                        get nextAction() {
-                            nextAction =
-                                nextAction ||
-                                nextApplySpecs.find((a) => a.actionId === actionId) ||
-                                {};
-                            return {
-                                params: nextAction.actionParam,
-                                value: nextAction.actionValue,
-                            };
-                        },
-                    })
-                );
-            }
-        }
-        return Promise.all(proms);
-    }
-
-    async function callApply(applySpecs, isPreviewing) {
-        const cleanOrApplyProms = [];
-        const isAlreadyApplied = isApplied();
-        for (const applySpec of applySpecs) {
-            const hasClean = !!applySpec.clean;
-            if (hasClean && isAlreadyApplied) {
-                cleanOrApplyProms.push(
-                    applySpec.action.clean({
-                        isPreviewing,
-                        editingElement: applySpec.editingElement,
-                        params: applySpec.actionParam,
-                        value: applySpec.actionValue,
-                        loadResult: applySpec.loadOnClean ? applySpec.loadResult : null,
-                        dependencyManager: item.env.dependencyManager,
-                        selectableContext: item.env.selectableContext,
-                    })
-                );
-            } else {
-                cleanOrApplyProms.push(
-                    applySpec.action.apply({
-                        isPreviewing,
-                        editingElement: applySpec.editingElement,
-                        params: applySpec.actionParam,
-                        value: applySpec.actionValue,
-                        loadResult: applySpec.loadResult,
-                        dependencyManager: item.env.dependencyManager,
-                        selectableContext: item.env.selectableContext,
-                    })
-                );
-            }
-        }
-        return await Promise.all(cleanOrApplyProms);
-    }
-
-    return {
-        clean,
-        isApplied,
-        priority:
-            getAllActions()
-                .map(
-                    (action) =>
-                        getAction(action.actionId).getPriority?.({
-                            params: action.actionParam,
-                            value: action.actionValue,
-                        }) || 0
-                )
-                .find(Boolean) || 0,
-        operation,
-        actions: getAllActions,
-    };
-}
 
 export class BuilderSearchSelect extends Component {
     static template = "html_builder.BuilderSearchSelect";
@@ -244,7 +101,7 @@ export class BuilderSearchSelect extends Component {
             choice.env = this.env;
             return {
                 ...choice,
-                ...useClickableSelectItem(choice),
+                ...useClickableBuilderComponent(choice),
             };
         });
 
@@ -286,7 +143,7 @@ export class BuilderSearchSelect extends Component {
             });
             return this.selectedChoices.find((choice) =>
                 choice
-                    .actions()
+                    .getActions()
                     .map((action) => action.actionValue)
                     .includes(actionValue)
             )?.value;
@@ -311,7 +168,7 @@ export class BuilderSearchSelect extends Component {
         }
     }
     revert() {
-        revertPreview(this.env.editor);
+        this.getSelection(this.previewing)?.operation.revert();
         this.previewing = undefined;
     }
     onOpened() {
