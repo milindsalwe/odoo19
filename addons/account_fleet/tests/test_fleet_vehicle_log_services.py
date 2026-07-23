@@ -55,7 +55,7 @@ class TestFleetVehicleLogServices(AccountTestInvoicingCommon):
         self.bill.action_post()
 
         # check if the log service is created
-        self.assertEqual(self.car_1.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_1.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_1.log_services[0].amount, self.service_line.price_subtotal)
 
         self.bill.button_draft()
@@ -76,23 +76,23 @@ class TestFleetVehicleLogServices(AccountTestInvoicingCommon):
         self.bill.action_post()
 
         # check if the log service is created
-        self.assertEqual(self.car_1.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_1.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_1.log_services[0].amount, self.service_line.price_subtotal)
-        self.assertEqual(self.car_2.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_2.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_2.log_services[0].amount, service_line_2.price_subtotal)
 
         self.bill.button_draft()
         self.service_line.unlink()
 
         self.assertFalse(self.car_1.log_services)
-        self.assertEqual(self.car_2.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_2.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_2.log_services[0].amount, service_line_2.price_subtotal)
 
     def test_service_log_deletion(self):
         self.bill.action_post()
 
         # check if the log service is created
-        self.assertEqual(self.car_1.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_1.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_1.log_services[0].amount, self.service_line.price_subtotal)
 
         # a log services linked to a bill cannot be deleted
@@ -111,7 +111,7 @@ class TestFleetVehicleLogServices(AccountTestInvoicingCommon):
         self.bill.action_post()
 
         # check if the log service is created
-        self.assertEqual(self.car_1.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_1.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_1.log_services[0].amount, self.service_line.price_subtotal)
 
         self.bill.button_draft()
@@ -119,7 +119,7 @@ class TestFleetVehicleLogServices(AccountTestInvoicingCommon):
         self.bill.action_post()
 
         self.assertFalse(self.car_1.log_services)
-        self.assertEqual(self.car_2.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_2.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_2.log_services[0].amount, self.service_line.price_subtotal)
 
         # remove the vehicle should also delete the service
@@ -128,14 +128,14 @@ class TestFleetVehicleLogServices(AccountTestInvoicingCommon):
         self.bill.action_post()
 
         self.assertFalse(self.car_2.log_services)
-        self.assertFalse(self.service_line.vehicle_log_service_ids)
+        self.assertFalse(self.service_line.vehicle_log_service_id)
 
         # putting car 2 back should create a new service
         self.bill.button_draft()
         self.service_line.vehicle_id = self.car_2
         self.bill.action_post()
 
-        self.assertEqual(self.car_2.log_services[0].account_move_line_id.move_id, self.bill)
+        self.assertEqual(self.car_2.log_services[0].account_move_line_ids[0].move_id, self.bill)
         self.assertEqual(self.car_2.log_services[0].amount, self.service_line.price_subtotal)
 
     def test_fleet_log_services_amount(self):
