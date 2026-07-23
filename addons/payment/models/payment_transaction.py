@@ -1358,6 +1358,7 @@ class PaymentTransaction(models.Model):
             tx._bus_send(
                 "payment.transaction_status",
                 {
+                    "reference": tx.reference,
                     "provider_code": tx.provider_code,
                     "state": tx.state,
                     "landing_route": tx.landing_route,

@@ -33,7 +33,10 @@ export class PaymentStatus extends Interaction {
      * @returns {void}
      */
     onProcessingComplete(statusData) {
-        const { provider_code, state, landing_route } = statusData;
+        const { reference, provider_code, state, landing_route } = statusData;
+        if (reference !== this.el.dataset.transactionReference) {  // Old notification replay
+            return;  // Ignore notifications for other transactions than the one being monitored
+        }
         if (PaymentStatus.getFinalStates(provider_code).has(state)) {
             this.redirectToLandingPage(landing_route);
         }
