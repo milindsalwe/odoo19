@@ -1300,7 +1300,8 @@ class PaymentTransaction(models.Model):
         state may have changed as a side effect of their child transaction's state change.
 
         If the post-processing fails, it is rolled back to a savepoint to preserve the caller's work
-        and is deferred to the post-processing cron.
+        and is deferred to the post-processing cron. The client is notified either way, as it
+        doesn't prevent the customer from being redirected.
 
         :rtype: None
         """
@@ -1313,6 +1314,7 @@ class PaymentTransaction(models.Model):
                 ", ".join(self.mapped("reference")),
             )
             self.env.ref("payment.post_processing_cron")._trigger()
+        self._notify_status()
 
     def _post_process_with_lock(self):
         """Lock the transactions and post-process those that are not yet post-processed.
