@@ -11,9 +11,11 @@ class IrWebsocket(models.AbstractModel):
     def _subscribe(self, og_data):
         """Override of `bus` to send the current status of the subscribed transactions.
 
-        The transactions might have been processed and their status notified to the client before
-        the subscription to the channel was established. Since the bus only replays notifications
-        that are newer than the last one received by the client's worker, we re-send the status.
+        The transactions might have been post-processed and their status notified to the client
+        before the subscription to the channel was established. Since the bus only replays
+        notifications that are newer than the last one received by the client's worker, we resend
+        the status. Only post-processed transactions are resent to prevent redirecting the client
+        before post-processing is complete.
 
         :param dict og_data: The subscription data sent by the client
         :rtype: None
@@ -23,7 +25,9 @@ class IrWebsocket(models.AbstractModel):
             if isinstance(channel, str) and "payment_transaction_channel" in channel:
                 tx = self._get_transaction_from_channel(channel)
                 # At this point, the access token has been verified
-                tx.sudo()._notify_status()  # Sudo to read the status values
+                tx_sudo = tx.sudo()  # Sudo to read the status values
+                if tx_sudo.is_post_processed:
+                    tx_sudo._notify_status()
 
     def _build_bus_channel_list(self, channels):
         """Override of `bus` to register `payment.transaction` records as channels.

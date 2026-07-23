@@ -12,7 +12,7 @@
     </record>
 
     <record model="ir.cron" id="post_processing_cron">
-        <field name="name">Payment: Post-process transactions</field>
+        <field name="name">Payment: Run Post-processing</field>
         <field name="model_id" ref="payment.model_payment_transaction"/>
         <field name="state">code</field>
         <field name="code">model._cron_post_process()</field>
