@@ -2960,15 +2960,19 @@ class BaseModel(metaclass=MetaModel):
                 'value': self_lang.with_context(lang=lang)[field_name]
             } for lang in langs]
         else:
-            translation_dictionary = field.get_translation_dictionary(
-                val_en, {lang: self_lang.with_context(lang=lang)[field_name] for lang in langs}
-            )
-            translations = [{
-                'lang': lang,
-                'source': term_en,
-                'value': term_lang if term_lang != term_en else ''
-            } for term_en, translations in translation_dictionary.items()
-                for lang, term_lang in translations.items()]
+            stored_translations = field._get_stored_translations(self)
+            if not stored_translations:
+                translations = []
+            else:
+                term_translations = StoredTranslations(stored_translations).extract_term_translations(
+                    self.env, field, 'en_US', target_langs=langs, include_identical=True,
+                )
+                translations = [{
+                    'lang': lang,
+                    'source': src,
+                    'value': term if term != src else '',
+                } for lang, src2term in term_translations.items()
+                    for src, term in src2term.items()]
         context = {}
         context['translation_type'] = 'text' if field.type in ['text', 'html'] else 'char'
         context['translation_show_source'] = callable(field.translate)
