@@ -1,14 +1,14 @@
 /** @odoo-module **/
 import { registry } from "@web/core/registry";
+import { useService } from "@web/core/utils/hooks";
 import { WhatIsPeppol } from "@account_peppol/components/peppol_info/peppol_info";
-
 
 class WhatIsPdp extends WhatIsPeppol {
     static template = "l10n_fr_pdp.WhatIsPdp";
 
     setup() {
         super.setup();
-        this.orm = this.env.services.orm;
+        this.orm = useService("orm");
     }
 
     get shouldRegisterOnClose() {
@@ -16,12 +16,10 @@ class WhatIsPdp extends WhatIsPeppol {
     }
 
     async activate() {
-        const action_on_activate = this.props.action.context.action_on_activate
-        const action = await this.orm.call(
-            "res.config.settings",
-            "button_peppol_reregister",
-            [action_on_activate.context.res_config_settings_id]
-        );
+        const action_on_activate = this.props.action.context.action_on_activate;
+        const action = await this.orm.call("res.config.settings", "button_peppol_reregister", [
+            action_on_activate.context.res_config_settings_id,
+        ]);
         this.actionService.doAction({
             name: action.name,
             type: action.type,
