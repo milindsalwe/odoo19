@@ -307,3 +307,34 @@ class TestWorkeEntryHolidaysWorkEntry(TestWorkEntryHolidaysBase):
         self.assertEqual(1, len(leave_work_entry))
         self.assertTrue(leave_work_entry.work_entry_type_id == self.work_entry_type_leave)
         self.assertEqual(2.0, leave_work_entry.duration)
+
+    def test_half_day_leave_creates_work_entry_on_approval_without_prior_generation(self):
+        """Approving a half-day leave must create a leave work entry even when work
+        entries were never generated for that period"""
+
+        contract = self.richard_emp.version_id
+        contract.write({
+            'date_generated_from': contract.date_generated_to,
+        })
+
+        leave_date = date(2025, 7, 1)
+        leave = self.env['hr.leave'].create({
+            'name': 'Half-Day Unpaid Leave',
+            'employee_id': self.richard_emp.id,
+            'request_date_from': leave_date,
+            'request_date_from_period': 'am',
+            'request_date_to': leave_date,
+            'request_date_to_period': 'am',
+            'holiday_status_id': self.half_day_leave_type.id,
+        })
+
+        leave.action_approve()
+
+        leave_work_entries = self.env['hr.work.entry'].search([
+            ('employee_id', '=', self.richard_emp.id),
+            ('leave_id', '=', leave.id),
+            ('work_entry_type_id', '=', self.work_entry_type_leave.id),
+        ])
+
+        self.assertEqual(len(leave_work_entries), 1)
+        self.assertAlmostEqual(leave_work_entries.duration, 4.0)
