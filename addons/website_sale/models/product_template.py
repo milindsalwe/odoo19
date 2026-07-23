@@ -286,20 +286,8 @@ class ProductTemplate(models.Model):
             company = template.company_id or self.env.company
             if not company.unpublish_out_of_stock:
                 continue
-            if template.website_id:
-                websites = template.website_id
-            else:
-                websites = self.env["website"].sudo().search([("company_id", "=", company.id)])
-                if not websites:
-                    continue
             variants = template.product_variant_ids.filtered("active")
-            sold_out = bool(variants) and all(
-                all(
-                    variant.with_context(website_id=website.id)._is_sold_out()
-                    for website in websites
-                )
-                for variant in variants
-            )
+            sold_out = bool(variants) and all(variant.free_qty <= 0 for variant in variants)
             if template.is_published:
                 manually_republished = (
                     template.auto_unpublished_date

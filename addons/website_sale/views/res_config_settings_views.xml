@@ -117,6 +117,7 @@
                     string="Unpublish out-of-stock products"
                     id="unpublish_out_of_stock_setting"
                     help="Unpublish/Republish products based on stock availability."
+                    info="This setting is common to all websites."
                 >
                     <field name="unpublish_out_of_stock"/>
                 </setting>
