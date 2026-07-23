@@ -198,7 +198,20 @@ export class PosStore extends WithLazyGetterTrap {
                 PosOrderlineAccounting.accountingFields.has(field)
             );
             const line = this.models["pos.order.line"].get(id);
-            if (fieldTargetted && line && !line.isServiceFeeLine()) {
+            if (!line) {
+                return;
+            }
+            // A fixed service fee is a per-unit amount the cashier owns: recompute
+            // when its quantity or its price is changed so the fee scales exactly and
+            // spreads over the tax groups. A price only counts as a cashier edit while
+            // the line is "manual" — never the `price_unit` recompute itself writes
+            // back (it resets `price_type` first), which would loop.
+            const feeEdited =
+                line.isServiceFeeLine() &&
+                line.order_id?.preset_id?.service_fee_type === "fixed" &&
+                (fields?.includes("qty") ||
+                    (fields?.includes("price_unit") && line.price_type === "manual"));
+            if ((fieldTargetted && !line.isServiceFeeLine()) || feeEdited) {
                 const order = line?.order_id;
                 if (order) {
                     this.debouncedRecomputeServiceFees(order);

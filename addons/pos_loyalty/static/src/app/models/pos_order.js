@@ -1024,11 +1024,20 @@ patch(PosOrder.prototype, {
     _getDiscountableOnOrder(reward) {
         let discountable = 0;
         const discountablePerTax = {};
+        // A gift card or an eWallet is money the customer already paid: it settles the
+        // whole bill, service fee included. Every other discount on order discounts
+        // what was ordered, and the service fee is a charge on the order rather than
+        // part of it: it stays out of the base, so pricing or scaling the fee leaves
+        // the discount where it is (and the discount leaves the fee where it is).
+        const isPaymentReward = ["ewallet", "gift_card"].includes(reward.program_id.program_type);
         for (const line of this.getOrderlines()) {
             if (!line.getQuantity()) {
                 continue;
             }
-            const taxKey = ["ewallet", "gift_card"].includes(reward.program_id.program_type)
+            if (!isPaymentReward && line.isServiceFeeLine()) {
+                continue;
+            }
+            const taxKey = isPaymentReward
                 ? line.tax_ids.map((t) => t.id)
                 : line.tax_ids.filter((t) => t.amount_type !== "fixed").map((t) => t.id);
             discountable += line.prices.total_included;

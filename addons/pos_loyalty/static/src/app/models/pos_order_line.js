@@ -96,8 +96,22 @@ patch(PosOrderline.prototype, {
     },
     isServiceFeeApplicable() {
         const coupon = this.coupon_id;
-        if (coupon && !this.is_reward_line) {
+        if ((coupon && !this.is_reward_line) || this.isGiftCardOrEWalletReward()) {
             return false;
+        }
+        // A discount reward reduces the base the fee is taken from only when the
+        // preset says so — the rule pos_discount applies to its own global discount
+        // line. Anywhere else the reward has no business in that base: it would make
+        // a fixed fee, which no discount applies to, shrink with the discount, and a
+        // fee based on the total *before* discount follow the discount anyway. Worse,
+        // a discount covering the whole order collapses the base to zero, and a fee
+        // carved out of a zero base is no fee at all: the lines are dropped.
+        if (this.is_reward_line && this.reward_id?.reward_type === "discount") {
+            const preset = this.order_id?.preset_id;
+            return (
+                preset?.service_fee_type === "percent" &&
+                preset?.service_fee_based_on === "post_discount"
+            );
         }
         return super.isServiceFeeApplicable?.() ?? true;
     },
