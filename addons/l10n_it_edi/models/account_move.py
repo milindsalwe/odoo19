@@ -1229,7 +1229,39 @@ class AccountMove(models.Model):
             _logger.warning("Cannot decrypt e-invoice: %s, %s", filename, e)
             return False
 
+<<<<<<< d7cae63b1b458b933aa89ab23d5ee116960ca279
         return filename, decrypted_content
+||||||| 5f9a4b6d85d010a5a12b3806bd6fd7c90f5dd0a0
+        # Create the attachment, an empty move, then attach the two and commit
+        move = self.with_company(proxy_user.company_id).create({})
+        attachment = Attachment.create({
+            'name': filename,
+            'raw': decrypted_content,
+            'type': 'binary',
+            'res_model': 'account.move',
+            'res_id': move.id,
+            'res_field': 'l10n_it_edi_attachment_file'
+        })
+        move.with_context(
+            account_predictive_bills_disable_prediction=True,
+            no_new_invoice=True,
+        ).message_post(attachment_ids=attachment.ids)
+=======
+        # Create the attachment, an empty move, then attach the two and commit
+        move = self.with_company(proxy_user.company_id).create({'move_type': 'in_invoice'})
+        attachment = Attachment.create({
+            'name': filename,
+            'raw': decrypted_content,
+            'type': 'binary',
+            'res_model': 'account.move',
+            'res_id': move.id,
+            'res_field': 'l10n_it_edi_attachment_file'
+        })
+        move.with_context(
+            account_predictive_bills_disable_prediction=True,
+            no_new_invoice=True,
+        ).message_post(attachment_ids=attachment.ids)
+>>>>>>> cdeef0234e1a46acbfe80192fc36cd35a2b0cd6d
 
     def _l10n_it_edi_search_partner(self, company, vat, codice_fiscale, email, destination_code=None):
         base_domain = self.env['res.partner']._check_company_domain(company)
