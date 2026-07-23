@@ -80,3 +80,34 @@ registry.category("web_tour.tours").add("test_pos_global_discount_sell_and_refun
             FeedbackScreen.isShown(),
         ].flat(),
 });
+
+registry.category("web_tour.tours").add("test_pos_global_discount_fixed_sell_and_refund", {
+    steps: () =>
+        [
+            Chrome.startPoS(),
+            Dialog.confirm("Open Register"),
+            ProductScreen.addOrderline("Desk Pad", "1", "3"),
+            ProductScreen.clickControlButton("Discount"),
+            NumberPopup.enterValue("1"),
+            NumberPopup.clickType("fixed"),
+            NumberPopup.hasTypeSelected("fixed"),
+            Dialog.confirm(),
+            ProductScreen.totalAmountIs("2.00"),
+            ProductScreen.clickPayButton(),
+            PaymentScreen.clickPaymentMethod("Bank"),
+            PaymentScreen.clickValidate(),
+            FeedbackScreen.isShown(),
+            FeedbackScreen.clickNextOrder(),
+            ...ProductScreen.clickRefund(),
+            TicketScreen.selectOrder("001"),
+            ProductScreen.clickNumpad("1"),
+            TicketScreen.toRefundTextContains("1"),
+            TicketScreen.confirmRefund(),
+            PaymentScreen.isShown(),
+            // Without the fix the refund would be -4.00 (discount kept the sale sign).
+            PaymentScreen.totalIs("-2.00"),
+            PaymentScreen.clickPaymentMethod("Bank", true, { remaining: "0.0", amount: "-2.00" }),
+            PaymentScreen.clickValidate(),
+            FeedbackScreen.isShown(),
+        ].flat(),
+});

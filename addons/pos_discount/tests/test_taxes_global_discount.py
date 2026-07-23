@@ -128,3 +128,23 @@ class TestTaxesGlobalDiscountPOS(TestTaxCommonPOS, TestTaxesGlobalDiscount):
         self.assertAlmostEqual(pos_order.lines[0].margin_percent, 0.6667)
         self.assertAlmostEqual(pos_order.margin, 1.85)
         self.assertAlmostEqual(pos_order.margin_percent, 0.6491)
+
+    def test_pos_global_discount_fixed_sell_and_refund(self):
+        # Refunding an order that had a *fixed* global discount must mirror the refund
+        # sign: the discount reduces what is given back. Regression for the fixed discount
+        # keeping the sale sign on refunds, which made amount_total != amount_paid and left
+        # the session's closing journal entry unbalanced (so no account.move was created).
+        self.desk_pad.standard_price = 1.0
+        self.main_pos_config.open_ui()
+        self.start_pos_tour('test_pos_global_discount_fixed_sell_and_refund')
+        orders = self.main_pos_config.current_session_id.order_ids
+        self.assertEqual(len(orders), 2)
+        refund_order = orders[0]
+        # Sale: 3.00 - 1.00 fixed discount = 2.00, so the full refund is -2.00 (not -4.00).
+        self.assertAlmostEqual(refund_order.amount_total, -2.00)
+        self.assertAlmostEqual(refund_order.amount_total, refund_order.amount_paid)
+        self.assertEqual(len(refund_order.lines), 2)
+        self.assertEqual(refund_order.lines[1].product_id.id, self.main_pos_config.discount_product_id.id)
+        pos_order = orders[1]
+        self.assertAlmostEqual(pos_order.amount_total, 2.00)
+        self.assertAlmostEqual(pos_order.amount_total, pos_order.amount_paid)
