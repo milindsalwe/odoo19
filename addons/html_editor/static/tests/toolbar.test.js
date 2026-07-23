@@ -1308,7 +1308,7 @@ describe("toolbar open and close on user interaction", () => {
             manuallyDispatchProgrammaticEvent(document, "selectionchange");
             await tick();
 
-            await waitFor(".o-we-toolbar");
+            await advanceTime(500);
             await expectElementCount(".o-we-toolbar", 1);
         });
     });
