@@ -4,7 +4,7 @@ import {
 } from '@sale/js/combo_configurator_dialog/combo_configurator_dialog';
 
 patch(ComboConfiguratorDialog.prototype, {
-    async selectComboItem(comboId, comboItem) {
+    async selectComboItem(combo, comboItem) {
         if (!comboItem.product.isQuantityAllowed(this.state.quantity)) {
             return;
         }
@@ -24,6 +24,16 @@ patch(ComboConfiguratorDialog.prototype, {
         return super.setQuantity(quantity);
     },
 
+    async setItemQuantity(comboId, comboItem, quantity, configuredItem = null) {
+        const freeQty = comboItem.product.free_qty;
+
+        if (quantity > 0 && freeQty !== undefined) {
+            quantity = Math.min(quantity, freeQty);
+        }
+
+        return super.setItemQuantity(comboId, comboItem, quantity, configuredItem);
+    },
+
     /**
      * Check whether the provided combo quantity can be added to the cart.
      *
@@ -32,7 +42,7 @@ patch(ComboConfiguratorDialog.prototype, {
      */
     isComboQuantityAllowed(quantity) {
         return this._selectedComboItems.every(
-            comboItem => comboItem.product.isQuantityAllowed(quantity * comboItem.quantity)
+            comboItem => comboItem.product.isQuantityAllowed(quantity * comboItem.selected_qty)
         );
     },
 });

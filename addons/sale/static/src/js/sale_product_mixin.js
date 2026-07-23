@@ -194,6 +194,7 @@ export const saleProductMixin = () => ({
     },
 
     async _openComboConfigurator({ edit = false, data } = {}) {
+        debugger;
         const saleOrder = this.props.record.model.root.data;
         const comboLineRecord = this.props.record;
         const comboItemLineRecords = getLinkedSaleOrderLines(comboLineRecord).filter(record => !!record.data.combo_item_id);

@@ -47,7 +47,6 @@ export class ComboConfiguratorDialog extends Component {
         this.state = proxy({
             // Map<comboId, Map<comboItemId, { quantity: Number, item: ProductComboItem }>>
             selectedItems: new Map(),
-            qty: {},
             quantity: this.props.quantity,
             basePrice: this.props.price,
             isLoading: false,
@@ -76,7 +75,7 @@ export class ComboConfiguratorDialog extends Component {
             const comboItems = this.state.selectedItems.get(combo.id);
             for(const comboItem of combo.selectedComboItems) {
                 comboItems.set(comboItem.id, {
-                    quantity: comboItem.selected_qty,
+                    selected_qty: comboItem.selected_qty,
                     item: comboItem.deepCopy(),
                 });
             }
@@ -86,14 +85,13 @@ export class ComboConfiguratorDialog extends Component {
     /**
      * Select the provided combo item, and increase it's quantity by 1
      *
-     * @param {Number} comboId The id of the combo to which the combo item belongs.
+     * @param {ProductCombo} combo The combo to which the combo item belongs.
      * @param {ProductComboItem} comboItem The combo item to select.
      */
-    async selectComboItem(comboId, comboItem) {
-        const combo = this.props.combos.find(c => c.id === comboId);
-        const currentQty = this.state.selectedItems.get(comboId).get(comboItem.id)?.quantity ?? 0;
-        const targetQty = combo.qty_free === 1 ? 1 : currentQty + 1;
-        await this.setItemQuantity(comboId, comboItem, targetQty);
+    async selectComboItem(combo, comboItem) {
+        const currentQuantity = this.state.selectedItems.get(combo.id).get(comboItem.id)?.selected_qty ?? 0;
+        const targetQuantity = combo.included_qty === 1 ? 1 : currentQuantity + 1;
+        await this.setItemQuantity(combo.id, comboItem, targetQuantity);
     }
 
     /**
@@ -126,21 +124,20 @@ export class ComboConfiguratorDialog extends Component {
     async setItemQuantity(comboId, comboItem, quantity, configuredItem = null) {
         const combo = this.props.combos.find(c => c.id === comboId);
         const comboItems = this.state.selectedItems.get(comboId);
-        let currentQtyForItem = comboItems.get(comboItem.id)?.quantity ?? 0;
 
-        if (combo.qty_free === 1 && quantity > 0) {
+        if (combo.included_qty === 1 && quantity > 0) {
             // Only one item can be selected at a time for this combo: selecting a
             // new one clears whatever was previously selected.
             comboItems.clear();
-            currentQtyForItem = 0;
         }
-        const currentTotalForCombo = this.totalQuantityForCombo(comboId);
-        const maxAvailable = combo.qty_free - currentTotalForCombo + currentQtyForItem;
-        const newQty = Math.max(0, Math.min(quantity, maxAvailable));
+        let currentItemQuantity = comboItems.get(comboItem.id)?.selected_qty ?? 0;
+        const otherItemsQuantity = this.totalQuantityForCombo(comboId) - currentItemQuantity;
+        const maxAvailable = combo.included_qty - otherItemsQuantity;
+        const newQuantity = Math.max(0, Math.min(quantity, maxAvailable));
 
         if (
-            newQty > currentQtyForItem
-            && currentQtyForItem === 0
+            newQuantity > currentItemQuantity
+            && currentItemQuantity === 0
             && comboItem.is_configurable
             && !configuredItem
         ) {
@@ -148,13 +145,13 @@ export class ComboConfiguratorDialog extends Component {
             return;
         }
 
-        if (newQty === 0) {
+        if (newQuantity === 0) {
             comboItems.delete(comboItem.id);
         } else {
             // Reuse the already-configured item (e.g. selected PTAVs) if there is
             // one, so that increasing the quantity doesn't lose the configuration.
             const item = configuredItem || comboItems.get(comboItem.id)?.item || comboItem;
-            comboItems.set(comboItem.id, { quantity: newQty, item });
+            comboItems.set(comboItem.id, { selected_qty: newQuantity, item });
         }
     }
 
@@ -203,8 +200,8 @@ export class ComboConfiguratorDialog extends Component {
                 selectedComboItem.product.ptals = configuredProduct.attribute_lines.map(
                     ProductTemplateAttributeLine.fromProductConfiguratorPtal
                 );
-                const currentQty = this.state.selectedItems.get(comboId).get(comboItem.id)?.quantity ?? 0;
-                await this.setItemQuantity(comboId, comboItem, currentQty + 1, selectedComboItem);
+                const currentQuantity = this.state.selectedItems.get(comboId).get(comboItem.id)?.selected_qty ?? 0;
+                await this.setItemQuantity(comboId, comboItem, currentQuantity + 1, selectedComboItem);
             },
             discard: () => {},
             ...this._getAdditionalDialogProps(),
@@ -218,8 +215,8 @@ export class ComboConfiguratorDialog extends Component {
      */
     totalQuantityForCombo(comboId) {
         let total = 0;
-        for (const { quantity } of this.state.selectedItems.get(comboId).values()) {
-            total += quantity;
+        for (const { selected_qty } of this.state.selectedItems.get(comboId).values()) {
+            total += selected_qty;
         }
         return total;
     }
@@ -231,7 +228,7 @@ export class ComboConfiguratorDialog extends Component {
      * @returns {String} The formatted selected quantity text.
      */
     getSelectedComboItemsText(combo) {
-        return `${this.totalQuantityForCombo(combo.id)}/${combo.qty_free}`;
+        return `${this.totalQuantityForCombo(combo.id)}/${combo.included_qty}`;
     }
 
     /**
@@ -245,7 +242,7 @@ export class ComboConfiguratorDialog extends Component {
      * @return {Number} The selected quantity, or 0 if not selected.
      */
     getItemQuantity(comboId, comboItemId) {
-        return this.state.selectedItems.get(comboId)?.get(comboItemId)?.quantity ?? 0;
+        return this.state.selectedItems.get(comboId)?.get(comboItemId)?.selected_qty ?? 0;
     }
 
     /**
@@ -280,7 +277,7 @@ export class ComboConfiguratorDialog extends Component {
      * @return {Boolean} Whether a combo item has been selected for each combo.
      */
     get areAllCombosSelected() {
-        return this.props.combos.every(combo => this.totalQuantityForCombo(combo.id) === combo.qty_free);
+        return this.props.combos.every(combo => this.totalQuantityForCombo(combo.id) === combo.included_qty);
     }
 
     async confirm(options) {
@@ -311,8 +308,8 @@ export class ComboConfiguratorDialog extends Component {
     get _comboPrice() {
         let extraPrice = 0;
         for (const comboItems of this.state.selectedItems.values()) {
-            for (const { quantity, item } of comboItems.values()) {
-                extraPrice += (item.totalExtraPrice || item.extra_price) * quantity;
+            for (const { selected_qty, item } of comboItems.values()) {
+                extraPrice += item.totalExtraPrice * selected_qty;
             }
         }
         return this.state.basePrice + extraPrice;
@@ -333,11 +330,12 @@ export class ComboConfiguratorDialog extends Component {
      * @return {ProductComboItem[]} The sorted selected combo items.
      */
     get _selectedComboItems() {
+        debugger;
         const items = [];
         for (const comboItems of this.state.selectedItems.values()) {
-            for (const { quantity, item } of comboItems.values()) {
+            for (const { selected_qty, item } of comboItems.values()) {
                 const copy = item.deepCopy();
-                copy.quantity = quantity;
+                copy.selected_qty = selected_qty;
                 items.push(copy);
             }
         }
@@ -360,5 +358,10 @@ export class ComboConfiguratorDialog extends Component {
      */
     _getAdditionalDialogProps() {
         return {};
+    }
+
+
+    get allCombos() {
+        return [...this.unconfigurableCombos, ...this.configurableCombos]; // o [...this.unconfigurableCombos, ...this.configurableCombos] se serve un ordine specifico
     }
 }
