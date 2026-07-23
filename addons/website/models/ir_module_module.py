@@ -1,7 +1,7 @@
 # Part of Odoo. See LICENSE file for full copyright and licensing details.
 
 import logging
-from collections import OrderedDict, defaultdict
+from collections import OrderedDict
 
 import werkzeug
 
@@ -219,22 +219,13 @@ class IrModuleModule(models.Model):
                     k: v for k, v in old_stored_translations.items() if k in valid_langs and k != cur_lang
                 })
             else:
-                old_translations = {
-                    k: old_stored_translations.get(f'_{k}', v)
-                    for k, v in old_stored_translations.items()
-                    if k in valid_langs
-                }
-                # {from_lang_term: {lang: to_lang_term}
-                translation_dictionary = old_field.get_translation_dictionary(
-                    old_translations.pop(cur_lang, old_translations['en_US']),
-                    old_translations
+                # {lang: {old_term: new_term}}
+                translations = StoredTranslations(old_stored_translations).extract_term_translations(
+                    self.env, old_field, 'en_US',
                 )
-                # {lang: {old_term: new_term}
-                translations = defaultdict(dict)
-                for from_lang_term, to_lang_terms in translation_dictionary.items():
-                    for lang, to_lang_term in to_lang_terms.items():
-                        translations[lang][from_lang_term] = to_lang_term
-                new_rec.with_context(install_filename='dummy').update_field_translations(dst_fname, translations)
+                new_rec.with_context(install_filename='dummy').update_field_translations(
+                    dst_fname, translations, source_lang='en_US',
+                )
 
     def _theme_load(self, website):
         """
