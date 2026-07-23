@@ -7,7 +7,8 @@
         primary="True"
     >
         <section id="main_section" position="attributes">
-            <attribute name="t-att-data-grid-columns">'4'</attribute>
+            <attribute name="t-att-data-grid-columns">'3'</attribute>
+            <attribute name="t-att-data-number-of-records">'6'</attribute>
             <attribute name="t-att-data-mobile-columns">'2'</attribute>
         </section>
     </template>
@@ -34,8 +35,7 @@
         <t t-set="snippet_title" t-valuef="Our latest products"/>
         <t t-set="snippet_description" t-valuef="Explore our curated selection and find the products that perfectly match your needs."/>
         <t t-set="snippet_button_text" t-valuef="Shop all"/>
-        <t t-set="snippet_heading_extra_classes" t-valuef="flex-column"/>
-        <t t-set="snippet_heading_inner_extra_classes" t-valuef="w-lg-50"/>
+        <t t-set="snippet_heading_extra_classes" t-valuef="flex-column justify-content-between"/>
         <t t-set="snippet_button_classes" t-valuef="btn btn-secondary"/>
         <!--
             TODO: `.oe_website_sale` is used as a selector in `tracking.js`. This
