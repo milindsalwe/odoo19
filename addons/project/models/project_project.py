@@ -10,7 +10,7 @@ from odoo.exceptions import UserError
 from odoo.fields import Command, Domain
 from odoo.tools import get_lang, SQL, LazyTranslate
 from odoo.tools.misc import unquote
-from odoo.tools.translate import _
+from odoo.tools.translate import _, mark_as_copy
 from .project_update import STATUS_COLOR
 from .project_task import CLOSED_STATES
 from markupsafe import Markup
@@ -523,6 +523,7 @@ class ProjectProject(models.Model):
         has_project_stage_feature = False
         if copy_from_template and 'stage_id' not in default:
             has_project_stage_feature = self.env.user.has_group('project.group_project_stages')
+        name_field = self._fields['name']
         for project, vals in zip(self, vals_list):
             if project.is_template and not copy_from_template:
                 vals['is_template'] = True
@@ -532,10 +533,10 @@ class ProjectProject(models.Model):
                 for field in self._get_template_field_blacklist():
                     if field in vals and field not in default:
                         del vals[field]
-            if copy_from_template or (not project.is_template and vals.get('is_template')):
-                vals['name'] = default.get('name', project.name)
-            else:
-                vals['name'] = default.get('name', self.env._('%s (copy)', project.name))
+            if 'name' not in default and not (
+                copy_from_template or (not project.is_template and vals.get('is_template'))
+            ):
+                vals['name'] = mark_as_copy(self.env, name_field, vals['name'])
         return vals_list
 
     def copy(self, default=None):

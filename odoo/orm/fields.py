@@ -141,6 +141,11 @@ class Field[T]:
         ``one2many`` and computed fields, including property fields and
         related fields)
 
+    :param callable on_copy: optional ``(env, field, value) -> value`` called
+        by :meth:`~odoo.models.Model.copy_data` to adapt the copied value
+        (e.g. :func:`~odoo.tools.translate.mark_as_copy` to append
+        `` (copy)``). Not called when the field is provided in ``default``.
+
     :param bool store: whether the field is stored in database
         (default:``True``, ``False`` for computed fields)
 
@@ -287,6 +292,7 @@ class Field[T]:
     index: str | None = None            # how the field is indexed in database
     manual: bool = False                # whether the field is a custom field
     copy: bool = True                   # whether the field is copied over by BaseModel.copy()
+    on_copy: Callable[..., typing.Any] | None = None  # (env, field, value) -> value; adapt value in copy_data()
     _depends: Collection[str] | None = None  # collection of field dependencies
     _depends_context: Collection[str] | None = None  # collection of context key dependencies
     recursive: bool = False             # whether self depends on itself

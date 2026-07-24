@@ -55,6 +55,7 @@ __all__ = [
     "get_iso_codes",
     "html_translate",
     "xml_translate",
+    "mark_as_copy",
 ]
 
 _logger = logging.getLogger(__name__)
@@ -942,6 +943,23 @@ def adapt_translated_field_value(
             for k, v in adapted.items()
         })
     return adapted
+
+
+def mark_as_copy(env: Environment, field: Field, value):
+    """Default :attr:`~odoo.fields.Field.on_copy` handler: append `` (copy)``.
+
+    For translated fields, adapts every language value. Assign on a field as::
+
+        name = fields.Char(translate=True, on_copy=mark_as_copy)
+    """
+    if field.translate:
+        return adapt_translated_field_value(
+            env, field, value,
+            lambda lang, v: env(context={**env.context, 'lang': lang})._('%s (copy)', v),
+        )
+    if value is None or value is False:
+        return value
+    return env._('%s (copy)', value)
 
 
 def get_translation(module: str, lang: str, source: str, args: tuple | dict) -> str:

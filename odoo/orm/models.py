@@ -4936,10 +4936,12 @@ class BaseModel(metaclass=MetaModel):
                         vals[name] = StoredTranslations(translations).translated(
                             record.env, field, 'en_US', {lang: {} for lang in active_langs}
                         )
-                        
                 else:
                     vals[name] = field.convert_to_write(record[name], record)
-     
+
+                if field.on_copy:
+                    vals[name] = field.on_copy(record.env, field, vals[name])
+
             vals_list.append(vals)
 
         return vals_list
