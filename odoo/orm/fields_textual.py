@@ -3,7 +3,6 @@ from __future__ import annotations
 import collections.abc
 import itertools
 import typing
-from collections import defaultdict
 from difflib import unified_diff
 from hashlib import sha256
 from operator import attrgetter
@@ -66,16 +65,6 @@ class BaseString(Field[str | typing.Literal[False]]):
         else:
             sql.convert_column(model.env.cr, model._table, self.name, self.column_type[1])
 
-    def get_trans_terms(self, value) -> list[str]:
-        """ Return the sequence of terms to translate found in `value`"""
-        if not isinstance(value, str):
-            return []
-        if not callable(self.translate):
-            # Ensure translation terms are stringified.
-            # Double quotes inside Markup are not escaped when the value is used as a polib.POEntry msgid.
-            return [str(value)]
-        return ParsedTranslation(value, self).terms if value else []
-
     def convert_to_column(self, value, record, values=None, validate=True):
         # domain condition `(name, '=', {'en_US': 'English, 'fr_FR': 'French'})` is not supported
         assert not (self.translate and isinstance(value, dict))
@@ -84,6 +73,12 @@ class BaseString(Field[str | typing.Literal[False]]):
     def convert_to_column_insert(self, value, record, values=None, validate=True):
         if value is False or value is None or not self.translate:
             return super().convert_to_column_insert(value, record, values, validate)
+        if isinstance(value, StoredTranslations):
+            # Keep technical `_lang` keys; drop inactive languages via normalize.
+            cache_value_dict = value.normalize(record.env, self)
+            if not cache_value_dict:
+                return None
+            return PsycopgJson(dict(cache_value_dict))
         lang = record.env.lang or 'en_US'
         if not isinstance(value, dict):
             cache_value_dict = {lang: self.convert_to_cache(value, record)}
@@ -102,11 +97,22 @@ class BaseString(Field[str | typing.Literal[False]]):
         return PsycopgJson(cache_value_dict)
 
     def get_column_update(self, record):
-        if self.translate:
-            assert self not in record.env._field_depends_context, f"translated field {self} cannot depend on context"
-            value = record.env.transaction.field_data[self][record.id]
-            return PsycopgJson(value) if value else None
-        return super().get_column_update(record)
+        if not self.translate:
+            return super().get_column_update(record)
+
+        assert self not in record.env._field_depends_context, f"translated field {self} cannot depend on context"
+        value = record.env.transaction.field_data[self][record.id]
+        if value is None:
+            return None
+        if callable(self.translate):
+            return PsycopgJson(value)
+        # (is_partial, translations)
+        if not isinstance(value, StoredTranslations):
+            return PsycopgJson((True, value))
+        if 'en_US' not in value:  # usually impossible, but best effort to fixup the corrupted data
+            _logger.warning("auto fix StoredTranslations %s for record %s", dict(value), record)
+            value['en_US'] = next(iter(value.values()))
+        return PsycopgJson((False, value))
 
     def convert_to_cache(self, value, records, validate=True):
         if value is None or value is False:
@@ -140,7 +146,7 @@ class BaseString(Field[str | typing.Literal[False]]):
         if (
             callable(self.translate)
             and record.env.context.get('edit_translations')
-            and (translated_terms := self.get_trans_terms(value))
+            and (translated_terms := ParsedTranslation(self, value).terms)
         ):
             base_lang = record._get_base_lang()
             lang = record.env.lang or 'en_US'
@@ -148,7 +154,7 @@ class BaseString(Field[str | typing.Literal[False]]):
 
             if lang != base_lang:
                 base_value = record.with_context(edit_translations=None, check_translations=True, lang=base_lang)[self.name]
-                base_terms = self.get_trans_terms(base_value)
+                base_terms = ParsedTranslation(self, base_value).terms
                 if len(base_terms) != len(translated_terms):
                     # term number mismatch, ignore all translations
                     value = base_value
@@ -189,36 +195,11 @@ class BaseString(Field[str | typing.Literal[False]]):
     def convert_to_write(self, value, record):
         return value
 
-    def get_translation_dictionary(self, from_lang_value, to_lang_values):
-        """ Build a dictionary from terms in from_lang_value to terms in to_lang_values
-
-        :param str from_lang_value: from xml/html
-        :param dict to_lang_values: {lang: lang_value}
-
-        :return: {from_lang_term: {lang: lang_term}}
-        :rtype: dict
-        """
-        from_lang_terms = self.get_trans_terms(from_lang_value)
-        dictionary = defaultdict(lambda: defaultdict(dict))
-        if not from_lang_terms:
-            return dictionary
-        dictionary.update({from_lang_term: defaultdict(dict) for from_lang_term in from_lang_terms})
-
-        for lang, to_lang_value in to_lang_values.items():
-            to_lang_terms = self.get_trans_terms(to_lang_value)
-            if len(from_lang_terms) != len(to_lang_terms):
-                for from_lang_term in from_lang_terms:
-                    dictionary[from_lang_term][lang] = from_lang_term
-            else:
-                for from_lang_term, to_lang_term in zip(from_lang_terms, to_lang_terms):
-                    dictionary[from_lang_term][lang] = to_lang_term
-        return dictionary
-
     def _get_stored_translations(self, record):
         """
         : return: {'en_US': 'value_en_US', 'fr_FR': 'French'}
         """
-        # assert (self.translate and self.store and record)
+        # assert (self.translate and record)
         if self.compute and self.store:
             self.recompute(record)
         field_cache = record.env.transaction.field_data[self]
@@ -227,6 +208,13 @@ class BaseString(Field[str | typing.Literal[False]]):
             return None
         if isinstance(value, StoredTranslations):
             return dict(value)
+        if self.related and not self.store:
+            target = record
+            for name in self.related.split('.')[:-1]:
+                target = target[name][:1]
+                if not target:
+                    return None
+            return self.related_field._get_stored_translations(target)
         complete_translations_types = (type(None), StoredTranslations)
         records_to_fetch = record.browse(itertools.islice((
             id_ for id_ in expand_ids(record.id, record._prefetch_ids)
@@ -288,13 +276,15 @@ class BaseString(Field[str | typing.Literal[False]]):
                         cache_value.setdefault(lang, val)
 
     def _update_cache(self, records, cache_value, dirty=False):
-        if self.translate and cache_value is not None and records.env.context.get('prefetch_langs'):
-            assert isinstance(cache_value, dict), f"invalid cache value for {self}"
+        if self.translate and isinstance(cache_value, dict):
+            records = records.with_context(prefetch_langs=True)
             if len(records) > 1:
                 # new dict for each record
                 for record in records:
                     super()._update_cache(record, cache_value.copy(), dirty)
                 return
+            super()._update_cache(records, cache_value, dirty)
+            return
         super()._update_cache(records, cache_value, dirty)
 
     def _inverse_related(self, records):
@@ -322,7 +312,18 @@ class BaseString(Field[str | typing.Literal[False]]):
 
         records.env.remove_to_compute(self, records)
         lang = records.env.lang or 'en_US'
-        if isinstance(value, dict):
+        if isinstance(value, StoredTranslations):
+            assert any(records._ids)
+            # Stored: flush the complete translation entity.
+            # Related / non-stored with inverse: keep it in cache for inverse to
+            # propagate the same StoredTranslations to the target field.
+            cache_value = StoredTranslations({
+                lang: self.convert_to_cache(lang_value, records)
+                for lang, lang_value in value.items()
+            })
+            self._update_cache(records, cache_value, dirty=bool(self.store))
+            return
+        elif isinstance(value, dict):
             if not value:
                 return
             active_langs = records.env['res.lang']._get_active_by('code')
@@ -360,7 +361,7 @@ class BaseString(Field[str | typing.Literal[False]]):
         if not dirty:
             if self.inverse and any(records._ids):
                 # only keep the cache_value_dict which will be used in inverse methods
-                self._update_cache(records.with_context(prefetch_langs=True), cache_value_dict, dirty=False)
+                self._update_cache(records, cache_value_dict, dirty=False)
             else:
                 # keep as many cache values as possible
                 for k, v in cache_value_dict.items():
@@ -388,7 +389,7 @@ class BaseString(Field[str | typing.Literal[False]]):
         # give the current language value a priority to be the base language during ``StoredTranslations.written``
         parsed_translation_dict = {lang: None} if lang in cache_value_dict else {}
         parsed_translation_dict.update(
-            {k: ParsedTranslation(v, self)
+            {k: ParsedTranslation(self, v)
             for k, v in cache_value_dict.items()
         })
         if len({v.structure for v in parsed_translation_dict.values()}) > 1:
@@ -402,7 +403,7 @@ class BaseString(Field[str | typing.Literal[False]]):
         if not next(iter(parsed_translation_dict.values())).terms:
             # directly update the cache when no term needs to be translated
             self._update_cache(
-                records.with_context(prefetch_langs=True),
+                records,
                 StoredTranslations({**cache_value_dict, 'en_US': cache_value_dict[base_lang]}),
                 dirty=True
             )

@@ -1979,39 +1979,24 @@ class TestXMLDuplicateTranslations(TransactionCase):
         self.assertEqual(self.view1_fr.arch_db, new_xml2 % ('une étudiante', 'une étudiante'))  # 'un étudiant' is dropped
         self.assertEqual(self.view1_es.arch_db, new_xml2 % ('una estudiante', 'una estudiante'))  # 'un estudiante' is dropped
 
-    # tricky behaviour
     def test_copy(self):
         """ copy record
 
-        translations are lost when 2 other language terms are translated to the
+        translations are kept when 2 other language terms are translated to the
         same term in the current language value
         """
 
-        # copy translated field means
-        # 1. create with the current language value
-        # 2. use the translation mapping from current_lang_terms to other_lang_terms to update_field_translations
-
         # copy the record in fr_FR
         view1_fr_copy = self.view1_fr.copy({'name': 'view1_fr_copy'})
-        # view1_en_copy.update_field_translations('arch_db', {
-        #     'en_US': {'un étudiant': 'a student', 'une étudiante': 'a student'},
-        #     'es_ES': {'un étudiant': 'un estudiante', 'une étudiante': 'una estudiante'},
-        # })
-        # is called when copy
         self.assertEqual(view1_fr_copy.with_context(lang='en_US').arch_db, self.xml % ('a student', 'a student'))
         self.assertEqual(view1_fr_copy.arch_db, self.xml % ('un étudiant', 'une étudiante'))
         self.assertEqual(view1_fr_copy.with_context(lang='es_ES').arch_db, self.xml % ('un estudiante', 'una estudiante'))
 
         # copy the record in en_US
         view1_en_copy = self.view1_en.copy({'name': 'view1_us_copy'})
-        # view1_en_copy.update_field_translations('arch_db', {
-        #     'fr_FR': {'a student': 'une étudiante'},
-        #     'es_ES': {'a student': ''una estudiante'},
-        # })
-        # is called when copy
         self.assertEqual(view1_en_copy.arch_db, self.xml % ('a student', 'a student'))
-        self.assertEqual(view1_en_copy.with_context(lang='fr_FR').arch_db, self.xml % ('une étudiante', 'une étudiante'))  # 'un étudiant' is dropped
-        self.assertEqual(view1_en_copy.with_context(lang='es_ES').arch_db, self.xml % ('una estudiante', 'una estudiante'))  # 'un estudiante' is dropped
+        self.assertEqual(view1_en_copy.with_context(lang='fr_FR').arch_db, self.xml % ('un étudiant', 'une étudiante'))
+        self.assertEqual(view1_en_copy.with_context(lang='es_ES').arch_db, self.xml % ('un estudiante', 'una estudiante'))
 
 
 @tagged('at_install', '-post_install')  # LEGACY at_install
@@ -2323,8 +2308,8 @@ class TestStoredTranslations(TransactionCase):
         html_field = self._get_html_field()
         st = StoredTranslations({})
         translation_dict = {
-            'fr_FR': ParsedTranslation('<div>New French</div>', html_field),
-            'nl_NL': ParsedTranslation('<div>New Dutch</div>', html_field),
+            'fr_FR': ParsedTranslation(html_field, '<div>New French</div>'),
+            'nl_NL': ParsedTranslation(html_field, '<div>New Dutch</div>'),
         }
         result = st.written(self.env, html_field, translation_dict)
         self.assertEqual(dict(result), {
@@ -2347,8 +2332,8 @@ class TestStoredTranslations(TransactionCase):
             '_fr_FR': '<div>Couteau</div>',
         })
         translation_dict = {
-            'nl_NL': ParsedTranslation('<div>Mes</div>', html_field),  # new translation for nl_NL
-            'fr_FR': ParsedTranslation('<div>Couteau</div>', html_field),  # confirm the fr_FR translation is not changed
+            'nl_NL': ParsedTranslation(html_field, '<div>Mes</div>'),  # new translation for nl_NL
+            'fr_FR': ParsedTranslation(html_field, '<div>Couteau</div>'),  # confirm the fr_FR translation is not changed
         }
         result = st.written(self.env, html_field, translation_dict)
         self.assertEqual(dict(result), {
@@ -2369,8 +2354,8 @@ class TestStoredTranslations(TransactionCase):
             '_nl_NL': '<div>Mes</div>',
         })
         translation_dict = {
-            'en_US': ParsedTranslation('<div>Knife</div><div>Fork</div>', html_field),
-            'fr_FR': ParsedTranslation('<div>Couteau</div><div>Fourchette</div>', html_field),
+            'en_US': ParsedTranslation(html_field, '<div>Knife</div><div>Fork</div>'),
+            'fr_FR': ParsedTranslation(html_field, '<div>Couteau</div><div>Fourchette</div>'),
         }
         result = st.written(self.env, html_field, translation_dict)
         self.assertEqual(dict(result), {
@@ -2390,8 +2375,8 @@ class TestStoredTranslations(TransactionCase):
             '_nl_NL': '<p>Mes</p>',
         })
         translation_dict = {
-            'en_US': ParsedTranslation('<div>Fork</div>', html_field),
-            'fr_FR': ParsedTranslation('<div>Fourchette</div>', html_field),
+            'en_US': ParsedTranslation(html_field, '<div>Fork</div>'),
+            'fr_FR': ParsedTranslation(html_field, '<div>Fourchette</div>'),
         }
         result = st.written(self.env, html_field, translation_dict, delay_translations=True)
         self.assertEqual(dict(result), {
@@ -2409,8 +2394,8 @@ class TestStoredTranslations(TransactionCase):
             '_nl_NL': '<p>Mes</p>',
         })
         translation_dict = {
-            'en_US': ParsedTranslation('<div>Knife</div>', html_field),
-            'fr_FR': ParsedTranslation('<div>Couteau</div>', html_field),
+            'en_US': ParsedTranslation(html_field, '<div>Knife</div>'),
+            'fr_FR': ParsedTranslation(html_field, '<div>Couteau</div>'),
         }
         result = st.written(self.env, html_field, translation_dict, delay_translations=True)
         self.assertEqual(dict(result), {
@@ -2429,7 +2414,7 @@ class TestStoredTranslations(TransactionCase):
             '_fr_FR': '<div>Bonjour le monde</div>',
         })
         translation_dict = {
-            'en_US': ParsedTranslation('<div>Hello World</div>', html_field),
+            'en_US': ParsedTranslation(html_field, '<div>Hello World</div>'),
         }
         result = st.written(self.env, html_field, translation_dict)
         self.assertEqual(dict(result), {
@@ -2444,7 +2429,7 @@ class TestStoredTranslations(TransactionCase):
             '_fr_FR': '<p>Bonjaur le monde</p><div>Bonjour le monde</div>',
         })
         translation_dict = {
-            'en_US': ParsedTranslation('<div>Hello World</div><div>Hello World</div>', html_field),
+            'en_US': ParsedTranslation(html_field, '<div>Hello World</div><div>Hello World</div>'),
         }
         result = st.written(self.env, html_field, translation_dict)
         self.assertEqual(dict(result), {
@@ -2466,7 +2451,7 @@ class TestStoredTranslations(TransactionCase):
             # new xml term '<span invisible="0">English</span>' shares the same text with all old terms
             # but is close to '<span invisible="1">English</span>' and shares the same html structure
             # should reuse and adapt the translation mapping for the old xml term '<span invisible="1">English</span>'
-            'en_US': ParsedTranslation('<form><div><span invisible="0">English</span></div></form>', xml_field),
+            'en_US': ParsedTranslation(xml_field, '<form><div><span invisible="0">English</span></div></form>'),
         }
         result = st.written(self.env, xml_field, translation_dict, adapt_close_terms=True)
         self.assertEqual(dict(result), {
@@ -2484,7 +2469,7 @@ class TestStoredTranslations(TransactionCase):
             'fr_FR': '<div><span help="Couteau"></span></div><div><span help="Fourchette"></span></div>',
         })
         result = st.written(self.env, html_field, ({
-            'fr_FR': ParsedTranslation('<div><span title="Couteau"></span></div><div><span title="Fourchette"></span></div>', html_field)
+            'fr_FR': ParsedTranslation(html_field, '<div><span title="Couteau"></span></div><div><span title="Fourchette"></span></div>')
         }))
         self.assertEqual(dict(result), {
             'en_US': '<div><span title="Couteau"></span></div><div><span title="Fourchette"></span></div>',
@@ -2503,7 +2488,7 @@ class TestStoredTranslations(TransactionCase):
             # old xml term '<span invisible="1">English</span></div>' is removed
             # new text term 'English' used in attribute and text and shares the same text with all old terms
             # it shouldn't reuse the translation mapping for the old xml term '<i>English</i>' and '<span invisible="1">English</span>'
-            'en_US': ParsedTranslation('<form><div title="English"/>English</form>', field),
+            'en_US': ParsedTranslation(field, '<form><div title="English"/>English</form>'),
         }
         result = st.written(self.env, field, translation_dict, adapt_close_terms=True)
         self.assertEqual(dict(result), {
@@ -2520,12 +2505,131 @@ class TestStoredTranslations(TransactionCase):
             # old xml term '<span invisible="1">English</span>' is removed
             # new xml term '<b>English</b>' shares the same text with all old terms
             # it shouldn't reuse the translation mapping because it has different structure
-            'en_US': ParsedTranslation('<form><b>English</b></form>', field),
+            'en_US': ParsedTranslation(field, '<form><b>English</b></form>'),
         }
         result = st.written(self.env, field, translation_dict, adapt_close_terms=True)
         self.assertEqual(dict(result), {
             'en_US': '<form><b>English</b></form>',
             'fr_FR': '<form><b>English</b></form>',
+        })
+
+    # --- translated() tests: overwrite parameter ---
+
+    def test_translated_overwrite_false(self):
+        """overwrite=False preserves stored terms where source_term != lang_term.
+        It does NOT simply mean "preserve untranslated terms".
+
+        A term that visually looks "untranslated" (e.g. it happens to equal the old source
+        value) may still be treated as to be updated or not depending on whether it
+        differs from the CURRENT source term at the time overwrite=False is evaluated.
+        """
+        html_field = self._get_html_field()
+        env_fr = self.env(context=dict(self.env.context, lang='fr_FR'))
+
+        # --- Scenario A: Write FR, update EN translations, then update NL translations ---
+
+        # Step 1: record written in French; en_US == fr_FR == fr1_fr2
+        st = StoredTranslations({
+            'en_US': '<p>bonjour</p><p>monde</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+        })
+
+        # Step 2: update EN with FR-keyed terms; nl still falls back to new en_US = en1_en2
+        st = st.translated(
+            env_fr,
+            html_field,
+            'fr_FR',
+            {'en_US': {'bonjour': 'hello', 'monde': 'world'}},
+        )
+        self.assertEqual(dict(st), {
+            'en_US': '<p>hello</p><p>world</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+            # nl_NL not stored; falls back to en_US = <p>hello</p><p>world</p>
+        })
+
+        # Step 3: update NL → only term2 'monde'→'wereld'; term1 not provided
+        # nl is not stored but its fallback (en_US = en1_en2) ≠ FR source (fr1_fr2),
+        # so old_src2term = {'bonjour': 'hello', 'monde': 'world'} is built from the fallback.
+        # Incoming {'monde': 'wereld'} overrides term2; term1 inherits 'bonjour'→'hello'
+        # from old_src2term. Result: nl = en1_nl2.
+        st = st.translated(
+            env_fr,
+            html_field,
+            'fr_FR',
+            {'nl_NL': {'monde': 'wereld'}},
+        )
+        self.assertEqual(dict(st), {
+            'en_US': '<p>hello</p><p>world</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+            'nl_NL': '<p>hello</p><p>wereld</p>',  # term1 = 'hello' (inherited from en_US fallback via old_src2term)
+        })
+
+        # Step 4: overwrite=False NL update → try term1 'bonjour'→'hallo'
+        # old_src2term = {'bonjour': 'hello', 'monde': 'wereld'}: 'hello' ≠ FR source 'bonjour'
+        # → term1 'hello' is treated as a real translation and NOT overwritten by 'hallo'
+        st = st.translated(
+            env_fr,
+            html_field,
+            'fr_FR',
+            {'nl_NL': {'bonjour': 'hallo'}},
+            overwrite=False,
+        )
+        self.assertEqual(dict(st), {
+            'en_US': '<p>hello</p><p>world</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+            'nl_NL': '<p>hello</p><p>wereld</p>',  # term1 unchanged: 'hello' ≠ FR source 'bonjour' → protected
+        })
+
+        # --- Scenario B: Write FR, update NL translations, then update EN translations ---
+
+        # Step 1: record written in French; en_US == fr_FR == fr1_fr2
+        st = StoredTranslations({
+            'en_US': '<p>bonjour</p><p>monde</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+        })
+
+        # Step 2: update NL first → only term2 'monde'→'wereld'; term1 not provided
+        # nl is not stored; its fallback (en_US = fr1_fr2) == FR source → old_src2term = {}
+        # term1 falls back to FR source 'bonjour', which is STORED explicitly in nl_NL
+        st = st.translated(
+            env_fr,
+            html_field,
+            'fr_FR',
+            {'nl_NL': {'monde': 'wereld'}},
+        )
+        self.assertEqual(dict(st), {
+            'en_US': '<p>bonjour</p><p>monde</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+            'nl_NL': '<p>bonjour</p><p>wereld</p>',  # term1 = 'bonjour' (FR source) stored explicitly
+        })
+
+        # Step 3: update EN with FR-keyed terms; nl_NL is not in term_updates → unchanged
+        st = st.translated(
+            self.env,
+            html_field,
+            'en_US',
+            {'en_US': {'bonjour': 'hello', 'monde': 'world'}},
+        )
+        self.assertEqual(dict(st), {
+            'en_US': '<p>hello</p><p>world</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+            'nl_NL': '<p>bonjour</p><p>wereld</p>',  # term1 = 'bonjour' ≠ new en1 'hello', but not updated
+        })
+
+        # Step 4: overwrite=False NL update → try term1 'bonjour'→'hallo'
+        # old_src2term = {'monde': 'wereld'} only: 'bonjour'→'bonjour' has term == FR source → EXCLUDED
+        # → term1 'bonjour' is treated as untranslated and IS overwritten by 'hallo'
+        st = st.translated(
+            env_fr,
+            html_field,
+            'fr_FR',
+            {'nl_NL': {'bonjour': 'hallo'}},
+            overwrite=False,
+        )
+        self.assertEqual(dict(st), {
+            'en_US': '<p>hello</p><p>world</p>',
+            'fr_FR': '<p>bonjour</p><p>monde</p>',
+            'nl_NL': '<p>hallo</p><p>wereld</p>',  # term1 updated: 'bonjour' == FR source 'bonjour' → not protected
         })
 
 
