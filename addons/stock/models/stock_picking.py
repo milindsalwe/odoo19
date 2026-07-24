@@ -24,7 +24,7 @@ class StockPickingType(models.Model):
     _rec_names_search = ['name', 'warehouse_id.name']
     _check_company_auto = True
 
-    name = fields.Char('Operation Type', required=True, translate=True, on_copy=mark_as_copy)
+    name = fields.Char('Operation Type', required=True, translate=True, copy=mark_as_copy('name'))
     color = fields.Integer('Color')
     sequence = fields.Integer('Sequence', help="Used to order the 'All Operations' kanban view")
     sequence_id = fields.Many2one(

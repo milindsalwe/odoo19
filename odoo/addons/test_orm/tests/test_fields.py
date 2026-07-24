@@ -5563,7 +5563,7 @@ class TestMethodsOverrideTranslatedFields(TransactionCase):
 
 
     COPY_DATA_CHECKED_FIELD_NAMES = {  # {module_name: [model_name.field_name, ...]}
-        # Prefer Field.on_copy (e.g. mark_as_copy) over copy_data overrides.
+        # Prefer Field.copy callables (e.g. mark_as_copy) over copy_data overrides.
         # List intentional exceptions that still touch translated fields in copy_data
         # without using mark_as_copy / adapt_translated_field_value.
     }

@@ -24,7 +24,7 @@ class ProductPricelist(models.Model):
             '|', ('product_id', '=', None), ('product_id.active', '=', True),
         ]
 
-    name = fields.Char(string="Pricelist Name", required=True, translate=True, on_copy=mark_as_copy)
+    name = fields.Char(string="Pricelist Name", required=True, translate=True, copy=mark_as_copy('name'))
 
     active = fields.Boolean(
         string="Active",

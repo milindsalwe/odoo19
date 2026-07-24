@@ -14,7 +14,7 @@ class ProductCategory(models.Model):
     _parent_store = True
     _rec_name = 'complete_name'
     _order = 'parent_id desc, name asc'
-    name = fields.Char('Name', index='trigram', required=True, translate=True, on_copy=mark_as_copy)
+    name = fields.Char('Name', index='trigram', required=True, translate=True, copy=mark_as_copy('name'))
     complete_name = fields.Char(
         string='Complete Name',
         compute='_compute_complete_name',

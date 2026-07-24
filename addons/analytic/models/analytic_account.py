@@ -24,7 +24,7 @@ class AccountAnalyticAccount(models.Model):
         required=True,
         tracking=True,
         translate=True,
-        on_copy=mark_as_copy,
+        copy=mark_as_copy('name'),
     )
     code = fields.Char(
         string='Reference',

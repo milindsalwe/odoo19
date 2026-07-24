@@ -523,7 +523,6 @@ class ProjectProject(models.Model):
         has_project_stage_feature = False
         if copy_from_template and 'stage_id' not in default:
             has_project_stage_feature = self.env.user.has_group('project.group_project_stages')
-        name_field = self._fields['name']
         for project, vals in zip(self, vals_list):
             if project.is_template and not copy_from_template:
                 vals['is_template'] = True
@@ -536,7 +535,7 @@ class ProjectProject(models.Model):
             if 'name' not in default and not (
                 copy_from_template or (not project.is_template and vals.get('is_template'))
             ):
-                vals['name'] = mark_as_copy(self.env, name_field, vals['name'])
+                vals['name'] = mark_as_copy('name')(project)
         return vals_list
 
     def copy(self, default=None):

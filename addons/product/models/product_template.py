@@ -50,7 +50,7 @@ class ProductTemplate(models.Model):
     def _domain_fixed_pricelist_rule_ids(self):
         return self._domain_pricelist_rule_ids() & Domain('compute_price', '=', 'fixed')
 
-    name = fields.Char('Name', index='trigram', required=True, translate=True, on_copy=mark_as_copy)
+    name = fields.Char('Name', index='trigram', required=True, translate=True, copy=mark_as_copy('name'))
     sequence = fields.Integer('Sequence', default=1, help='Gives the sequence order when displaying a product list')
     description = fields.Html(
         'Description', translate=True)

@@ -92,7 +92,7 @@ class AccountTax(models.Model):
     _rec_names_search = ['name', 'description', 'invoice_label']
     _check_company_domain = models.check_company_domain_parent_of
 
-    name = fields.Char(string='Tax Name', required=True, translate=True, tracking=True, on_copy=mark_as_copy)
+    name = fields.Char(string='Tax Name', required=True, translate=True, tracking=True, copy=mark_as_copy('name'))
     type_tax_use = fields.Selection(TYPE_TAX_USE, string='Tax Type', required=True, default="sale", tracking=True,
         help="Determines where the tax is selectable. Note: 'None' means a tax can't be used by itself, however it can still be used in a group. 'adjustment' is used to perform tax adjustment.")
     tax_scope = fields.Selection([('service', 'Services'), ('consu', 'Goods')], string="Tax Scope")

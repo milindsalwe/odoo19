@@ -27,7 +27,7 @@ class LoyaltyProgram(models.Model):
                 default_values = program_default_values[program_type]
                 defaults.update({k: v for k, v in default_values.items() if k in fields})
         return defaults
-    name = fields.Char(string="Program Name", translate=True, required=True, on_copy=mark_as_copy)
+    name = fields.Char(string="Program Name", translate=True, required=True, copy=mark_as_copy('name'))
     active = fields.Boolean(default=True)
     sequence = fields.Integer(copy=False)
     company_id = fields.Many2one(

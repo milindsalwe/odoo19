@@ -62,7 +62,7 @@ class SlideChannel(models.Model):
         return _('Contact Responsible')
 
     # description
-    name = fields.Char('Name', translate=True, required=True, on_copy=mark_as_copy)
+    name = fields.Char('Name', translate=True, required=True, copy=mark_as_copy('name'))
     active = fields.Boolean(default=True, tracking=100)
     description = fields.Html('Description', translate=True, sanitize_attributes=False, sanitize_form=False, help="The description that is displayed on top of the course page, just below the title")
     description_short = fields.Html('Short Description', translate=True, sanitize_attributes=False, sanitize_form=False, help="The description that is displayed on the course card")

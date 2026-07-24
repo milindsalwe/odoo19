@@ -37,7 +37,7 @@ class PosPaymentMethod(models.Model):
             selection.append(('bank_qr_code', self.env._('Bank App (QR Code)')))
         return selection
 
-    name = fields.Char(string="Method", required=True, translate=True, help='Defines the name of the payment method that will be displayed in the Point of Sale when the payments are selected.', on_copy=mark_as_copy)
+    name = fields.Char(string="Method", required=True, translate=True, help='Defines the name of the payment method that will be displayed in the Point of Sale when the payments are selected.', copy=mark_as_copy('name'))
     sequence = fields.Integer(copy=False, default=_default_sequence)
     outstanding_account_id = fields.Many2one('account.account',
         string='Outstanding Account',

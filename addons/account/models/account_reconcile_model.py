@@ -98,7 +98,7 @@ class AccountReconcileModel(models.Model):
 
     # Base fields.
     active = fields.Boolean(default=True)
-    name = fields.Char(string='Name', required=True, translate=True, on_copy=mark_as_copy)
+    name = fields.Char(string='Name', required=True, translate=True, copy=mark_as_copy('name'))
     sequence = fields.Integer(required=True, default=10)
     company_id = fields.Many2one(
         comodel_name='res.company',

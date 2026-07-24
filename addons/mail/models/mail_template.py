@@ -35,7 +35,7 @@ class MailTemplate(models.Model):
         return [('model', 'not in', abstract_models)]
 
     # description
-    name = fields.Char('Name', translate=True, on_copy=mark_as_copy)
+    name = fields.Char('Name', translate=True, copy=mark_as_copy('name'))
     description = fields.Text(
         'Template Description', translate=True,
         help="This field is used for internal description of the template's usage.")

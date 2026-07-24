@@ -58,7 +58,7 @@ class StockRule(models.Model):
     name = fields.Char(
         'Name', required=True, translate=True,
         help="This field will fill the packing origin and the name of its moves",
-        on_copy=mark_as_copy,
+        copy=mark_as_copy('name'),
     )
     active = fields.Boolean(
         'Active', default=True,

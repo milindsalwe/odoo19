@@ -11,7 +11,7 @@ class SpreadsheetDashboard(models.Model):
     _inherit = ["spreadsheet.mixin"]
     _order = 'sequence'
 
-    name = fields.Char(required=True, translate=True, on_copy=mark_as_copy)
+    name = fields.Char(required=True, translate=True, copy=mark_as_copy('name'))
     dashboard_group_id = fields.Many2one('spreadsheet.dashboard.group', required=True, index=True, string="Section")
     sequence = fields.Integer()
     sample_dashboard_file_path = fields.Char(export_string_translation=False)

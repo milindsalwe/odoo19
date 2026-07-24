@@ -45,9 +45,10 @@ if typing.TYPE_CHECKING:
     import types
 
     from collections.abc import Callable
-    from typing import Literal
+    from typing import Any, Literal
     from odoo.api import Environment
     from odoo.orm.fields import Field
+    from odoo.orm.models import BaseModel
 
 __all__ = [
     "LazyTranslate",
@@ -945,21 +946,32 @@ def adapt_translated_field_value(
     return adapted
 
 
-def mark_as_copy(env: Environment, field: Field, value):
-    """Default :attr:`~odoo.fields.Field.on_copy` handler: append `` (copy)``.
+def mark_as_copy(field_name: str) -> Callable[[BaseModel], Any]:
+    """Factory for a :attr:`~odoo.fields.Field.copy` callable that appends `` (copy)``.
 
-    For translated fields, adapts every language value. Assign on a field as::
+    Usage::
 
-        name = fields.Char(translate=True, on_copy=mark_as_copy)
+        name = fields.Char(..., copy=mark_as_copy('name'))
     """
-    if field.translate:
-        return adapt_translated_field_value(
-            env, field, value,
-            lambda lang, v: env(context={**env.context, 'lang': lang})._('%s (copy)', v),
-        )
-    if value is None or value is False:
-        return value
-    return env._('%s (copy)', value)
+    def _mark_as_copy(record):
+        field = record._fields[field_name]
+        assert field.type == 'char'
+        env = record.env
+        assert not callable(field.translate)
+        if field.translate:
+            assert field.store
+            translations = field._get_stored_translations(record)
+            if not translations:
+                return False
+            return adapt_translated_field_value(
+                env, field, translations,
+                lambda lang, v: record.with_context(lang=lang).env._('%s (copy)', v),
+            )
+        if record[field_name] is False:
+            return record[field_name]
+        return env._('%s (copy)', value)
+
+    return _mark_as_copy
 
 
 def get_translation(module: str, lang: str, source: str, args: tuple | dict) -> str:

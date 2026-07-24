@@ -8,7 +8,7 @@ class SpreadsheetDashboardGroup(models.Model):
     _description = 'Group of dashboards'
     _order = 'sequence'
 
-    name = fields.Char(required=True, translate=True, on_copy=mark_as_copy)
+    name = fields.Char(required=True, translate=True, copy=mark_as_copy('name'))
     dashboard_ids = fields.One2many('spreadsheet.dashboard', 'dashboard_group_id')
     published_dashboard_ids = fields.One2many('spreadsheet.dashboard', 'dashboard_group_id', domain=[('is_published', '=', True)])
     sequence = fields.Integer()

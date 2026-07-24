@@ -582,7 +582,7 @@ class IrActionsServer(models.Model):
                 return field_name
         return ''
 
-    name = fields.Char(compute='_compute_name', store=True, readonly=False, on_copy=mark_as_copy)
+    name = fields.Char(compute='_compute_name', store=True, readonly=False, copy=mark_as_copy('name'))
     automated_name = fields.Char(compute='_compute_name', store=True)
     type = fields.Char(default='ir.actions.server')
     usage = fields.Selection([

@@ -554,9 +554,8 @@ class PaymentProvider(models.Model):
         default = dict(default or {})
         vals_list = super().copy_data(default=default)
         if "name" not in default and "company_id" not in default:
-            field = self._fields['name']
             for provider, vals in zip(self, vals_list):
-                vals["name"] = mark_as_copy(self.env, field, provider.name)
+                vals["name"] = mark_as_copy('name')(provider)
         return vals_list
 
     @api.ondelete(at_uninstall=False)
