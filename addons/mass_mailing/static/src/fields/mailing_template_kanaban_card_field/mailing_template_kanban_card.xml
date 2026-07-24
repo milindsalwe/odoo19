@@ -1,7 +1,7 @@
 <templates>
     <t t-name="mass_mailing.MailingTemplateKanbanCard">
-        <div t-custom-ref="rootWrapper" class="o_mailing_template_card_preview_wrapper mb-2">
-            <div t-custom-ref="shadowRoot" class="o_mailing_shadow_root" inert="inert"/>
+        <div t-ref="this.rootWrapperRef" class="o_mailing_template_card_preview_wrapper mb-2">
+            <div t-ref="this.shadowRootRef" class="o_mailing_shadow_root" inert="inert"/>
         </div>
     </t>
 

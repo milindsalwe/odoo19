@@ -1,8 +1,7 @@
-import { Component, markup, onMounted, status } from "@odoo/owl";
+import { Component, markup, onMounted, signal, status } from "@odoo/owl";
 import { localization } from "@web/core/l10n/localization";
 import { registry } from "@web/core/registry";
 import { renderToFragment } from "@web/core/utils/render";
-import { useRef } from "@web/owl2/utils";
 
 /**
  * A widget to display the mailing template's HTML content
@@ -11,10 +10,11 @@ import { useRef } from "@web/owl2/utils";
 export class MailingTemplateKanbanCard extends Component {
     static template = "mass_mailing.MailingTemplateKanbanCard";
 
+    shadowRootRef = signal(null);
+    rootWrapperRef = signal(null);
+
     setup() {
         this.isRTL = localization.direction === "rtl";
-        this.shadowRootRef = useRef("shadowRoot");
-        this.rootWrapperRef = useRef("rootWrapper");
         this.styleSheets = [];
         onMounted(() => {
             this.env.styleSheetsPromise.then((styleSheets) => {
@@ -43,8 +43,9 @@ export class MailingTemplateKanbanCard extends Component {
     }
 
     setupShadowRoot() {
-        const root = this.shadowRootRef.el.attachShadow({ mode: "open" });
-        this.customStyleSheet = new this.shadowRootRef.el.ownerDocument.defaultView.CSSStyleSheet();
+        const root = this.shadowRootRef().attachShadow({ mode: "open" });
+        const win = this.shadowRootRef().ownerDocument.defaultView;
+        this.customStyleSheet = new win.CSSStyleSheet();
         this.customStyleSheet.replaceSync(`
             :host {
                 display: block;
@@ -59,7 +60,7 @@ export class MailingTemplateKanbanCard extends Component {
             this.customStyleSheet,
         ];
         root.replaceChildren(this.renderBodyContent());
-        this.setupBackgroundColor(root, this.rootWrapperRef.el);
+        this.setupBackgroundColor(root, this.rootWrapperRef());
     }
 
     getTemplate(props = this.props) {

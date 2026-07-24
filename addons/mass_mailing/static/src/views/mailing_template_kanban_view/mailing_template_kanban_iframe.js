@@ -29,12 +29,12 @@ export class MailingTemplateKanbanIframe extends Component {
     props = props(kanbanRendererProps);
 
     app = useApp();
+    iframeRef = signal(null);
 
     setup() {
         this.state = proxy({
             ready: false,
         });
-        this.iframeRef = useRef("iframe");
         this.scope = useScope();
         this.kanbanRendererProps = signal.Object(this.props);
         this.rendererWrapperRootProps = { kanbanRendererProps: this.kanbanRendererProps };
@@ -61,7 +61,7 @@ export class MailingTemplateKanbanIframe extends Component {
 
     loadIframeAssets() {
         return loadIframeBundles(
-            this.iframeRef.el,
+            this.iframeRef(),
             [cookie.get("color_scheme") === "dark" ? "web.assets_web_dark" : "web.assets_web"],
             { css: true }
         );
@@ -74,7 +74,7 @@ export class MailingTemplateKanbanIframe extends Component {
     async setupIframe(props = this.rendererWrapperRootProps) {
         let loadingError;
         try {
-            await loadIframe(this.iframeRef.el, async (iframe) => {
+            await loadIframe(this.iframeRef(), async (iframe) => {
                 iframe.contentDocument.head.appendChild(this.renderHeadContent());
                 iframe.contentDocument.body.style.setProperty("direction", localization.direction);
                 this.templateKanbanRoot = this.app.createRoot(MailingTemplateKanbanWrapper, {
@@ -83,7 +83,7 @@ export class MailingTemplateKanbanIframe extends Component {
                 });
                 await this.loadIframeAssets();
                 this.rendererWrapper = await this.templateKanbanRoot.mount(
-                    this.iframeRef.el.contentDocument.body
+                    this.iframeRef().contentDocument.body
                 );
             });
         } catch (error) {
