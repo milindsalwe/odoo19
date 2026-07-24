@@ -9,11 +9,11 @@ import {
     signal,
     status,
     useApp,
+    useProps,
     useScope,
 } from "@odoo/owl";
 import { localization } from "@web/core/l10n/localization";
 import { renderToFragment } from "@web/core/utils/render";
-import { useRef } from "@web/owl2/utils";
 import { kanbanRendererProps } from "@web/views/kanban/kanban_renderer";
 import { isBrowserSafari } from "@web/core/browser/feature_detection";
 import { MailingTemplateKanbanWrapper } from "./mailing_template_kanban_wrapper";
@@ -26,7 +26,7 @@ import { cookie } from "@web/core/browser/cookie";
  */
 export class MailingTemplateKanbanIframe extends Component {
     static template = "mass_mailing.MailingTemplateKanbanIframe";
-    props = props(kanbanRendererProps);
+    props = useProps(kanbanRendererProps);
 
     app = useApp();
     iframeRef = signal(null);

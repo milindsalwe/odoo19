@@ -1,4 +1,4 @@
-import { Component, props, t } from "@odoo/owl";
+import { Component, t, useProps } from "@odoo/owl";
 import { MailingTemplateKanbanRenderer } from "./mailing_template_kanban_renderer";
 
 /**
@@ -10,5 +10,5 @@ import { MailingTemplateKanbanRenderer } from "./mailing_template_kanban_rendere
 export class MailingTemplateKanbanWrapper extends Component {
     static template = "mass_mailing.MailingTemplateKanbanWrapper";
     static components = { MailingTemplateKanbanRenderer };
-    props = props({ kanbanRendererProps: t.signal(t.object()) });
+    props = useProps({ kanbanRendererProps: t.signal(t.object()) });
 }
