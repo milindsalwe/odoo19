@@ -78,6 +78,7 @@ class Cart(PaymentPortal):
         methods=["POST"],
         website=True,
         sitemap=False,
+        ai_allowed_route=True,
     )
     def add_to_cart(
         self,
@@ -293,6 +294,7 @@ class Cart(PaymentPortal):
         methods=["POST"],
         website=True,
         sitemap=False,
+        ai_allowed_route=True,
     )
     def update_cart(self, line_id, quantity, product_id=None, **kwargs):
         """Update the quantity of a specific line of the current cart.

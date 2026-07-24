@@ -874,8 +874,20 @@ class Website(Home):
         assert layout_mode in ('grid', 'list'), "Invalid layout mode"
         request.session[f'website_{view_id}_layout_mode'] = layout_mode
 
-    @http.route('/website/snippet/filters', type='jsonrpc', auth='public', website=True, readonly=True)
+    @http.route('/website/snippet/filters', type='jsonrpc', auth='public', website=True, readonly=True,
+                ai_allowed_route=True)
     def get_dynamic_filter(self, filter_id, **kwargs):
+        """Render records from an existing website.snippet.filter as HTML cards.
+
+        :param int filter_id: id of the `website.snippet.filter` to use as data source.
+        :param str template_key: MANDATORY.
+        :param int limit: MANDATORY. max records to render (capped at 16).
+        :param list search_domain: extra domain ANDed with the filter's base domain.
+        :param str res_model: with res_id and limit=1, render that one record instead.
+        :param int res_id: id of the single record to render, see res_model.
+        :return: one HTML string per rendered record.
+        :rtype: list[str]
+        """
         dynamic_filter_sudo = request.env['website.snippet.filter'].sudo()
         if filter_id:
             dynamic_filter_sudo = dynamic_filter_sudo.search(
@@ -904,8 +916,17 @@ class Website(Home):
         )
         return dynamic_filter
 
-    @http.route('/website/snippet/filter_templates', type='jsonrpc', auth='public', website=True, readonly=True)
+    @http.route('/website/snippet/filter_templates', type='jsonrpc', auth='public', website=True, readonly=True,
+                ai_allowed_route=True)
     def get_dynamic_snippet_templates(self, filter_name=False):
+        """List the QWeb card templates usable with /website/snippet/filters' template_key.
+
+        :param str filter_name: only return templates whose key contains this - leave
+            empty to list all of them.
+        :return: one dict per template with at least its `key` (the template_key to pass to
+            /website/snippet/filters) and `name`.
+        :rtype: list[dict]
+        """
         domain = [['key', 'ilike', '.dynamic_filter_template_'], ['type', '=', 'qweb']]
         if filter_name:
             domain.append(['key', 'ilike', escape_like_value('_%s_' % filter_name)])
@@ -1031,13 +1052,17 @@ class Website(Home):
         order = order or 'name ASC'
         return 'is_published desc, %s, id desc' % order
 
-    @http.route('/website/snippet/autocomplete', type='jsonrpc', auth='public', website=True, readonly=True)
+    @http.route('/website/snippet/autocomplete', type='jsonrpc', auth='public', website=True, readonly=True,
+                ai_allowed_route=True)
     def autocomplete(self, search_type=None, term=None, order=None, offset=0, limit=6, max_nb_chars=999, options=None):
         """
         Returns list of results according to the term and options
+        This is the website own search, it also lists records when nothing is
+        being searched for, so it doubles as the way to read a few published
+        records of a given type without knowing any id up front.
 
         :param str search_type: indicates what to search within, 'all' matches all available types
-        :param str term: search term written by the user
+        :param str term: search term written by the user, empty to match everything
         :param str order:
         :param int offset: number of results to skip, defaults to 0
         :param int limit: number of results to consider, defaults to 6

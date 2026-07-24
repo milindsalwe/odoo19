@@ -38,8 +38,17 @@ class MassMailController(main.MassMailController):
     def _get_fname(self, subscription_type):
         return 'email' if subscription_type == 'email' else ''
 
-    @route('/website_mass_mailing/subscribe', type='jsonrpc', website=True, auth='public')
+    @route('/website_mass_mailing/subscribe', type='jsonrpc', website=True, auth='public',
+           ai_allowed_route=True)
     def subscribe(self, list_id, value, subscription_type, **post):
+        """Subscribe an email or phone number to a mailing list (newsletter signup).
+
+        :param int list_id: id of the `mailing.list` to subscribe to.
+        :param str value: the email address or phone number to subscribe.
+        :param str subscription_type: 'email' or 'mobile', matching the type of `value`.
+        :return: {'toast_type': 'success'|'danger', 'toast_content': message to show}
+        :rtype: dict
+        """
         try:
             request.env['ir.http']._verify_request_recaptcha_token('website_mass_mailing_subscribe')
         except UserError as e:
