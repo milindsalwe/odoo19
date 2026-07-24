@@ -56,6 +56,22 @@ test("add dynamic field", async () => {
     );
 });
 
+test("cannot insert dynamic field without a model", async () => {
+    const options = getEditorOptions();
+    options.config.dynamicResModel = "";
+
+    const { editor } = await setupEditor("<p>[]</p>", options);
+
+    await insertText(editor, "/");
+    await contains(".o-we-powerbox .o-we-command-name:contains(/^Field$/)").click();
+
+    expect(".o_notification").toHaveText(
+        "You need to select a model before opening the dynamic field selector."
+    );
+
+    expect(".o-dynamic-field-popover").toHaveCount(0);
+});
+
 test("select all fields", async () => {
     const { el } = await setupEditor(
         `<div>a<t t-out="object.field" data-oe-expression-readable="human > expr"></t></div>`,
@@ -142,6 +158,25 @@ test("edit fields and back", async () => {
             `<div>[]a<t t-out="object.field" data-oe-expression-readable="human > expr" data-oe-demo="demo brol" data-oe-t-inline="true" data-oe-protected="true" contenteditable="false">demo brol</t></div>` +
             `<p data-selection-placeholder=""><br></p>`
     );
+});
+
+test("cannot edit dynamic field without a model", async () => {
+    const options = getEditorOptions();
+    options.config.dynamicResModel = "";
+
+    await setupEditor(
+        `<div><t t-out="object.field" data-oe-expression-readable="My little field" data-oe-demo="My little field"></t></div>`,
+        options
+    );
+
+    await contains(":iframe t[t-out]").click();
+    await contains(".o-we-toolbar button[name='editDynamicField']").click();
+
+    expect(".o_notification").toHaveText(
+        "You need to select a model before editing the dynamic field."
+    );
+
+    expect(".o-dynamic-field-popover").toHaveCount(0);
 });
 
 test("inserted value from dynamic field should contain the data-oe-t-inline attribute", async () => {
