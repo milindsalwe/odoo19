@@ -1,6 +1,6 @@
 import { CTYPES } from "@html_editor/utils/content_types";
 import { enforceWhitespace, getState, restoreState } from "@html_editor/utils/dom_state";
-import { DIRECTIONS } from "@html_editor/utils/position";
+import { childNodeIndex, DIRECTIONS } from "@html_editor/utils/position";
 import { describe, expect, test } from "@odoo/hoot";
 import { setupEditor } from "../_helpers/editor";
 import { splitTextNode } from "@html_editor/utils/dom";
@@ -101,6 +101,17 @@ describe("getState", () => {
             // `<p>`: the opening tag from the inside.
             cType: CTYPES.BLOCK_INSIDE,
         });
+    });
+
+    test("should treat uneditable inline-block with a block element inside it as CONTENT", async () => {
+        const { el } = await setupEditor(
+            '<div>test<a contenteditable="false"><div>file</div></a></div>'
+        );
+        const p = el.firstChild;
+        const inlineBlock = p.querySelector("a");
+        const offset = childNodeIndex(inlineBlock);
+        const state = getState(p, offset, DIRECTIONS.RIGHT);
+        expect(state.cType).toBe(CTYPES.CONTENT);
     });
 });
 
