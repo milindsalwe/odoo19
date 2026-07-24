@@ -24,10 +24,11 @@ export class MassMailingSaveAsTemplateCogMenu extends Component {
         const subject = this.env.model.root.data.subject;
         const modelName = this.env.model.root.data.mailing_model_id?.display_name;
         const title = _t("Similar template found!");
-        const body =
-            _t(`A similar template with subject ${subject} and model ${modelName} already exists.
-        
-Do you want to proceed ?`);
+        const body = _t(
+            `A similar template with subject %s and model %s already exists.\n\nDo you want to proceed ?`,
+            subject,
+            modelName
+        );
         return {
             title: title,
             body: body,

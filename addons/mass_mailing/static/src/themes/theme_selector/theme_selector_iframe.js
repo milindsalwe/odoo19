@@ -17,9 +17,6 @@ import { localization } from "@web/core/l10n/localization";
 import { isBrowserSafari } from "@web/core/browser/feature_detection";
 import { loadIframe, loadIframeBundles } from "@mail/convert_inline/iframe_utils";
 import { getStyleSheets } from "../../util/assets_utils";
-import { _t } from "@web/core/l10n/translation";
-
-const THEME_SELECTOR_SELECTOR = ".o_mail_theme_selector";
 
 export class ThemeSelectorIframe extends Component {
     static template = "mass_mailing.ThemeSelectorIframe";
