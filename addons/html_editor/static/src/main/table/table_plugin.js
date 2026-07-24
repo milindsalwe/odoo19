@@ -186,6 +186,13 @@ export class TablePlugin extends Plugin {
         on_selectionchange_handlers: withSequence(5, this.updateSelectionTable.bind(this)),
         on_will_break_line_handlers: this.resetTableSelection.bind(this),
         on_will_split_block_handlers: this.resetTableSelection.bind(this),
+        on_format_applied_handlers: this.onFormatAppliedOnTableCell.bind(this),
+        on_history_commit_undone_handlers: () => {
+            delete this.tableGridMap;
+        },
+        on_history_commit_redone_handlers: () => {
+            delete this.tableGridMap;
+        },
 
         /** Processors */
         before_insert_processors: this.handleTableInsert.bind(this),
@@ -197,18 +204,11 @@ export class TablePlugin extends Plugin {
         clipboard_content_processors: this.processContentForClipboard.bind(this),
         resize_target_processors: this.processTableResizeTargets.bind(this),
         targeted_nodes_processors: this.adjustTargetedNodes.bind(this),
-        on_history_commit_undone_handlers: () => {
-            delete this.tableGridMap;
-        },
-        on_history_commit_redone_handlers: () => {
-            delete this.tableGridMap;
-        },
 
         /** Overrides */
         tab_overrides: withSequence(20, this.handleTab.bind(this)),
         shift_tab_overrides: withSequence(20, this.handleShiftTab.bind(this)),
         delete_range_overrides: this.handleDeleteRange.bind(this),
-        on_format_applied_handlers: this.onFormatAppliedOnTableCell.bind(this),
         paste_html_overrides: this.handlePasteTableIntoExistingTable.bind(this),
         paste_odoo_editor_html_overrides: this.handlePasteTableIntoExistingTable.bind(this),
 
@@ -1678,15 +1678,11 @@ export class TablePlugin extends Plugin {
     }
 
     onFormatAppliedOnTableCell(node, formatSpec, applyStyle) {
-        const formatName = formatSpec.id;
-        if (
-            (formatName !== "color" && formatName !== "backgroundColor") ||
-            node.nodeName !== "TD"
-        ) {
+        if (node.nodeName !== "TD") {
             return;
         }
         node.style.color = applyStyle ? getComputedStyle(node).color : "";
-        if (formatName === "backgroundColor") {
+        if (formatSpec.id === "backgroundColor") {
             // Disable the `box-shadow` while previewing the background color.
             node.classList.toggle(
                 "o_selected_td_bg_color_preview",

@@ -174,7 +174,7 @@ export class ListPlugin extends Plugin {
         /** Handlers */
         on_deleted_handlers: this.adjustListPaddingOnDelete.bind(this),
         on_will_insert_separator_handlers: this.exitList.bind(this),
-        on_format_applied_handlers: this.postFormatAppliedOnList.bind(this),
+        on_format_applied_handlers: this.onFormatAppliedOnList.bind(this),
 
         /** Processors */
         normalize_processors: this.normalize.bind(this),
@@ -1168,7 +1168,7 @@ export class ListPlugin extends Plugin {
         );
     }
 
-    postFormatAppliedOnList(node, formatSpec, applyStyle) {
+    onFormatAppliedOnList(node, formatSpec, applyStyle) {
         if (!isListItem(node)) {
             return;
         }

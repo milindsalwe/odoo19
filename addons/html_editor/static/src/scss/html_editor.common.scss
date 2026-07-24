@@ -793,11 +793,8 @@ pre {
         background-size: 0px;
         background-image: inherit !important;
     }
-    // A descendant that changes the font establishes its own text box, so the
-    // clip computed on this element no longer lines up with its glyphs. Let it
-    // use the gradient it already inherits and clip it to itself: the run then
-    // paints as the fragment it would have been, had the gradient been cut
-    // around it.
+    // A font change gives the descendant its own text box, misaligning the
+    // ancestor's clip: re-clip the inherited gradient to its own glyphs.
     :is([style*="font-size"], [style*="font-family"], [class*="-fs"]) {
         background-size: auto;
         -webkit-background-clip: text;

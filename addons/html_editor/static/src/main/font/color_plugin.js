@@ -43,10 +43,9 @@ export class ColorPlugin extends Plugin {
             {
                 id: "applyColor",
                 run: ({ color, mode }) => {
-                    // An empty color clears the format instead of applying one.
                     this.dependencies.format.requestFormat(mode, {
                         applyStyle: color !== "",
-                        formatProps: { color },
+                        formatProps: color ? { color } : undefined,
                     });
                 },
                 isAvailable: isHtmlContentSupported,
@@ -56,19 +55,9 @@ export class ColorPlugin extends Plugin {
             id: mode,
             isFormatted: (node, formatProps) => {
                 const el = closestElement(node);
-                // When applying a specific color, the node counts as already
-                // formatted only if it carries that exact color/class -
-                // otherwise a different color must still be applied over an
-                // ancestor's color (e.g. a blue span inside a red list item).
-                if (formatProps?.color) {
+                if (formatProps) {
                     return getColorOrClass(el, mode)?.value === formatProps.color;
                 }
-                // With no color (removal query, or toolbar state) report "has
-                // any color", counting a color inherited from an ancestor up to
-                // the block - so a collapsed remove-format defers removal of an
-                // ancestor's color, mirroring how bold reads inherited weight.
-                // (`hasStyle` stays element-scoped: it decides what a given
-                // element actually gets stripped.)
                 return !!findUpTo(el, closestBlock(el).parentElement, (n) => hasColor(n, mode));
             },
             removeStyle: (node) => {
@@ -76,16 +65,7 @@ export class ColorPlugin extends Plugin {
                 this.colorElement(el, "", mode);
                 removeClass(el, "o_default_color");
             },
-            hasStyle: (node) => {
-                const el = closestElement(node);
-                // Detect removable colors even when a color class does not
-                // resolve to a visibly different computed color (e.g. a
-                // `text-900` with no matching stylesheet rule). `hasColor`
-                // ignores such classes, but `colorElement` strips them
-                // unconditionally, so removal must still be triggered here.
-                const classRegex = mode === "color" ? TEXT_CLASSES_REGEX : BG_CLASSES_REGEX;
-                return hasColor(el, mode) || classRegex.test(el?.className || "");
-            },
+            hasStyle: (node) => !!getColorOrClass(closestElement(node), mode),
             addStyle: (node, props) => {
                 this.colorElement(node, props.color, mode);
             },
@@ -120,7 +100,7 @@ export class ColorPlugin extends Plugin {
                 return true;
             }
         },
-        is_format_unsplittable_predicates: (ancestor, formatName, formatProps) => {
+        is_format_splittable_predicates: (ancestor, formatName, formatProps) => {
             // Over: non gradient, applying: any mode => split
             if (!isColorGradient(ancestor.style["background-image"])) {
                 return;
@@ -160,7 +140,7 @@ export class ColorPlugin extends Plugin {
             }
             // Over: gradient, applying: anything else => keep
             // Reason: cutting a gradient restarts it on each fragment.
-            return true;
+            return false;
         },
 
         /** Processors */
@@ -273,19 +253,17 @@ export class ColorPlugin extends Plugin {
             element.style.backgroundImage = newBackgroundImage;
             removeStyle(element, "background-color");
             if (!color && !element.style.backgroundImage) {
-                // A `background` shorthand sets every background longhand; once
-                // the colour and image are cleared, the rest linger as no-op
-                // `initial` values that would keep an otherwise-empty element
-                // alive and prevent `removeFormat` from unwrapping it. Strip them.
-                removeStyle(
-                    element,
-                    "background-position",
-                    "background-size",
-                    "background-repeat",
-                    "background-attachment",
-                    "background-origin",
-                    "background-clip"
-                );
+                // A `background` shorthand sets every background longhand,
+                // once the colour and image are cleared, the rest lingers
+                // `initial` values strip them.
+                if (!color && !element.style.backgroundImage) {
+                    const leftovers = [...element.style].filter(
+                        (prop) =>
+                            prop.startsWith("background-") &&
+                            element.style.getPropertyValue(prop) === "initial"
+                    );
+                    removeStyle(element, ...leftovers);
+                }
             }
         }
 

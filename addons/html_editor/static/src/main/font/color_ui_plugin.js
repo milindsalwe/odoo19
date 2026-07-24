@@ -61,10 +61,9 @@ export class ColorUIPlugin extends Plugin {
                 if (mode === "backgroundColor" && color) {
                     color = this.applyBackgroundColorProcessor(color);
                 }
-                // An empty color clears the format instead of applying one.
                 this.dependencies.format.requestFormat(mode, {
                     applyStyle: color !== "",
-                    formatProps: { color },
+                    formatProps: color ? { color } : undefined,
                     commit: false,
                 });
             }

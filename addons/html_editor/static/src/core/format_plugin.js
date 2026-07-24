@@ -80,7 +80,7 @@ const NOT_A_NUMBER = /[^\d]/g;
  * @typedef {((node: Node, formatName: string) => boolean | undefined)[]} is_formattable_node_predicates
  * @typedef {((node: Node, formatName: string) => boolean | undefined)[]} atomic_format_leaf_predicates
  * @typedef {((node: Node) => boolean | undefined)[]} can_remove_format_predicates
- * @typedef {((ancestor: Node, formatName: string, formatProps: object) => boolean | undefined)[]} is_format_unsplittable_predicates
+ * @typedef {((ancestor: Node, formatName: string, formatProps: object) => boolean | undefined)[]} is_format_splittable_predicates
  *
  * @typedef {(({
  *      node: Node,
@@ -276,6 +276,24 @@ export class FormatPlugin extends Plugin {
                 return false;
             }
         },
+        atomic_format_leaf_predicates: (node) => {
+            if (isTextNode(node) || node.nodeName === "BR") {
+                return true;
+            }
+        },
+        is_format_splittable_predicates: (ancestor) => {
+            // An element carrying a class no format owns must stay whole:
+            // splitting it would copy that class onto every fragment.
+            if (
+                ancestor.classList.length &&
+                ![...ancestor.classList].every(
+                    (className) =>
+                        this.checkPredicates("is_format_class_predicates", className) ?? false
+                )
+            ) {
+                return false;
+            }
+        },
     };
 
     setup() {
@@ -430,7 +448,7 @@ export class FormatPlugin extends Plugin {
     hasFormat(format, targetedNodes = this.dependencies.selection.getTargetedNodes()) {
         const nodes = this.getFormattableNodes(targetedNodes, format);
         const isFormatted = this.getFormatSpec(format).isFormatted;
-        return nodes.some((n) => isFormatted(n, { editable: this.editable }));
+        return nodes.some((n) => isFormatted(n));
     }
     /**
      * Return true if the current selection on the editable appears as the given
@@ -445,7 +463,7 @@ export class FormatPlugin extends Plugin {
         const isFormatted = this.getFormatSpec(format).isFormatted;
         let hasFormatted = false;
         for (const node of this.getFormattableNodes(targetedNodes, format)) {
-            if (isFormatted(node, { editable: this.editable })) {
+            if (isFormatted(node)) {
                 hasFormatted = true;
             } else if (!/^\s+$/.test(node.nodeValue)) {
                 // If the node is not formatted and contains some non-whitespace
@@ -520,8 +538,6 @@ export class FormatPlugin extends Plugin {
             }
             const formatProps = formatSpec.getFormatProps?.(fromEl);
             if (formatSpec.getFormatProps && !formatProps) {
-                // The spec reads props and found no value to move (e.g. a
-                // `color: inherit`, which `hasStyle` still reports).
                 continue;
             }
             fromEl = removeFormat(fromEl, formatSpec);
@@ -533,6 +549,7 @@ export class FormatPlugin extends Plugin {
         }
     }
 
+    /** @returns {Record<string, { applyStyle: boolean, formatProps?: Object }>} */
     getPendingIntents() {
         return this.activeFormats;
     }
@@ -594,11 +611,7 @@ export class FormatPlugin extends Plugin {
         ];
 
         for (const node of unformattedNodes) {
-            if (
-                isTextNode(node) ||
-                node.nodeName === "BR" ||
-                this.checkPredicates("atomic_format_leaf_predicates", node, formatName) === true
-            ) {
+            if (this.checkPredicates("atomic_format_leaf_predicates", node, formatName) ?? false) {
                 const { inlineAncestor, parentNode } = this.splitInlineAncestors(node, {
                     formatName,
                     formatProps,
@@ -688,26 +701,21 @@ export class FormatPlugin extends Plugin {
         let parentNode = node.parentElement;
         const formatSpec = this.getFormatSpec(formatName);
 
-        // Remove the format on all inline ancestors until a block or an element
-        // with a class that is not indicated as splittable.
-        const isClassListSplittable = (classList) =>
-            !classList.length ||
-            [...classList].every(
-                (className) =>
-                    this.checkPredicates("is_format_class_predicates", className) ?? false
-            );
-
+        // Remove the format on all inline ancestors until a block or an
+        // ancestor no plugin allows to be split.
         while (parentNode && !isBlock(parentNode)) {
             const splittable =
+                // A text effect is unsplittable structurally, but formats are
+                // still allowed to break it up.
                 (!this.dependencies.split.isUnsplittable(parentNode) ||
                     parentNode.dataset.textEffect) &&
-                isClassListSplittable(parentNode.classList) &&
-                this.checkPredicates(
-                    "is_format_unsplittable_predicates",
+                (this.checkPredicates(
+                    "is_format_splittable_predicates",
                     parentNode,
                     formatName,
                     formatProps
-                ) !== true;
+                ) ??
+                    true);
 
             if (splittable) {
                 const newLastAncestorInlineFormat = this.dependencies.split.splitAroundUntil(
