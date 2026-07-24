@@ -959,7 +959,6 @@ def mark_as_copy(field_name: str) -> Callable[[BaseModel], Any]:
         env = record.env
         assert not callable(field.translate)
         if field.translate:
-            assert field.store
             translations = field._get_stored_translations(record)
             if not translations:
                 return False

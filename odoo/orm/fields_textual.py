@@ -199,7 +199,7 @@ class BaseString(Field[str | typing.Literal[False]]):
         """
         : return: {'en_US': 'value_en_US', 'fr_FR': 'French'}
         """
-        # assert (self.translate and self.store and record)
+        # assert (self.translate and record)
         if self.compute and self.store:
             self.recompute(record)
         field_cache = record.env.transaction.field_data[self]
@@ -208,6 +208,13 @@ class BaseString(Field[str | typing.Literal[False]]):
             return None
         if isinstance(value, StoredTranslations):
             return dict(value)
+        if self.related and not self.store:
+            target = record
+            for name in self.related.split('.')[:-1]:
+                target = target[name][:1]
+                if not target:
+                    return None
+            return self.related_field._get_stored_translations(target)
         complete_translations_types = (type(None), StoredTranslations)
         records_to_fetch = record.browse(itertools.islice((
             id_ for id_ in expand_ids(record.id, record._prefetch_ids)
@@ -269,13 +276,15 @@ class BaseString(Field[str | typing.Literal[False]]):
                         cache_value.setdefault(lang, val)
 
     def _update_cache(self, records, cache_value, dirty=False):
-        if self.translate and cache_value is not None and records.env.context.get('prefetch_langs'):
-            assert isinstance(cache_value, dict), f"invalid cache value for {self}"
+        if self.translate and isinstance(cache_value, dict):
+            records = records.with_context(prefetch_langs=True)
             if len(records) > 1:
                 # new dict for each record
                 for record in records:
                     super()._update_cache(record, cache_value.copy(), dirty)
                 return
+            super()._update_cache(records, cache_value, dirty)
+            return
         super()._update_cache(records, cache_value, dirty)
 
     def _inverse_related(self, records):
@@ -304,8 +313,15 @@ class BaseString(Field[str | typing.Literal[False]]):
         records.env.remove_to_compute(self, records)
         lang = records.env.lang or 'en_US'
         if isinstance(value, StoredTranslations):
-            assert self.store and any(records._ids)
-            self._update_cache(records.with_context(prefetch_langs=True), value.copy(), dirty=True)
+            assert any(records._ids)
+            # Stored: flush the complete translation entity.
+            # Related / non-stored with inverse: keep it in cache for inverse to
+            # propagate the same StoredTranslations to the target field.
+            cache_value = StoredTranslations({
+                lang: self.convert_to_cache(lang_value, records)
+                for lang, lang_value in value.items()
+            })
+            self._update_cache(records, cache_value, dirty=bool(self.store))
             return
         elif isinstance(value, dict):
             if not value:
@@ -345,7 +361,7 @@ class BaseString(Field[str | typing.Literal[False]]):
         if not dirty:
             if self.inverse and any(records._ids):
                 # only keep the cache_value_dict which will be used in inverse methods
-                self._update_cache(records.with_context(prefetch_langs=True), cache_value_dict, dirty=False)
+                self._update_cache(records, cache_value_dict, dirty=False)
             else:
                 # keep as many cache values as possible
                 for k, v in cache_value_dict.items():
@@ -387,7 +403,7 @@ class BaseString(Field[str | typing.Literal[False]]):
         if not next(iter(parsed_translation_dict.values())).terms:
             # directly update the cache when no term needs to be translated
             self._update_cache(
-                records.with_context(prefetch_langs=True),
+                records,
                 StoredTranslations({**cache_value_dict, 'en_US': cache_value_dict[base_lang]}),
                 dirty=True
             )

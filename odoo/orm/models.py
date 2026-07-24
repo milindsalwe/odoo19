@@ -4150,11 +4150,19 @@ class BaseModel(metaclass=MetaModel):
                     if inv_names.isdisjoint(data['inversed']):
                         continue
                     record = data['record']
-                    record._update_cache({
-                        fname: value
-                        for fname, value in data['inversed'].items()
-                        if fname in inv_names and fname not in data['stored']
-                    })
+                    # Multi-lang dict / StoredTranslations must go through
+                    # field.write: convert_to_cache collapses dicts to one lang.
+                    other_vals = {}
+                    for fname, value in data['inversed'].items():
+                        if fname not in inv_names or fname in data['stored']:
+                            continue
+                        field = self._fields[fname]
+                        if field.translate and isinstance(value, dict):
+                            field.write(record, value)
+                        else:
+                            other_vals[fname] = value
+                    if other_vals:
+                        record._update_cache(other_vals)
                     inv_rec_ids.append(record.id)
 
                 inv_records = self.browse(inv_rec_ids)
