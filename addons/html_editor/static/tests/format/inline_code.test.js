@@ -67,6 +67,17 @@ test("should create inline code and exclude surrounding formatting", async () =>
     });
 });
 
+test("should preserve the formatting after creating on inline code", async () => {
+    await testEditor({
+        contentBefore: "<p><strong><em><u>a`bcd[]</u></em></strong></p>",
+        stepFunction: async (editor) => {
+            await insertText(editor, "`");
+            await insertText(editor, "a");
+        },
+        contentAfter: `<p><strong><em><u>a</u></em></strong>\u200b<code class="o_inline_code">bcd</code>\u200b<strong><em><u>a[]</u></em></strong></p>`,
+    });
+});
+
 test("should paste external block html as plain text inside inline code", async () => {
     await testEditor({
         contentBefore: `<p>ab<code class="o_inline_code">[]</code>cd</p>`,
