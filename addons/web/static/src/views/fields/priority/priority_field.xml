@@ -9,7 +9,7 @@
                         <span
                             class="o_priority_star fa"
                             role="radio"
-                            t-att-class="value_index lte this.index ? 'fa-star' : 'fa-star-o'"
+                            t-att-class="this.getStarClass(value_index, 'fa-star-o')"
                             tabindex="0"
                             t-att-data-tooltip="this.getTooltip(value[0],value[1])"
                             t-att-aria-checked="value_index === this.index ? 'true' : 'false'"
@@ -20,7 +20,7 @@
                         <button
                             class="o_priority_star btn btn-link btn-link-inline fa p-0"
                             role="radio"
-                            t-att-class="value_index lte this.index ? 'fa-star' : 'fa-star-o opacity-25 opacity-100-hover'"
+                            t-att-class="this.getStarClass(value_index)"
                             tabindex="0"
                             t-att-data-tooltip="this.getTooltip(value[0], value[1])"
                             t-att-aria-checked="value_index === this.index ? 'true' : 'false'"
