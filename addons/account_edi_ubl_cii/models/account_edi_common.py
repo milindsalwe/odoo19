@@ -256,10 +256,26 @@ class AccountEdiCommon(models.AbstractModel):
         return False
 
     def _get_belgian_cocontractant_note(self, customer, supplier):
+<<<<<<< d7cae63b1b458b933aa89ab23d5ee116960ca279
         invoice = self.env.context.get('tax_exemption_reason_invoice')
         if self._is_cocontractant_fiscal_position(invoice, customer, supplier):
             note = html2plaintext(invoice.fiscal_position_id.note) if invoice.fiscal_position_id.note else ''
             return note or COCONTRACTANT_DEFAULT_NOTE
+||||||| 5f9a4b6d85d010a5a12b3806bd6fd7c90f5dd0a0
+
+        if (invoice := self.env.context.get('tax_exemption_reason_invoice')) and customer.country_id.code == 'BE' and supplier.country_id == customer.country_id:
+            co_contractant = self.env['account.chart.template'].ref('fiscal_position_template_4', raise_if_not_found=False)
+            if co_contractant and invoice.fiscal_position_id == co_contractant:
+                note = html2plaintext(invoice.fiscal_position_id.note) if invoice.fiscal_position_id.note else ''
+                return note or COCONTRACTANT_DEFAULT_NOTE
+=======
+
+        if (invoice := self.env.context.get('tax_exemption_reason_invoice')) and customer.country_id.code == 'BE' and supplier.country_id == customer.country_id:
+            co_contractant = self.env['account.chart.template'].with_company(invoice.company_id).ref('fiscal_position_template_4', raise_if_not_found=False)
+            if co_contractant and invoice.fiscal_position_id == co_contractant:
+                note = html2plaintext(invoice.fiscal_position_id.note) if invoice.fiscal_position_id.note else ''
+                return note or COCONTRACTANT_DEFAULT_NOTE
+>>>>>>> 9e97123a67249e3bc9f87337271fa7f0e908be46
         return ''
 
     def _is_cocontractant_fiscal_position(self, invoice, customer, supplier):
