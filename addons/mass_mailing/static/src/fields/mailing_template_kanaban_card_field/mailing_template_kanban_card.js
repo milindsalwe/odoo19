@@ -50,7 +50,7 @@ export class MailingTemplateKanbanCard extends Component {
                 display: block;
             }
             .o_mailing_template_preview {
-                width: 665px;
+                width: 580px;
                 box-sizing: border-box;
             }`);
         root.adoptedStyleSheets = [

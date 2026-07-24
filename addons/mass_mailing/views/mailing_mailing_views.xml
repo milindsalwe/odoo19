@@ -54,6 +54,19 @@
             </field>
         </record>
 
+        <record model="ir.ui.view" id="mailing_templates_view_list">
+            <field name="name">mailing.templates.view.list</field>
+            <field name="model">mailing.mailing</field>
+            <field name="priority">20</field>
+            <field name="arch" type="xml">
+                <list string="Templates" class="o_mass_mailing_mailing_tree">
+                    <field name="subject"/>
+                    <field name="mailing_model_id" string="Target"/>
+                    <field name="create_uid" string="Created By"/>
+                </list>
+            </field>
+        </record>
+
         <!-- Main form view for inheriting from -->
         <record model="ir.ui.view" id="view_mail_mass_mailing_form">
             <field name="name">mailing.mailing.form</field>
@@ -131,7 +144,7 @@
                         <strong><field name="warning_message"/></strong>
                     </div>
                     <sheet>
-                        <widget name="web_ribbon" title="Template" bg_color="text-bg-secondary" invisible="not is_template"/>
+                        <widget name="web_ribbon" title="Template" bg_color="text-bg-info" invisible="not is_template"/>
                         <div class="oe_button_box" name="button_box" invisible="is_template">
                             <button name="action_view_traces"
                                 type="object"
@@ -549,21 +562,21 @@
             <field name="name">mailing.templates.kanban</field>
             <field name="model">mailing.mailing</field>
             <field name="arch" type="xml">
-                <kanban highlight_color="color" quick_create="false" sample="1" js_class="mailing_template_kanban_view">
+                <kanban highlight_color="color" quick_create="false" js_class="mailing_template_kanban_view">
                     <field name='active'/>
                     <field name="is_template" invisible="1"/>
                     <field name="body_html" invisible="1" required="body_arch"/>
                     <field name="mailing_model_real" invisible="1"/>
                     <templates>
                         <t t-name="menu" t-if="!selection_mode">
-                            <a role="menuitem" type="object" name="action_use_template" class="dropdown-item">Use this</a>
-                            <a role="menuitem" type="object" name="copy" class="dropdown-item">Duplicate</a>
+                            <a role="menuitem" type="object" name="action_use_template" class="dropdown-item"><i class="fa fa-pencil fa-fw me-1"/>Use this</a>
+                            <a role="menuitem" type="object" name="copy" class="dropdown-item"><i class="fa-fw oi-fw me-1 fa fa-clone"/>Duplicate</a>
                             <hr class="my-1"/>
+                            <a role="menuitem" type="archive" class="dropdown-item oe_kanban_action" t-if="record.active.raw_value"><i class="fa-fw oi-fw me-1 oi oi-archive"/>Archive</a>
+                            <a role="menuitem" type="unarchive" class="dropdown-item oe_kanban_action" t-if="!record.active.raw_value"><i class="fa fa-fw me-1"/>Unarchive</a>
                             <t t-if="widget.deletable">
-                                <a role="menuitem" type="delete" class="dropdown-item">Delete</a>
+                                <a role="menuitem" type="delete" class="dropdown-item text-danger"><i class="fa fa-fw fa-trash-o me-1"/>Delete</a>
                             </t>
-                            <a role="menuitem" type="archive" class="dropdown-item oe_kanban_action" t-if="record.active.raw_value">Archive</a>
-                            <a role="menuitem" type="unarchive" class="dropdown-item oe_kanban_action" t-if="!record.active.raw_value">Unarchive</a>
                             <hr class="my-1"/>
                             <field name="color" widget="kanban_color_picker"/>
                         </t>
@@ -571,7 +584,7 @@
                             <field name="body_arch" widget="mailing_template_kanban_card"
                                 options="{'inline_field': 'body_html', 'dynamic_placeholder': true}" readonly="1"/>
                             <div>
-                                <div class="my-1 text-truncate fs-3 fw-bold">
+                                <div class="o_kanban_title my-1 text-truncate fs-3 fw-bold">
                                     <field name="subject"/>
                                 </div>
                                 <div class="d-flex align-items-center justify-content-between gap-2">
@@ -596,6 +609,7 @@
             <field name="view_mode">kanban,form</field>
             <field name="view_ids" eval="[(5, 0, 0),
                     (0, 0, {'view_mode': 'kanban', 'view_id': ref('mailing_templates_view_kanban')}),
+                    (0, 0, {'view_mode': 'list', 'view_id': ref('mailing_templates_view_list')}),
                     (0, 0, {'view_mode': 'form', 'view_id': ref('view_mail_mass_mailing_form')})]"/>
             <field name="search_view_id" ref="mailing_templates_view_search"/>
             <field name="domain">[('is_template', '=', True)]</field>
@@ -609,7 +623,7 @@
                 <p class="o_view_nocontent_smiling_face">
                 No Templates Yet
                 </p><p>
-                Use the Save as Template under the ⚙️ button to save your mailings to your Template Library.
+                Use the Save as Template under the <i class="fa fa-fw fa-cog"></i> button to save mailings to your Template Library.
                 </p>
             </field>
         </record>

@@ -44,8 +44,7 @@ export class ThemeSelectorIframe extends Component {
         };
         this.scope = useScope();
         onMounted(() => {
-            const iframePromise = this.setupIframe();
-            this.addBanner(iframePromise);
+            this.setupIframe();
         });
         onWillUnmount(() => {
             if (this.themeSelectorRoot) {
@@ -100,24 +99,6 @@ export class ThemeSelectorIframe extends Component {
 
     renderHeadContent() {
         return renderToFragment("mass_mailing.IframeHead", this);
-    }
-
-    async addBanner(iframePromise) {
-        await iframePromise;
-        this.iframeRef()
-            .contentDocument.querySelector(THEME_SELECTOR_SELECTOR)
-            .prepend(this.getBanner());
-    }
-
-    getBanner() {
-        const bannerDiv = document.createElement("div");
-        bannerDiv.textContent = _t(
-            "Use the Save as Template under the ⚙️ button to save your mailings to your Template Library."
-        );
-        bannerDiv.classList.add("o_banner", "p-3", "pt-1", "pb-1", "d-inline-block");
-        bannerDiv.style.setProperty("fontWeight", 400);
-        bannerDiv.style.setProperty("color", "#FFFFFF", "important");
-        return bannerDiv;
     }
 
     async setupIframe() {
