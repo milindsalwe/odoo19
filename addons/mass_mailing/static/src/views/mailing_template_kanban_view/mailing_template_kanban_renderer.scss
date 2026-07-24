@@ -1,0 +1,14 @@
+.o_templates_kanban_renderer {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: .8rem;
+
+    .o_templates_kanban_record {
+        width: 300px;
+        max-width: 300px;
+    }
+
+    .o_kanban_title {
+        max-width: 250px !important;
+    }
+}

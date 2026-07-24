@@ -3,6 +3,7 @@ import { _t } from "@web/core/l10n/translation";
 import { KanbanRecord } from "@web/views/kanban/kanban_record";
 
 export class MailingTemplateKanbanRecord extends KanbanRecord {
+    static template = "mass_mailing.MailingTemplateKanbanRecord";
     static menuTemplate = "mass_mailing.KanbanMenu";
     /**
      * Override

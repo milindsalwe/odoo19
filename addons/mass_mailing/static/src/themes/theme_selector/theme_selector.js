@@ -40,6 +40,7 @@ export class ThemeSelector extends Component {
         this.state = proxy({
             loading: false,
             templates: [],
+            showBanner: !this.props.config.isTemplate,
         });
         onWillStart(async () => {
             const { themesPromise, templateThemes } = this.props;

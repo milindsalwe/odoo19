@@ -1,6 +1,6 @@
 <templates id="template">
     <div t-name="mass_mailing.ThemeSelector" class="o_mail_theme_selector">
-        <div class="o_banner ps-4 pt-1 pb-1 d-inline-block fw-normal text-white fs-6">
+        <div t-if="this.state.showBanner" class="o_banner ps-4 pt-1 pb-1 d-inline-block fw-normal text-white fs-6">
             Use the Save as Template under the <i class="fa fa-fw fa-cog"></i> button to save your mailings to your Template Library.
         </div>
         <div t-ref="this.themeSelectorWrapperRef" class="o_mailing_template_preview_wrapper d-inline-block w-100">
