@@ -8,8 +8,19 @@ from odoo.tests.common import HttpCase, tagged
 class TestAuthLDAP(HttpCase):
 
     def test_auth_ldap(self):
+<<<<<<< c0d737142f3a0a385163eb8d075ca71d63913b68
         def _get_ldap_dicts(self):
             template_user = self.env.ref("base.template_portal_user_id")
+||||||| fb2c1fcaa0b1d1289245ed9745625b420fd23230
+        def _get_ldap_dicts(*args, **kwargs):
+=======
+        template_user = self.env["res.users"].create({
+            "name": "User Template",
+            "login": "user_template",
+        })
+
+        def _get_ldap_dicts(*args, **kwargs):
+>>>>>>> 01df11ff17ea4ed0db01bde32b0ccab2ff9b9947
             return [
                 {
                     "id": 1,
