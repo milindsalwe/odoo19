@@ -4,7 +4,6 @@ import {
     onMounted,
     onWillUnmount,
     onWillUpdateProps,
-    props,
     proxy,
     signal,
     status,
