@@ -748,9 +748,17 @@ export class ListRenderer extends Component {
                                             : values[i][currencyField][0];
                                 }
                                 if (currency !== currencyId) {
+<<<<<<< 9b9a2c8f96a24cd7970060ccdf7fd860f0e8dfa4
                                     fieldValues[i] *= currency
                                         ? this.currencyRates[currency]?.rate
                                         : 1;
+||||||| de0de0a304d9c2c706df2657430992719fc85df0
+                                    fieldValues[i] *= this.state.currencyRates[currency];
+=======
+                                    fieldValues[i] *= currency
+                                        ? this.state.currencyRates[currency]
+                                        : 1;
+>>>>>>> 0c32aac110fd7407ff9f5ea01829b55a08bf0d44
                                 }
                             }
                         }
