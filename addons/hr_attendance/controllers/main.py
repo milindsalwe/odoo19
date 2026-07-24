@@ -160,6 +160,9 @@ class HrAttendance(http.Controller):
 
     @http.route('/hr_attendance/systray_check_in_out', type="json", auth="user")
     def systray_attendance(self, latitude=False, longitude=False):
+        cids = request.httprequest.cookies.get('cids')
+        if cids:
+            request.update_context(allowed_company_ids=[int(cids.split("-")[0])])
         employee = request.env.user.employee_id
         geo_ip_response = self._get_geoip_response(mode='systray',
                                                   latitude=latitude,
@@ -169,5 +172,8 @@ class HrAttendance(http.Controller):
 
     @http.route('/hr_attendance/attendance_user_data', type="json", auth="user")
     def user_attendance_data(self):
+        cids = request.httprequest.cookies.get('cids')
+        if cids:
+            request.update_context(allowed_company_ids=[int(cids.split("-")[0])])
         employee = request.env.user.employee_id
         return self._get_user_attendance_data(employee)
