@@ -21,10 +21,7 @@ export class ChannelMember extends Component {
         super.setup();
         this.store = useService("mail.store");
         this.attClassObjectToString = attClassObjectToString;
-        this.member = propComputed(
-            "member",
-            t.instanceOf(this.store["discuss.channel.member"].Class)
-        );
+        this.member = propComputed("member", t.instanceOf(this.store["discuss.channel.member"]));
         this.actions = useChannelMemberActions({ member: this.member });
         this.showingActions = useDropdownState();
     }

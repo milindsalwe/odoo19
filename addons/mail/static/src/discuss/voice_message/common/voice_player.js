@@ -1,4 +1,13 @@
-import { Component, onMounted, onWillUnmount, props, proxy, signal, status, types } from "@odoo/owl";
+import {
+    Component,
+    onMounted,
+    onWillUnmount,
+    props,
+    proxy,
+    signal,
+    status,
+    types,
+} from "@odoo/owl";
 import { browser } from "@web/core/browser/browser";
 import { useService } from "@web/core/utils/hooks";
 import { url } from "@web/core/utils/urls";
@@ -49,7 +58,7 @@ export class VoicePlayer extends Component {
         super.setup();
         this.store = useService("mail.store");
         this.props = props({
-            attachment: types.instanceOf(this.store["ir.attachment"].Class),
+            attachment: types.instanceOf(this.store["ir.attachment"]),
         });
         /** @type {import("@mail/discuss/voice_message/common/voice_message_service").VoiceMessageService} */
         this.voiceMessageService = useService("discuss.voice_message");

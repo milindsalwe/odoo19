@@ -57,11 +57,9 @@ export class MessagingMenu extends Record {
         },
         eager: true,
     });
-    globalCounter = fields.Attr(0, {
-        compute() {
-            return this._computeGlobalCounter();
-        },
-    });
+    get globalCounter() {
+        return this.visibleTabs.reduce((sum, t) => sum + (t.important ? t.counter ?? 0 : 0), 0);
+    }
     notificationTab = fields.One("MessagingMenuTab", {
         compute() {
             if (this.store.self_user?.notification_type !== "inbox") {
@@ -114,10 +112,6 @@ export class MessagingMenu extends Record {
             return t1.sequence - t2.sequence || t1.id.localeCompare(t2.id);
         },
     });
-
-    _computeGlobalCounter() {
-        return this.visibleTabs.reduce((sum, t) => sum + (t.important ? t.counter ?? 0 : 0), 0);
-    }
 
     /** Extra membership predicate ANDed into the notification tab. Extended by the
      * /discuss/ bundle to exclude channels from the notification messages. */

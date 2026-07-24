@@ -54,7 +54,7 @@ export class MessagingMenu extends Component {
         this.store = useService("mail.store");
         this.state = props.static(
             "state",
-            types.signal(types.instanceOf(this.store.MessagingMenuUIState.Class))
+            types.signal(types.instanceOf(this.store.MessagingMenuUIState))
         );
         this.activeTab = computed(() => this.state().activeTab);
         this.close = props.static("close", types.function().optional());

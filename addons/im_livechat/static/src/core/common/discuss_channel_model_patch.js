@@ -12,14 +12,17 @@ const discussChannelPatch = {
     setup() {
         super.setup(...arguments);
         this.chatbot = fields.One("Chatbot", { inverse: "channel_id" });
-        this.chatbot_current_step_id = fields.One("chatbot.script.step", {
-            onUpdate() {
-                if (this.chatbot && !this.chatbot_current_step_id) {
+        this.chatbot_current_step_id = fields.One("chatbot.script.step");
+        this.onChange(
+            () => [this.chatbot_current_step_id],
+            function onChangeChatbotCurrentStepId(chatbot_current_step_id) {
+                if (this.chatbot && !chatbot_current_step_id) {
                     this.chatbotTriggerFailedError = null;
                     this.chatbot.stop();
                 }
             },
-        });
+            { initialRun: false }
+        );
         this.country_id = fields.One("res.country");
         this.livechat_agent_history_ids = fields.Many("im_livechat.channel.member.history", {
             inverse: "channelAsAgentHistory",
@@ -39,31 +42,27 @@ const discussChannelPatch = {
         this.livechat_lang_id = fields.One("res.lang");
         this.livechat_looking_for_help_since_dt = fields.Datetime();
         /** @type {"in_progress"|"need_help"|undefined} */
-        this.livechat_status;
+        this.livechat_status = undefined;
         this.livechat_end_dt = fields.Datetime();
         this.livechat_operator_id = fields.One("res.partner");
         this.livechat_note = fields.Html();
-        /** @type {string|undefined} */
-        this.livechatNoteText = fields.Attr(undefined, {
-            compute() {
-                if (this.livechat_note !== undefined) {
-                    return convertBrToLineBreak(this.livechat_note || "");
-                }
-                return this.livechatNoteText;
-            },
-        });
-        this.livechatVisitorMember = fields.One("discuss.channel.member", {
-            compute() {
-                if (this.channel_type !== "livechat") {
-                    return;
-                }
-                return [...this.channel_member_ids]
-                    .sort((a, b) => a.id - b.id)
-                    .find((member) => member.livechat_member_type === "visitor");
-            },
-        });
+        /**
+         * Local note text (bound to the note textarea); refreshed from the
+         * server value whenever `livechat_note` changes.
+         *
+         * @type {string|undefined}
+         */
+        this.livechatNoteText = undefined;
         /** @type {import("@web/core/network/rpc").RPCError|import("@web/core/network/rpc").ConnectionLostError|import("@web/core/network/rpc").ConnectionAbortedError|undefined} */
         this.chatbotTriggerFailedError;
+        this.onChange(
+            () => [this.livechat_note],
+            function onChangeLivechatNote(livechat_note) {
+                if (livechat_note !== undefined) {
+                    this.livechatNoteText = convertBrToLineBreak(livechat_note || "");
+                }
+            }
+        );
     },
     get allowDescriptionTypes() {
         return [...super.allowDescriptionTypes, "livechat"];
@@ -77,14 +76,22 @@ const discussChannelPatch = {
     get allowedToLeaveChannelTypes() {
         return [...super.allowedToLeaveChannelTypes, "livechat"];
     },
+    get livechatVisitorMember() {
+        if (this.channel_type !== "livechat") {
+            return undefined;
+        }
+        return [...this.channel_member_ids]
+            .sort((a, b) => a.id - b.id)
+            .find((member) => member.livechat_member_type === "visitor");
+    },
     /** @override */
-    _computeCanHide() {
+    get canHide() {
         if (this.channel_type === "livechat") {
             return (
                 this.isLocallyPinned && !this.self_member_id && this.livechat_status !== "need_help"
             );
         }
-        return super._computeCanHide(...arguments);
+        return super.canHide;
     },
     get displayName() {
         if (this.channel_type !== "livechat") {

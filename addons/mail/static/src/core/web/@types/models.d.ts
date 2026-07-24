@@ -18,6 +18,7 @@ declare module "models" {
         activities_to_assign_count: undefined;
         activity_counter_bus_id: number;
         activityCounter: number;
+        activity_groups: Object[];
         activityGroups: Object[];
         markNeedactionMessagesAsRead: () => Promise<void>;
         messagingMenuSystrayState: MessagingMenuUIState;

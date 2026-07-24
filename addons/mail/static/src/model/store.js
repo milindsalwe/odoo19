@@ -1,19 +1,11 @@
 import { PgSnapshot } from "@mail/model/field_version";
 import { Record } from "./record";
-import { STORE_SYM, modelRegistry } from "./misc";
-
-import { immediateEffect, proxy, toRaw, untrack } from "@odoo/owl";
+import { STORE_SYM, modelRegistry, untrackFunctions } from "./misc";
 
 /** @typedef {import("./record_list").RecordList} RecordList */
 
 export class Store extends Record {
     static singleton = true;
-    /** @type {import("./store_internal").StoreInternal} */
-    _;
-    [STORE_SYM] = true;
-    /** @type {Map<string, Record>} */
-    recordByLocalId;
-    storeReady = false;
     /**
      * @param {string} localId
      * @returns {Record}
@@ -26,11 +18,12 @@ export class Store extends Record {
         this._.ERRORS.push(err);
     }
 
-    warnErrors = true;
-
     /** @param {() => any} fn */
     MAKE_UPDATE(fn) {
         this._.UPDATE++;
+        if (this._.UPDATE === 1) {
+            this._.updateInProgress.set(true);
+        }
         let res;
         try {
             res = fn();
@@ -42,48 +35,23 @@ export class Store extends Record {
         if (this._.UPDATE === 0) {
             // pretend an increased update cycle so that nothing in queue creates many small update cycles
             this._.UPDATE++;
+            // Primary writes are applied: release on-hold computed fields so they
+            // apply now, before the queues are processed (hooks read fresh values).
+            this._.updateInProgress.set(false);
             while (
-                this._.FC_QUEUE.size > 0 ||
-                this._.FS_QUEUE.size > 0 ||
                 this._.FA_QUEUE.size > 0 ||
                 this._.FD_QUEUE.size > 0 ||
-                this._.FU_QUEUE.size > 0 ||
-                this._.RO_QUEUE.size > 0 ||
                 this._.RD_QUEUE.size > 0 ||
                 this._.RHD_QUEUE.size > 0
             ) {
-                const FC_QUEUE = new Map(this._.FC_QUEUE);
-                const FS_QUEUE = new Map(this._.FS_QUEUE);
                 const FA_QUEUE = new Map(this._.FA_QUEUE);
                 const FD_QUEUE = new Map(this._.FD_QUEUE);
-                const FU_QUEUE = new Map(this._.FU_QUEUE);
-                const RO_QUEUE = new Map(this._.RO_QUEUE);
                 const RD_QUEUE = new Map(this._.RD_QUEUE);
                 const RHD_QUEUE = new Map(this._.RHD_QUEUE);
-                this._.FC_QUEUE.clear();
-                this._.FS_QUEUE.clear();
                 this._.FA_QUEUE.clear();
                 this._.FD_QUEUE.clear();
-                this._.FU_QUEUE.clear();
-                this._.RO_QUEUE.clear();
                 this._.RD_QUEUE.clear();
                 this._.RHD_QUEUE.clear();
-                while (FC_QUEUE.size > 0) {
-                    /** @type {[Record, Map<string, true>]} */
-                    const [record, recMap] = FC_QUEUE.entries().next().value;
-                    FC_QUEUE.delete(record);
-                    for (const fieldName of recMap.keys()) {
-                        record._.requestCompute(record, fieldName, { force: true });
-                    }
-                }
-                while (FS_QUEUE.size > 0) {
-                    /** @type {[Record, Map<string, true>]} */
-                    const [record, recMap] = FS_QUEUE.entries().next().value;
-                    FS_QUEUE.delete(record);
-                    for (const fieldName of recMap.keys()) {
-                        record._.requestSort(record, fieldName, { force: true });
-                    }
-                }
                 while (FA_QUEUE.size > 0) {
                     /** @type {[Record, Map<string, Map<Record, true>>]} */
                     const [record, recMap] = FA_QUEUE.entries().next().value;
@@ -95,7 +63,7 @@ export class Store extends Record {
                         const onAdd = record.Model._.fieldsOnAdd.get(fieldName);
                         for (const addedRec of fieldMap.keys()) {
                             try {
-                                onAdd?.call(record._proxy, addedRec._proxy);
+                                onAdd?.call(record, addedRec);
                             } catch (err) {
                                 this.handleError(err);
                             }
@@ -114,8 +82,8 @@ export class Store extends Record {
                         for (const removedRec of fieldMap.keys()) {
                             try {
                                 onDelete?.call(
-                                    record._proxy,
-                                    removedRec.exists() ? removedRec._proxy : undefined
+                                    record,
+                                    removedRec.exists() ? removedRec : undefined
                                 );
                             } catch (err) {
                                 this.handleError(err);
@@ -123,44 +91,32 @@ export class Store extends Record {
                         }
                     }
                 }
-                while (FU_QUEUE.size > 0) {
-                    /** @type {[Record, Map<string, true>]} */
-                    const [record, map] = FU_QUEUE.entries().next().value;
-                    FU_QUEUE.delete(record);
-                    for (const fieldName of map.keys()) {
-                        record._.onUpdate(record, fieldName);
-                    }
-                }
-                while (RO_QUEUE.size > 0) {
-                    /** @type {Map<Function, true>} */
-                    const cb = RO_QUEUE.keys().next().value;
-                    RO_QUEUE.delete(cb);
-                    try {
-                        cb();
-                    } catch (err) {
-                        this.handleError(err);
-                    }
-                }
+                this._.deletingRecords.set(true);
                 while (RD_QUEUE.size > 0) {
                     /** @type {Record} */
                     const record = RD_QUEUE.keys().next().value;
                     RD_QUEUE.delete(record);
+                    // Set before removing the relations below: while true, the record's
+                    // getters return their last value instead of running again on a record
+                    // being deleted (running would read gone relations and crash). Computed
+                    // and sorted relations are not concerned: they must keep updating as
+                    // records are removed.
+                    record._.deletingSignal.set(true);
                     for (const [localId, names] of record._.uses.data.entries()) {
                         for (const [name2, count] of names.entries()) {
-                            const existingRecordProxyInternal = toRaw(this.recordByLocalId).get(
-                                localId
-                            );
                             const usingRecord =
-                                (existingRecordProxyInternal &&
-                                    toRaw(existingRecordProxyInternal)?._raw) ||
+                                this.recordByLocalId.get(localId) ||
                                 deletingRecordsByLocalId.get(localId);
                             if (!usingRecord) {
                                 // record already deleted, clean inverses
                                 record._.uses.data.delete(localId);
                                 continue;
                             }
+                            // straight from the containing RecordList: reading the
+                            // field would yield the record itself on a One relation
+                            const usingList = usingRecord._.fieldsList.get(name2);
                             for (let c = 0; c < count; c++) {
-                                usingRecord[name2].delete(record);
+                                usingList.delete(record);
                             }
                         }
                     }
@@ -175,7 +131,7 @@ export class Store extends Record {
                     }
                     deletingRecordsByLocalId.set(record.localId, record);
                     this.recordByLocalId.delete(record.localId);
-                    this._.ADD_QUEUE("hard_delete", toRaw(record));
+                    this._.ADD_QUEUE("hard_delete", record);
                 }
                 while (RHD_QUEUE.size > 0) {
                     // effectively delete the record
@@ -185,10 +141,11 @@ export class Store extends Record {
                     RHD_QUEUE.delete(record);
                     deletingRecordsByLocalId.delete(record.localId);
                 }
+                this._.deletingRecords.set(false);
             }
             this._.UPDATE--;
             if (this._.ERRORS.length) {
-                if (this.warnErrors) {
+                if (this._.warnErrors) {
                     console.warn("Store data insert aborted due to following errors:");
                     for (const err of this._.ERRORS) {
                         console.warn(err);
@@ -220,7 +177,7 @@ export class Store extends Record {
             };
         }
         try {
-            Record.MAKE_UPDATE(function storeInsert() {
+            this.MAKE_UPDATE(function storeInsert() {
                 const recordsDataToDelete = [];
                 for (const [modelName, data] of Object.entries(dataByModelName)) {
                     if (!store[modelName]) {
@@ -252,75 +209,6 @@ export class Store extends Record {
             }
         }
     }
-    onChange(record, name, cb) {
-        return this._onChange(record, name, (observe) => {
-            const fn = () => {
-                observe();
-                untrack(() => {
-                    try {
-                        cb();
-                    } catch (err) {
-                        this.handleError(err);
-                    }
-                });
-            };
-            if (this._.UPDATE !== 0) {
-                if (!this._.RO_QUEUE.has(fn)) {
-                    this._.RO_QUEUE.set(fn, true);
-                }
-            } else {
-                fn();
-            }
-        });
-    }
-    /**
-     * Version of onChange where the callback receives observe function as param.
-     * This is useful when there's desire to postpone calling the callback function,
-     * in which the observe is also intended to have its invocation postponed.
-     *
-     * @param {Record} record
-     * @param {string|string[]} key
-     * @param {(observe: Function) => any} callback
-     * @returns {function} function to call to stop observing changes
-     */
-    _onChange(record, key, callback) {
-        let recordProxy;
-        function _observe() {
-            // access recordProxy[key] only once to avoid triggering reactive get() many times
-            const val = recordProxy[key];
-            if (typeof val === "object" && val !== null) {
-                void Object.keys(val);
-            }
-            if (Array.isArray(val)) {
-                void val.length;
-                void toRaw(val).forEach.call(val, (i) => i);
-            }
-        }
-        if (Array.isArray(key)) {
-            /** @type {Function[]} */
-            const arrayDisposeFns = [];
-            for (const k of key) {
-                arrayDisposeFns.push(this._onChange(record, k, callback));
-            }
-            return () => {
-                arrayDisposeFns.forEach((f) => f());
-                arrayDisposeFns.length = 0;
-            };
-        }
-        let running = false;
-        recordProxy = proxy(record);
-        const disposeFn = untrack(() =>
-            immediateEffect(() => {
-                if (!running) {
-                    _observe();
-                } else {
-                    callback(_observe);
-                }
-            })
-        );
-        running = true;
-        return disposeFn;
-    }
     _cleanupData(data) {
         super._cleanupData(data);
         if (this.Model.getName() === "Store") {
@@ -331,3 +219,8 @@ export class Store extends Record {
         }
     }
 }
+// on the prototype, not as a class field: the Record constructor checks it
+// before the class fields initialize, and a class field would go through
+// proxySet (@see Record constructor)
+Store.prototype[STORE_SYM] = true;
+untrackFunctions(Store.prototype, ["handleError", "insert", "onChange", "_cleanupData"]);

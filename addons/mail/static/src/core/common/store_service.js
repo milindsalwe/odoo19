@@ -52,11 +52,9 @@ export class Store extends BaseStore {
      */
     inPublicPage = false;
     odoobot = fields.One("res.partner");
-    useMobileView = fields.Attr(undefined, {
-        compute() {
-            return this.store.env.services.ui.isSmall || isMobileOS();
-        },
-    });
+    get useMobileView() {
+        return this.store.env.services.ui.isSmall || isMobileOS();
+    }
     /** @type {number} */
     internalUserGroupId;
     mt_comment = fields.One("mail.message.subtype");
@@ -66,7 +64,9 @@ export class Store extends BaseStore {
     hasLinkPreviewFeature = true;
     // messaging menu
     menu = { counter: 0 };
-    chatHub = fields.One("ChatHub", { compute: () => ({}) });
+    get chatHub() {
+        return this.ChatHub.insert({});
+    }
     failures = fields.Many("Failure", {
         /**
          * @param {import("models").Failure} f1
@@ -85,7 +85,7 @@ export class Store extends BaseStore {
     settings = fields.One("Settings");
 
     /** @type {[[string, any, import("models").DataResponse]]} */
-    fetchParams = [];
+    fetchParams = fields.Attr([], { reactiveContent: true });
     fetchSilent = true;
 
     cannedReponses = this.makeCachedFetchData("mail.canned.response");
@@ -275,7 +275,7 @@ export class Store extends BaseStore {
         return r;
     }
 
-    _fetchStoreDataDebounced() {
+    _flushFetchStoreData() {
         const fetchParams = this.fetchParams;
         this._fetchStoreDataRpc(
             fetchParams.map(([name, params, dataRequest]) => {
@@ -434,7 +434,7 @@ export class Store extends BaseStore {
     setup() {
         super.setup();
         this._fetchStoreDataDebounced = debounce(
-            this._fetchStoreDataDebounced,
+            this._flushFetchStoreData,
             Store.FETCH_DATA_DEBOUNCE_DELAY
         );
     }

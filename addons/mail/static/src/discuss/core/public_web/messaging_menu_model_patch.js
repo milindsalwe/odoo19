@@ -130,8 +130,8 @@ const messagingMenuPatch = {
         });
     },
     /** @override */
-    _computeGlobalCounter() {
-        let counter = super._computeGlobalCounter();
+    get globalCounter() {
+        let counter = super.globalCounter;
         // Discuss channel model can be missing when initializing the store (dummy store).
         if (this.notificationTab && this["discuss.channel"]) {
             // Needactions are counted in the notification tab, but we discard them for channels

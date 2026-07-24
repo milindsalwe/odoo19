@@ -63,8 +63,8 @@ const discussChannelPatch = {
     get allowedToLeaveChannelTypes() {
         return [...super.allowedToLeaveChannelTypes, "livechat"];
     },
-    computeCorrespondent() {
-        const correspondent = super.computeCorrespondent();
+    get correspondent() {
+        const correspondent = super.correspondent;
         if (this.channel_type === "livechat" && !correspondent) {
             return this.livechatVisitorMember;
         }

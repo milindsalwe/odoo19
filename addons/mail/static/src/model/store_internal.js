@@ -2,11 +2,11 @@
 /** @typedef {import("./record_list").RecordList} RecordList */
 
 import { ManyFieldVersion, SingleFieldVersion, SKIP_REVISION } from "@mail/model/field_version";
-import { IS_DELETED_SYM, isCommandList, isMany, normalizeManyCommands } from "@mail/model/misc";
+import { isCommandList, isMany, normalizeManyCommands, untrackFunctions } from "@mail/model/misc";
 import { RecordInternal } from "@mail/model/record_internal";
 import { parseRawValue } from "@mail/utils/common/local_storage";
 
-import { htmlEscape, markup, toRaw } from "@odoo/owl";
+import { htmlEscape, markup, signal } from "@odoo/owl";
 
 import { browser } from "@web/core/browser/browser";
 import { deserializeDate, deserializeDateTime } from "@web/core/l10n/dates";
@@ -17,18 +17,10 @@ const Markup = markup().constructor;
 /** @typedef {string} FieldName */
 
 export class StoreInternal extends RecordInternal {
-    /** @type {Map<import("./record").Record, Map<string, true>>} */
-    FC_QUEUE = new Map(); // field-computes
-    /** @type {Map<import("./record").Record, Map<string, true>>} */
-    FS_QUEUE = new Map(); // field-sorts
     /** @type {Map<import("./record").Record, Map<string, Map<import("./record").Record, true>>>} */
     FA_QUEUE = new Map(); // field-onadds
     /** @type {Map<import("./record").Record, Map<string, Map<import("./record").Record, true>>>} */
     FD_QUEUE = new Map(); // field-ondeletes
-    /** @type {Map<import("./record").Record, Map<string, true>>} */
-    FU_QUEUE = new Map(); // field-onupdates
-    /** @type {Map<Function, true>} */
-    RO_QUEUE = new Map(); // record-onchanges
     /** @type {Map<Record, true>} */
     RD_QUEUE = new Map(); // record-deletes
     /** @type {Map<Record, true>} */
@@ -53,11 +45,12 @@ export class StoreInternal extends RecordInternal {
      * @type {Map<LocalStorageKey, Map<Record, FieldName>>}
      */
     localStorageKeyToRecordFields = new Map();
+    warnErrors = true;
 
     constructor() {
         super(...arguments);
-        this.onStorage = this.onStorage.bind(this);
-        browser.addEventListener("storage", this.onStorage);
+        // arrow: the listener must run on this internal, not the event target
+        browser.addEventListener("storage", (ev) => this.onStorage(ev));
     }
     /**
      * Indicates whether the current update cycle was triggered by a
@@ -65,6 +58,20 @@ export class StoreInternal extends RecordInternal {
      * storage and creating a feedback loop.
      */
     isUpdatingFromStorageEvent = false;
+    /**
+     * Reactive flag: an update cycle is applying primary writes. Computed
+     * fields hold while it is set and apply when it clears, right
+     * before the queue is processed, so their dependencies are settled.
+     */
+    updateInProgress = signal(false);
+    /**
+     * Reactive flag: the update cycle is removing deleted records from their
+     * relations. Memoized getters hold while it is set (@see
+     * RecordInternal.proxyGet): re-running mid-removal would observe
+     * half-removed records, e.g. an _inherits parent already unlinked with
+     * its routed methods resolving undefined.
+     */
+    deletingRecords = signal(false);
     onStorage(ev) {
         const entryMap = this.localStorageKeyToRecordFields.get(ev.key);
         if (!entryMap) {
@@ -74,13 +81,13 @@ export class StoreInternal extends RecordInternal {
         try {
             for (const [record, fieldName] of entryMap.entries()) {
                 if (ev.newValue === null) {
-                    record._proxy[fieldName] = record._.fieldsDefault.get(fieldName);
+                    record[fieldName] = record._.fieldsDefault.get(fieldName);
                 } else {
                     const parsed = parseRawValue(ev.newValue);
                     if (!parsed) {
-                        record._proxy[fieldName] = record._.fieldsDefault.get(fieldName);
+                        record[fieldName] = record._.fieldsDefault.get(fieldName);
                     } else {
-                        record._proxy[fieldName] = parsed.value;
+                        record[fieldName] = parsed.value;
                     }
                 }
             }
@@ -90,7 +97,7 @@ export class StoreInternal extends RecordInternal {
     }
 
     /**
-     * @param {"compute"|"sort"|"onAdd"|"onDelete"|"onUpdate"|"hard_delete"} type
+     * @param {"compute"|"sort"|"onAdd"|"onDelete"|"hard_delete"} type
      * @param {...any} params
      */
     ADD_QUEUE(type, ...params) {
@@ -103,35 +110,10 @@ export class StoreInternal extends RecordInternal {
                 }
                 break;
             }
-            case "compute": {
-                /** @type {[import("./record").Record, string]} */
-                const [record, fieldName] = params;
-                let recMap = this.FC_QUEUE.get(record);
-                if (!recMap) {
-                    recMap = new Map();
-                    this.FC_QUEUE.set(record, recMap);
-                }
-                recMap.set(fieldName, true);
-                break;
-            }
-            case "sort": {
-                /** @type {[import("./record").Record, string]} */
-                const [record, fieldName] = params;
-                let recMap = this.FS_QUEUE.get(record);
-                if (!recMap) {
-                    recMap = new Map();
-                    this.FS_QUEUE.set(record, recMap);
-                }
-                recMap.set(fieldName, true);
-                break;
-            }
             case "onAdd": {
                 /** @type {[import("./record").Record, string, import("./record").Record]} */
                 const [record, fieldName, addedRec] = params;
                 const Model = record.Model;
-                if (Model._.fieldsSort.get(fieldName)) {
-                    this.ADD_QUEUE("sort", record, fieldName);
-                }
                 if (!Model._.fieldsOnAdd.get(fieldName)) {
                     return;
                 }
@@ -168,41 +150,19 @@ export class StoreInternal extends RecordInternal {
                 fieldMap.set(removedRec, true);
                 break;
             }
-            case "onUpdate": {
-                /** @type {[import("./record").Record, string]} */
-                const [record, fieldName] = params;
-                let recMap = this.FU_QUEUE.get(record);
-                if (!recMap) {
-                    recMap = new Map();
-                    this.FU_QUEUE.set(record, recMap);
-                }
-                recMap.set(fieldName, true);
-                break;
-            }
             case "hard_delete": {
                 /** @type {import("./record").Record} */
                 const [record] = params;
-                record._proxy[IS_DELETED_SYM] = true;
+                // remove from records BEFORE flipping existence: the flip
+                // immediately re-applies computed fields, which must never
+                // see a non-existing record in Model.records
                 delete record.Model.records[record.localId];
+                record._.existsSignal.set(false);
                 if (!this.RHD_QUEUE.has(record)) {
                     this.RHD_QUEUE.set(record, true);
                 }
                 break;
             }
-        }
-    }
-    /** @param {RecordList<Record>} recordListFullProxy */
-    sortRecordList(recordListFullProxy, func) {
-        const recordList = toRaw(recordListFullProxy)._raw;
-        // sort on copy of list so that reactive observers not triggered while sorting
-        const recordsFullProxy = recordListFullProxy.data.map((localId) =>
-            recordListFullProxy._store.recordByLocalId.get(localId)
-        );
-        recordsFullProxy.sort(func);
-        const data = recordsFullProxy.map((recordFullProxy) => toRaw(recordFullProxy)._raw.localId);
-        const hasChanged = recordList.data.some((localId, i) => localId !== data[i]);
-        if (hasChanged) {
-            recordListFullProxy.data = data;
         }
     }
     /**
@@ -211,23 +171,30 @@ export class StoreInternal extends RecordInternal {
      * @param {any} value
      */
     updateAttr(record, fieldName, value) {
+        const internal = record._;
         const Model = record.Model;
         const fieldType = Model._.fieldsType.get(fieldName);
         const fieldHtml = Model._.fieldsHtml.get(fieldName);
-        // ensure each field write goes through the proxy exactly once to trigger reactives
-        const targetRecord = record._.proxyUsed.has(fieldName) ? record : record._proxy;
-        let shouldChange = record[fieldName] !== value;
+        // The signal is the field's sole storage (created lazily for dynamic attrs):
+        // read the current value from it and write the new value to it.
+        const sig =
+            internal.fieldsSignal.get(fieldName) ?? internal.ensureFieldSignal(record, fieldName);
+        const current = sig();
+        // signal.set skips an Object.is-equal write on its own; the datetime/date/html
+        // branches below compare by value (a fresh-but-equal DateTime/Markup is a new
+        // reference), so they guard the write explicitly to avoid an unnecessary notify.
+        let shouldChange = current !== value;
         if (fieldType === "datetime" && value) {
             if (!(value instanceof luxon.DateTime)) {
                 value = deserializeDateTime(value);
             }
-            shouldChange = !record[fieldName] || !value.equals(record[fieldName]);
+            shouldChange = !current || !value.equals(current);
         }
         if (fieldType === "date" && value) {
             if (!(value instanceof luxon.DateTime)) {
                 value = deserializeDate(value);
             }
-            shouldChange = !record[fieldName] || !value.equals(record[fieldName]);
+            shouldChange = !current || !value.equals(current);
         }
         let newValue = value;
         if (fieldHtml) {
@@ -240,13 +207,11 @@ export class StoreInternal extends RecordInternal {
                     ? htmlEscape(value)
                     : "";
             shouldChange =
-                record[fieldName]?.toString() !== newValue?.toString() ||
-                record[fieldName] instanceof Markup != newValue instanceof Markup;
+                current?.toString() !== newValue?.toString() ||
+                current instanceof Markup != newValue instanceof Markup;
         }
         if (shouldChange) {
-            record._.updatingAttrs.set(fieldName, true);
-            targetRecord[fieldName] = newValue;
-            record._.updatingAttrs.delete(fieldName);
+            sig.set(newValue);
         }
     }
     /**
@@ -254,16 +219,28 @@ export class StoreInternal extends RecordInternal {
      * @param {Object} vals
      */
     updateFields(record, vals) {
-        const fieldEntries = Object.entries(vals).concat(
-            Object.getOwnPropertySymbols(vals).map((sym) => [sym, vals[sym]])
-        );
-        for (const [fieldName, value] of fieldEntries) {
-            let version = record._.fieldsVersion.get(fieldName);
+        const internal = record._;
+        const Model = record.Model;
+        let fieldNames = Object.keys(vals);
+        const symbols = Object.getOwnPropertySymbols(vals);
+        if (symbols.length) {
+            fieldNames = fieldNames.concat(symbols);
+        }
+        for (const fieldName of fieldNames) {
+            const value = vals[fieldName];
+            if (typeof fieldName === "string" && Model._.resolveParentField(fieldName)) {
+                // Inherited field: its value lives on the parent record. Write it
+                // through the record, whose set trap forwards inherited fields to
+                // the parent (the get trap reads them back from there).
+                record[fieldName] = value;
+                continue;
+            }
+            let version = internal.fieldsVersion.get(fieldName);
             if (!version) {
-                version = isMany(record.Model, fieldName)
-                    ? new ManyFieldVersion(record.Model)
+                version = isMany(Model, fieldName)
+                    ? new ManyFieldVersion(Model)
                     : new SingleFieldVersion();
-                record._.fieldsVersion.set(fieldName, version);
+                internal.fieldsVersion.set(fieldName, version);
             }
             // Always use the server version if provided, the last known version for the
             // field otherwise.
@@ -271,30 +248,31 @@ export class StoreInternal extends RecordInternal {
                 ? {
                       snapshot: this.currentInsertVersion.snapshot,
                       isWrite:
-                          this.currentInsertVersion.written_fields_by_record?.[
-                              record.Model.getName()
-                          ]?.[record.id]?.includes(fieldName),
+                          this.currentInsertVersion.written_fields_by_record?.[Model.getName()]?.[
+                              record.id
+                          ]?.includes(fieldName),
                   }
                 : version.lastRevision;
             const toApply = version.resolveApply(
-                isMany(record.Model, fieldName) ? normalizeManyCommands(value) : value,
+                isMany(Model, fieldName) ? normalizeManyCommands(value) : value,
                 revision
             );
             if (toApply === SKIP_REVISION) {
                 continue;
             }
-            if (record.Model._.fieldsLocalStorage.has(fieldName)) {
-                // should immediately write in local storage, for immediately correct next compute
-                if (!this.isUpdatingFromStorageEvent) {
-                    const lse = record._.fieldsLocalStorage.get(fieldName);
-                    if (value === record._.fieldsDefault.get(fieldName)) {
+            if (Model._.fieldsLocalStorage.has(fieldName)) {
+                // should immediately write in local storage, for immediately correct next compute;
+                // not while constructing (@see RecordInternal.constructing)
+                if (!this.isUpdatingFromStorageEvent && !internal.constructing()) {
+                    const lse = internal.fieldsLocalStorage.get(fieldName);
+                    if (value === internal.fieldsDefault.get(fieldName)) {
                         lse.remove();
                     } else {
                         lse.set(value);
                     }
                 }
             }
-            if (!record.Model._.fields.get(fieldName) || record.Model._.fieldsAttr.get(fieldName)) {
+            if (!Model._.fields.get(fieldName) || Model._.fieldsAttr.get(fieldName)) {
                 this.updateAttr(record, fieldName, toApply);
             } else {
                 this.updateRelation(record, fieldName, toApply);
@@ -308,7 +286,7 @@ export class StoreInternal extends RecordInternal {
      */
     updateRelation(record, fieldName, value) {
         /** @type {RecordList<Record>} */
-        const recordList = record[fieldName];
+        const recordList = record._.fieldsList.get(fieldName);
         if (isMany(record.Model, fieldName)) {
             this.updateRelationMany(recordList, value);
         } else {
@@ -367,3 +345,13 @@ export class StoreInternal extends RecordInternal {
         }
     }
 }
+
+untrackFunctions(StoreInternal.prototype, [
+    "onStorage",
+    "ADD_QUEUE",
+    "updateAttr",
+    "updateFields",
+    "updateRelation",
+    "updateRelationMany",
+    "updateRelationOne",
+]);

@@ -51,7 +51,7 @@ export class ChannelMemberList extends Component {
         super.setup();
         this.store = useService("mail.store");
         this.props = props({
-            channel: t.instanceOf(this.store["discuss.channel"].Class),
+            channel: t.instanceOf(this.store["discuss.channel"]),
             close: t.function([]).optional(),
         });
         this.dialogService = useService("dialog");
@@ -73,7 +73,9 @@ export class ChannelMemberList extends Component {
         );
         useOnChange(
             () => [this.props.channel],
-            () => this.search.reset(),
+            () => {
+                this.search.reset();
+            },
             { initialRun: false }
         );
     }

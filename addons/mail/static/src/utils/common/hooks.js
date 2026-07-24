@@ -3,11 +3,11 @@ import {
     computed,
     onMounted,
     onPatched,
+    onWillDestroy,
     onWillUnmount,
     props,
     proxy,
     t,
-    untrack,
     useEffect,
     xml,
 } from "@odoo/owl";
@@ -17,6 +17,7 @@ import { useLayoutEffect, useRef } from "@web/owl2/utils";
 
 import { CallPermissionDeniedDialog } from "@mail/discuss/call/common/call_permission_denied_dialog";
 import { monitorAudio } from "@mail/utils/common/media_monitoring";
+import { makeChangeRunner } from "@mail/utils/common/misc";
 import { browser } from "@web/core/browser/browser";
 import { OVERLAY_SYMBOL } from "@web/core/overlay/overlay_container";
 import { makeDraggableHook } from "@web/core/utils/draggable_hook_builder_owl";
@@ -1006,22 +1007,20 @@ export function useForwardRefsToParent(propName, getRefIdFn, ref) {
 }
 
 /**
+ * Component flavour of `onChange` (@see makeChangeRunner in misc): same
+ * dependency-value memo, cleanup support and `initialRun` option, but backed
+ * by `useEffect` (first run after mount) and auto-disposed with the
+ * component.
+ *
  * @template {readonly any[]} [T=any[]]
- * @param {(...deps: T) => void} callback
- * @param {Object} [options]
- * @param {boolean} [options.initialRun=true] determine if the hook should skip the first run
+ * @param {() => T} dependencies
+ * @param {import("@mail/utils/common/misc").OnChangeCallback<T>} callback
+ * @param {import("@mail/utils/common/misc").ChangeRunnerOptions} [options]
  */
-export function useOnChange(dependencies, callback, { initialRun } = { initialRun: true }) {
-    let firstRun = true;
-    useEffect(() => {
-        let cleanup;
-        const dep = dependencies();
-        if (initialRun || !firstRun) {
-            untrack(() => (cleanup = callback(...dep)));
-        }
-        firstRun = false;
-        return cleanup;
-    });
+export function useOnChange(dependencies, callback, options) {
+    const runner = makeChangeRunner(dependencies, callback, options);
+    useEffect(() => runner.run());
+    onWillDestroy(() => runner.dispose());
 }
 
 /**

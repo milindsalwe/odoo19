@@ -35,9 +35,9 @@ const messagingMenuTabPatch = {
     },
 
     /** @override */
-    _computeCounter() {
+    get counter() {
         if (this.recordType !== "discuss.channel") {
-            return super._computeCounter();
+            return super.counter;
         }
         const unloadedUnreadCount = this.init_counter_ids.filter((id) => {
             const channel = this.store["discuss.channel"].get(id);
@@ -46,10 +46,10 @@ const messagingMenuTabPatch = {
         return this.channelsWithCounter.length + unloadedUnreadCount + this.extraCounter;
     },
 
-    _computeLoadMoreExcludeIds() {
+    get loadMoreExcludeIds() {
         return this.recordType === "discuss.channel"
             ? this.channels.map((c) => c.id)
-            : super._computeLoadMoreExcludeIds();
+            : super.loadMoreExcludeIds;
     },
 };
 patch(MessagingMenuTab.prototype, messagingMenuTabPatch);

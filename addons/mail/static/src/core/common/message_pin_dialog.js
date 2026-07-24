@@ -16,7 +16,7 @@ export class MessagePinDialog extends Component {
         this.props = props({
             close: t.function([]),
             isUnpin: t.boolean().optional(false),
-            message: t.instanceOf(this.store["mail.message"].Class),
+            message: t.instanceOf(this.store["mail.message"]),
         });
     }
 
