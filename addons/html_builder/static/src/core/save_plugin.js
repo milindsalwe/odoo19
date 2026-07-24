@@ -81,6 +81,9 @@ export class SavePlugin extends Plugin {
             }
 
             // Group elements which are from the same field of the same record.
+            // `website/utils/delayed_translation.js` relies on this exact
+            // format to detect records that have already been saved.
+            // Keep both implementations in sync.
             return `${model}::${recordId}::${field}`;
         });
     }
