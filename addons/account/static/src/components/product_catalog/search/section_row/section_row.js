@@ -1,4 +1,4 @@
-import { Component, onMounted, onPatched, props, signal, t } from "@odoo/owl";
+import { Component, onMounted, onPatched, signal, t, useProps } from "@odoo/owl";
 import { Dropdown } from "@web/core/dropdown/dropdown";
 import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 import { getActiveHotkey } from "@web/core/hotkeys/hotkey_service";
@@ -7,7 +7,7 @@ export class SectionRow extends Component {
     static template = "account.SectionRow";
     static components = { Dropdown, DropdownItem };
 
-    props = props({
+    props = useProps({
         children: t.array().optional([]),
         id: t.or([t.boolean(), t.number()]).optional(),
         name: t.string(),

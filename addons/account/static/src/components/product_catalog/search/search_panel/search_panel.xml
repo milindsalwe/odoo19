@@ -6,7 +6,7 @@
         t-inherit="web.SearchPanelContent"
         t-inherit-mode="primary"
     >
-        <div t-custom-ref="root" position="attributes">
+        <div t-ref="this.root" position="attributes">
             <attribute
                 name="class" add="o_product_catalog_search_panel px-3" remove="px-2" separator=" "
             />
