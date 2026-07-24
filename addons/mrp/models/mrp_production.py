@@ -1976,6 +1976,84 @@ class MrpProduction(models.Model):
 
         return True
 
+    def action_reset_to_draft(self):
+        self._set_procured_qty_to_zero()
+        self._reverse_done_moves()
+        self.workorder_ids.action_reset_to_draft()
+        self.write({
+            'state': 'draft',
+            'qty_producing': 0,
+            'is_locked': False,
+            'date_finished': False,
+            'lot_producing_ids': False,
+        })
+        self._compute_move_raw_ids()
+        return True
+
+    def _set_procured_qty_to_zero(self):
+        moves = self.move_raw_ids | self.move_raw_ids.move_orig_ids
+        po_lines = moves.mapped('created_purchase_line_ids') | moves.mapped('purchase_line_id')
+        if po_lines:
+            po_lines.product_qty = 0
+
+        child_mos = self._get_all_children()
+        if child_mos:
+            child_mos.product_qty = 0
+
+    def _reverse_done_moves(self):
+        done_moves = (self.move_raw_ids | self.move_finished_ids).filtered(lambda m: m.state == 'done')
+        if not done_moves:
+            return
+        done_moves.move_dest_ids._do_unreserve()
+        self._reverse_posted_jentries(done_moves)
+
+        moves_vals = []
+        for move in done_moves:
+            vals = move.copy_data()[0]
+            vals.update({
+                'production_id': False,
+                'raw_material_production_id': False,
+                'origin_returned_move_id': move.id,
+                'location_id': move.location_dest_id.id,
+                'location_dest_id': move.location_id.id,
+                'picking_type_id': False,
+                'quantity': move.quantity,
+                'reference': move.reference,
+                'picked': True,
+                'procure_method': 'make_to_stock',
+            })
+            moves_vals.append(vals)
+
+        reverse_moves = self.env['stock.move'].create(moves_vals)
+        done_moves.write({
+            'production_id': False,
+            'raw_material_production_id': False,
+        })
+        for move, reverse_move in zip(done_moves, reverse_moves):
+            move.reference = reverse_move.reference
+            if move.has_tracking in ['lot', 'serial'] or move.move_line_ids.package_id:
+                mls_vals = []
+                for ml in move.move_line_ids:
+                    vals = {
+                        'move_id': reverse_move.id,
+                        'product_id': ml.product_id.id,
+                        'package_id': ml.result_package_id.id,
+                        'result_package_id': ml.package_id.id,
+                        'quantity': ml.quantity,
+                        'lot_id': ml.lot_id.id,
+                    }
+                    mls_vals.append(vals)
+
+                reverse_moves.move_line_ids.unlink()
+                self.env['stock.move.line'].create(mls_vals)
+        reverse_moves._action_confirm()
+        reverse_moves._action_done()
+        return done_moves
+
+    def _reverse_posted_jentries(self, done_moves):
+        # overriden in mrp_account
+        pass
+
     def _get_document_iterate_key(self, move_raw_id):
         return move_raw_id.move_orig_ids and 'move_orig_ids' or False
 
