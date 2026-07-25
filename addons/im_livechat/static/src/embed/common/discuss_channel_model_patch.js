@@ -16,9 +16,10 @@ const discussChannelPatch = {
                         id: -0.2 - this.id,
                         body: livechatService.options.default_message,
                         thread: this.thread,
-                        author_id: [...this.livechat_agent_history_ids, ...this.livechat_bot_history_ids]
-                            .sort((a, b) => a.id - b.id)[0]
-                            ?.partner_id,
+                        author_id: [
+                            ...this.livechat_agent_history_ids,
+                            ...this.livechat_bot_history_ids,
+                        ].sort((a, b) => a.id - b.id)[0]?.partner_id,
                     };
                 }
             },
@@ -35,26 +36,31 @@ const discussChannelPatch = {
             },
             inverse: "activeVisitorLivechats",
         });
-        this._toggleChatbot = fields.Attr(false, {
-            compute() {
-                return Boolean(
-                    this.channel?.chatbot &&
-                        !this.channel.chatbot.completed &&
-                        !this.channel.livechat_end_dt
-                );
-            },
-            onUpdate() {
-                const shouldToggle = this._toggleChatbot;
+        this.onChange(
+            () => [Boolean(this.chatbot && !this.chatbot.completed && !this.livechat_end_dt)],
+            function onChangeChatbot(shouldStart) {
                 this.isLoadedPromise.then(() => {
-                    if (shouldToggle) {
-                        this.channel.chatbot.start();
+                    if (shouldStart) {
+                        this.chatbot.start();
                     } else {
-                        this.channel?.chatbot?.stop();
+                        this.chatbot?.stop();
                     }
                 });
-            },
-            eager: true,
-        });
+            }
+        );
+    },
+    get livechatWelcomeMessage() {
+        if (this.hasWelcomeMessage) {
+            const livechatService = this.store.env.services["im_livechat.livechat"];
+            return this.store["mail.message"].insert({
+                id: -0.2 - this.id,
+                body: livechatService.options.default_message,
+                thread: this.thread,
+                author_id: this.livechat_agent_history_ids.sort((a, b) => a.id - b.id)[0]
+                    ?.partner_id,
+            });
+        }
+        return undefined;
     },
     get avatarUrl() {
         if (this.channel_type !== "livechat") {
@@ -97,7 +103,7 @@ const discussChannelPatch = {
         return (
             super.composerHidden ||
             this.livechat_end_dt ||
-            (this.channel?.chatbot?.completed && !this.channel.livechat_agent_history_ids.length)
+            (this.chatbot?.completed && !this.livechat_agent_history_ids.length)
         );
     },
 };

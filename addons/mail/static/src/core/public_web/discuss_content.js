@@ -31,12 +31,16 @@ export class DiscussContent extends Component {
         super.setup();
         this.store = useService("mail.store");
         this.props = props({
-            thread: types.instanceOf(this.store["mail.thread"].Class).optional(),
+            thread: types.instanceOf(this.store["mail.thread"]).optional(),
         });
         this.ui = useService("ui");
         this.notification = useService("notification");
         this.rootRef = signal.ref(HTMLDivElement);
         this.threadActions = useThreadActions({ rootRef: this.rootRef, thread: () => this.thread });
+        this.headerActionsList = computed(() => {
+            const partition = this.threadActions.partition;
+            return [partition.quick, partition.other, ...partition.group.slice().reverse()];
+        });
         this.correspondentLocalDateTimeFormatted = signal("");
         this.state = proxy({ jumpThreadPresent: 0 });
         this.isDiscussContent = true;

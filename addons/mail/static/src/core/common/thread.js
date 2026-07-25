@@ -2,7 +2,7 @@ import { useChildSubEnv, useLayoutEffect } from "@web/owl2/utils";
 import { DateSection } from "@mail/core/common/date_section";
 import { Message } from "@mail/core/common/message";
 import { NotificationMessage } from "./notification_message";
-import { Record } from "@mail/model/export";
+import { onChange } from "@mail/utils/common/misc";
 import {
     useChildRefs,
     useMessageSelection,
@@ -17,7 +17,6 @@ import {
     onMounted,
     onWillDestroy,
     onWillPatch,
-    onWillUnmount,
     props,
     proxy,
     signal,
@@ -47,6 +46,7 @@ export class Thread extends Component {
     static components = { Message, NotificationMessage, Transition, DateSection };
     static template = "mail.Thread";
 
+    isFocused = signal(false);
     /** @type {Promise|undefined} */
     smoothScrollingPromise;
     /** @type {number} */
@@ -65,7 +65,9 @@ export class Thread extends Component {
         this.messageRefs = useChildRefs();
         useOnChange(
             () => [this.messageRefs.size],
-            () => this.scrollToHighlighted()
+            () => {
+                this.scrollToHighlighted();
+            }
         );
         this.store = useService("mail.store");
         this.props = props({
@@ -77,7 +79,7 @@ export class Thread extends Component {
             showDates: t.boolean().optional(true),
             showEmptyMessage: t.boolean().optional(true),
             showJumpPresent: t.boolean().optional(true),
-            thread: t.instanceOf(this.store["mail.thread"].Class),
+            thread: t.instanceOf(this.store["mail.thread"]),
         });
         this.ui = useService("ui");
         this.state = proxy({
@@ -204,11 +206,15 @@ export class Thread extends Component {
                 this.fetchInitialMessages();
             }
         });
-        onWillUnmount(() => {
-            if (this.props.thread.isFocusedByThread) {
-                this.props.thread.isFocusedByThread = false;
+        useOnChange(
+            () => [this.props.thread, this.isFocused()],
+            function onChangeIsFocused(thread, isFocused) {
+                if (isFocused) {
+                    thread.isFocusedCounter++;
+                    return () => thread.isFocusedCounter--;
+                }
             }
-        });
+        );
         useLayoutEffect(
             (isLoaded) => {
                 this.state.mountedAndLoaded = isLoaded;
@@ -351,20 +357,22 @@ export class Thread extends Component {
          * that the value quickly changes and then back again before there is
          * any mounting/patching, and the change would therefore be undetected.
          */
-        let stopOnChange = Record.onChange(this.props.thread, "isLoaded", () => {
-            if (!this.props.thread.isLoaded || !this.state.mountedAndLoaded) {
-                this.reset();
-            }
-        });
+        const observeIsLoaded = (thread) =>
+            onChange(
+                () => [thread.isLoaded],
+                (isLoaded) => {
+                    if (!isLoaded || !this.state.mountedAndLoaded) {
+                        this.reset();
+                    }
+                },
+                { initialRun: false }
+            );
+        let stopOnChange = observeIsLoaded(this.props.thread);
         useOnChange(
             () => [this.props.thread],
             (thread) => {
                 stopOnChange();
-                stopOnChange = Record.onChange(thread, "isLoaded", () => {
-                    if (!thread.isLoaded || !this.state.mountedAndLoaded) {
-                        this.reset();
-                    }
-                });
+                stopOnChange = observeIsLoaded(thread);
             },
             { initialRun: false }
         );
@@ -557,14 +565,14 @@ export class Thread extends Component {
     }
 
     onFocusin() {
-        this.props.thread.isFocusedByThread = true;
+        this.isFocused.set(true);
         if (this.props.thread.shouldMarkAsReadOnFocus) {
             this.props.thread.markAsRead();
         }
     }
 
     onFocusout() {
-        this.props.thread.isFocusedByThread = false;
+        this.isFocused.set(false);
     }
 
     /**

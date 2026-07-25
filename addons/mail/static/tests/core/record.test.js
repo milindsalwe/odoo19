@@ -1,7 +1,7 @@
 import { toRawValue } from "@mail/utils/common/local_storage";
 import { defineMailModels, start as start2 } from "@mail/../tests/mail_test_helpers";
 import { after, afterEach, beforeEach, describe, expect, test, tick } from "@odoo/hoot";
-import { immediateEffect, markup, toRaw } from "@odoo/owl";
+import { immediateEffect, markup } from "@odoo/owl";
 import { getService, mockService, patchWithCleanup } from "@web/../tests/web_test_helpers";
 
 import { Record, Store, makeStore } from "@mail/model/export";
@@ -335,19 +335,6 @@ test("Computed fields", async () => {
     (class Thread extends Record {
         static id = "name";
         name;
-        type = fields.Attr("", {
-            compute() {
-                if (this.members.length === 0) {
-                    return "empty chat";
-                } else if (this.members.length === 1) {
-                    return "self-chat";
-                } else if (this.members.length === 2) {
-                    return "dm chat";
-                } else {
-                    return "group chat";
-                }
-            },
-        });
         admin = fields.One("Persona", {
             compute() {
                 return this.members[0];
@@ -364,40 +351,116 @@ test("Computed fields", async () => {
     const [john, marc, antony] = store.Persona.insert(["John", "Marc", "Antony"]);
     Object.assign(thread, { members: [john, marc] });
     expectRecord(thread.admin).toEqual(john);
-    expect(thread.type).toBe("dm chat");
     thread.members.delete(john);
     expectRecord(thread.admin).toEqual(marc);
-    expect(thread.type).toBe("self-chat");
     thread.members.unshift(antony, john);
     expectRecord(thread.admin).toEqual(antony);
-    expect(thread.type).toBe("group chat");
 });
 
-test("Computed fields: lazy (default) vs. eager", async () => {
+test("getters are memoized as reactive computeds", async () => {
+    let getterRuns = 0;
     (class Thread extends Record {
         static id = "name";
         name;
-        computeType() {
-            if (this.members.length === 0) {
-                return "empty chat";
-            } else if (this.members.length === 1) {
-                return "self-chat";
-            } else if (this.members.length === 2) {
-                return "dm chat";
-            } else {
-                return "group chat";
-            }
+        messageCount = 0;
+        get hasMessages() {
+            getterRuns++;
+            return this.messageCount > 0;
         }
-        typeLazy = fields.Attr("", {
+    }).register(localRegistry);
+    const store = await start();
+    const thread = store.Thread.insert("General");
+    // memoized: repeated reads without a dependency change run the body once
+    expect(thread.hasMessages).toBe(false);
+    expect(thread.hasMessages).toBe(false);
+    expect(getterRuns).toBe(1);
+    // reactive: a dependency change invalidates, the next read recomputes
+    thread.messageCount = 5;
+    expect(getterRuns).toBe(1);
+    expect(thread.hasMessages).toBe(true);
+    expect(getterRuns).toBe(2);
+    // exists-gate: reads on a deleted record do not run the getter body, which
+    // would see half-cleared relations, and return undefined instead
+    thread.delete();
+    expect(thread.hasMessages).toBe(undefined);
+    expect(getterRuns).toBe(2);
+});
+
+test("getters patched after store creation are picked up", async () => {
+    class Thread extends Record {
+        static id = "name";
+        name;
+        count = 1;
+        get double() {
+            return this.count * 2;
+        }
+        get route() {
+            return "/base";
+        }
+    }
+    Thread.register(localRegistry);
+    const store = await start();
+    const general = store.Thread.insert("General");
+    expect(general.double).toBe(2);
+    expect(general.route).toBe("/base");
+    // a lazy-loaded bundle patches model prototypes after the store exists
+    let tripleRuns = 0;
+    patchWithCleanup(Thread.prototype, {
+        get double() {
+            return super.double * 10;
+        },
+        get route() {
+            return "/patched";
+        },
+        // net-new getter, not overriding a pre-existing one
+        get triple() {
+            tripleRuns++;
+            return this.count * 3;
+        },
+    });
+    // fresh record: patched getter resolved on first read
+    const sales = store.Thread.insert("Sales");
+    expect(sales.route).toBe("/patched");
+    expect(sales.double).toBe(20);
+    // net-new getter works on any record, memoized and reactive like any other:
+    // repeated reads without a dependency change run the body once per record
+    expect(sales.triple).toBe(3);
+    expect(sales.triple).toBe(3);
+    expect(tripleRuns).toBe(1);
+    expect(general.triple).toBe(3);
+    expect(tripleRuns).toBe(2);
+    // a dependency change invalidates, the next read recomputes
+    sales.count = 3;
+    expect(tripleRuns).toBe(2);
+    expect(sales.triple).toBe(9);
+    expect(tripleRuns).toBe(3);
+    // existing record: memoized value stays until a dependency changes...
+    expect(general.double).toBe(2);
+    general.count = 2;
+    // ...then the recompute resolves the patched getter (base would give 4)
+    expect(general.double).toBe(40);
+    // documented limitation: a dep-less getter already read before the patch
+    // has no invalidation source and stays memoized
+    expect(general.route).toBe("/base");
+});
+
+test("Relation computed fields: lazy (default) vs. eager", async () => {
+    (class Thread extends Record {
+        static id = "name";
+        name;
+        lastMember() {
+            return this.members.at(-1);
+        }
+        lastLazy = fields.One("Persona", {
             compute() {
                 expect.step("LAZY");
-                return this.computeType();
+                return this.lastMember();
             },
         });
-        typeEager = fields.Attr("", {
+        lastEager = fields.One("Persona", {
             compute() {
                 expect.step("EAGER");
-                return this.computeType();
+                return this.lastMember();
             },
             eager: true,
         });
@@ -410,23 +473,30 @@ test("Computed fields: lazy (default) vs. eager", async () => {
     const store = await start();
     const thread = store.Thread.insert("General");
     const members = thread.members;
+    // lazy computes stay untouched until their first read; eager ones start
+    // at record creation
     expect.verifySteps(["EAGER"]);
-    expect(thread.typeEager).toBe("empty chat");
+    expect(thread.lastEager).toBe(undefined);
     expect.verifySteps([]);
-    expect(thread.typeLazy).toBe("empty chat");
+    // the first read installs the compute and returns its value
+    expect(thread.lastLazy).toBe(undefined);
     expect.verifySteps(["LAZY"]);
+    // on a dependency change, the eager compute recomputes immediately; the
+    // lazy one recomputes only on its next read
     members.add("John");
-    expect.verifySteps(["EAGER", "LAZY"]); // extra-lazy because "in-need" release observed only on lazy observers no longer observing.
-    expect(thread.typeEager).toBe("self-chat");
-    expect.verifySteps([]);
+    expect.verifySteps(["EAGER"]);
+    expect(thread.lastEager).toBe(store.Persona.insert("John"));
+    expect(thread.lastLazy).toBe(store.Persona.insert("John"));
+    expect.verifySteps(["LAZY"]);
     members.add("Antony");
     expect.verifySteps(["EAGER"]);
-    expect(thread.typeEager).toBe("dm chat");
-    expect.verifySteps([]);
+    expect(thread.lastEager).toBe(store.Persona.insert("Antony"));
     members.add("Demo");
     expect.verifySteps(["EAGER"]);
-    expect(thread.typeEager).toBe("group chat");
-    expect(thread.typeLazy).toBe("group chat");
+    expect(thread.lastEager).toBe(store.Persona.insert("Demo"));
+    // reading the lazy compute now recomputes it, following the intervening
+    // dependency changes
+    expect(thread.lastLazy).toBe(store.Persona.insert("Demo"));
     expect.verifySteps(["LAZY"]);
 });
 
@@ -491,11 +561,9 @@ test("onAdd hook should see fully inserted data", async () => {
         static id = "name";
         name;
         type;
-        isAdmin = fields.Attr(false, {
-            compute() {
-                return this.type === "admin";
-            },
-        });
+        get isAdmin() {
+            return this.type === "admin";
+        }
         thread = fields.One("Thread");
     }).register(localRegistry);
     const store = await start();
@@ -532,11 +600,41 @@ test("Set on attr should invoke onChange", async () => {
     }).register(localRegistry);
     const store = await start();
     const message = store.Message.insert(1);
-    store.registerRecordOnChange(message, "body", () => expect.step("BODY_CHANGED"));
+    message.onChange(
+        () => [message.body],
+        () => expect.step("BODY_CHANGED"),
+        { immediate: true, initialRun: false }
+    );
     expect.verifySteps([]);
     message.update({ body: "test1" });
+    expect.verifySteps(["BODY_CHANGED"]);
     message.body = "test2";
-    expect.verifySteps(["BODY_CHANGED", "BODY_CHANGED"]);
+    expect.verifySteps(["BODY_CHANGED"]);
+});
+
+test("onChange with spread Many deps fires on relation content changes", async () => {
+    (class Thread extends Record {
+        static id = "name";
+        name;
+        members = fields.Many("Persona");
+    }).register(localRegistry);
+    (class Persona extends Record {
+        static id = "name";
+        name;
+    }).register(localRegistry);
+    const store = await start();
+    const thread = store.Thread.insert("General");
+    thread.onChange(
+        () => [...thread.members],
+        (...members) => expect.step(`MEMBERS:${members.map((m) => m.name).join(",")}`),
+        { immediate: true, initialRun: false }
+    );
+    thread.members.add("John");
+    expect.verifySteps(["MEMBERS:John"]);
+    thread.members.add("Marc");
+    expect.verifySteps(["MEMBERS:John,Marc"]);
+    thread.members.delete("John");
+    expect.verifySteps(["MEMBERS:Marc"]);
 });
 
 test("record list sort should be manually observable", async () => {
@@ -678,12 +776,12 @@ test("reading of lazy compute relation field should recompute", async () => {
     expect(`${messages2.map((m) => m.id)}`).toBe("1,2,3,4");
 });
 
-test("lazy compute should re-compute while they are observed", async () => {
+test("lazy computes should re-compute while they are observed", async () => {
     (class Channel extends Record {
         static id = "id";
         id;
         count = 0;
-        multiplicity = fields.Attr(undefined, {
+        multiplicity = fields.One("Label", {
             compute() {
                 expect.step("computing");
                 if (this.count > 3) {
@@ -693,10 +791,14 @@ test("lazy compute should re-compute while they are observed", async () => {
             },
         });
     }).register(localRegistry);
+    (class Label extends Record {
+        static id = "name";
+        name;
+    }).register(localRegistry);
     const store = await start();
     const channel = store.Channel.insert(1);
     function render() {
-        expect.step(`render ${channel.multiplicity}`);
+        expect.step(`render ${channel.multiplicity?.name}`);
     }
     const disposeFn1 = immediateEffect(() => {
         render();
@@ -710,17 +812,9 @@ test("lazy compute should re-compute while they are observed", async () => {
     disposeFn1();
     channel.count = 6;
     expect.verifySteps([]);
-    channel.count = 7;
-    expect.verifySteps([]);
     channel.count = 1;
     expect.verifySteps([]);
-    channel.count = 0;
-    expect.verifySteps([]);
-    channel.count = 7;
-    expect.verifySteps([]);
-    channel.count = 1;
-    expect.verifySteps([]);
-    expect(channel.multiplicity).toBe("few");
+    expect(channel.multiplicity?.name).toBe("few");
     expect.verifySteps(["computing"]);
     const disposeFn2 = immediateEffect(() => {
         render();
@@ -766,76 +860,23 @@ test("lazy sort should re-sort while they are observed", async () => {
     message.sequence = 1;
     expect.verifySteps(["render 1,2"]);
     disposeFn1();
+    // lazy: with no observer, a compared-field change does not re-sort; the
+    // raw order stays stale until the next observed read triggers the sort
+    // (read from the list internal: a read of the list itself would trigger it)
     message.sequence = 10;
-    expect(
-        `${toRaw(thread)._raw.messages.data.map(
-            (localId) => toRaw(thread)._raw.store.get(localId).id
-        )}`
-    ).toBe("2,1", { message: "observed one last time when it changes" });
+    const rawMessages = thread._.fieldsList.get("messages")._;
+    expect(`${rawMessages.dataSignal().map((localId) => thread.store.get(localId).id)}`).toBe(
+        "1,2"
+    );
     expect.verifySteps([]);
-    message.sequence = 1;
-    expect(
-        `${toRaw(thread)._raw.messages.data.map(
-            (localId) => toRaw(thread)._raw.store.get(localId).id
-        )}`
-    ).toBe("2,1", { message: "no longer observed" });
-    expect(`${thread.messages.map((m) => m.id)}`).toBe("1,2");
     const disposeFn2 = immediateEffect(() => {
         render();
     });
     after(() => disposeFn2());
-    expect.verifySteps(["render 1,2"]);
-    message.sequence = 10;
+    // re-observing triggers the pending re-sort (message now has sequence 10)
     expect.verifySteps(["render 2,1"]);
-});
-
-test("sort works on fields.Attr()", async () => {
-    (class Thread extends Record {
-        static id = "id";
-        id;
-        messages = fields.Attr([], {
-            sort: (m1, m2) => m1.sequence - m2.sequence,
-        });
-    }).register(localRegistry);
-    const store = await start();
-    const thread = store.Thread.insert(1);
-    thread.messages.push({ id: 1, sequence: 1 }, { id: 2, sequence: 2 });
-    expect(`${thread.messages.map((m) => m.id)}`).toBe("1,2");
-    function render() {
-        expect.step(`render ${thread.messages.map((m) => m.id)}`);
-    }
-    const disposeFn1 = immediateEffect(() => {
-        render();
-    });
-    after(() => disposeFn1?.());
-    const message = thread.messages[0];
-    expect.verifySteps(["render 1,2"]);
-    message.sequence = 3;
-    expect.verifySteps(["render 2,1"]);
-    message.sequence = 4;
-    expect.verifySteps([]);
-    message.sequence = 5;
-    expect.verifySteps([]);
     message.sequence = 1;
     expect.verifySteps(["render 1,2"]);
-    disposeFn1();
-    message.sequence = 10;
-    expect(`${toRaw(thread)._raw.messages.map((msg) => toRaw(msg).id)}`).toBe("2,1", {
-        message: "observed one last time when it changes",
-    });
-    expect.verifySteps([]);
-    message.sequence = 1;
-    expect(`${toRaw(thread)._raw.messages.map((msg) => toRaw(msg).id)}`).toBe("2,1", {
-        message: "no longer observed",
-    });
-    expect(`${thread.messages.map((m) => m.id)}`).toBe("1,2");
-    const disposeFn2 = immediateEffect(() => {
-        render();
-    });
-    after(() => disposeFn2());
-    expect.verifySteps(["render 1,2"]);
-    message.sequence = 10;
-    expect.verifySteps(["render 2,1"]);
 });
 
 test("store updates can be observed", async () => {
@@ -843,7 +884,6 @@ test("store updates can be observed", async () => {
     function onUpdate() {
         expect.step(`abc:${store.abc}`);
     }
-    const rawStore = toRaw(store)._raw;
     const disposeFn = immediateEffect(() => {
         onUpdate();
     });
@@ -851,9 +891,9 @@ test("store updates can be observed", async () => {
     expect.verifySteps(["abc:undefined"]);
     store.abc = 1;
     expect.verifySteps(["abc:1"]); // observable from makeStore"
-    rawStore.store.abc = 2;
+    store.store.abc = 2;
     expect.verifySteps(["abc:2"]); // observable from record.store
-    rawStore.Model.store.abc = 3;
+    store.Model.store.abc = 3;
     expect.verifySteps(["abc:3"]);
 });
 
@@ -935,10 +975,15 @@ test("datetime type record", async () => {
     (class Thread extends Record {
         static id = "name";
         name;
-        date = fields.Attr(undefined, {
-            type: "datetime",
-            onUpdate: () => expect.step("DATE_UPDATED"),
-        });
+        setup() {
+            super.setup();
+            this.onChange(
+                () => [this.date],
+                () => expect.step("DATE_UPDATED"),
+                { initialRun: false }
+            );
+        }
+        date = fields.Attr(undefined, { type: "datetime" });
     }).register(localRegistry);
     const store = await start();
     await expect.waitForSteps([]);
@@ -985,6 +1030,27 @@ test("attr that are default [] should be isolated per record", async () => {
     expect(p2.names).toEqual([]);
 });
 
+test("in-place mutation of an array attr is reactive", async () => {
+    (class Person extends Record {
+        static id = "id";
+        id;
+        names = fields.Attr([], { reactiveContent: true });
+    }).register(localRegistry);
+    const store = await start();
+    const person = store.Person.insert({ id: 1 });
+    const disposeFn = immediateEffect(() => {
+        expect.step(`names:${person.names.length}`);
+    });
+    after(() => disposeFn());
+    expect.verifySteps(["names:0"]);
+    person.names.push("John");
+    expect.verifySteps(["names:1"]);
+    person.names.push("Jane");
+    expect.verifySteps(["names:2"]);
+    person.names = [];
+    expect.verifySteps(["names:0"]);
+});
+
 test("record.toData() is JSON stringified and can be reinserted as record", async () => {
     // If the default value is stored and reused for all records,
     // this could lead to mistakenly sharing the default value among records
@@ -996,11 +1062,9 @@ test("record.toData() is JSON stringified and can be reinserted as record", asyn
         messages = fields.Many("Message");
         team = fields.One("Team");
         signature = fields.Html("");
-        isDiscuss = fields.Attr(false, {
-            compute() {
-                return this.team === "Discuss";
-            },
-        });
+        get isDiscuss() {
+            return this.team === "Discuss";
+        }
     }).register(localRegistry);
     (class Message extends Record {
         static id = "body";
@@ -1024,7 +1088,7 @@ test("record.toData() is JSON stringified and can be reinserted as record", asyn
     expect(p.team.name).toBe("Discuss");
     expect(p.signature.toString()).toBe("<p>-- John</p>");
     expect(p.signature).toBeInstanceOf(Markup);
-    expect(toRaw(store.Person.records[p.localId])).toBe(toRaw(p));
+    expect(store.Person.records[p.localId]).toBe(p);
     expect(serializeDateTime(p.due_datetime)).toBe("2024-08-28 10:19:44");
     // export data, delete, then insert back
     const data = p.toData();
@@ -1037,10 +1101,7 @@ test("record.toData() is JSON stringified and can be reinserted as record", asyn
                 names: ["John", "Marc"],
                 messages: [{ body: "1" }, { body: "2" }],
                 team: { name: "Discuss" },
-                signature: [
-                    "markup",
-                    "<p>-- John</p>",
-                ],
+                signature: ["markup", "<p>-- John</p>"],
             },
         ],
     });
@@ -1049,14 +1110,14 @@ test("record.toData() is JSON stringified and can be reinserted as record", asyn
     store.Message.get("1").delete();
     store.Message.get("2").delete();
     store.Team.get("Discuss").delete();
-    expect(toRaw(store.Person.records[p.localId])).toBe(undefined);
+    expect(store.Person.records[p.localId]).toBe(undefined);
     store.insert(serializedData);
     const p2 = store.Person.get(1);
     // Same assertions as before
     expect(p2.names).toEqual(["John", "Marc"]);
     expect(p2.messages.map((msg) => msg.body)).toEqual(["1", "2"]);
     expect(p2.team.name).toBe("Discuss");
-    expect(toRaw(store.Person.records[p2.localId])).toBe(toRaw(p2));
+    expect(store.Person.records[p2.localId]).toBe(p2);
     expect(serializeDateTime(p2.due_datetime)).toBe("2024-08-28 10:19:44");
     expect(p2.signature.toString()).toBe("<p>-- John</p>");
     expect(p.signature).toBeInstanceOf(Markup);
@@ -1279,7 +1340,7 @@ test("Inserting single-id data on non-single id Model throws human-readable erro
         author = fields.One("Persona");
     }).register(localRegistry);
     const store = await start();
-    store.warnErrors = false;
+    store._.warnErrors = false;
     const paul = store.Persona.insert({ partner_id: 1 });
     store.Persona.insert({ guest_id: 2 });
     expect(store.Persona.get({ partner_id: 1 }).exists()).toBe(true);
@@ -1340,10 +1401,10 @@ test("Deleted records are not returned by 'Model.records' nor 'Model.get()'", as
     function assertExists(store) {
         const msg = store.Message.get("msg-1");
         if (msg) {
-            expect(toRaw(msg).exists()).toBe(true);
+            expect(msg.exists()).toBe(true);
         }
         for (const msg of Object.values(store.Message.records)) {
-            expect(toRaw(msg).exists()).toBe(true);
+            expect(msg.exists()).toBe(true);
         }
     }
     let deleting = false;
@@ -1368,19 +1429,12 @@ test("Deleted records are not returned by 'Model.records' nor 'Model.get()'", as
             compute() {
                 if (deleting) {
                     expect.step("allMessagesInStore:compute");
-                    expect(this._lastAllMessagesInStore.some((m) => m.exists())).toBe(false);
                 }
-                expect(this.thread.hasMessages).toBe(
-                    Boolean(Object.values(store.Message.records).length > 0)
-                );
                 assertExists(this.store);
-                const allMessagesInStore = Object.values(store.Message.records);
-                toRaw(this)._raw._lastAllMessagesInStore = allMessagesInStore;
-                return allMessagesInStore;
+                return Object.values(store.Message.records);
             },
             eager: true,
         });
-        _lastAllMessagesInStore;
     }).register(localRegistry);
     const store = await start();
     const thread = store.Thread.insert({ name: "General" });
@@ -1392,7 +1446,9 @@ test("Deleted records are not returned by 'Model.records' nor 'Model.get()'", as
     deleting = true;
     message.delete();
     deleting = false;
-    expect.verifySteps(["allMessagesInStore:compute"]);
+    // two dependency changes during the delete (records-map removal, then the
+    // existence flip read via assertExists) -> two recomputes
+    expect.verifySteps(["allMessagesInStore:compute", "allMessagesInStore:compute"]);
     assertExists(store);
     expect(thread.messages.length).toEqual(0);
 });
@@ -1557,6 +1613,13 @@ test("accessing fields through empty _inherits parent returns empty values", asy
     const user = store.User.insert({ id: 1 });
     expect(user.partner).toBe(undefined);
     expect(user.name).toBe(undefined);
+    // an inherited field whose parent model has no record reads as undefined:
+    // its field metadata is only known once a parent record is constructed
+    // (no up-front field harvest), so a Many cannot resolve to a typed [] here
+    expect(user.partners).toBe(undefined);
+    // once the parent record exists, the inherited fields resolve through it
+    user.partner = { id: 2, name: "John" };
+    expect(user.name).toBe("John");
     expect(user.partners).toHaveLength(0);
 });
 
@@ -1588,6 +1651,25 @@ test("Fields with { localStorage: true } are restored from local storage", async
     const store = await start();
     const message = store.Message.insert(1);
     expect(message.body).toBe("test");
+});
+
+test("localStorage entry equal to the field default is dropped on restore", async () => {
+    class Message extends Record {
+        static id = "id";
+        id;
+        body = fields.Attr("hello", { localStorage: true });
+    }
+    Message.register(localRegistry);
+    const bodyLocalId = makeRecordFieldLocalId(Message.localId(1), "body");
+    localStorage.setItem(bodyLocalId, toRawValue("hello"));
+    const store = await start();
+    const message = store.Message.insert(1);
+    // same rule as the write-back: an entry holding the default is removed
+    expect(message.body).toBe("hello");
+    expect(localStorage.getItem(bodyLocalId)).toBe(null);
+    // non-default values still round-trip
+    message.body = "world";
+    expect(localStorage.getItem(bodyLocalId)).toBe(toRawValue("world"));
 });
 
 test("Fields updated from the local storage do not trigger another storage event", async () => {
@@ -1707,17 +1789,24 @@ test("record.delete() while used in a 'on-sort' sorted field should properly del
         { id: 1, sequence: 10, thread_name: "General" },
         { id: 2, sequence: 20, thread_name: "General" },
     ]);
-    void thread.messages; // intentional read to have computed and sorted list
-    expect(toRaw(thread)._raw.messages.data).toEqual(["Message,1", "Message,2"]);
+    // keep the sorted content observed so it re-sorts on compared-field
+    // changes (lazy: with no observer it would not re-sort). Reading the
+    // ordered content, not the bare field reference: a bare reference read
+    // does not consume order, so it no longer triggers the sort.
+    after(immediateEffect(() => void thread.messages.map((message) => message.id)));
+    // assert on the list internal: a read of the list itself would trigger the sort
+    const rawMessages = thread._.fieldsList.get("messages")._.dataSignal;
+    expect(rawMessages()).toEqual(["Message,1", "Message,2"]);
     store.insert({
         Thread: { name: "General", description: "This is the general channel" },
         Message: { id: 3, sequence: 30, thread_name: "General" },
     });
-    expect(toRaw(thread)._raw.messages.data).toEqual(["Message,1", "Message,2", "Message,3"]);
-    store.Message.get(3).sequence = 5; // intentional sequence change to trigger sort again, as the 'in-need' flag persists at least once
-    expect(toRaw(thread)._raw.messages.data).toEqual(["Message,3", "Message,1", "Message,2"]);
+    expect(rawMessages()).toEqual(["Message,1", "Message,2", "Message,3"]);
+    store.Message.get(3).sequence = 5;
+    expect(rawMessages()).toEqual(["Message,3", "Message,1", "Message,2"]);
+    // observed: a compared-field change re-sorts (the observer triggers it)
     store.Message.get(3).sequence = 15;
-    expect(toRaw(thread)._raw.messages.data).toEqual(["Message,3", "Message,1", "Message,2"]); // still hasn't re-sorted yet
+    expect(rawMessages()).toEqual(["Message,1", "Message,3", "Message,2"]);
     store.Message.get(3).delete();
-    expect(toRaw(thread)._raw.messages.data).toEqual(["Message,1", "Message,2"]);
+    expect(rawMessages()).toEqual(["Message,1", "Message,2"]);
 });

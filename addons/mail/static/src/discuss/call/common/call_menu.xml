@@ -18,7 +18,7 @@
                             <i class="oi oi-chevron-down o-xxsmaller opacity-75"/>
                         </button>
                         <t t-set-slot="content">
-                            <ActionList actions="this.callActions.actions" dropdown="true"/>
+                            <ActionList actions="this.callActions.actionsComputed" dropdown="true"/>
                         </t>
                     </Dropdown>
                 </div>

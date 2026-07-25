@@ -19,7 +19,7 @@ export class SubChannelList extends Component {
         // bound once so `onClickSubChannel` is a stable (props.static) handler
         this.onClickSubChannel = this.onClickSubChannel.bind(this);
         this.props = props({
-            channel: types.instanceOf(this.store["discuss.channel"].Class),
+            channel: types.instanceOf(this.store["discuss.channel"]),
             close: types.function([types.instanceOf(MouseEvent)]).optional(),
         });
         this.search = useSearch({
