@@ -1,7 +1,13 @@
 import { useCrossDocumentListener } from "../../utils/hooks";
 import { session } from "@web/session";
 import { _t } from "@web/core/l10n/translation";
+<<<<<<< 77b0332598c00a114c16d880e3468921f8d90b5e
 import { Component, props, proxy, signal, t, useEffect } from "@odoo/owl";
+||||||| 4982be400a977dbef7e6874a8b6c31200e2d034c
+import { Component, props, proxy, t } from "@odoo/owl";
+=======
+import { Component, props, proxy, t, onMounted, onWillUnmount } from "@odoo/owl";
+>>>>>>> 254d310d046741283e7f19cac7e26631a34fb1f2
 import { useService } from "@web/core/utils/hooks";
 import { cleanZWChars, deduceURLfromText } from "./utils";
 import { CheckBox } from "@web/core/checkbox/checkbox";
@@ -47,6 +53,15 @@ export const linkPopoverProps = {
     publicAttachments: t.boolean().optional(),
     advancedAttributeOptions: t.array().optional(),
 };
+
+function useContentChange(el, callback) {
+    onMounted(() => {
+        el.addEventListener("keyup", callback);
+    });
+    onWillUnmount(() => {
+        el.removeEventListener("keyup", callback);
+    });
+}
 
 export class LinkPopover extends Component {
     static template = "html_editor.linkPopover";
@@ -136,6 +151,9 @@ export class LinkPopover extends Component {
             }
         };
         useCrossDocumentListener(this.props.document, "pointerdown", onPointerDown);
+        useContentChange(this.props.linkElement, () => {
+            this.state.urlTitle = this.props.linkElement.textContent;
+        });
     }
 
     toggleAdvancedOptions() {
@@ -361,9 +379,9 @@ export class LinkPopover extends Component {
             return;
         }
         if (this.isAttachmentUrl()) {
-            const { name, mimetype } = await this.props.getAttachmentMetadata(this.state.url);
+            const { mimetype } = await this.props.getAttachmentMetadata(this.state.url);
             this.resetPreview();
-            this.state.urlTitle = name;
+            this.state.urlTitle = this.props.linkElement.textContent;
             this.state.previewIcon = { type: "mimetype", value: mimetype };
             return;
         }
