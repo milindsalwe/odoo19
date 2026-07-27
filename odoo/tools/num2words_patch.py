@@ -708,3 +708,21 @@ def to_s(val):
         return unicode(val)
     except NameError:
         return str(val)
+
+
+SPANISH_APOCOPE_RE = re.compile(r'\b(veinti)?uno\b')
+
+
+def _spanish_apocope(text):
+    """Apocopate "uno"/"veintiuno" to "un"/"veintiún" before a masculine noun."""
+    return SPANISH_APOCOPE_RE.sub(lambda m: "veintiún" if m.group(1) else "un", text)
+
+
+def patch_spanish_cardinal(cls):
+    """Return a subclass of `cls` applying the Spanish apocope to cardinals."""
+    class Num2Word_ES_Fixed(cls):
+        def to_cardinal(self, value):
+            return _spanish_apocope(super().to_cardinal(value))
+
+    Num2Word_ES_Fixed.__name__ = cls.__name__ + '_Fixed'
+    return Num2Word_ES_Fixed
