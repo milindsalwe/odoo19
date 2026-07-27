@@ -759,7 +759,8 @@ class TestMessageLog(TestMessagePostCommon):
         with self.mock_mail_gateway():
             new_notes = test_records._message_log_with_view(
                 'test_mail.mail_template_simple_test',
-                render_values={'partner': self.user_employee.partner_id}
+                render_values={'partner': self.user_employee.partner_id},
+                partner_ids={rec.id: self.partner_admin.ids for rec in test_records},
             )
         for test_record, new_note in zip(test_records, new_notes):
             self.assertMailNotifications(
@@ -774,6 +775,7 @@ class TestMessageLog(TestMessagePostCommon):
                         'is_internal': True,
                         'model': test_record._name,
                         'notified_partner_ids': self.env['res.partner'],
+                        'partner_ids': self.partner_admin,  # using '_message_log', recipients are for log only - no notification
                         'reply_to': formataddr((self.partner_employee.name, f'{self.alias_catchall}@{self.alias_domain}')),
                         'res_id': test_record.id,
                     },
