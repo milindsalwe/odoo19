@@ -1,45 +1,40 @@
-import { Component, useEffect, proxy, signal } from "@odoo/owl";
-import { useForwardRefToParent } from "@web/core/utils/hooks";
+import { Component, proxy, signal, t, useEffect } from "@odoo/owl";
 import { useActionInfo } from "../utils";
 
 // Props given to the builder input components that are then passed to the
 // BuilderInputBase.
 export const textInputBasePassthroughProps = {
-    action: { type: String, optional: true },
-    placeholder: { type: String, optional: true },
-    title: { type: String, optional: true },
-    style: { type: String, optional: true },
-    tooltip: { type: String, optional: true },
-    classes: { type: String, optional: true },
-    inputClasses: { type: String, optional: true },
-    prefix: { type: String, optional: true },
-    prefixIcon: { type: String, optional: true },
-    selectTextOnFocus: { type: Boolean, optional: true },
+    placeholder: t.string().optional(),
+    title: t.string().optional(),
+    style: t.string().optional(),
+    tooltip: t.string().optional(),
+    classes: t.string().optional(),
+    inputClasses: t.string().optional(),
+    prefix: t.string().optional(),
+    prefixIcon: t.string().optional(),
+    selectTextOnFocus: t.boolean().optional(),
+
+    commit: t.function().optional(),
+    preview: t.or([t.function(), t.boolean()]).optional(),
+    onFocus: t.function().optional(),
+    onInput: t.function().optional(),
+    onChange: t.function().optional(),
+    onKeydown: t.function().optional(),
+    onBeforeInput: t.function().optional(),
+    value: t.or([t.string(), t.literal(null)]).optional(),
+
+    inputRef: t.signal(t.ref(HTMLInputElement)).optional(),
+    slots: t.object().optional(),
 };
 
-// Abstract Component
+/**
+ * @abstract
+ */
 export class BuilderInputBase extends Component {
-    static template = "";
-    static props = {
-        slots: { type: Object, optional: true },
-        inputRef: { type: Function, optional: true },
-        ...textInputBasePassthroughProps,
-        commit: { type: Function },
-        preview: { type: Function },
-        onFocus: { type: Function, optional: true },
-        onInput: { type: Function, optional: true },
-        onChange: { type: Function, optional: true },
-        onKeydown: { type: Function, optional: true },
-        onBeforeInput: { type: Function, optional: true },
-        value: { type: [String, { value: null }], optional: true },
-    };
-
-    inputRef = signal.ref();
-
     setup() {
         this.isEditing = false;
-        this.info = useActionInfo();
-        useForwardRefToParent(this.inputRef, "inputRef");
+        this.info = useActionInfo(this.props);
+        this.inputRef = this.props.inputRef || signal.ref(HTMLInputElement);
         this.state = proxy({ value: this.props.value });
         useEffect(() => {
             const value = this.props.value;
@@ -49,16 +44,20 @@ export class BuilderInputBase extends Component {
 
     onChange(ev) {
         this.isEditing = false;
-        const normalizedDisplayValue = this.props.commit(ev.target.value);
-        ev.target.value = normalizedDisplayValue;
-        this.state.value = normalizedDisplayValue;
+        if (this.props.commit) {
+            const normalizedDisplayValue = this.props.commit(ev.target.value);
+            ev.target.value = normalizedDisplayValue;
+            this.state.value = normalizedDisplayValue;
+        }
         this.props.onChange?.(ev);
     }
 
     onInput(ev) {
         this.isEditing = true;
         this.state.value = ev.target.value;
-        this.props.preview(ev.target.value);
+        if (typeof this.props.preview === "function") {
+            this.props.preview(ev.target.value);
+        }
         this.props.onInput?.(ev);
     }
 
