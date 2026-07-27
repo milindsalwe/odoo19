@@ -144,6 +144,11 @@ export class AlignPlugin extends Plugin {
                 if (textAlign !== modeForBlock) {
                     block.style.textAlign = modeForBlock;
                     isAlignmentUpdated = true;
+                    // If a class overrides the inline style (e.g. with !important),
+                    // apply !important so the selected alignment takes effect.
+                    if (mode && getComputedStyle(block).textAlign !== mode) {
+                        block.style.setProperty("text-align", mode, "important");
+                    }
                 }
                 visitedBlocks.add(block);
             }
