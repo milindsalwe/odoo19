@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 from dateutil import rrule
 from dateutil.relativedelta import relativedelta
-from math import ceil
+from math import ceil, floor
 from markupsafe import Markup
 
 from odoo import api, fields, models
@@ -1941,3 +1941,99 @@ class HrLeave(models.Model):
             ):
                 return days - 1
         return days
+
+    def _create_leaves_from_split(self, leave_split, use_worked_days=False):
+        self.ensure_one()
+        if len(leave_split) == 1:
+            # If the split results on one work entry type, change it if it differs from the original one
+            work_entry_type = leave_split[0][0]
+            if work_entry_type != self.work_entry_type_id:
+                self.work_entry_type_id = work_entry_type
+            return self
+
+        res = self.env['hr.leave']
+        current_leave = self
+        remaining_days = self.number_of_days if use_worked_days else self._get_calendar_days()
+        if use_worked_days:
+            domain = [('count_as', '=', 'absence'),
+                      ('company_id', 'in', self.env.companies.ids + self.env.context.get('allowed_company_ids', [])),
+                      '|', ('holiday_id', '=', False), ('holiday_id', '!=', self.id)]
+            work_time_per_day = self.employee_id.with_context(
+                compute_leaves=not self.work_entry_type_id.include_public_holidays_in_duration
+            )._list_work_time_per_day(self.date_from, self.date_to, domain=domain, calendar=self.resource_calendar_id)
+
+        for work_entry_type, nbr_days in leave_split:
+            full_days = floor(nbr_days)
+            half_days = nbr_days - full_days
+
+            remaining_days -= nbr_days
+
+            if use_worked_days:
+                new_request_date_to = current_leave._get_request_date_to(nbr_days, work_time_per_day, half_days)
+            else:
+                new_request_date_to = current_leave.request_date_from + relativedelta(days=full_days - 1)
+            if half_days:
+                new_request_date_to_period = current_leave.request_date_from_period
+            else:
+                new_request_date_to_period = 'am' if current_leave.request_date_from_period == 'pm' else 'pm'
+
+            if not use_worked_days and (half_days or current_leave.request_date_from_period == 'pm'):
+                new_request_date_to += relativedelta(days=1)
+
+            old_request_date_to = current_leave.request_date_to
+            old_request_date_to_period = current_leave.request_date_to_period
+
+            current_leave.request_date_to = new_request_date_to
+            current_leave.request_date_to_period = new_request_date_to_period
+            current_leave.work_entry_type_id = work_entry_type
+
+            new_leave_request_date_from = new_request_date_to + relativedelta(days=1)
+            new_leave_request_date_from_period = 'am'
+            if new_request_date_to_period == 'am':
+                new_leave_request_date_from_period = 'pm'
+                new_leave_request_date_from -= relativedelta(days=1)
+
+            if remaining_days:
+                new_leave = current_leave.with_context({'skip_copy_check': True, 'leave_fast_create': True}).copy(
+                    default={
+                        'request_date_from': new_leave_request_date_from,
+                        'request_date_from_period': new_leave_request_date_from_period,
+                        'request_date_to': old_request_date_to,  # Will be recomputed at next iteration
+                        'request_date_to_period': old_request_date_to_period,  # Will be recomputed at next iteration
+                        'request_duration': False,
+                        **current_leave._get_extra_default_leave_values_for_split(),
+                    }
+                )
+                res += current_leave
+                current_leave = new_leave
+            else:
+                res += current_leave
+        return res
+
+    def _get_extra_default_leave_values_for_split(self):
+        return {}
+
+    def _get_request_date_to(self, number_of_days, work_time_per_day, use_half_days):
+        self.ensure_one()
+        for day, duration in work_time_per_day[self.employee_id.id]:
+            if day < self.request_date_from:
+                continue
+            number_of_days -= 0.5 if use_half_days and duration <= self.resource_calendar_id.hours_per_day * 3 / 4 else 1
+            if number_of_days <= 0:
+                return day
+        return False
+
+    def _get_work_entry_type_change_warning(self, leave_split):
+        self.ensure_one()
+        if len(leave_split) > 1:
+            lines = []
+            for work_entry_type, nbr_days in leave_split:
+                days_display = nbr_days if nbr_days != int(nbr_days) else int(nbr_days)
+                lines.append(self.env._("- %(code)s - %(name)s: %(nbr_days)s days", code=work_entry_type.code, name=work_entry_type.name, nbr_days=days_display))
+            return self.env._("This time off will be split into:\n") + "\n".join(lines)
+        if len(leave_split) == 1 and leave_split[0][0] != self.work_entry_type_id:
+            work_entry_type = leave_split[0][0]
+            return self.env._(
+                "This time off will be entirely replaced with %(code)s - %(name)s", code=work_entry_type.code, name=work_entry_type.name
+            )
+        return ""
