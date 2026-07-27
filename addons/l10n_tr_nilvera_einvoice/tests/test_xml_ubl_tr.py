@@ -209,3 +209,43 @@ class TestUBLTR(TestUBLTRCommon):
 
         self.assertEqual(product_line.discount, 12.0)
         self.assertFalse(global_discount_line, "Nilvera moves should not have any global discount line")
+
+    def test_xml_invoice_earchive_ecommerce_sale_without_transfer(self):
+        if self.env['ir.module.module']._get('website_sale').state != 'installed':
+            self.skipTest("E-commerce modules are not installed. Skipping e-commerce sale without transfer test.")
+
+        with freeze_time('2025-03-05'):
+            payment_method = self.env.ref('payment_custom.payment_method_wire_transfer')
+            provider = self.env.ref('payment.payment_provider_transfer')
+            website = self.env['website'].create({
+                'name': 'Test Website',
+                'domain': 'testwebsite.com',
+            })
+            invoice = self._generate_invoice(
+                partner_id=self.earchive_partner,
+                website_id=website.id,
+                l10n_tr_gib_invoice_type='SATIS',
+                l10n_tr_sales_type='website',
+                invoice_line_data={
+                    'product_id': self.service_product.id,
+                    'price_unit': 150.0,
+                    'quantity': 1,
+                    'tax_ids': [Command.set(self.tax_20.ids)],
+                }
+            )
+            transaction = self.env['payment.transaction'].create({
+                'provider_id': provider.id,
+                'payment_method_id': payment_method.id,
+                'invoice_ids': [Command.set(invoice.ids)],
+                'amount': invoice.amount_total,
+                'currency_id': invoice.currency_id.id,
+                'partner_id': self.earchive_partner.id,
+                'state': 'done',
+            })
+            invoice.transaction_ids = [Command.set(transaction.ids)]
+            generated_xml = self.env['account.edi.xml.ubl.tr']._export_invoice(invoice)[0]
+
+        with file_open('l10n_tr_nilvera_einvoice/tests/expected_xmls/invoice_earchive_ecommerce_sale_without_transfer.xml', 'rb') as expected_xml_file:
+            expected_xml = expected_xml_file.read()
+
+        self.assertXmlTreeEqual(self.get_xml_tree_from_string(generated_xml), self.get_xml_tree_from_string(expected_xml))
