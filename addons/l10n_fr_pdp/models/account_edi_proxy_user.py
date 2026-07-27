@@ -114,7 +114,8 @@ class AccountEdiProxyClientUser(models.Model):
         urls = super()._get_proxy_urls()
         urls['pdp'] = {
             'prod': 'https://pdp.api.odoo.com',
-            'test': 'https://pdp.test.odoo.com',
+            # TODO: local patch to test
+            'test': 'http://iap:8000',
             'demo': 'demo',
         }
         return urls
@@ -170,6 +171,7 @@ class AccountEdiProxyClientUser(models.Model):
                     'peppol_identifier': peppol_identifier,
                     'public_key': private_key_sudo._get_public_key_bytes(encoding='pem').decode(),
                     'auth_url_hash': company.pdp_authentication_uuid,
+                    'mobility_registration': True,
                 })
             except AccountEdiProxyError as e:
                 raise UserError(e.message)
