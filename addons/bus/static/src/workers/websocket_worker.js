@@ -410,6 +410,8 @@ export class WebsocketWorker {
                 continue;
             }
             this.seenNotificationIds.add(message.id);
+            // The server sends the notification content as a JSON string.
+            message.message = JSON.parse(message.message);
             newNotifications.push(message);
             this.lastNotificationId = Math.max(this.lastNotificationId, message.id);
         }
