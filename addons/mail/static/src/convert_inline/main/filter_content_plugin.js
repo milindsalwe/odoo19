@@ -128,6 +128,7 @@ export class FilterContentPlugin extends Plugin {
     provideStyleRules(rules) {
         this.genericMiscStyleRules(rules);
         this.genericTextAndFontStyleRules(rules);
+        this.genericBackgroundStyleRules(rules);
         this.genericLayoutStyleRules(rules);
         this.genericTableStyleRules(rules);
     }
@@ -174,6 +175,12 @@ export class FilterContentPlugin extends Plugin {
         rules.allow("word-spacing");
         rules.allow("white-space");
         rules.allow("color");
+    }
+
+    genericBackgroundStyleRules(rules) {
+        // TODO EGGMAIL: maybe not restrictive enough
+        rules.allow("background");
+        rules.allow("background-color");
     }
 
     genericLayoutStyleRules(rules) {
