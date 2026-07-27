@@ -19,7 +19,6 @@ class TestLotValuation(TestStockValuationCommon):
             'categ_id': cls.category_avco.id,
             'lot_valuated': True,
             'tracking': 'lot',
-            'standard_price': 10,
         })
         cls.lot1, cls.lot2, cls.lot3 = cls.env['stock.lot'].create([
             {'name': 'lot1', 'product_id': cls.product.id},
@@ -106,7 +105,6 @@ class TestLotValuation(TestStockValuationCommon):
         """ Disabling lot valuation: product valuation unchanged, lot values go to 0.
             product valuation is standard """
         self.product.product_tmpl_id.categ_id.property_cost_method = 'standard'
-        self.product.product_tmpl_id.standard_price = 10
 
         self._make_in_move(self.product, 10, 5, lot_ids=[self.lot1, self.lot2])
         self._make_in_move(self.product, 10, 7, lot_ids=[self.lot3])
@@ -135,7 +133,6 @@ class TestLotValuation(TestStockValuationCommon):
         """ Enabling lot valuation should compute lot values from existing stock.
             product valuation is standard """
         self.product.product_tmpl_id.categ_id.property_cost_method = 'standard'
-        self.product.product_tmpl_id.standard_price = 10
 
         self.product.lot_valuated = False
 
@@ -250,7 +247,6 @@ class TestLotValuation(TestStockValuationCommon):
 
     def test_inventory_adjustment_existing_lot(self):
         """ If a lot exist, inventory takes its cost, if not, takes standard price """
-        self.product.product_tmpl_id.standard_price = 10
         shelf1 = self.env['stock.location'].create({
             'name': 'Shelf 1',
             'usage': 'internal',

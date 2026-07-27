@@ -15,74 +15,56 @@ class TestAccountMove(TestStockValuationCommon):
         self._use_multi_currencies([('2017-01-01', 2.0)])
         rate = self.other_currency.rate_ids.rate
 
-        move_form = Form(self.env["account.move"].with_context(default_move_type="out_invoice"))
-        move_form.partner_id = self.partner
-        move_form.currency_id = self.other_currency
-        with move_form.invoice_line_ids.new() as line_form:
-            line_form.product_id = product
-            line_form.tax_ids.clear()
-        invoice = move_form.save()
+        invoice = self._create_invoice(product=product, price_unit=40, post=False, currency_id=self.other_currency.id)
 
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_total)
-        self.assertEqual(len(invoice.mapped("line_ids")), 2)
-        self.assertEqual(len(invoice.mapped("line_ids.currency_id")), 1)
+        self.assertEqual(len(invoice.line_ids), 2)
+        self.assertEqual(len(invoice.line_ids.currency_id), 1)
 
         invoice._post()
 
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_total)
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_residual)
-        self.assertEqual(len(invoice.mapped("line_ids")), 4)
-        self.assertEqual(len(invoice.mapped("line_ids").filtered(lambda l: l.display_type == 'cogs')), 2)
-        self.assertEqual(len(invoice.mapped("line_ids.currency_id")), 2)
+        self.assertEqual(len(invoice.line_ids), 4)
+        self.assertEqual(len(invoice.line_ids.filtered(lambda l: l.display_type == 'cogs')), 2)
+        self.assertEqual(len(invoice.line_ids.currency_id), 2)
 
     def test_fifo_perpetual_01_mc_01(self):
         product = self.product_fifo_auto
         self._use_multi_currencies([('2017-01-01', 2.0)])
         rate = self.other_currency.rate_ids.rate
 
-        move_form = Form(self.env["account.move"].with_context(default_move_type="out_invoice"))
-        move_form.partner_id = self.partner
-        move_form.currency_id = self.other_currency
-        with move_form.invoice_line_ids.new() as line_form:
-            line_form.product_id = product
-            line_form.tax_ids.clear()
-        invoice = move_form.save()
+        invoice = self._create_invoice(product=product, price_unit=40, post=False, currency_id=self.other_currency.id)
 
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_total)
-        self.assertEqual(len(invoice.mapped("line_ids")), 2)
-        self.assertEqual(len(invoice.mapped("line_ids.currency_id")), 1)
+        self.assertEqual(len(invoice.line_ids), 2)
+        self.assertEqual(len(invoice.line_ids.currency_id), 1)
 
         invoice._post()
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_total)
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_residual)
-        self.assertEqual(len(invoice.mapped("line_ids")), 4)
-        self.assertEqual(len(invoice.mapped("line_ids").filtered(lambda l: l.display_type == 'cogs')), 2)
-        self.assertEqual(len(invoice.mapped("line_ids.currency_id")), 2)
+        self.assertEqual(len(invoice.line_ids), 4)
+        self.assertEqual(len(invoice.line_ids.filtered(lambda l: l.display_type == 'cogs')), 2)
+        self.assertEqual(len(invoice.line_ids.currency_id), 2)
 
     def test_average_perpetual_01_mc_01(self):
         product = self.product_avco_auto
         self._use_multi_currencies([('2017-01-01', 2.0)])
         rate = self.other_currency.rate_ids.rate
 
-        move_form = Form(self.env["account.move"].with_context(default_move_type="out_invoice"))
-        move_form.partner_id = self.partner
-        move_form.currency_id = self.other_currency
-        with move_form.invoice_line_ids.new() as line_form:
-            line_form.product_id = product
-            line_form.tax_ids.clear()
-        invoice = move_form.save()
+        invoice = self._create_invoice(product=product, price_unit=40, post=False, currency_id=self.other_currency.id)
 
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_total)
-        self.assertEqual(len(invoice.mapped("line_ids")), 2)
-        self.assertEqual(len(invoice.mapped("line_ids.currency_id")), 1)
+        self.assertEqual(len(invoice.line_ids), 2)
+        self.assertEqual(len(invoice.line_ids.currency_id), 1)
 
         invoice._post()
 
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_total)
         self.assertAlmostEqual(product.lst_price * rate, invoice.amount_residual)
-        self.assertEqual(len(invoice.mapped("line_ids")), 4)
-        self.assertEqual(len(invoice.mapped("line_ids").filtered(lambda l: l.display_type == 'cogs')), 2)
-        self.assertEqual(len(invoice.mapped("line_ids.currency_id")), 2)
+        self.assertEqual(len(invoice.line_ids), 4)
+        self.assertEqual(len(invoice.line_ids.filtered(lambda l: l.display_type == 'cogs')), 2)
+        self.assertEqual(len(invoice.line_ids.currency_id), 2)
 
     def test_storno_accounting(self):
         """Storno accounting uses negative numbers on debit/credit to cancel other moves.
@@ -94,16 +76,7 @@ class TestAccountMove(TestStockValuationCommon):
         self.env.company.account_storno = True
         self.env.company.anglo_saxon_accounting = True
 
-        move = self.env['account.move'].create({
-            'move_type': 'out_refund',
-            'invoice_date': fields.Date.from_string('2019-01-01'),
-            'partner_id': self.partner.id,
-            'currency_id': self.other_currency.id,
-            'invoice_line_ids': [
-                (0, None, {'product_id': product.id}),
-            ]
-        })
-        move.action_post()
+        move = self._create_credit_note(product=product, currency_id=self.other_currency.id, invoice_date=fields.Date.from_string('2019-01-01'))
 
         stock_output_line = move.line_ids.filtered(lambda l: l.account_id == self.account_stock_valuation)
         self.assertEqual(stock_output_line.debit, 0)
@@ -116,15 +89,8 @@ class TestAccountMove(TestStockValuationCommon):
     def test_standard_manual_tax_edit(self):
         ''' Test manually editing tax amount, cogs creation should not reset tax amount '''
         product = self.product_standard_auto
-        product.lst_price = 100
-        move_form = Form(self.env["account.move"].with_context(default_move_type="out_invoice"))
-        move_form.partner_id = self.partner
-        self.company.income_account_id.write({
-            'tax_ids': [(6, 0, [self.env.company.account_sale_tax_id.id])]
-        })
-        with move_form.invoice_line_ids.new() as line_form:
-            line_form.product_id = product
-        invoice = move_form.save()
+
+        invoice = self._create_invoice(product=product, price_unit=100, post=False, tax_ids=[Command.set(self.env.company.account_sale_tax_id.ids)])
 
         self.assertEqual(invoice.amount_total, 115)
         self.assertEqual(invoice.amount_untaxed, 100)
@@ -135,14 +101,14 @@ class TestAccountMove(TestStockValuationCommon):
         tax_totals['subtotals'][0]['tax_groups'][0]['tax_amount_currency'] = 14.0
         invoice.tax_totals = tax_totals
 
-        self.assertEqual(len(invoice.mapped("line_ids")), 3)
+        self.assertEqual(len(invoice.line_ids), 3)
         self.assertEqual(invoice.amount_total, 114)
         self.assertEqual(invoice.amount_untaxed, 100)
         self.assertEqual(invoice.amount_tax, 14)
 
         invoice._post()
 
-        self.assertEqual(len(invoice.mapped("line_ids")), 5)
+        self.assertEqual(len(invoice.line_ids), 5)
         self.assertEqual(invoice.amount_total, 114)
         self.assertEqual(invoice.amount_untaxed, 100)
         self.assertEqual(invoice.amount_tax, 14)
@@ -187,20 +153,7 @@ class TestAccountMove(TestStockValuationCommon):
             'company_id': False,
         })
 
-        move = self.env['account.move'].create({
-            'move_type': 'out_refund',
-            'invoice_date': fields.Date.from_string('2019-01-01'),
-            'partner_id': self.partner.id,
-            'invoice_line_ids': [
-                Command.create({
-                    'product_id': product.id,
-                    'analytic_distribution': {
-                        analytic_account.id: 100,
-                    },
-                }),
-            ]
-        })
-        move.action_post()
+        move = self._create_credit_note(product=product, invoice_date=fields.Date.from_string('2019-01-01'), analytic_distribution={analytic_account.id: 100})
 
         cogs_lines = move.line_ids.filtered(lambda l: l.display_type == 'cogs')
         self.assertRecordValues(cogs_lines.sorted('balance'), [
@@ -237,21 +190,7 @@ class TestAccountMove(TestStockValuationCommon):
         })
         self.stock_location.valuation_account_id = cost_of_production.id
 
-        receipt = self.env['stock.picking'].create([
-            {
-                'location_id': self.supplier_location.id,
-                'location_dest_id': self.stock_location.id,
-                'picking_type_id': self.picking_type_in.id,
-                'partner_id': self.partner.id,
-                'move_ids': [Command.create({
-                    'product_id': product.id,
-                    'location_id': self.supplier_location.id,
-                    'location_dest_id': self.stock_location.id,
-                    'product_uom_qty': 1.0,
-                })],
-            },
-        ])
-        receipt.button_validate()
+        self._make_in_move(product=product, quantity=1, create_picking=True, company=self.company, partner_id=self.partner.id)
 
         aml = self.env['account.move.line'].search([('product_id', '=', product.id)], order='debit')
         self.assertRecordValues(aml, [
@@ -272,17 +211,7 @@ class TestAccountMove(TestStockValuationCommon):
         self.category_standard_auto.with_company(branch.id).property_valuation = "real_time"
         self.category_standard_auto.with_company(branch.id).property_stock_valuation_account_id = test_account
 
-        bill = self.env['account.move'].with_company(branch.id).with_context(default_move_type='in_invoice').create({
-            'partner_id': self.partner.id,
-            'invoice_date': fields.Date.today(),
-            'company_id': branch.id,
-            'invoice_line_ids': [
-                Command.create({
-                    'product_id': product.id,
-                    'price_unit': 100,
-                }),
-            ],
-        })
+        bill = self._create_bill(product=product, post=False, company_id=branch.id)
         self.assertEqual(bill.invoice_line_ids.account_id, test_account)
 
     def test_apply_inventory_adjustment_on_multiple_quants_simultaneously(self):
@@ -382,17 +311,7 @@ class TestAccountMove(TestStockValuationCommon):
         The 'name' field is optional on account.move.line and should be
         handled safely when generating accounting entries.
         """
-        move = self.env['account.move'].create({
-            'move_type': 'out_invoice',
-            'partner_id': self.partner.id,
-            'invoice_line_ids': [
-                Command.create({
-                    'product_id': self.product_standard.id,
-                    'name': False,
-                }),
-            ],
-        })
-        move.action_post()
+        move = self._create_invoice(product=self.product_standard)
         # name should remain falsy on the invoice line
         self.assertFalse(move.invoice_line_ids.name)
         # ensure the invoice is posted successfully

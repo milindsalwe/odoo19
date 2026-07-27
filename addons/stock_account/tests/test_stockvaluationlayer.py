@@ -1,8 +1,6 @@
 """ Implementation of "INVENTORY VALUATION TESTS" spreadsheet. """
 
-from odoo.addons.account.tests.common import AccountTestInvoicingCommon
 from odoo.addons.stock_account.tests.common import TestStockValuationCommon
-from odoo.exceptions import ValidationError
 from odoo.tests import Form, tagged
 from odoo import Command
 
@@ -43,14 +41,7 @@ class TestStockValuationStandard(TestStockValuationCommon):
         move1 = self._make_in_move(self.product, 10)
         self._make_in_move(self.product, 10)
         self._make_out_move(self.product, 15)
-        self.env['stock.move.line'].create({
-            'move_id': move1.id,
-            'product_id': move1.product_id.id,
-            'quantity': 5,
-            'product_uom_id': move1.product_uom.id,
-            'location_id': move1.location_id.id,
-            'location_dest_id': move1.location_dest_id.id,
-        })
+        self._add_move_line(move1, quantity=5)
 
         self.assertEqual(self.product.total_value, 100)
         self.assertEqual(self.product.qty_available, 10)
@@ -86,14 +77,7 @@ class TestStockValuationStandard(TestStockValuationCommon):
     def test_negative_1(self):
         move1 = self._make_in_move(self.product, 10)
         self._make_out_move(self.product, 15)
-        self.env['stock.move.line'].create({
-            'move_id': move1.id,
-            'product_id': move1.product_id.id,
-            'quantity': 10,
-            'product_uom_id': move1.product_uom.id,
-            'location_id': move1.location_id.id,
-            'location_dest_id': move1.location_dest_id.id,
-        })
+        self._add_move_line(move1, quantity=10)
 
         self.assertEqual(self.product.total_value, 50)
         self.assertEqual(self.product.qty_available, 5)
@@ -881,7 +865,7 @@ class TestStockValuationChangeValuation(TestStockValuationCommon):
         self.assertEqual(self.product.total_value, 100)
         self.assertEqual(self.product.qty_available, 10)
 
-        account_move_line = self.env['account.move'].browse(self.env.company.action_close_stock_valuation()['res_id']).line_ids
+        account_move_line = self._close().line_ids
         self.assertEqual(len(account_move_line), 2)
 
     def test_standard_auto_to_manual_1(self):
@@ -898,7 +882,7 @@ class TestStockValuationChangeValuation(TestStockValuationCommon):
         self.assertEqual(self.product.qty_available, 10)
 
         # An accounting entry should only be created for the emptying now that the category is manual.
-        account_move_line = self.env['account.move'].browse(self.env.company.action_close_stock_valuation()['res_id']).line_ids
+        account_move_line = self._close().line_ids
         self.assertEqual(len(account_move_line), 2)
 
     def test_standard_auto_to_manual_2(self):
@@ -914,8 +898,8 @@ class TestStockValuationChangeValuation(TestStockValuationCommon):
         self.assertEqual(self.product.total_value, 100)
         self.assertEqual(self.product.qty_available, 10)
 
-        # account_move_line = self.env['account.move'].browse(self.env.company.action_close_stock_valuation()['res_id']).line_ids
-        # self.assertEqual(len(account_move_line), 2)
+        account_move_line = self._close().line_ids
+        self.assertEqual(len(account_move_line), 2)
 
     def test_return_delivery_fifo(self):
         self.product = self.product_fifo
@@ -948,15 +932,7 @@ class TestAngloSaxonAccounting(TestStockValuationCommon):
         self._make_in_move(self.product, 2, unit_cost=20)
         # self.assertEqual(self.product.standard_price, 15)
 
-        refund_wizard = self.env['account.move.reversal'].with_context(active_model="account.move", active_ids=invoice.ids).create({
-            'journal_id': invoice.journal_id.id,
-        })
-        action = refund_wizard.refund_moves()
-        reverse_invoice = self.env['account.move'].browse(action['res_id'])
-        with Form(reverse_invoice) as reverse_invoice_form:
-            with reverse_invoice_form.invoice_line_ids.edit(0) as line:
-                line.quantity = 1
-        reverse_invoice.action_post()
+        reverse_invoice = self._refund(move_to_refund=invoice, quantity=1)
 
         anglo_lines = reverse_invoice.line_ids.filtered(lambda l: l.display_type == 'cogs')
         self.assertEqual(len(anglo_lines), 2)
