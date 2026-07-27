@@ -104,8 +104,8 @@ function querySelectorAll(targets, selector) {
     return [...elements];
 }
 
-export function useBuilderComponent() {
-    const comp = useComponent();
+export function useBuilderComponent(item) {
+    const comp = item || useComponent();
     const newEnv = {};
     const oldEnv = useEnv();
     let editingElements;
@@ -145,8 +145,11 @@ export function useBuilderComponent() {
             builder: localization.direction,
         };
     }
-
-    useSubEnv(newEnv);
+    if (item) {
+        comp.env = { ...item.env, ...newEnv };
+    } else {
+        useSubEnv(newEnv);
+    }
 }
 export function useDependencyDefinition(id, item, { onReady } = {}) {
     const comp = useComponent();
@@ -559,8 +562,7 @@ export function useReloadAction(getAllActions) {
     return { reload };
 }
 
-export function useHasPreview(getAllActions) {
-    const comp = useComponent();
+export function useHasPreview(getAllActions, comp = useComponent()) {
     const getAction = comp.env.editor.shared.builderActions.getAction;
 
     let hasPreview = true;
@@ -580,7 +582,7 @@ export function useHasPreview(getAllActions) {
     );
 }
 
-function useWithLoadingEffect(getAllActions) {
+export function useWithLoadingEffect(getAllActions) {
     const env = useEnv();
     const getAction = env.editor.shared.builderActions.getAction;
     let withLoadingEffect = true;
@@ -596,7 +598,7 @@ function useWithLoadingEffect(getAllActions) {
     return withLoadingEffect;
 }
 
-function useCanTimeout(getAllActions) {
+export function useCanTimeout(getAllActions) {
     const env = useEnv();
     const getAction = env.editor.shared.builderActions.getAction;
     let canTimeout = true;
@@ -621,9 +623,8 @@ export function revertPreview(editor) {
     return editor.shared.operation.next();
 }
 
-export function useClickableBuilderComponent() {
+export function useClickableBuilderComponent(comp = useComponent()) {
     useBuilderComponent();
-    const comp = useComponent();
     const { getAllActions, callOperation, isApplied } = getAllActionsAndOperations(comp);
     const getAction = comp.env.editor.shared.builderActions.getAction;
 
@@ -634,7 +635,7 @@ export function useClickableBuilderComponent() {
     const inheritedActionIds =
         comp.props.inheritedActions || comp.env.weContext.inheritedActions || [];
 
-    const hasPreview = useHasPreview(getAllActions);
+    const hasPreview = useHasPreview(getAllActions, comp);
     const operationWithReload = useOperationWithReload(callApply, reload);
 
     const withLoadingEffect = useWithLoadingEffect(getAllActions);
