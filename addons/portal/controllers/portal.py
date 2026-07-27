@@ -366,14 +366,15 @@ class CustomerPortal(Controller):
         """
         current_partner = request.env['res.partner']._get_current_partner(**kwargs)
         commercial_partner = current_partner.commercial_partner_id  # handling commercial fields
+        has_confirm_documents = current_partner and current_partner._has_confirm_documents()
 
         if partner_sudo:
             # Existing address, use the values defined on the address
             state_id = partner_sudo.state_id.id
             country_sudo = partner_sudo.country_id
             is_main_address = partner_sudo == current_partner
-            can_edit_commercial_fields = (
-                is_main_address and current_partner._can_edit_commercial_fields()
+            is_individual_contact = (
+                is_main_address and current_partner._is_individual_contact()
             )
         else:
             # New address, take default values from current partner
@@ -383,28 +384,23 @@ class CustomerPortal(Controller):
             # Commercial fields can only be updated on main customer address, so they can only be
             # updated on new addresses if it's gonna be the customer main address
             is_main_address = not current_partner
-            can_edit_commercial_fields = not current_partner
+            is_individual_contact = not current_partner
 
         commercial_fields_warning = commercial_address_update_url = vat_warning = ""
-        if not can_edit_commercial_fields:
-            if not is_main_address:
-                commercial_fields_warning = self.env._(
-                    "The company name and VAT number can only be updated on your main account."
-                )
-                commercial_address_update_url = "/my/account?redirect=/my/addresses"
-            elif (
-                current_partner != commercial_partner
-                and commercial_partner.is_company
-                and commercial_partner.user_ids
-            ):
-                commercial_fields_warning = self.env._(
-                    "The company billing details can only be updated on the company account."
-                )
-            elif not current_partner.vat:
-                vat_warning = self.env._(
-                    "Updating VAT number is not allowed once document(s) have been issued for your"
-                    " account. Please contact us directly for this operation."
-                )
+        if not is_main_address:
+            commercial_fields_warning = self.env._(
+                "The company name and VAT number can only be updated on your main account."
+            )
+            commercial_address_update_url = "/my/account?redirect=/my/addresses"
+        elif not is_individual_contact:
+            commercial_fields_warning = self.env._(
+                "The company billing details can only be updated on the company account."
+            )
+        elif current_partner.vat and has_confirm_documents:
+            vat_warning = self.env._(
+                "Updating VAT number is not allowed once document(s) have been issued for your"
+                " account. Please contact us directly for this operation."
+            )
 
         address_fields = (country_sudo and country_sudo.get_address_fields()) or ['city', 'zip']
 
@@ -412,10 +408,10 @@ class CustomerPortal(Controller):
             'partner_sudo': partner_sudo,  # If set, customer is editing an existing address
             'partner_id': partner_sudo.id,
             'current_partner': current_partner,
-            'commercial_partner': current_partner.commercial_partner_id,
+            "commercial_partner": commercial_partner,
             'is_main_address': is_main_address,
             'address_type': address_type,
-            'can_edit_commercial_fields': can_edit_commercial_fields,
+            'can_edit_commercial_fields': not has_confirm_documents and is_individual_contact,
             'commercial_address_update_url': commercial_address_update_url,
             'commercial_fields_warning': commercial_fields_warning,
             'can_edit_country': not partner_sudo.country_id or partner_sudo._can_edit_country(),
