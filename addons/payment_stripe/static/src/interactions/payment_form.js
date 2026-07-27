@@ -80,7 +80,24 @@ patch(PaymentForm.prototype, {
             elementsOptions.mode = 'setup';
             elementsOptions.setupFutureUsage = 'off_session';
         }
-        this.stripeElements[paymentOptionId] = this.stripeJS.elements(elementsOptions);
+        if (paymentMethodCode === 'acss_direct_debit') {
+            const { client_secret } = await rpc(
+                '/payment/stripe/client_secret',
+                {
+                    provider_id: providerId,
+                },
+            );
+            if (!client_secret) {
+                throw new Error(_t("Failed to initialize ACSS Direct Debit."));
+            }
+            this.stripeElements[paymentOptionId] = this.stripeJS.elements({
+                appearance: elementsOptions.appearance,
+                clientSecret: client_secret,
+            });
+        } else {
+            this.stripeElements[paymentOptionId] =
+                this.stripeJS.elements(elementsOptions);
+        }
 
         // Instantiate the payment element.
         const paymentElementOptions = {
