@@ -14,6 +14,7 @@ class StockPutInPack(models.TransientModel):
     package_type_sequence_id = fields.Many2one(related="package_type_id.sequence_id")
     result_package_id = fields.Many2one('stock.package', 'Package')
     origin_package_ids = fields.Many2many('stock.package', compute='_compute_origin_package_ids')
+    shipping_weight = fields.Float('Shipping Weight', compute='_compute_shipping_weight', store=True, readonly=False)
 
     def _compute_origin_package_ids(self):
         for wizard in self:
@@ -21,6 +22,36 @@ class StockPutInPack(models.TransientModel):
             if wizard.move_line_ids:
                 packages |= wizard.move_line_ids.result_package_id
             wizard.origin_package_ids = packages.parent_package_id
+
+    @api.depends('package_type_id', 'result_package_id')
+    def _compute_shipping_weight(self):
+        for wizard in self:
+            total_weight = wizard.package_type_id.base_weight if not wizard.result_package_id else 0
+            total_weight += sum(ml.quantity_product_uom * ml.product_id.weight for ml in self.move_line_ids)
+            packages = wizard.result_package_id | wizard.package_ids._origin
+            picking_ids = self.env.context.get('picking_ids') or self.env.context.get('active_ids')
+            packages_weight = packages._get_weight(picking_ids, include_quants=True)
+            total_weight += sum(packages_weight.get(package) for package in packages)
+
+            wizard.shipping_weight = total_weight
+
+    @api.onchange("package_type_id", "result_package_id", "shipping_weight")
+    def _onchange_package_weight(self):
+        package_type = self.package_type_id or self.result_package_id.package_type_id
+        if package_type.max_weight:
+            max_weight = package_type.max_weight + package_type.base_weight
+            weight = self._get_weight_to_check()
+            if max_weight and weight > max_weight:
+                if self.package_type_id:
+                    message = self.env._("The weight of your package is higher than the maximum weight authorized for this package type. Please choose another package type.")
+                else:
+                    message = self.env._("The weight of your package is higher than the maximum weight authorized for its package type. Please choose another package.")
+                return {
+                    'warning': {
+                        'title': self.env._("Package Too Heavy!"),
+                        'message': message,
+                    }
+                }
 
     @api.onchange('package_type_id')
     def _onchange_package_type_id(self):
