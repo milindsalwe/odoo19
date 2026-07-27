@@ -1201,6 +1201,11 @@ patch(PosOrder.prototype, {
         }
 
         const discountFactor = discountable ? Math.min(1, maxDiscount / discountable) : 1;
+        // Round like `get_unit_price()`: the UI taxes the rounded price unit,
+        // but the raw value is what gets stored and re-taxed by the server.
+        const priceDigits = this.models["decimal.precision"].find(
+            (dp) => dp.name === "Product Price"
+        ).digits;
         const result = Object.entries(discountablePerTax).reduce((lst, entry) => {
             // Ignore 0 price lines
             if (!entry[1]) {
@@ -1211,7 +1216,16 @@ patch(PosOrder.prototype, {
 
             lst.push({
                 product_id: discountProduct,
+<<<<<<< 69ea87bfdab4738ff20942b81265558373ad3816:addons/pos_loyalty/static/src/app/models/pos_order.js
                 price_unit: -(Math.min(this.getTotalWithTax(), entry[1]) * discountFactor),
+||||||| 3ba323605221b1fe3e84dc0190f24b62e37ada90:addons/pos_loyalty/static/src/overrides/models/pos_order.js
+                price_unit: -(Math.min(this.get_total_with_tax(), entry[1]) * discountFactor),
+=======
+                price_unit: -roundDecimals(
+                    Math.min(this.get_total_with_tax(), entry[1]) * discountFactor,
+                    priceDigits
+                ),
+>>>>>>> eabd8fb01e20c468593a1d350d8902f4e8781b58:addons/pos_loyalty/static/src/overrides/models/pos_order.js
                 qty: 1,
                 reward_id: reward,
                 is_reward_line: true,
