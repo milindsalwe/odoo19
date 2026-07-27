@@ -171,6 +171,13 @@ registerWebsitePreviewTour(
             trigger: ".modal-footer .btn-primary",
             run: "click",
         },
+        {
+            trigger: "body:not(:has(.modal))",
+        },
+        {
+            content: "Wait for the menu item to be added to the navbar after save",
+            trigger: `:iframe .top_menu li:first:contains("The Sea Hotel")`,
+        },
         ...clickOnSave(),
         {
             content: "Click on the 'The Sea Hotel' link.",
