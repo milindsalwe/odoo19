@@ -116,8 +116,9 @@ class PaymentTransaction(models.Model):
         :rtype: str
         """
         self.ensure_one()
-        provider_sudo = self.provider_id.sudo()
-        if provider_sudo.qr_code and (bank_account := provider_sudo._get_custom_bank_account()):
+        provider = self.provider_id
+        if provider.qr_code and (bank_account := provider._get_custom_bank_account()):
             return bank_account.build_qr_code_base64(
                 self.amount, self._get_communication(), None, self.currency_id, self.partner_id
             )
+        return ""

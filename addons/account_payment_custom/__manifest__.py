@@ -6,11 +6,7 @@
     "sequence": 350,
     "summary": "Bridge between payment_custom and account_payment.",
     "depends": ["account_payment", "payment_custom"],
-    "data": [
-        "views/payment_provider_views.xml",
-        "data/account_payment_method.xml",
-        "data/ir_cron.xml",
-    ],
+    "data": ["data/account_payment_method.xml", "data/ir_cron.xml"],
     "auto_install": True,
     "author": "Odoo S.A.",
     "license": "LGPL-3",

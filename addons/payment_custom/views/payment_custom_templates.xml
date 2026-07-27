@@ -33,7 +33,7 @@
                 id="o_payment_status_message"
                 class="w-100"
             >
-                <t t-call="payment_custom.custom_payment_transfer_details"/>
+                <t t-call="payment_custom.custom_payment_transfer_details" tx_sudo="tx"/>
             </div>
             <t t-else="">$0</t>
         </xpath>
@@ -43,10 +43,10 @@
     <template id="custom_payment_transfer_details">
         <t
             t-set="bank_account"
-            t-value="tx.provider_id.sudo()._get_custom_bank_account()"
+            t-value="tx_sudo.provider_id.sudo()._get_custom_bank_account()"
         />
-        <t t-set="communication" t-value="tx._get_communication()"/>
-        <t t-set="qr_code" t-value="tx._get_custom_qr_code()"/>
+        <t t-set="communication" t-value="tx_sudo._get_communication()"/>
+        <t t-set="qr_code" t-value="tx_sudo._get_custom_qr_code()"/>
         <div
             t-attf-class="d-flex flex-column align-items-stretch gap-2 pt-1 #{'flex-md-row gap-md-3' if qr_code else ''}"
         >
@@ -65,7 +65,7 @@
                     </t>
                     <div class="d-flex align-items-center gap-2">
                         <b>Amount:</b>
-                        <pre class="user-select-all mb-0" t-field="tx.amount"/>
+                        <pre class="user-select-all mb-0" t-field="tx_sudo.amount"/>
                     </div>
                     <t t-if="communication">
                         <div class="d-flex align-items-center gap-2">

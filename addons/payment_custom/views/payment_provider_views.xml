@@ -33,6 +33,22 @@
             <group name="provider_config_others" position="attributes">
                 <attribute name="invisible" separator="or" add="code == 'custom'"/>
             </group>
+            <group name="provider_config_others" position="after">
+                <group
+                    string="Others"
+                    name="provider_config_bank"
+                    invisible="not (code == 'custom' and custom_mode == 'wire_transfer')"
+                >
+                    <field
+                        name="partner_bank_id"
+                        required="custom_mode == 'wire_transfer'"
+                        context="{
+                            'default_company_id': company_id,
+                            'default_partner_id': company_partner_id,
+                        }"
+                    />
+                </group>
+            </group>
             <page name="messages" position="attributes">
                 <attribute name="invisible" separator="or" add="custom_mode == 'pay_on_invoice'"/>
             </page>

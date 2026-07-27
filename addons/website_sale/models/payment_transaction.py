@@ -24,15 +24,15 @@ class PaymentTransaction(models.Model):
 
         :param sale.order order: The current cart linked to the transaction.
         """
-        is_website_order = order and order.website_id
-        if is_website_order and self.state == "done" and order.amount_total != self.amount:
-            return Markup("<p>%s</p>") % self.env._(
-                "Unfortunately your order can not be confirmed as the amount of your payment"
-                " does not match the amount of your cart. Please contact the responsible of"
-                " the shop for more information."
-            )
-        if is_website_order and self.state == "pending" and self._requires_payment_instructions():
-            return Markup("<p>%s</p>") % self.env._(
-                "Your order will be confirmed after payment is received."
-            )
+        if order and order.website_id:
+            if self.state == "done" and order.amount_total != self.amount:
+                return Markup("<p>%s</p>") % self.env._(
+                    "Unfortunately your order can not be confirmed as the amount of your payment"
+                    " does not match the amount of your cart. Please contact the responsible of"
+                    " the shop for more information."
+                )
+            if self.state == "pending" and self._requires_payment_instructions():
+                return Markup("<p>%s</p>") % self.env._(
+                    "Your order will be confirmed after payment is received."
+                )
         return super()._get_status_message(order=order, **kwargs)

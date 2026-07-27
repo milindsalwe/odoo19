@@ -25,6 +25,26 @@ class PaymentProvider(models.Model):
     qr_code = fields.Boolean(
         string="Enable QR Codes", help="Enable the use of QR-codes when paying by wire transfer."
     )
+    company_partner_id = fields.Many2one(
+        comodel_name="res.partner", related="company_id.partner_id"
+    )
+    partner_bank_id = fields.Many2one(
+        string="Bank Account",
+        comodel_name="res.partner.bank",
+        domain='[("partner_id", "=", company_partner_id)]',
+        compute="_compute_partner_bank_id",
+        store=True,
+        readonly=False,
+        copy=False,
+        check_company=True,
+    )
+
+    # === COMPUTE METHODS === #
+
+    @api.depends("company_id")
+    def _compute_partner_bank_id(self):
+        for provider in self:
+            provider.partner_bank_id = provider.company_id.partner_id.bank_ids[:1]
 
     # === CRUD METHODS ===#
 
@@ -52,6 +72,8 @@ class PaymentProvider(models.Model):
         :return: The bank account of the provider.
         :rtype: res.partner.bank
         """
+        if self.custom_mode == "wire_transfer":
+            return self.partner_bank_id
         return self.env["res.partner.bank"]
 
     # === SETUP METHODS === #
