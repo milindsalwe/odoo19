@@ -12,10 +12,15 @@ import { ModelEdit } from "./cached_model_utils";
 export class CachedModelPlugin extends Plugin {
     static id = "cachedModel";
     static shared = ["ormRead", "ormSearchRead", "useModelEdit"];
-    static dependencies = ["domObserver"];
+    static dependencies = ["history"];
     /** @type {import("plugins").BuilderResources} */
     resources = {
         on_ready_to_save_document_handlers: this.savePendingRecords.bind(this),
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data["cachedModel.modelEditCache"]?.length) {
+                return true;
+            }
+        },
     };
     setup() {
         this.ormReadCache = new Cache(
@@ -27,7 +32,7 @@ export class CachedModelPlugin extends Plugin {
             JSON.stringify
         );
         this.modelEditCache = new Cache(
-            ({ model, recordId }) => new ModelEdit(this.dependencies.domObserver, model, recordId),
+            ({ model, recordId }) => new ModelEdit(this.dependencies.history, model, recordId),
             JSON.stringify
         );
     }

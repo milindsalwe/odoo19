@@ -180,11 +180,20 @@ export class WebsitePageConfigOptionPlugin extends Plugin {
 }
 export class BaseWebsitePageConfigAction extends BuilderAction {
     static id = "baseWebsitePageConfig";
-    static dependencies = ["websitePageConfigOptionPlugin", "domObserver", "visibility"];
+    static dependencies = ["websitePageConfigOptionPlugin", "visibility"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            const hasChange = !!Object.entries(commit.data).find(
+                (k, v) => k.startsWith("baseWebsitePageConfig") && v.length
+            );
+            if (hasChange) {
+                return true;
+            }
+        },
+    };
     setup() {
         this.websitePageConfig = this.dependencies.websitePageConfigOptionPlugin;
         this.visibility = this.dependencies.visibility;
-        this.domObserver = this.dependencies.domObserver;
         this.headerVisibilityHandlers = this.getVisibilityHandlers("header");
         this.breadcrumbVisibilityHandlers = this.getVisibilityHandlers("breadcrumb");
     }
@@ -270,7 +279,8 @@ export class SetWebsiteHeaderVisibilityAction extends BaseWebsitePageConfigActio
     static id = "setWebsiteHeaderVisibility";
     apply({ editingElement, value: headerPositionValue, isPreviewing }) {
         const lastValue = this.websitePageConfig.getVisibilityItem("header");
-        this.domObserver.applyCustomMutation({
+        this.headerVisibilityHandlers[headerPositionValue]();
+        this.dependencies.history.stage("baseWebsitePageConfig.setWebsiteHeaderVisibility", {
             apply: () => this.headerVisibilityHandlers[headerPositionValue](),
             revert: () => this.headerVisibilityHandlers[lastValue](),
         });
@@ -288,7 +298,8 @@ export class SetWebsiteBreadcrumbVisibilityAction extends BaseWebsitePageConfigA
     }
     apply({ value, isPreviewing }) {
         const lastValue = this.websitePageConfig.getVisibilityItem("breadcrumb");
-        this.domObserver.applyCustomMutation({
+        this.breadcrumbVisibilityHandlers[value]();
+        this.dependencies.history.stage("baseWebsitePageConfig.setWebsiteBreadcrumbVisibility", {
             apply: () => this.breadcrumbVisibilityHandlers[value](),
             revert: () => this.breadcrumbVisibilityHandlers[lastValue](),
         });

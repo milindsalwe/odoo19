@@ -13,15 +13,7 @@ const DUMMY_CONTENT_ATTRS = ["data-oe-demo", "data-oe-expression-readable"];
 
 export class DynamicFieldPlugin extends Plugin {
     static id = "dynamicField";
-    static dependencies = [
-        "selection",
-        "domObserver",
-        "history",
-        "overlay",
-        "dom",
-        "toolbar",
-        QWebPlugin.id,
-    ];
+    static dependencies = ["selection", "history", "overlay", "dom", "toolbar", QWebPlugin.id];
 
     /** @type {import("plugins").EditorResources} */
     resources = {
@@ -68,6 +60,11 @@ export class DynamicFieldPlugin extends Plugin {
         normalize_processors: withSequence(11, this.normalizeQwebPlaceholders.bind(this)),
         clipboard_content_processors: withSequence(11, this.cleanQwebExpressionsForCopy.bind(this)),
         clean_for_save_processors: withSequence(11, this.cleanQwebExpressionsForSave.bind(this)),
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.dynamicField?.length) {
+                return true;
+            }
+        },
     };
 
     fieldTagName = "T";
@@ -175,7 +172,10 @@ export class DynamicFieldPlugin extends Plugin {
                     if (label !== initialLabel) {
                         target.setAttribute("data-oe-demo", label);
                         const prevText = target.textContent;
-                        this.dependencies.domObserver.applyCustomMutation({
+                        target.textContent = "";
+                        this.normalizeQwebPlaceholders(target);
+                        this.trigger("on_dynamic_field_edit_applied_handlers", target);
+                        this.dependencies.history.stage("dynamicField", {
                             apply: () => {
                                 target.textContent = "";
                                 this.normalizeQwebPlaceholders(target);

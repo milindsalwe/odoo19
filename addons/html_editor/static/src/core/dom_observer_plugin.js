@@ -29,7 +29,6 @@ export const EDITOR_MUTATION_TYPES = /** @type {const} */ ({
     CLASS_LIST: "classList",
     ADD: "add",
     REMOVE: "remove",
-    CUSTOM: "custom",
 });
 
 /**
@@ -69,8 +68,7 @@ export const EDITOR_MUTATION_TYPES = /** @type {const} */ ({
  *  | (Omit<NativeMutation<"attributes">, "attributeName" | "attributeNamespace" | "type"> & { type: "classList", className: string, value: boolean })
  *  | (NativeMutation<"characterData"> | { value: string })
  *  | (Pick<NativeMutation<"childList">, "previousSibling" | "nextSibling"> | { tree: Tree, parent: Node } & { type: "add" })
- *  | (Pick<NativeMutation<"childList">, "previousSibling" | "nextSibling"> | { tree: Tree, parent: Node } & { type: "remove" })
- *  | { apply: Function, revert: Function } & { type: "custom" },
+ *  | (Pick<NativeMutation<"childList">, "previousSibling" | "nextSibling"> | { tree: Tree, parent: Node } & { type: "remove" }),
  * { type: T }
  * > } EditorMutation
  */
@@ -103,8 +101,6 @@ export const EDITOR_MUTATION_TYPES = /** @type {const} */ ({
  * @typedef { Object } DomObserverShared
  * @property { DomObserverPlugin['ignore'] } ignore
  * @property { DomObserverPlugin['hasStagedMutations'] } hasStagedMutations
- * @property { DomObserverPlugin['stageCustomMutation'] } stageCustomMutation
- * @property { DomObserverPlugin['applyCustomMutation'] } applyCustomMutation
  * @property { DomObserverPlugin['getMutationsCommonAncestor'] } getMutationsCommonAncestor
  * @property { DomObserverPlugin['getClassChanges'] } getClassChanges
  */
@@ -125,12 +121,10 @@ export const EDITOR_MUTATION_TYPES = /** @type {const} */ ({
 
 export class DomObserverPlugin extends Plugin {
     static id = "domObserver";
-    static dependencies = ["domReferenceMap"];
+    static dependencies = ["domReferenceMap", "history"];
     static shared = [
         "ignore",
         "hasStagedMutations",
-        "stageCustomMutation",
-        "applyCustomMutation",
         "getMutationsCommonAncestor",
         "getClassChanges",
     ];
@@ -144,10 +138,7 @@ export class DomObserverPlugin extends Plugin {
         // Start / Refresh
         on_editor_started_handlers: withSequence(9, this.observe.bind(this)),
         on_will_reset_history_handlers: this.reset.bind(this),
-        on_committed_to_history_handlers: () => {
-            this.triggerContentUpdated();
-            this.clearStage();
-        },
+        on_will_commit_to_history_handlers: this.triggerContentUpdated.bind(this),
 
         // Remote / Rebase
         on_will_rebase_history_handlers: () => {
@@ -227,15 +218,15 @@ export class DomObserverPlugin extends Plugin {
         },
         save_point_history_commit_data_processors: (data) => {
             this.stagePendingMutations();
-            return { ...data, mutations: [...this.mutations] };
+            return { ...data, mutations: this.mutations };
         },
 
         // Predicates
         // ----------
 
         has_history_commit_changes_predicates: (commit) => {
-            if ("mutations" in commit.data) {
-                return !!commit.data.mutations.length;
+            if (commit.data.mutations?.length) {
+                return true;
             }
         },
     };
@@ -253,10 +244,23 @@ export class DomObserverPlugin extends Plugin {
     }
 
     /**
+     * @returns { SerializedMutation[] }
+     */
+    get mutations() {
+        return [...(this.dependencies.history.getStaged("mutations") || [])];
+    }
+
+    /**
+     * @param { SerializedMutation[] } mutations
+     */
+    set mutations(mutations) {
+        this.dependencies.history.stage("mutations", [...mutations]);
+    }
+
+    /**
      * Reset the staged mutations and the `oldValue` manager.
      */
     reset() {
-        this.clearStage();
         if (this.oldValueManager) {
             this.oldValueManager.reset();
         } else {
@@ -347,16 +351,10 @@ export class DomObserverPlugin extends Plugin {
      * @param { SerializedMutation | SerializedMutation[] } mutations
      */
     stage(mutations) {
-        mutations = Array.isArray(mutations) ? mutations : [mutations];
-        this.mutations.push(...mutations);
-    }
-
-    /**
-     * Clears the stage of all mutations.
-     */
-    clearStage() {
-        /** @type { SerializedMutation[] } */
-        this.mutations = [];
+        this.mutations = [
+            ...(this.mutations || []),
+            ...(Array.isArray(mutations) ? mutations : [mutations]),
+        ];
     }
 
     /**
@@ -433,7 +431,7 @@ export class DomObserverPlugin extends Plugin {
                 this.triggerContentUpdated();
             }
         }
-        return { ...data, mutations: [...this.mutations] };
+        return { ...data, mutations: this.mutations };
     }
 
     /**
@@ -441,37 +439,9 @@ export class DomObserverPlugin extends Plugin {
      */
     discardPendingMutations() {
         this.flush();
-        this.revertMutations([...this.mutations]);
+        this.revertMutations(this.mutations);
         this.observer.takeRecords();
-        this.clearStage();
-    }
-
-    /**
-     * @deprecated Use special commit data and apply/revert resource subscribers
-     * instead of this.
-     *
-     * @todo This mutation type definitely fails in collaborative since it's not
-     * serializable. If we ever use it in a context that uses collaboration,
-     * we'll need to adapt it.
-     *
-     * @param { Object } spec
-     * @param { Function } spec.apply
-     * @param { Function } spec.revert
-     */
-    stageCustomMutation({ apply, revert }) {
-        /** @type { EditorMutation<"custom"> } */
-        const customMutation = {
-            type: EDITOR_MUTATION_TYPES.CUSTOM,
-            apply: () => {
-                apply();
-                this.stageCustomMutation({ apply, revert });
-            },
-            revert: () => {
-                revert();
-                this.stageCustomMutation({ apply: revert, revert: apply });
-            },
-        };
-        this.stage(customMutation);
+        this.mutations = [];
     }
 
     /**
@@ -980,10 +950,6 @@ export class DomObserverPlugin extends Plugin {
         }
         for (const mutation of mutations) {
             switch (mutation.type) {
-                case EDITOR_MUTATION_TYPES.CUSTOM: {
-                    mutation.apply();
-                    break;
-                }
                 case EDITOR_MUTATION_TYPES.CHARACTER_DATA: {
                     const node = this.dependencies.domReferenceMap.getNodeById(mutation.nodeId);
                     if (node) {
@@ -1108,16 +1074,6 @@ export class DomObserverPlugin extends Plugin {
     }
 
     /**
-     * Take a "custom" mutation and apply it in the DOM.
-     *
-     * @param { EditorMutation<"custom"> } mutation
-     */
-    applyCustomMutation(mutation) {
-        mutation.apply();
-        this.stageCustomMutation({ apply: mutation.apply, revert: mutation.revert });
-    }
-
-    /**
      * Take a batch of serialized mutations, reverse both their effect and their
      * order, then apply that.
      *
@@ -1137,8 +1093,6 @@ export class DomObserverPlugin extends Plugin {
                     return { ...mutation, type: EDITOR_MUTATION_TYPES.ADD };
                 case EDITOR_MUTATION_TYPES.ADD:
                     return { ...mutation, type: EDITOR_MUTATION_TYPES.REMOVE };
-                case EDITOR_MUTATION_TYPES.CUSTOM:
-                    return { ...mutation, apply: mutation.revert, revert: mutation.apply };
                 default:
                     throw new Error(`Unknown mutation type: ${mutation.type}`);
             }

@@ -176,7 +176,15 @@ export class ForceVisibleAction extends BuilderAction {
 }
 export class ToggleDeviceVisibilityAction extends BuilderAction {
     static id = "toggleDeviceVisibility";
-    static dependencies = ["visibility", "domObserver"];
+    static dependencies = ["visibility"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            const localData = commit.data.toggleDeviceVisibility;
+            if (localData?.apply?.length || localData?.revert?.length) {
+                return true;
+            }
+        },
+    };
 
     apply({ editingElement, params: { mainParam: visibility } }) {
         // Clean first as the widget is not part of a group
@@ -196,11 +204,8 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
         const isMobile = this.services.website.context.isMobile;
         const show = visibility !== (isMobile ? "no_mobile" : "no_desktop");
         this.dependencies.visibility.onOptionVisibilityUpdate(editingElement, show);
-        this.dependencies.domObserver.applyCustomMutation({
-            apply: () => {},
-            revert: () => {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            },
+        this.dependencies.history.stage("toggleDeviceVisibility", {
+            revert: () => editingElement.classList.remove("o_snippet_override_invisible"),
         });
         this.trigger("on_visibility_toggled_handlers", editingElement);
     }
@@ -215,11 +220,9 @@ export class ToggleDeviceVisibilityAction extends BuilderAction {
         const style = getComputedStyle(editingElement);
         const display = style["display"];
         editingElement.classList.remove(`d-md-${display}`, `d-lg-${display}`);
-        this.dependencies.domObserver.applyCustomMutation({
-            apply: () => {
-                editingElement.classList.remove("o_snippet_override_invisible");
-            },
-            revert: () => {},
+        editingElement.classList.remove("o_snippet_override_invisible");
+        this.dependencies.history.stage("toggleDeviceVisibility", {
+            apply: () => editingElement.classList.remove("o_snippet_override_invisible"),
         });
         this.trigger("on_visibility_toggled_handlers", editingElement);
     }

@@ -18,8 +18,11 @@ export const PRIORITY_STYLES = {
     hr: new Set(["border-top-width", "border-top-style", "border-top-color"]),
 };
 
+const PLUGIN_ID = "mass_mailing.CustomizeMailingPlugin";
+const ACTION_ID = "mass_mailing.CustomizeMailingVariable";
+
 export class CustomizeMailingPlugin extends Plugin {
-    static id = "mass_mailing.CustomizeMailingPlugin";
+    static id = PLUGIN_ID;
     static dependencies = [];
     static shared = ["getVariableValue", "setVariable"];
 
@@ -198,8 +201,16 @@ export class CustomizeMailingPlugin extends Plugin {
 }
 
 export class CustomizeMailingVariable extends BuilderAction {
-    static id = "mass_mailing.CustomizeMailingVariable";
-    static dependencies = ["builderActions", "color", "mass_mailing.CustomizeMailingPlugin", "domObserver"];
+    static id = ACTION_ID;
+    static dependencies = ["builderActions", "color", PLUGIN_ID];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data[ACTION_ID]?.length) {
+                return true;
+            }
+        },
+    };
+
     isApplied({ value }) {
         return this.getValue(...arguments) === value;
     }
@@ -209,9 +220,7 @@ export class CustomizeMailingVariable extends BuilderAction {
      * @param { string } params.property
      */
     getValue({ params }) {
-        const variable = this.dependencies["mass_mailing.CustomizeMailingPlugin"].getVariableValue(
-            params.variable
-        );
+        const variable = this.dependencies[PLUGIN_ID].getVariableValue(params.variable);
         if (!params.variable.includes("color") || !/var\(/g.test(variable)) {
             return variable;
         }
@@ -223,35 +232,25 @@ export class CustomizeMailingVariable extends BuilderAction {
     }
     apply({ params, value }) {
         const oldValue = this.getValue(...arguments);
-        this.dependencies.domObserver.applyCustomMutation({
+        this.dependencies[PLUGIN_ID].setVariable(params.variable, value);
+        this.dependencies.history.stage(ACTION_ID, {
             apply: () => {
-                this.dependencies["mass_mailing.CustomizeMailingPlugin"].setVariable(
-                    params.variable,
-                    value
-                );
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, value);
             },
             revert: () => {
-                this.dependencies["mass_mailing.CustomizeMailingPlugin"].setVariable(
-                    params.variable,
-                    oldValue
-                );
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, oldValue);
             },
         });
     }
     clean({ params }) {
-        const oldValue = this.getValue(...arguments);
-        this.dependencies.domObserver.applyCustomMutation({
+        const [value, oldValue] = [params.clean ?? "", this.getValue(...arguments)];
+        this.dependencies[PLUGIN_ID].setVariable(params.variable, value)
+        this.dependencies.history.stage(ACTION_ID, {
             apply: () => {
-                this.dependencies["mass_mailing.CustomizeMailingPlugin"].setVariable(
-                    params.variable,
-                    params.clean ?? ""
-                );
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, value);
             },
             revert: () => {
-                this.dependencies["mass_mailing.CustomizeMailingPlugin"].setVariable(
-                    params.variable,
-                    oldValue
-                );
+                this.dependencies[PLUGIN_ID].setVariable(params.variable, oldValue);
             },
         });
     }

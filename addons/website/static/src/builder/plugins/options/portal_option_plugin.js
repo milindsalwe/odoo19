@@ -5,7 +5,7 @@ import { BuilderAction } from "@html_builder/core/builder_action";
 
 export class PortalOptionPlugin extends Plugin {
     static id = "portalOption";
-    static dependencies = ["customizeWebsite", "domObserver"];
+    static dependencies = ["customizeWebsite"];
     static shared = ["getPortalCards", "loadPortalCards", "updatePortalCards"];
     /** @type {import("plugins").WebsiteResources} */
     resources = {
@@ -17,6 +17,11 @@ export class PortalOptionPlugin extends Plugin {
         anchor_excluded_selectors: ".o_portal_index_card",
         immutable_link_selectors: [".o_portal_index_card > *"],
         on_will_save_handlers: this.savePortalOptions.bind(this),
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.portalOption?.length) {
+                return true;
+            }
+        },
     };
 
     getPortalCards() {
@@ -52,7 +57,7 @@ export class PortalOptionPlugin extends Plugin {
         this.portalCards = entries;
         this.hasPendingChanges = true;
         this.applyPortalCardsToDOM(entries);
-        this.dependencies.domObserver.stageCustomMutation({
+        this.dependencies.history.stage("portalOption", {
             apply: () => {
                 this.portalCards = entries;
                 this.hasPendingChanges = true;
@@ -115,7 +120,14 @@ export class PortalOptionPlugin extends Plugin {
 
 export class SetPortalCardGapAction extends BuilderAction {
     static id = "setPortalCardGap";
-    static dependencies = ["customizeWebsite", "domObserver"];
+    static dependencies = ["customizeWebsite"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.setPortalCardGap?.length) {
+                return true;
+            }
+        },
+    };
 
     getValue() {
         return (
@@ -128,7 +140,7 @@ export class SetPortalCardGapAction extends BuilderAction {
         const previousValue = this.getValue();
         this.setGap(value);
         if (!isPreviewing) {
-            this.dependencies.domObserver.stageCustomMutation({
+            this.dependencies.history.stage("setPortalCardGap", {
                 apply: () => this.setGap(value),
                 revert: () => this.setGap(previousValue),
             });

@@ -53,7 +53,14 @@ registry
 
 export class TranslateAttributeAction extends BuilderAction {
     static id = "translateAttribute";
-    static dependencies = ["domObserver", "translation"];
+    static dependencies = ["translation"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.translateAttribute?.length) {
+                return true;
+            }
+        },
+    };
 
     getValue({ editingElement, params: { mainParam: attr } }) {
         if (attr === "value" && editingElement.tagName === "TEXTAREA") {
@@ -86,7 +93,8 @@ export class TranslateAttributeAction extends BuilderAction {
             this.dependencies.translation.updateTranslationMap(editingElement, value, attr);
         };
 
-        this.dependencies.domObserver.applyCustomMutation({
+        setCustomHistory(value);
+        this.dependencies.history.stage("translateAttribute", {
             apply: () => {
                 setCustomHistory(value);
             },

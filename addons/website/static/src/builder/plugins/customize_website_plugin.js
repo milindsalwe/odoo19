@@ -42,7 +42,7 @@ export const NO_IMAGE_SELECTION = Symbol.for("NoImageSelection");
 
 export class CustomizeWebsitePlugin extends Plugin {
     static id = "customizeWebsite";
-    static dependencies = ["builderActions", "domObserver", "savePlugin", "edit_interaction", "websiteBridge"];
+    static dependencies = ["builderActions", "savePlugin", "edit_interaction", "websiteBridge"];
     static shared = [
         "customizeWebsiteColors",
         "customizeWebsiteVariables",
@@ -87,6 +87,11 @@ export class CustomizeWebsitePlugin extends Plugin {
             }
         }),
         on_ready_to_save_document_handlers: this.onSave.bind(this),
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.customizeWebsite?.length) {
+                return true;
+            }
+        },
     };
 
     async onSave() {
@@ -339,7 +344,7 @@ export class CustomizeWebsitePlugin extends Plugin {
                     .finally(() => this.services.ui.unblock());
             };
             await blockedApply(value);
-            this.dependencies.domObserver.stageCustomMutation({
+            this.dependencies.history.stage("customizeWebsite", {
                 apply: () => blockedApply(value),
                 revert: () => blockedApply(oldValue),
             });
@@ -354,7 +359,7 @@ export class CustomizeWebsitePlugin extends Plugin {
                 "ir.ui.view",
                 "render_public_asset",
                 [`${key}`, {}],
-                { context: this.dependencies.websiteBridge.getWebsiteContextLang() },
+                { context: this.dependencies.websiteBridge.getWebsiteContextLang() }
             );
         }
         return this.getTemplateKey(key);
@@ -491,7 +496,14 @@ export class AddLanguageAction extends BuilderAction {
 
 export class ToggleBodyBgImageAction extends BuilderAction {
     static id = "toggleBodyBgImage";
-    static dependencies = ["builderActions", "domObserver", "customizeWebsite", "media"];
+    static dependencies = ["builderActions", "customizeWebsite", "media"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.toggleBodyBgImage?.length) {
+                return true;
+            }
+        },
+    };
     setup() {
         this.canTimeout = false;
     }
@@ -531,7 +543,7 @@ export class ToggleBodyBgImageAction extends BuilderAction {
     }
     async applyConfig(oldConfig, newConfig) {
         await this.applyConfigWithLoader(newConfig);
-        this.dependencies.domObserver.stageCustomMutation({
+        this.dependencies.history.stage("toggleBodyBgImage", {
             apply: () => this.applyConfigWithLoader(newConfig),
             revert: () => this.applyConfigWithLoader(oldConfig),
         });
@@ -579,12 +591,14 @@ export class RemoveBodyBgImageAction extends BuilderAction {
 
 export class BodyBgPositionOverlayAction extends BuilderAction {
     static id = "bodyBgPositionOverlay";
-    static dependencies = [
-        "overlayButtons",
-        "domObserver",
-        "backgroundPositionOption",
-        "customizeWebsite",
-    ];
+    static dependencies = ["overlayButtons", "backgroundPositionOption", "customizeWebsite"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.bodyBgPositionOverlay?.length) {
+                return true;
+            }
+        },
+    };
     setup() {
         this.withLoadingEffect = false;
         this.canTimeout = false;
@@ -625,7 +639,8 @@ export class BodyBgPositionOverlayAction extends BuilderAction {
                 this.dependencies.customizeWebsite.getWebsiteVariableValue(
                     "body-image-background-position"
                 ) || "";
-            this.dependencies.domObserver.applyCustomMutation({
+            setBackgroundPosition(bgPosition);
+            this.dependencies.history.stage("bodyBgPositionOverlay", {
                 apply: () => setBackgroundPosition(bgPosition),
                 revert: () => setBackgroundPosition(currentPosition),
             });
@@ -819,7 +834,14 @@ export class WebsiteConfigAction extends BuilderAction {
 
 export class PreviewableWebsiteConfigAction extends BuilderAction {
     static id = "previewableWebsiteConfig";
-    static dependencies = ["customizeWebsite", "domObserver"];
+    static dependencies = ["customizeWebsite"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.previewableWebsiteConfig?.length) {
+                return true;
+            }
+        },
+    };
     getPriority({ params }) {
         return (params.previewClass || "")?.trim().split(/\s+/).filter(Boolean).length || 0;
     }
@@ -835,13 +857,12 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
         }
         if (!isPreviewing) {
             const viewsToApply = params["views"] || [];
-            let undoApplyCallback;
-            this.dependencies.domObserver.applyCustomMutation({
+            const apply = () =>
+                this.dependencies.customizeWebsite.setViewsOnSave(viewsToApply, true);
+            let undoApplyCallback = apply();
+            this.dependencies.history.stage("previewableWebsiteConfig", {
                 apply: () => {
-                    undoApplyCallback = this.dependencies.customizeWebsite.setViewsOnSave(
-                        viewsToApply,
-                        true
-                    );
+                    undoApplyCallback = apply();
                 },
                 revert: () => {
                     undoApplyCallback();
@@ -855,13 +876,12 @@ export class PreviewableWebsiteConfigAction extends BuilderAction {
         }
         if (!isPreviewing) {
             const viewsToClean = params["views"] || [];
-            let undoCleanCallback;
-            this.dependencies.domObserver.applyCustomMutation({
+            const apply = () =>
+                this.dependencies.customizeWebsite.setViewsOnSave(viewsToClean, false);
+            let undoCleanCallback = apply();
+            this.dependencies.history.stage("previewableWebsiteConfig", {
                 apply: () => {
-                    undoCleanCallback = this.dependencies.customizeWebsite.setViewsOnSave(
-                        viewsToClean,
-                        false
-                    );
+                    undoCleanCallback = apply();
                 },
                 revert: () => {
                     undoCleanCallback();

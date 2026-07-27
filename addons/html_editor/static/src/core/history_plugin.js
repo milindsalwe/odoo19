@@ -12,6 +12,9 @@ import { _t } from "@web/core/l10n/translation";
 
 /**
  * @typedef { Object } HistoryShared
+ * @property { HistoryPlugin['stage'] } stage
+ * @property { HistoryPlugin['unstage'] } unstage
+ * @property { HistoryPlugin['getStaged'] } getStaged
  * @property { HistoryPlugin['commit'] } commit
  * @property { HistoryPlugin['stash'] } stash
  * @property { HistoryPlugin['unstash'] } unstash
@@ -31,6 +34,7 @@ import { _t } from "@web/core/l10n/translation";
 /**
  * @typedef { string[] } history_commit_data_properties
  * @typedef { ((commit: HistoryCommit, options: { ensureNewMutations: boolean, restoreSelection: boolean }) => void)[] } on_apply_history_commit_handlers
+ * @typedef { ((commit: HistoryCommit) => void)[] } on_will_commit_to_history_handlers
  * @typedef { ((commit: HistoryCommit) => void)[] } on_committed_to_history_handlers
  * @typedef { (() => void)[] } on_history_commit_restored_handlers
  * @typedef { ((lastCommitUndone: HistoryCommit<"standard" | "redo"> | undefined) => void)[] } on_history_commit_undone_handlers
@@ -69,6 +73,9 @@ export class HistoryPlugin extends Plugin {
     static id = "history";
     static dependencies = ["domReferenceMap"];
     static shared = [
+        "stage",
+        "unstage",
+        "getStaged",
         "commit",
         "stash",
         "unstash",
@@ -138,17 +145,20 @@ export class HistoryPlugin extends Plugin {
         on_editor_started_handlers: () => {
             this.reset();
         },
-        on_will_reset_history_handlers: this.resetAuthorTimestamp.bind(this),
-        on_committed_to_history_handlers: this.resetAuthorTimestamp.bind(this),
+        on_will_invalidate_pending_changes_handlers: () => {
+            for (const value of Object.values(this.currentStage)) {
+                value.revert?.();
+            }
+        },
     };
 
     setup() {
-        this.resetAuthorTimestamp();
         this._onKeyupResetContenteditableNodes = [];
         this.addDomListener(this.document, "beforeinput", this.onDocumentBeforeInput.bind(this));
         this.addDomListener(this.document, "input", this.onDocumentInput.bind(this));
         /** @type { HistoryCommit<"stash">[] } */
         this.currentStash = [];
+        this.clearStage();
     }
 
     /**
@@ -159,6 +169,7 @@ export class HistoryPlugin extends Plugin {
      */
     reset(commits) {
         this.trigger("on_will_reset_history_handlers");
+        this.clearStage();
         this.commits = commits || [this.createSnapshotCommit()];
         /** @type {Set<HistoryCommitId>} Commits reverted by undo/redo operations */
         this.revertedCommits = new Set();
@@ -173,9 +184,43 @@ export class HistoryPlugin extends Plugin {
         this.trigger("on_history_reset_handlers");
     }
 
+    clearStage() {
+        this.currentStage = {};
+        this.authorTimestamp = Date.now();
+    }
+
     // ===============
     // Core public API
     // ===============
+
+    /**
+     * Stage data for the history, to be collected into the next commit.
+     *
+     * @param { string } id
+     * @param { any } payload
+     */
+    stage(id, payload) {
+        this.currentStage[id] = payload;
+    }
+
+    /**
+     * Remove data from the stage so it won't be collected into the next commit.
+     *
+     * @param { string } id
+     */
+    unstage(id) {
+        delete this.currentStage[id];
+    }
+
+    /**
+     * Return the currently staged data for the given id.
+     *
+     * @param { string } id
+     * @returns { any }
+     */
+    getStaged(id) {
+        return this.currentStage[id];
+    }
 
     /**
      * Create a commit from data and write it to history.
@@ -264,19 +309,16 @@ export class HistoryPlugin extends Plugin {
      * @returns { HistoryCommitData<T> }
      */
     processCommitData(data = {}) {
-        // Set the timestamp of the commit or keep the timestamp of the commit
-        // it reverts:
-        data.commitTimestamp ??= Date.now();
-        data.authorTimestamp ??= this.authorTimestamp;
-        data.previousCommitId = this.commits?.at(-1)?.id;
+        data = {
+            // Set the timestamps of the commit or keep the timestamps of the
+            // commit it reverts:
+            commitTimestamp: Date.now(),
+            authorTimestamp: this.authorTimestamp,
+            ...data,
+            previousCommitId: this.commits?.at(-1)?.id,
+            ...this.currentStage,
+        };
         return this.processThrough("pending_history_commit_data_processors", data);
-    }
-
-    /**
-     * Reset the staged timestamp.
-     */
-    resetAuthorTimestamp() {
-        this.authorTimestamp = Date.now();
     }
 
     // =======================
@@ -301,10 +343,12 @@ export class HistoryPlugin extends Plugin {
         // @todo @phoenix sanitize plugin
         // this.sanitize();
         if (this.checkPredicates("has_history_commit_changes_predicates", commit) ?? false) {
+            this.trigger("on_will_commit_to_history_handlers", commit);
             this.commits.push(commit);
             // @todo @phoenix add this in the linkzws plugin.
             // this._setLinkZws();
             // Notify of changes.
+            this.clearStage();
             this.trigger("on_committed_to_history_handlers", commit);
             this.config.onChange?.({ isPreviewing: this.isPreviewing });
             return commit;
@@ -340,6 +384,11 @@ export class HistoryPlugin extends Plugin {
      * @param { boolean } [params.restoreSelection = false]
      */
     applyCommit(commit, { ensureNewMutations = false, restoreSelection = false } = {}) {
+        for (const value of Object.values(commit.data)) {
+            if (!!value && typeof value === "object" && "apply" in value) {
+                value.apply();
+            }
+        }
         this.trigger("on_apply_history_commit_handlers", commit, {
             ensureNewMutations,
             restoreSelection,
@@ -356,6 +405,11 @@ export class HistoryPlugin extends Plugin {
      * @param { boolean } [params.restoreFocus = true]
      */
     revertCommit(commit, { ensureNewMutations = false, restoreFocus = true } = {}) {
+        for (const value of Object.values(commit.data)) {
+            if (!!value && typeof value === "object" && "revert" in value) {
+                value.revert();
+            }
+        }
         this.trigger("on_revert_history_commit_handlers", commit, {
             ensureNewMutations,
             restoreFocus,

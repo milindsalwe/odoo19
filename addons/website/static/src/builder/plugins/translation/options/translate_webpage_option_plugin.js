@@ -16,7 +16,14 @@ import { uniqueId } from "@web/core/utils/functions";
  */
 export class TranslateToAction extends BuilderAction {
     static id = "translateWebpageAI";
-    static dependencies = ["translateWebpageOption", "translation", "history", "domObserver"];
+    static dependencies = ["translateWebpageOption", "translation", "history"];
+    resources = {
+        has_history_commit_changes_predicates: (commit) => {
+            if (commit.data.translateWebpageAI?.length) {
+                return true;
+            }
+        },
+    };
 
     setup() {
         this.canTimeout = false;
@@ -283,12 +290,9 @@ export class TranslateToAction extends BuilderAction {
         }
 
         if (allMutations.length > 0) {
-            this.dependencies.domObserver.applyCustomMutation({
-                apply: () => {
-                    for (const mutation of allMutations) {
-                        mutation.apply();
-                    }
-                },
+            allMutations.forEach((mutation) => mutation.apply());
+            this.dependencies.history.stage("translateWebpageAI", {
+                apply: () => allMutations.forEach((mutation) => mutation.apply()),
                 revert: () => {
                     for (let i = allMutations.length - 1; i >= 0; i--) {
                         allMutations[i].revert();

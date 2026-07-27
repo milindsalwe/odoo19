@@ -283,7 +283,7 @@ describe("redo", () => {
 
 describe("selection", () => {
     test("should stage the selection upon click", async () => {
-        const { el, plugins } = await setupEditor("<p>a</p>");
+        const { editor, el, plugins } = await setupEditor("<p>a</p>");
         const pElement = queryOne("p");
         await pointerDown(pElement);
         setSelection({
@@ -297,8 +297,7 @@ describe("selection", () => {
         await tick();
         const domReferenceMapPlugin = plugins.get("domReferenceMap");
         const nodeId = domReferenceMapPlugin.getNodeId(pElement.firstChild);
-        const selectionPlugin = plugins.get("selection");
-        expect(selectionPlugin.currentData.selection).toEqual({
+        expect(editor.shared.history.getStaged("selection")).toEqual({
             anchorNodeId: nodeId,
             anchorOffset: 0,
             focusNodeId: nodeId,
@@ -750,92 +749,6 @@ describe("destroy", () => {
         editor.destroy();
         await animationFrame();
         expect.verifySteps([]);
-    });
-});
-
-describe("custom mutation", () => {
-    test("should apply/revert custom mutation", async () => {
-        const { el, editor } = await setupEditor(`<p>[]c</p>`);
-        const restoreSavePoint = editor.shared.history.makeSavePoint();
-        await insertText(editor, "a");
-
-        editor.shared.domObserver.applyCustomMutation({
-            apply: () => {
-                expect.step("custom apply");
-            },
-            revert: () => {
-                expect.step("custom revert");
-            },
-        });
-        editor.shared.history.commit();
-        expect.verifySteps(["custom apply"]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        undo(editor);
-        expect.verifySteps(["custom revert"]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        undo(editor);
-        expect.verifySteps([]);
-        expect(getContent(el)).toBe(`<p>[]c</p>`);
-
-        redo(editor);
-        expect.verifySteps([]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        redo(editor);
-        expect.verifySteps(["custom apply"]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        undo(editor);
-        expect.verifySteps(["custom revert"]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        restoreSavePoint();
-        expect.verifySteps(["custom apply", "custom revert", "custom apply", "custom revert"]);
-    });
-
-    test("should apply/revert custom mutation with dom mutation", async () => {
-        const { el, editor } = await setupEditor(`<p>[]c</p>`);
-        const restoreSavePoint = editor.shared.history.makeSavePoint();
-        await insertText(editor, "a");
-        await ensureDistinctHistoryCommit();
-
-        editor.shared.domObserver.applyCustomMutation({
-            apply: () => {
-                expect.step("custom apply");
-            },
-            revert: () => {
-                expect.step("custom revert");
-            },
-        });
-        await insertText(editor, "b");
-        await ensureDistinctHistoryCommit();
-        expect.verifySteps(["custom apply"]);
-        expect(getContent(el)).toBe(`<p>ab[]c</p>`);
-
-        undo(editor);
-        expect.verifySteps(["custom revert"]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        undo(editor);
-        expect.verifySteps([]);
-        expect(getContent(el)).toBe(`<p>[]c</p>`);
-
-        redo(editor);
-        expect.verifySteps([]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        redo(editor);
-        expect.verifySteps(["custom apply"]);
-        expect(getContent(el)).toBe(`<p>ab[]c</p>`);
-
-        undo(editor);
-        expect.verifySteps(["custom revert"]);
-        expect(getContent(el)).toBe(`<p>a[]c</p>`);
-
-        restoreSavePoint();
-        expect.verifySteps(["custom apply", "custom revert", "custom apply", "custom revert"]);
     });
 });
 
