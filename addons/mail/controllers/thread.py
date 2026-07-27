@@ -6,6 +6,7 @@ from markupsafe import Markup
 from werkzeug.exceptions import NotFound
 
 from odoo.exceptions import UserError
+from odoo.fields import Domain
 from odoo.http import request
 from odoo.tools.misc import verify_limited_field_access_token
 
@@ -145,6 +146,47 @@ class ThreadController(StoreController):
                 ),
             ).ids,
         }
+
+    @mail_route("/mail/thread/get_followers", methods=["POST"], type="jsonrpc", auth="public")
+    def mail_thread_get_followers(self, thread_id, thread_model, offset=0, search_term=None):
+        """Fetch a page of followers for a thread.
+
+        The current user's follower is omitted from the list, while the thread
+        follower count includes every follower.
+
+        :param int thread_id: id of the followed thread
+        :param str thread_model: model of the followed thread
+        :param int offset: number of sorted followers to skip
+        :param str search_term: optional filter on follower name or email
+        :return: follower store data and ordered follower ids, with the matching
+            follower count on the first page
+        :rtype: dict
+        """
+        thread = self._get_thread_with_access(thread_model, thread_id, mode="read")
+        if not thread:
+            raise NotFound()
+        thread_domain = (
+            Domain("res_id", "=", thread.id)
+            & Domain("res_model", "=", thread._name)
+        )
+        domain = thread_domain & Domain("partner_id", "!=", request.env.user.partner_id.id)
+        if search_term:
+            domain &= (
+                Domain("name", "ilike", search_term)
+                | Domain("email", "ilike", search_term)
+            )
+        # ID only stabilizes pagination when followers have the same name.
+        followers = request.env["mail.followers"].search(domain, offset=offset, limit=20, order="name ASC, id ASC")
+        store = Store().add(followers, "_store_follower_fields")
+        result = {"store_data": store, "follower_ids": followers.ids}
+        if not offset:
+            store.add(
+                thread,
+                {"followersCount": request.env["mail.followers"].search_count(thread_domain)},
+                as_thread=True,
+            )
+            result["followers_count"] = request.env["mail.followers"].search_count(domain)
+        return result
 
     def _prepare_message_data(self, post_data, *, thread, from_create=True, **kwargs):
         res = {
