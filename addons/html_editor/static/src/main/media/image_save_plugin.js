@@ -26,14 +26,15 @@ export class ImageSavePlugin extends Plugin {
 
     /** @type {import("plugins").EditorResources} */
     resources = {
+        on_save_pending_images_handlers: this.savePendingImages.bind(this),
         on_will_save_handlers: this.savePendingImages.bind(this),
-
+        on_clean_after_image_saved_handlers: this.cleanAfterImageSaved.bind(this),
         ...(this.config.dropImageAsAttachment && {
             on_image_added_handlers: (img) => img.classList.add("o_b64_image_to_save"),
         }),
     };
 
-    async savePendingImages(editableEl = this.editable) {
+    async savePendingImages(editableEl = this.editable, sourceEditableEl = this.editable) {
         // When saving a webp, o_b64_image_to_save is turned into
         // o_modified_image_to_save by saveB64Image to request the saving
         // of the pre-converted webp resizes and all the equivalent jpgs.
@@ -57,9 +58,11 @@ export class ImageSavePlugin extends Plugin {
         const modifiedProms = [...editableEl.querySelectorAll(".o_modified_image_to_save")].map(
             async (el) => {
                 const { resModel, resId } = this.getRecordInfo(getClosestSavable(el));
-                const oldSrc = el.getAttribute("src");
+                const isBackground = !el.matches("img");
+                const oldSrc = isBackground ? el.style["background-image"] : el.getAttribute("src");
                 await this.saveModifiedImage(el, resModel, resId);
-                oldSrcToNewSrcMap.set(oldSrc, el.getAttribute("src"));
+                const newSrc = isBackground ? el.style["background-image"] : el.getAttribute("src");
+                oldSrcToNewSrcMap.set(oldSrc, newSrc);
             }
         );
         const proms = [...b64Proms, ...modifiedProms];
@@ -67,12 +70,41 @@ export class ImageSavePlugin extends Plugin {
         if (hasChange) {
             await Promise.all(proms);
         }
-        return hasChange ? oldSrcToNewSrcMap : undefined;
+        if (this.isDestroyed || !hasChange) {
+            return;
+        }
+        this.trigger("on_clean_after_image_saved_handlers", editableEl, sourceEditableEl, {
+            oldSrcToNewSrcMap,
+        });
     }
 
-    createAttachment({ el, imageData, resModel, resId }) {
+    cleanAfterImageSaved(editableEl, sourceEditableEl, { oldSrcToNewSrcMap }) {
+        const isInSource = sourceEditableEl.contains(editableEl);
+        if (isInSource) {
+            return;
+        }
+        // Update the source editable if editableEl is disconnected from it
+        sourceEditableEl
+            .querySelectorAll(".o_b64_image_to_save, .o_modified_image_to_save")
+            .forEach((unsavedImage) => {
+                const isBackground = !unsavedImage.matches("img");
+                const oldSrc = isBackground
+                    ? unsavedImage.style["background-image"]
+                    : unsavedImage.getAttribute("src");
+                if (oldSrcToNewSrcMap.has(oldSrc)) {
+                    if (isBackground) {
+                        unsavedImage.style["background-image"] = oldSrcToNewSrcMap.get(oldSrc);
+                    } else {
+                        unsavedImage.setAttribute("src", oldSrcToNewSrcMap.get(oldSrc));
+                    }
+                }
+                unsavedImage.classList.remove("o_b64_image_to_save", "o_modified_image_to_save");
+            });
+    }
+
+    createAttachment({ name, imageData, resModel, resId }) {
         return rpc("/html_editor/attachment/add_data", {
-            name: el.dataset.fileName || "",
+            name: name || "",
             data: imageData,
             is_image: true,
             res_model: resModel,
@@ -99,7 +131,7 @@ export class ImageSavePlugin extends Plugin {
             return;
         }
         const attachment = await this.createAttachment({
-            el,
+            name: el.dataset.fileName,
             imageData,
             resId,
             resModel,
