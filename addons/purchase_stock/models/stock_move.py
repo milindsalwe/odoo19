@@ -244,9 +244,18 @@ class StockMove(models.Model):
         # TODO: Start from global value
         if not self.purchase_line_id:
             return super()._get_value_from_quotation(quantity, at_date)
+<<<<<<< 0cc58bb28fa39e2a9872265f5fc4cf8d8403f936
         price_unit = self.purchase_line_id._get_stock_move_price_unit(self.date)
         uom_quantity = self.uom_id._compute_quantity(quantity, self.product_id.uom_id)
         quantity = min(quantity, uom_quantity)
+||||||| e3aeb6886e94f142dea64213818f4d75af7223d2
+        price_unit = self.purchase_line_id.with_context(conversion_date=self.date)._get_stock_move_price_unit()
+        uom_quantity = self.product_uom._compute_quantity(quantity, self.product_id.uom_id)
+        quantity = min(quantity, uom_quantity)
+=======
+        price_unit = self.purchase_line_id.with_context(conversion_date=self.date)._get_stock_move_price_unit()
+        quantity = min(quantity, self.product_uom._compute_quantity(self.quantity, self.product_id.uom_id))
+>>>>>>> 4f71f89bce9c8fbebe958bd80d8e55047ae2d9e9
         cost_ratio = self._get_cost_ratio(quantity)
         value = price_unit * cost_ratio
         return {
