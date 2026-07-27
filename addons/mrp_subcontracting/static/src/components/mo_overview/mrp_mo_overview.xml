@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="mrp_subcontracting.MoOverview" t-inherit="mrp.MoOverview" t-inherit-mode="extension">
+        <xpath expr="//th[@name='th_mrp_mo_free_to_use']" position="after">
+            <th t-if="this.showSubcontractorAvailabilities and this.showAvailabilities" class="text-end">
+                Free to Use / On Hand<br/>
+                subcontractor location
+            </th>
+        </xpath>
+    </t>
+
+</templates>
