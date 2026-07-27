@@ -50,6 +50,37 @@ class PublicPageController(http.Controller):
         store = Store().add_global_values(isChannelTokenSecret=True)
         return self._response_discuss_channel_invitation(store, channel, guest_email)
 
+    @mail_route(
+        "/chat/<int:channel_id>/<string:invitation_token>/join",
+        methods=["POST"],
+        type="jsonrpc",
+        auth="public",
+    )
+    def discuss_channel_invitation_join(self, channel_id, invitation_token, guest_name=None):
+        user, guest = self.env["res.users"]._get_current_persona()
+        if not guest and not user:
+            raise NotFound()
+        if guest and guest_name and guest.name != guest_name:
+            # sudo - mail.guest: writing name of self guest is allowed
+            guest.sudo()._update_name(guest_name)
+        channel = request.env["discuss.channel"].browse(channel_id).exists()
+        # sudo: discuss.channel - channel access is validated with invitation_token
+        if (
+            not channel
+            or not channel.sudo().uuid
+            or not consteq(channel.sudo().uuid, invitation_token)
+        ):
+            raise NotFound()
+        store = Store()
+        *_, member = channel.sudo()._find_or_create_persona_for_channel(
+            guest_name=guest.name if guest else None,
+            country_code=request.geoip.country_code,
+            timezone=request.env["mail.guest"]._get_timezone_from_request(request),
+            joining=True,
+        )
+        store.add(member, "_store_member_fields")
+        return store
+
     @mail_route("/discuss/channel/<int:channel_id>", methods=["GET"], type="http", auth="public")
     def discuss_channel(self, channel_id, *, debug=None, highlight_message_id=None, fullscreen=None):
         # highlight_message_id and fullscreen are used JS side by parsing the query string
@@ -98,12 +129,14 @@ class PublicPageController(http.Controller):
         if group_public_id and group_public_id not in request.env.user.all_group_ids:
             raise request.not_found()
         guest_already_known = channel.env["mail.guest"]._get_guest_from_context()
+        member = self.env["discuss.channel.member"]
         with replace_exceptions(UserError, by=NotFound()):
             # sudo: mail.guest - creating a guest and its member inside a channel of which they have the token
-            __, guest = channel.sudo()._find_or_create_persona_for_channel(
+            __, guest, member = channel.sudo()._find_or_create_persona_for_channel(
                 guest_name=guest_email or "",
                 country_code=request.geoip.country_code,
                 timezone=request.env["mail.guest"]._get_timezone_from_request(request),
+                joining=guest_already_known or not request.env.user._is_public(),
             )
         if guest_email and not guest.email:
             # sudo - mail.guest: writing email address of self guest is allowed
@@ -113,7 +146,9 @@ class PublicPageController(http.Controller):
             channel = channel.with_context(guest=guest)
         if self.env.user._is_internal():
             return request.redirect(f"/odoo/action-mail.action_discuss?active_id={channel.id}")
-        return self._response_discuss_public_template(store, channel)
+        # sudo: discuss.channel - reading channel fields for the invitation page is allowed,
+        # as the guest/user has the invitation token
+        return self._response_discuss_public_template(store, channel if member else channel.sudo())
 
     def _response_discuss_public_template(self, store: Store, channel=None):
         store.add_global_values(
