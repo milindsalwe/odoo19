@@ -25,14 +25,7 @@ export class CategorySelector extends Component {
     }
 
     getCategoriesAndSub() {
-        const { limit_categories, iface_available_categ_ids } = this.pos.config;
-        let rootCategories = this.pos.models["pos.category"].getAll();
-        if (limit_categories && iface_available_categ_ids.length > 0) {
-            rootCategories = iface_available_categ_ids;
-        }
-        rootCategories = rootCategories
-            .filter((category) => !category.parent_id)
-            .sort((a, b) => a.sequence - b.sequence);
+        const rootCategories = [...this.rootCategories].sort((a, b) => a.sequence - b.sequence);
         const selected = this.pos.selectedCategory ? [this.pos.selectedCategory] : [];
         const allParents = selected.concat(this.pos.selectedCategory?.allParents || []).reverse();
         return this.getCategoriesList(rootCategories, allParents, 0)
@@ -61,9 +54,7 @@ export class CategorySelector extends Component {
     }
 
     getChildCategories(selectedCategory) {
-        return selectedCategory
-            ? [...selectedCategory.child_ids]
-            : this.pos.models["pos.category"].filter((category) => !category.parent_id);
+        return selectedCategory ? [...selectedCategory.child_ids] : this.rootCategories;
     }
 
     getAllSelected() {
@@ -83,5 +74,20 @@ export class CategorySelector extends Component {
 
     showCategoryImg(category) {
         return this.pos.config.show_category_images && category.imgSrc && !this.ui.isSmall;
+    }
+
+    getAvailableCategories() {
+        const { limit_categories, iface_available_categ_ids } = this.pos.config;
+        let rootCategories = this.pos.models["pos.category"].getAll();
+        if (limit_categories && iface_available_categ_ids.length > 0) {
+            rootCategories = iface_available_categ_ids;
+        }
+        return rootCategories;
+    }
+
+    get rootCategories() {
+        const available = this.getAvailableCategories();
+        const availableIds = new Set(available.map((c) => c.id));
+        return available.filter((c) => !c.parent_id || !availableIds.has(c.parent_id.id));
     }
 }
