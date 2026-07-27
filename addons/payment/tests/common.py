@@ -236,7 +236,6 @@ class PaymentCommon(BaseCommon):
             "inputs": inputs,
         }
 
-    @mute_logger("odoo.addons.base.models.ir_cron")
     def _run_processing(self):
         """Run the processing of all transactions with pending payment data.
 
@@ -246,16 +245,26 @@ class PaymentCommon(BaseCommon):
 
         :rtype: None
         """
-        with nullcontext() if self._registry_patched else self.registry_test_mode():
-            self.env(su=True).ref("payment.processing_cron").method_direct_trigger()
+        self._run_cron_job("payment.processing_cron")
 
-    def _run_post_processing(self, transactions):
-        """Run the post-processing of the given transactions while bypassing the write guard.
+    def _run_post_processing(self):
+        """Run the post-processing of all transactions that have not been post-processed yet.
 
-        :param payment.transaction transactions: The transactions to post-process.
+        By running the post-processing through the cron, this method bypasses the write guard.
+
         :rtype: None
         """
-        transactions.with_context(payment_safe_write=True)._post_process()
+        self._run_cron_job("payment.post_processing_cron")
+
+    @mute_logger("odoo.addons.base.models.ir_cron")
+    def _run_cron_job(self, cron_xml_id):
+        """Directly trigger the cron with the given XML ID while preserving test isolation.
+
+        :param str cron_xml_id: The XMLID of the cron to run
+        :rtype: None
+        """
+        with nullcontext() if self._registry_patched else self.registry_test_mode():
+            self.env(su=True).ref(cron_xml_id).method_direct_trigger()
 
     def _assert_does_not_raise(self, exception_class, func, *args, **kwargs):
         """Fail if an exception of the provided class is raised when calling the function.

@@ -50,7 +50,7 @@ class AdyenTest(AdyenCommon, PaymentHttpCommon):
         tx = self._create_transaction(
             "redirect", state="done", provider_reference="source_reference"
         )
-        self._run_post_processing(tx)  # Create the payment
+        self._run_post_processing()  # Create the payment
 
         # Send the refund request
         with patch(

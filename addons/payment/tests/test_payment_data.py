@@ -31,7 +31,7 @@ class TestPaymentData(PaymentCommon):
             self._run_processing()
         self.assertEqual(process_mock.call_count, 0)
 
-    def test_processing_cron_locks_records_before_processing(self):
+    def test_processing_cron_locks_records(self):
         PaymentTransaction = self.registry["payment.transaction"]
         PaymentData = self.registry["payment.data"]
         with (

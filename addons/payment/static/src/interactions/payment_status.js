@@ -7,7 +7,7 @@ export class PaymentStatus extends Interaction {
     static selector = "div[name='o_payment_status']";
 
     setup() {
-        // Create a bus listener to be notified when the transaction processing is completed
+        // Create a bus listener to be notified when the transaction processing is complete
         this.notificationType = "payment.transaction_status";
         this.notificationChannel = this.el.dataset.notificationChannel;
         this.onProcessingCompleteBind = this.onProcessingComplete.bind(this);

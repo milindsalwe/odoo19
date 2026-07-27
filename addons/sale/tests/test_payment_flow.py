@@ -156,10 +156,8 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             state="draft",
             reference="Test Transaction Draft 2",
         )
-        tx = self._create_transaction(
-            flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
-        )
-        self._run_post_processing(tx)
+        self._create_transaction(flow="redirect", sale_order_ids=[self.sale_order.id], state="done")
+        self._run_post_processing()
 
         self.assertEqual(self.sale_order.state, "sale")
 
@@ -181,7 +179,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"), self.mock_mail_gateway():
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         self.assertEqual(self.sale_order.state, "sale")
         self.assertTrue(tx.invoice_ids)
@@ -219,7 +217,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"), self.mock_mail_gateway():
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         self.assertEqual(self.sale_order.state, "sale")
         self.assertTrue(tx.invoice_ids)
@@ -260,7 +258,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"), self.mock_mail_gateway():
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         self.assertEqual(self.sale_order.state, "sale")
         self.assertTrue(tx.invoice_ids)
@@ -280,7 +278,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"):
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         self.assertEqual(self.sale_order.state, "sale")
         self.assertTrue(self.sale_order.locked)
@@ -298,7 +296,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"):
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         self.assertEqual(self.sale_order.state, "draft")
         self.assertFalse(tx.invoice_ids)
@@ -316,7 +314,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
         tx = self._create_transaction(
             flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
         )
-        self._run_post_processing(tx)
+        self._run_post_processing()
 
         self.assertTrue(tx.invoice_ids)
         self.assertTrue(self.sale_order.invoice_ids)
@@ -328,9 +326,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
 
         # Create the payment
         self.amount = self.sale_order.amount_total
-        tx = self._create_transaction(
-            flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
-        )
+        self._create_transaction(flow="redirect", sale_order_ids=[self.sale_order.id], state="done")
         with (
             mute_logger("odoo.addons.sale.models.payment_transaction"),
             patch(
@@ -338,7 +334,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
                 return_value=self.env["account.move"],
             ) as create_invoices_mock,
         ):
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         self.assertTrue(create_invoices_mock.call_args.kwargs["final"])
 
@@ -354,7 +350,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             reference="partial_tx_done",
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"):
-            self._run_post_processing(partial_tx_done)
+            self._run_post_processing()
         partial_tx_pending = self._create_transaction(
             flow="direct",
             amount=2,
@@ -394,7 +390,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
         msg = "The payment shouldn't be reconciled yet."
         self.assertFalse(partial_tx_done.payment_id.is_reconciled, msg=msg)
 
-        self._run_post_processing(partial_tx_done)
+        self._run_post_processing()
 
         msg = "The payment should now be reconciled."
         self.assertTrue(partial_tx_done.payment_id.is_reconciled, msg=msg)
@@ -413,10 +409,10 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
         """
         self.amount = self.sale_order.amount_total
         tx = self._create_transaction(
-            flow="redirect", sale_order_ids=[self.sale_order.id], state="done",
+            flow="redirect", sale_order_ids=[self.sale_order.id], state="done"
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"):
-            self._run_post_processing(tx)
+            self._run_post_processing()
         payment = tx.payment_id
 
         bank_journal = self.company_data["default_journal_bank"]
@@ -448,14 +444,14 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
         self.sale_order.prepayment_percent = 0.1
         order_amount = self.sale_order.amount_total
 
-        tx = self._create_transaction(
+        self._create_transaction(
             flow="direct",
             amount=order_amount * self.sale_order.prepayment_percent,
             sale_order_ids=[self.sale_order.id],
             state="done",
         )
         with mute_logger("odoo.addons.sale.models.payment_transaction"):
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         self.assertTrue(self.sale_order.state == "sale")
 
@@ -467,7 +463,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
         self.sale_order.prepayment_percent = 0.2
         self.env.company.sale_automatic_invoice = True
 
-        tx = self._create_transaction(
+        self._create_transaction(
             flow="direct",
             amount=self.sale_order.amount_total * self.sale_order.prepayment_percent,
             sale_order_ids=[self.sale_order.id],
@@ -475,7 +471,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
         )
 
         with mute_logger("odoo.addons.sale.models.payment_transaction"):
-            self._run_post_processing(tx)
+            self._run_post_processing()
 
         invoice = self.sale_order.invoice_ids
         self.assertTrue(len(invoice) == 1)
@@ -511,7 +507,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             self.assertEqual(self.sale_order.state, "draft")
 
             self._update_transaction(tx_pending, state="done")
-            self._run_post_processing(tx_pending)
+            self._run_post_processing()
 
             self.assertEqual(notification_mail_mock.call_count, 1)
             notification_mail_mock.assert_called_once_with(
@@ -520,13 +516,13 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
             self.assertEqual(self.sale_order.state, "draft")
             self.assertEqual(self.sale_order.amount_paid, self.amount)
 
-            tx_done = self._create_transaction(
+            self._create_transaction(
                 flow="direct",
                 sale_order_ids=[self.sale_order.id],
                 state="done",
                 reference="Test Transaction Draft 2",
             )
-            self._run_post_processing(tx_done)
+            self._run_post_processing()
 
             self.assertEqual(notification_mail_mock.call_count, 2)
             order_confirmation_mail_template_id = (
@@ -596,7 +592,7 @@ class TestSalePayment(AccountPaymentCommon, MailCase, PaymentHttpCommon, SaleCom
         self.provider.support_refund = "full_only"
 
         tx = self._create_transaction("redirect", sale_order_ids=[self.sale_order.id], state="done")
-        self._run_post_processing(tx)
+        self._run_post_processing()
 
         with patch.object(
             self.env.registry["mail.thread"], "message_post", autospec=True

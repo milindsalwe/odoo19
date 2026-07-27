@@ -1672,7 +1672,7 @@ class TestPoSSalePayment(TestPointOfSaleHttpCommon, PaymentCommon):
                 state='done',
                 reference='Test Transaction',
             )
-        self._run_post_processing(tx)
+        self._run_post_processing()
         self.main_pos_config.down_payment_product_id = self.env.ref("pos_sale.default_downpayment_product")
         self.main_pos_config.open_ui()
         self.start_pos_tour('test_pos_settle_so_with_downpayment', login="accountman")

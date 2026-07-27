@@ -1,8 +1,12 @@
 # Part of Odoo. See LICENSE file for full copyright and licensing details.
 
+from datetime import timedelta
 from unittest.mock import patch
 
-from odoo.exceptions import AccessError, LockError, UserError
+from psycopg2 import OperationalError
+
+from odoo import fields
+from odoo.exceptions import AccessError, LockError, UserError, ValidationError
 from odoo.tests import tagged
 from odoo.tools import mute_logger
 
@@ -11,6 +15,11 @@ from odoo.addons.payment.tests.common import PaymentCommon
 
 @tagged("-at_install", "post_install")
 class TestPaymentTransaction(PaymentCommon):
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.enable_post_process_patcher = False
+
     def test_is_live_when_created_by_live_provider(self):
         self.provider.is_live = True
         tx = self._create_transaction("redirect")
@@ -84,14 +93,14 @@ class TestPaymentTransaction(PaymentCommon):
             "validation",
             "refund",
         }):
-            refund_tx = self._create_transaction(
+            self._create_transaction(
                 "dummy",
                 reference=f"R-{tx.reference}-{reference_index + 1}",
                 state="done",
                 operation=operation,  # Override the computed flow
                 source_transaction_id=tx.id,
             )
-            self._run_post_processing(refund_tx)
+            self._run_post_processing()
 
         self.assertEqual(
             tx.refunds_count,
@@ -263,6 +272,20 @@ class TestPaymentTransaction(PaymentCommon):
             "'done'.",
         )
 
+    def test_action_confirm_post_processes_tx(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+            tx.action_confirm()
+        self.assertEqual(post_process_mock.call_count, 1)
+
+    def test_action_post_process_acquires_lock(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with patch.object(PaymentTransaction, "try_lock_for_update") as try_lock_for_update_mock:
+            tx.action_post_process()
+        self.assertEqual(try_lock_for_update_mock.call_count, 1)
+
     def test_recording_payment_data_registers_payload(self):
         tx = self._create_transaction("redirect")
         payload = {"key": "value"}
@@ -401,58 +424,11 @@ class TestPaymentTransaction(PaymentCommon):
         tx = self._create_transaction("redirect", state="draft")
         tx.with_context(payment_safe_write=True)._set_pending()
         self.assertFalse(tx.is_post_processed)
-        self._run_post_processing(tx)
+        self._run_post_processing()
         self.assertTrue(tx.is_post_processed)
 
         tx.with_context(payment_safe_write=True)._set_done()
         self.assertFalse(tx.is_post_processed)
-
-    def test_try_post_process_post_processes_transaction(self):
-        tx = self._create_transaction("redirect", state="done")
-        tx._try_post_process()
-        self.assertTrue(tx.is_post_processed)
-
-    def test_try_post_process_skips_post_processed_transaction(self):
-        PaymentTransaction = self.registry["payment.transaction"]
-        tx = self._create_transaction("redirect", state="done", is_post_processed=True)
-        with patch.object(PaymentTransaction, "_post_process", autospec=True) as post_process_mock:
-            tx._try_post_process()
-        self.assertFalse(post_process_mock.call_args.args[0])  # Called on an empty recordset
-
-    @mute_logger("odoo.addons.payment.models.payment_transaction")
-    def test_try_post_process_rolls_back_post_processing_on_failure(self):
-
-        def post_process_mock(tx_):
-            tx_.is_post_processed = True
-            raise ValueError  # Simulate a post-processing failure
-
-        PaymentTransaction = self.registry["payment.transaction"]
-        tx = self._create_transaction("redirect", state="done")
-        with patch.object(
-            PaymentTransaction, "_post_process", autospec=True, side_effect=post_process_mock
-        ):
-            tx._try_post_process()
-        self.assertFalse(tx.is_post_processed)
-
-    @mute_logger("odoo.addons.payment.models.payment_transaction")
-    def test_try_post_process_defers_to_cron_on_failure(self):
-        PaymentTransaction = self.registry["payment.transaction"]
-        tx = self._create_transaction("redirect", state="done")
-        post_processing_cron = self.env.ref("payment.post_processing_cron")
-        trigger_count = self.env["ir.cron.trigger"].search_count([
-            ("cron_id", "=", post_processing_cron.id)
-        ])
-        with patch.object(PaymentTransaction, "_post_process", side_effect=Exception):
-            tx._try_post_process()
-        new_trigger_count = self.env["ir.cron.trigger"].search_count([
-            ("cron_id", "=", post_processing_cron.id)
-        ])
-        self.assertEqual(new_trigger_count, trigger_count + 1)
-
-    def test_manual_confirmation_post_processes_transaction(self):
-        tx = self._create_transaction("redirect", state="pending")
-        tx.action_confirm()
-        self.assertTrue(tx.is_post_processed)
 
     def test_validate_amount_uses_payment_minor_unit(self):
         self.currency_euro.rounding = 0.001
@@ -464,3 +440,116 @@ class TestPaymentTransaction(PaymentCommon):
         ):
             tx._validate_amount({})
         self.assertNotEqual(tx.state, "error")
+
+    def test_post_processing_cron_post_processes_transactions(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        self._create_transaction("redirect", state="done")
+        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+            self._run_post_processing()
+        self.assertEqual(post_process_mock.call_count, 1)
+
+    def test_post_processing_cron_skips_old_transactions(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        self._create_transaction(
+            "redirect", state="done", last_state_change=fields.Datetime.now() - timedelta(days=2)
+        )
+        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+            self._run_post_processing()
+        self.assertEqual(post_process_mock.call_count, 0)
+
+    def test_post_processing_cron_locks_records(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with (
+            patch.object(PaymentTransaction, "try_lock_for_update", return_value=tx) as lock_mock,
+            patch.object(PaymentTransaction, "_post_process"),
+        ):
+            self._run_post_processing()
+        self.assertEqual(lock_mock.call_count, 1)
+
+    @mute_logger("odoo.addons.payment.models.payment_transaction")
+    def test_post_processing_cron_releases_locks_when_post_processing_fails(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        IrCron = self.registry["ir.cron"]
+        self._create_transaction("redirect", state="done")
+        with patch.object(IrCron, "_rollback_progress") as rollback_mock:
+            with patch.object(PaymentTransaction, "_post_process", side_effect=OperationalError):
+                self._run_post_processing()
+            with patch.object(PaymentTransaction, "_post_process", side_effect=Exception):
+                self._run_post_processing()
+        self.assertEqual(rollback_mock.call_count, 2)
+
+    def test_try_post_process_post_processes_transaction(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+            tx._try_post_process()
+        self.assertEqual(post_process_mock.call_count, 1)
+
+    def test_try_post_process_post_includes_source_transaction(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        source_tx = self._create_transaction("redirect", state="done")
+        child_tx = source_tx._create_child_transaction(source_tx.amount)
+        with patch.object(PaymentTransaction, "_post_process", autospec=True) as post_process_mock:
+            child_tx._try_post_process()
+        self.assertEqual(post_process_mock.call_args[0][0], child_tx + source_tx)
+
+    @mute_logger("odoo.addons.payment.models.payment_transaction")
+    def test_try_post_process_rolls_back_on_failure(self):
+
+        def post_process_mock(tx_):
+            tx_.is_post_processed = True  # Have something to roll back
+            raise ValidationError
+
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with patch.object(PaymentTransaction, "_post_process", new=post_process_mock):
+            tx._try_post_process()
+        self.assertFalse(tx.is_post_processed)
+
+    @mute_logger("odoo.addons.payment.models.payment_transaction")
+    def test_try_post_process_defers_to_cron_on_failure(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        post_processing_cron = self.env.ref("payment.post_processing_cron")
+        post_processing_cron.active = True  # Allow triggering the cron
+        trigger_count = self.env["ir.cron.trigger"].search_count([
+            ("cron_id", "=", post_processing_cron.id)
+        ])
+        with patch.object(PaymentTransaction, "_post_process", side_effect=Exception):
+            tx._try_post_process()
+        new_trigger_count = self.env["ir.cron.trigger"].search_count([
+            ("cron_id", "=", post_processing_cron.id)
+        ])
+        self.assertEqual(new_trigger_count, trigger_count + 1)
+
+    def test_try_post_process_notifies_client_on_success(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with patch.object(PaymentTransaction, "_notify_status") as notify_status_mock:
+            tx._try_post_process()
+        self.assertEqual(notify_status_mock.call_count, 1)
+
+    def test_try_post_process_notifies_client_on_failure(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with (
+            patch.object(PaymentTransaction, "_post_process", side_effect=Exception),
+            patch.object(PaymentTransaction, "_notify_status") as notify_status_mock,
+        ):
+            tx._try_post_process()
+        self.assertEqual(notify_status_mock.call_count, 1)
+
+    def test_post_process_with_lock_skips_post_processed_transactions(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done", is_post_processed=True)
+        with patch.object(PaymentTransaction, "_post_process", autospec=True) as post_process_mock:
+            tx._post_process_with_lock()
+        self.assertFalse(post_process_mock.call_args.args[0])
+
+    def test_post_process_with_lock_acquires_lock(self):
+        PaymentTransaction = self.registry["payment.transaction"]
+        tx = self._create_transaction("redirect", state="done")
+        with patch.object(PaymentTransaction, "try_lock_for_update") as try_lock_for_update_mock:
+            tx._post_process_with_lock()
+        self.assertEqual(try_lock_for_update_mock.call_count, 1)
