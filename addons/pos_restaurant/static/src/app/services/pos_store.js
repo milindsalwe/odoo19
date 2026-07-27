@@ -485,6 +485,9 @@ patch(PosStore.prototype, {
             if (potentialsOrders.length) {
                 currentOrder = potentialsOrders[0];
                 currentOrder.update({ table_id: table });
+                if (this.config.use_presets && !currentOrder.preset_id && !currentOrder.isRefund) {
+                    await this.selectPreset(this.config.default_preset_id, currentOrder, false);
+                }
                 this.selectedOrderUuid = currentOrder.uuid;
             } else {
                 this.addNewOrder({ table_id: table });

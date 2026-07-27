@@ -49,9 +49,11 @@ describe("restaurant pos_store.js", () => {
         const table = store.models["restaurant.table"].get(2);
         const blankOrder = store.addNewOrder();
         expect(blankOrder.table_id).toBe(undefined);
+        expect(blankOrder.preset_id).toBe(undefined);
         await store.setTable(table);
         expect(blankOrder.table_id.id).toBe(table.id);
         expect(store.getOrder().id).toBe(blankOrder.id);
+        expect(blankOrder.preset_id.id).toBe(store.config.default_preset_id.id);
     });
 
     test("sync dirty order when unsetting table", async () => {

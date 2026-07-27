@@ -16,27 +16,25 @@ test("uiState", async () => {
     const paymentline = createPaymentLine(store, order, card);
 
     expect(paymentline.uiState).toEqual({
-        qrCode: null,
         initStateDate: DateTime.fromMillis(fixedTs),
     });
 
     Settings.now = memoNow;
 });
 
-test("updateCustomerDisplayQrCode", async () => {
+test("getQrPopupProps", async () => {
     const store = await setupPosEnv();
     const order = await getFilledOrder(store);
     const card = store.models["pos.payment.method"].get(2);
+    card.payment_provider = "some_provider";
     const paymentline = createPaymentLine(store, order, card);
-    const qrCode = "https://example.com/qr-code";
+    paymentline.qr_code = "http://example.com/qr";
 
-    // Update QR code
-    paymentline.updateCustomerDisplayQrCode(qrCode);
-    expect(paymentline.uiState.qrCode).toBe(qrCode);
-
-    // Clear QR code
-    paymentline.updateCustomerDisplayQrCode(null);
-    expect(paymentline.uiState.qrCode).toBe(null);
+    expect(paymentline.getQrPopupProps()).toMatchObject({
+        qrCode: "http://example.com/qr",
+        amount: "$\u00a010.00",
+        provider: "some_provider",
+    });
 });
 
 test("isDone", async () => {

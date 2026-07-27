@@ -1,8 +1,44 @@
 import { test, expect } from "@odoo/hoot";
 import { setupPosEnv, getFilledOrder, createPaymentLine } from "@point_of_sale/../tests/unit/utils";
 import { definePosModels } from "@point_of_sale/../tests/unit/data/generate_model_definitions";
+import { patchWithCleanup } from "@web/../tests/web_test_helpers";
 
 definePosModels();
+
+test("getQrPopupProps", async () => {
+    const store = await setupPosEnv();
+    const order = await getFilledOrder(store);
+    const display = store.models["pos.payment.method"].get(4);
+    const paymentline = createPaymentLine(store, order, display);
+
+    patchWithCleanup(paymentline, {
+        getCurrentFrameLanguage() {
+            return "fr";
+        },
+    });
+
+    expect(paymentline.getQrPopupProps()).toMatchObject({ frameLanguage: "fr" });
+});
+
+test("getCurrentFrameLanguage", async () => {
+    const store = await setupPosEnv();
+    const order = await getFilledOrder(store);
+    const display = store.models["pos.payment.method"].get(4);
+    const paymentline = createPaymentLine(store, order, display);
+
+    // No language on the order's user: defaults to "fr".
+    expect(paymentline.getCurrentFrameLanguage()).toBe("fr");
+
+    order.user_id.lang = "nl_BE";
+    expect(paymentline.getCurrentFrameLanguage()).toBe("nl");
+
+    order.user_id.lang = "fr_FR";
+    expect(paymentline.getCurrentFrameLanguage()).toBe("fr");
+
+    // Unsupported language: falls back to "fr".
+    order.user_id.lang = "en_US";
+    expect(paymentline.getCurrentFrameLanguage()).toBe("fr");
+});
 
 test("handlePaymentResponse", async () => {
     const store = await setupPosEnv();
@@ -18,25 +54,25 @@ test("handlePaymentResponse", async () => {
     const resDisplayFail = paymentlineDisplay.handlePaymentResponse(false);
     expect(resDisplayFail).toBe(false);
     expect(paymentlineDisplay.payment_status).toBe("retry");
-    expect(paymentlineDisplay.uiState.qrCode).toBeEmpty();
+    expect(store.customerDisplayQrData).toBe(null);
 
     // Sticker failed payment
     const resStickerFail = paymentlineSticker.handlePaymentResponse(false);
     expect(resStickerFail).toBe(false);
     expect(paymentlineSticker.payment_status).toBe("retry");
-    expect(paymentlineSticker.uiState.qrCode).toBeEmpty();
+    expect(store.customerDisplayQrData).toBe(null);
 
-    // Display successful payment
+    // Display successful payment (pushes the QR to the shared customer display)
     const resDisplaySuccess = paymentlineDisplay.handlePaymentResponse(true);
     expect(resDisplaySuccess).toBe(false);
     expect(paymentlineDisplay.payment_status).toBe("waitingScan");
-    expect(paymentlineDisplay.uiState.qrCode).toBe("http://example.com/qr");
+    expect(store.customerDisplayQrData.qrCode).toBe("http://example.com/qr");
 
-    // Sticker successful payment
+    // Sticker successful payment (not a "display" payment method, customer display unchanged)
     const resStickerSuccess = paymentlineSticker.handlePaymentResponse(true);
     expect(resStickerSuccess).toBe(false);
     expect(paymentlineSticker.payment_status).toBe("waitingScan");
-    expect(paymentlineSticker.uiState.qrCode).toBeEmpty();
+    expect(store.customerDisplayQrData.qrCode).toBe("http://example.com/qr");
 });
 
 test("handlePaymentCancelResponse", async () => {
@@ -46,17 +82,17 @@ test("handlePaymentCancelResponse", async () => {
 
     const opts = { payment_status: "waitingScan", qr_code: "http://example.com/qr" };
     const paymentline = createPaymentLine(store, order, display, opts);
-    paymentline.uiState.qrCode = "http://example.com/qr";
+    store.updateCustomerDisplayQrData("http://example.com/qr");
 
     // Failed cancellation
     const resCancelFail = paymentline.handlePaymentCancelResponse(false);
     expect(resCancelFail).toBe(false);
-    expect(paymentline.uiState.qrCode).toBe("http://example.com/qr");
+    expect(store.customerDisplayQrData.qrCode).toBe("http://example.com/qr");
 
     // Successful cancellation
     const resCancelSuccess = paymentline.handlePaymentCancelResponse(true);
     expect(resCancelSuccess).toBe(true);
-    expect(paymentline.uiState.qrCode).toBeEmpty();
+    expect(store.customerDisplayQrData).toBe(null);
 });
 
 test("forceDone", async () => {
@@ -66,12 +102,12 @@ test("forceDone", async () => {
 
     const opts = { payment_status: "waitingScan", qr_code: "http://example.com/qr" };
     const paymentline = createPaymentLine(store, order, display, opts);
-    paymentline.uiState.qrCode = "http://example.com/qr";
+    store.updateCustomerDisplayQrData("http://example.com/qr");
 
     paymentline.forceDone();
     expect(paymentline.payment_status).toBe("done");
     expect(paymentline.qr_code).toBeEmpty();
-    expect(paymentline.uiState.qrCode).toBeEmpty();
+    expect(store.customerDisplayQrData).toBe(null);
 });
 
 test("forceCancel", async () => {
@@ -85,11 +121,11 @@ test("forceCancel", async () => {
         bancontact_id: "bancontact_1",
     };
     const paymentline = createPaymentLine(store, order, display, opts);
-    paymentline.uiState.qrCode = "http://example.com/qr";
+    store.updateCustomerDisplayQrData("http://example.com/qr");
 
     paymentline.forceCancel();
     expect(paymentline.payment_status).toBe("retry");
     expect(paymentline.bancontact_id).toBeEmpty();
     expect(paymentline.qr_code).toBeEmpty();
-    expect(paymentline.uiState.qrCode).toBeEmpty();
+    expect(store.customerDisplayQrData).toBe(null);
 });
