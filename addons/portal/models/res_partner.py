@@ -29,6 +29,15 @@ class ResPartner(models.Model):
         the commercial entity should be able to edit it (as in backend).
         """
         self.ensure_one()
+        return not self._has_confirm_documents() and self._is_individual_contact()
+
+    def _has_confirm_documents(self):
+        """Return whether customer has any confirm documents or not."""
+        self.ensure_one()
+        return False
+
+    def _is_individual_contact(self):
+        """Return whether contact is part of actual company or not."""
         if not self.parent_id:
             return True
 
