@@ -48,4 +48,6 @@ class ExpiryPickingConfirmation(models.TransientModel):
         self.picking_ids.move_line_ids.filtered(
             lambda ml: ml.use_expiration_date and ml.removal_date and ml.removal_date < datetime.now()
         ).unlink()
-        return pickings_to_validate.button_validate()
+        ctx = dict(self.env.context)
+        ctx.pop('default_lot_ids')
+        return pickings_to_validate.with_context(ctx).button_validate()
