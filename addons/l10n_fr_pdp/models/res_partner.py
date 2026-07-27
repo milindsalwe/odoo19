@@ -251,3 +251,25 @@ class ResPartner(models.Model):
     @handle_demo
     def button_account_peppol_check_partner_endpoint(self, company=None):
         return super().button_account_peppol_check_partner_endpoint(company=company)
+
+    @api.model
+    @handle_demo
+    def _active_annuaire_registries(self, siren):
+        edi_mode = self.env.company._get_peppol_edi_mode()
+        origin = self.env['account_edi_proxy_client.user']._get_proxy_urls()['pdp'][edi_mode]
+        query = parse.urlencode({'siren': siren})
+        endpoint = f'{origin}/api/pdp/1/annuaire_line?{query}'
+
+        try:
+            response = requests.get(endpoint, timeout=10)
+        except requests.exceptions.RequestException as e:
+            _logger.debug("failed to query annuaire for identifier %s: %s", siren, e)
+            return None
+
+        try:
+            decoded_response = response.json()
+        except ValueError:
+            _logger.error('invalid JSON response %s when querying annuaire for identifier %s', response.status_code, siren)
+            return None
+
+        return decoded_response.get('result')
