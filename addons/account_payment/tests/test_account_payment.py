@@ -75,7 +75,7 @@ class TestAccountPayment(AccountPaymentCommon):
         self.provider.support_refund = 'full_only'  # Should simply not be False
         tx = self._create_transaction('redirect', state='done')
         self._run_post_processing()  # Create the payment
-        refund_tx = self._create_transaction(
+        self._create_transaction(
             'dummy',
             amount=-tx.amount,
             reference=f'R-{tx.reference}',
@@ -95,7 +95,7 @@ class TestAccountPayment(AccountPaymentCommon):
         self.provider.support_refund = 'partial'
         tx = self._create_transaction('redirect', state='done')
         self._run_post_processing()  # Create the payment
-        refund_tx = self._create_transaction(
+        self._create_transaction(
             'dummy',
             amount=-(tx.amount / 10),
             reference=f'R-{tx.reference}',

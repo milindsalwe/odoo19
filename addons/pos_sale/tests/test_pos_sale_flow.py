@@ -1665,7 +1665,7 @@ class TestPoSSalePayment(TestPointOfSaleHttpCommon, PaymentCommon):
         down_payment_invoices = sale_order.invoice_ids
         down_payment_invoices.action_post()
         # Online payment transaction for 30% downpayment
-        tx = self._create_transaction(
+        self._create_transaction(
                 flow='direct',
                 amount=sale_order.amount_total * sale_order.prepayment_percent,
                 sale_order_ids=[sale_order.id],
