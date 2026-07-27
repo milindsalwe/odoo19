@@ -1647,7 +1647,7 @@ class AccountMove(models.Model):
             'rate': self._get_product_base_line_currency_rate(product_line),
             'sign': sign,
             'special_mode': False if is_invoice else 'total_excluded',
-            'name': product_line.name,
+            'name': product_line.product_and_description,
         }
 
         computation_key = (product_line.extra_tax_data or {}).get('computation_key', '')
