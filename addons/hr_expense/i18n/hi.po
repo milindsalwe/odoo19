@@ -2713,3 +2713,8 @@ msgstr "वही रसीद पहले से मौजूद है।"
 
 #~ msgid "Website communication history"
 #~ msgstr "वेबसाइट कम्यूनिकेशन हिस्ट्री"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Setup your alias domain"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> अपना एलियास डोमेन सेटअप करें"

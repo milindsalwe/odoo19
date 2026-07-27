@@ -554,3 +554,12 @@ msgid ""
 msgstr ""
 "câu trả lời của bạn được cung cấp cùng với câu hỏi và bạn mong đợi nhiều câu "
 "trả lời hơn: Tôi sử dụng ______ cho ______, còn bạn?"
+
+#. module: website_slides_forum
+#: model_terms:ir.ui.view,arch_db:website_slides_forum.slide_fullscreen
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">Forum</span>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">Diễn đàn</span>"

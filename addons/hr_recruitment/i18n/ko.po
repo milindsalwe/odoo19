@@ -4162,3 +4162,17 @@ msgstr "<br/><span class=\"text-nowrap\">채용</span>"
 
 #~ msgid "Website communication history"
 #~ msgstr "웹사이트 대화 이력"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_kanban_view_applicant
+msgid "<i class=\"oi\" data-icon=\"attach_file\" role=\"img\" aria-label=\"Documents\"/>"
+msgstr "<i class=\"oi\" data-icon=\"attach_file\" role=\"img\" aria-label=\"Documents\"/>"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.view_hr_job_kanban
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"person\" "
+"title=\"new_applications_icon\" aria-hidden=\"true\"/>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"person\" "
+"title=\"new_applications_icon\" aria-hidden=\"true\"/>"

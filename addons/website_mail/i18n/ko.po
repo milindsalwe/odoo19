@@ -69,3 +69,13 @@ msgstr "구독 취소"
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
 msgid "your email..."
 msgstr "귀하의 이메일..."
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Follow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>팔로우</small><i class=\"oi oi-fw ms-1\"/>"
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Unfollow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>팔로우 취소</small><i class=\"oi oi-fw ms-1\"/>"

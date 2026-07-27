@@ -1301,3 +1301,8 @@ msgstr ""
 
 #~ msgid "cash on delivery not allowed by selected delivery method"
 #~ msgstr "चुने गए डिलीवरी तरीके से कैश ऑन डिलीवरी की अनुमति नहीं है"
+
+#. module: delivery
+#: model_terms:ir.ui.view,arch_db:delivery.choose_delivery_carrier_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Get rate"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"/>रेट पाएं"

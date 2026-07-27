@@ -70,3 +70,13 @@ msgstr "Отписаться"
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
 msgid "your email..."
 msgstr "ваш e-mail..."
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Follow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>Следуйте за</small><i class=\"oi oi-fw ms-1\"/>"
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Unfollow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>Отклонить</small><i class=\"oi oi-fw ms-1\"/>"

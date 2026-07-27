@@ -80,3 +80,21 @@ msgstr "Site web"
 #: model:ir.model.fields,field_description:website_sale_autocomplete.field_res_config_settings__website_google_places_api_key
 msgid "Website's Google Places API Key"
 msgstr "Cheia API Google Places a site-ului web"
+
+#. module: website_sale_autocomplete
+#: model_terms:ir.ui.view,arch_db:website_sale_autocomplete.res_config_settings_view_form_inherit_autocomplete_googleplaces
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Create a Google Project and get a key"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Creați un proiect Google și obțineți o cheie"
+
+#. module: website_sale_autocomplete
+#: model_terms:ir.ui.view,arch_db:website_sale_autocomplete.res_config_settings_view_form_inherit_autocomplete_googleplaces
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Enable billing on your Google Project"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Activați facturarea pe proiectul dvs. Google"

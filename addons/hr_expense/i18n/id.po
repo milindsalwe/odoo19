@@ -2753,3 +2753,8 @@ msgstr "dengan tanda terima yang sama sudah ada."
 
 #~ msgid "Website communication history"
 #~ msgstr "Sejarah komunikasi situs"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Setup your alias domain"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Setup domain alias Anda"

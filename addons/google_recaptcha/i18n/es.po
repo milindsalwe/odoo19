@@ -155,3 +155,8 @@ msgid ""
 msgstr ""
 "Se ha desactivado el reCAPTCHA o no se ha configurado ninguna clave del "
 "sitio. Revise sus ajustes."
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Generate reCAPTCHA v3 keys"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Generar las claves reCAPTCHA v3"

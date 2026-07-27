@@ -27460,3 +27460,12 @@ msgstr ""
 #~ msgstr ""
 #~ "Ne smijete koristiti pozitivne i negativne brojeve za tortni grafikon. "
 #~ "Pokušajte promijeniti podatke kako bi prikazali željeni rezultat."
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.login
+msgid ""
+"Select <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"
+msgstr ""
+"Odaberi <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"

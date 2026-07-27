@@ -703,3 +703,8 @@ msgstr "fornisci dettagli sul partecipante."
 #: model_terms:ir.ui.view,arch_db:event_sale.event_registration_change_exception
 msgid "to"
 msgstr "a"
+
+#. module: event_sale
+#: model_terms:ir.ui.view,arch_db:event_sale.event_configurator_view_form
+msgid "<i class=\"oi\" data-icon=\"arrow_forward\"/> Configure Events &amp; Tickets"
+msgstr "<i class=\"oi\" data-icon=\"arrow_forward\"/> Configura eventi e biglietti"

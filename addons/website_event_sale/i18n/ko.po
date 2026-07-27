@@ -211,3 +211,17 @@ msgstr "장바구니에서 행사 티켓 수량을 올릴 수 없습니다."
 #: model_terms:ir.ui.view,arch_db:website_event_sale.modal_ticket_registration
 msgid "to"
 msgstr "종료"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.event_confirmation
+msgid "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/>Registered"
+msgstr "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/>등록됨"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.registration_attendee_details
+msgid ""
+"<span>Sign In</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"
+msgstr ""
+"<span>로그인</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"

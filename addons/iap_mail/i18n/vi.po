@@ -284,3 +284,85 @@ msgstr "theo dõi"
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid "http://www.twitter.com/"
 msgstr "http://www.twitter.com/"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"calendar_today\"/>\n"
+"                    <b>Founded</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"calendar_today\"/>\n"
+"                    <b>Được thành lập</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"deployed_code\"/>\n"
+"                    <b>Technologies Used</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"deployed_code\"/>\n"
+"                    <b>Công nghệ được sử dụng</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"mail\"/>\n"
+"                    <b>Email</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"mail\"/>\n"
+"                    <b>Email</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"public\"/>\n"
+"                    <b>Timezone</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"public\"/>\n"
+"                    <b>Múi giờ</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Sectors</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Lĩnh vực</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"payments\"/>\n"
+"                    <b>Estimated revenue</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"payments\"/>\n"
+"                    <b>Doanh thu ước tính</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Phone</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Điện thoại</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"oi_twitter\"/>\n"
+"                    <b>X</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"oi_twitter\"/>\n"
+"                    <b>X</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"group\"/>\n"
+"                    <b>Employees</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"group\"/>\n"
+"                    <b>Nhân viên</b>"

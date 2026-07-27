@@ -1296,3 +1296,8 @@ msgstr ""
 
 #~ msgid "cash on delivery not allowed by selected delivery method"
 #~ msgstr "所選送貨方式不允許選用貨到現金付款"
+
+#. module: delivery
+#: model_terms:ir.ui.view,arch_db:delivery.choose_delivery_carrier_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Get rate"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"/>獲取費率"

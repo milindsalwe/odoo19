@@ -2405,3 +2405,85 @@ msgstr "para"
 #: code:addons/lunch/static/src/components/lunch_dashboard.xml:0
 msgid "x"
 msgstr ""
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+msgid ""
+"<i class=\"oi\" data-icon=\"check\" role=\"img\" aria-label=\"Receive "
+"button\" title=\"Receive button\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"check\" role=\"img\" aria-label=\"Botón de "
+"recibir\" title=\"Botón de recibir\"/>"
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+#: model_terms:ir.ui.view,arch_db:lunch.view_lunch_cashmove_kanban
+#: model_terms:ir.ui.view,arch_db:lunch.view_lunch_cashmove_report_kanban
+msgid "<i class=\"oi\" data-icon=\"schedule\" role=\"img\" aria-label=\"Date\" title=\"Date\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"schedule\" role=\"img\" aria-label=\"Fecha\" "
+"title=\"Fecha\"/>"
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"mail\" role=\"img\" aria-label=\"Send "
+"notification\" title=\"Send notification\"/>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"mail\" role=\"img\" aria-"
+"label=\"Enviar notificación \" title=\"Enviar notificación\"/>"
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.view_lunch_cashmove_kanban
+#: model_terms:ir.ui.view,arch_db:lunch.view_lunch_cashmove_report_kanban
+msgid ""
+"<i class=\"oi\" data-icon=\"payments\" role=\"img\" aria-label=\"Amount\" "
+"title=\"Amount\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"payments\" role=\"img\" aria-label=\"Importe\" "
+"title=\"Importe\"/>"
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+msgid "<i class=\"oi\" data-icon=\"payments\" role=\"img\" aria-label=\"Money\" title=\"Money\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"payments\" role=\"img\" aria-label=\"Dinero\" "
+"title=\"Dinero\"/>"
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"send\" role=\"img\" aria-label=\"Send "
+"button\" title=\"Send button\"/>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"send\" role=\"img\" aria-label=\"Botón"
+" de enviar\" title=\"Botón de enviar\"/>"
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"phone\" role=\"img\" aria-"
+"label=\"Order button\" title=\"Order button\"/>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"phone\" role=\"img\" aria-"
+"label=\"Botón para ordenar\" title=\"Botón para ordenar\"/>"
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+msgid ""
+"<i class=\"oi\" data-icon=\"close\" role=\"img\" aria-label=\"Cancel "
+"button\" title=\"Cancel button\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"close\" role=\"img\" aria-label=\"Botón para "
+"cancelar\" title=\"Botón para cancelar\"/>"
+
+#. module: lunch
+#: model_terms:ir.actions.act_window,help:lunch.lunch_order_action_control_suppliers
+msgid ""
+"Click on the <span class=\"oi text-success\" data-icon=\"phone\" role=\"img\" aria-label=\"Order button\" title=\"Order button\"></span> to announce that the order is ordered.<br>\n"
+"            Click on the <span class=\"oi text-success\" data-icon=\"check\" role=\"img\" aria-label=\"Receive button\" title=\"Receive button\"></span> to announce that the order is received.<br>\n"
+"            Click on the <span class=\"oi oi-filled text-danger\" data-icon=\"cancel\" role=\"img\" aria-label=\"Cancel button\" title=\"Cancel button\"></span> red X to announce that the order isn't available."
+msgstr ""
+"Haz clic en el <span class=\"oi text-success\" data-icon=\"phone\" role=\"img\" aria-label=\"botón de ordenar\" title=\"botón de ordenar\"></span> para indicar que la orden se realizó.<br>\n"
+"            Haz clic en el <span class=\"oi text-success\" data-icon=\"check\" role=\"img\" aria-label=\"botón de recibir\" title=\"botón de recibir\"></span> para indicar que la orden se recibió.<br>\n"
+"            Haz clic en la X roja <span class=\"oi oi-filled text-danger\" data-icon=\"cancel\" role=\"img\" aria-label=\"botón de cancelar\" title=\"botón de cancelar\"></span> para indicar que la orden no está disponible."

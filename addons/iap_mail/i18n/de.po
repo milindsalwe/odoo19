@@ -301,3 +301,157 @@ msgstr "Follower"
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid "http://www.twitter.com/"
 msgstr "http://www.twitter.com/"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary mt-1\" data-icon=\"contact_mail\"/>\n"
+"                    <b>Address</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary mt-1\" data-icon=\"contact_mail\"/>\n"
+"                    <b>Adresse</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 mt-1 text-primary\" data-icon=\"business\"/>\n"
+"                    <b>Type</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 mt-1 text-primary\" data-icon=\"business\"/>\n"
+"                    <b>Typ</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"calendar_today\"/>\n"
+"                    <b>Founded</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"calendar_today\"/>\n"
+"                    <b>Gegründet</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"deployed_code\"/>\n"
+"                    <b>Technologies Used</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"deployed_code\"/>\n"
+"                    <b>Verwendete Technologien</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"mail\" style=\"margin-top: 3px;\"/>\n"
+"                    <b>Email</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"mail\" style=\"margin-top: 3px;\"/>\n"
+"                    <b>E-Mail</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"mail\"/>\n"
+"                    <b>Email</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"mail\"/>\n"
+"                    <b>E-Mail</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 mt-1 text-primary\" data-icon=\"folder\"/>\n"
+"                    <b>Tax ID</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 mt-1 text-primary\" data-icon=\"folder\"/>\n"
+"                    <b>USt.-IdNr.</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw me-2 mt-1 text-primary\" data-icon=\"public\"/>\n"
+"                    <b>Website</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 mt-1 text-primary\" data-icon=\"public\"/>\n"
+"                    <b>Website</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"public\"/>\n"
+"                    <b>Timezone</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"public\"/>\n"
+"                    <b>Zeitzone</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Industries</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Branchen</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Sectors</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Sektoren</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw me-2 mt-1 text-primary\" data-icon=\"payments\"/>\n"
+"                    <b>Estimated revenue</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 mt-1 text-primary\" data-icon=\"payments\"/>\n"
+"                    <b>Geschätzter Umsatz</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"payments\"/>\n"
+"                    <b>Estimated revenue</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"payments\"/>\n"
+"                    <b>Geschätzter Umsatz</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 mt-1 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Phone</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 mt-1 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Telefon</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Phone</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Telefon</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"oi_twitter\"/>\n"
+"                    <b>X</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"oi_twitter\"/>\n"
+"                    <b>X</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"group\"/>\n"
+"                    <b>Employees</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"group\"/>\n"
+"                    <b>Mitarbeiter</b>"

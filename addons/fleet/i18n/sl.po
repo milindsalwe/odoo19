@@ -2945,3 +2945,8 @@ msgstr ""
 
 #~ msgid "Write here any other information related to this vehicle"
 #~ msgstr "Zapis drugih podatkov povezanih z vozilom"
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"

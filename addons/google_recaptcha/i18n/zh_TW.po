@@ -153,3 +153,8 @@ msgid ""
 "reCAPTCHA disabled or no site key has been configured. Please check your "
 "settings."
 msgstr "reCAPTCHA 已停用，或未有配置網站密鑰。請檢查你的設定。"
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Generate reCAPTCHA v3 keys"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> 產生 reCAPTCHA v3 密鑰"

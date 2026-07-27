@@ -1492,3 +1492,8 @@ msgstr ""
 
 #~ msgid "<span style=\"margin-right: 15px;\">Total (Hours)</span>"
 #~ msgstr "<span style=\"margin-right: 15px;\">Kokku (tunde)</span>"
+
+#. module: hr_timesheet
+#: model_terms:ir.ui.view,arch_db:hr_timesheet.portal_my_task
+msgid "<i class=\"oi\" data-icon=\"print\"/> View Details"
+msgstr "<i class=\"oi\" data-icon=\"print\"/> Vaata üksikasju"

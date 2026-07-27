@@ -1723,3 +1723,39 @@ msgstr "registro:"
 
 #~ msgid "Base"
 #~ msgstr "Base"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> An error occurred with your account."
+" Please contact the support for more information..."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Ocurrió un error con su cuenta, "
+"contacte a soporte para obtener más información..."
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> You cannot send SMS while your "
+"account is not registered."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> No puede enviar mensajes SMS si su "
+"cuenta no está registrada."
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Register"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Registrar"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Set Sender Name"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Establecer nombre de remitente"

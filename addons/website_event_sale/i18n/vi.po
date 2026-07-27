@@ -212,3 +212,12 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website_event_sale.modal_ticket_registration
 msgid "to"
 msgstr "đến"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.registration_attendee_details
+msgid ""
+"<span>Sign In</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"
+msgstr ""
+"<span>Đăng nhập</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"

@@ -1182,3 +1182,10 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Historia komunikacji"
+
+#. module: mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_kanban
+msgid "<i class=\"oi oi-filled text-primary me-2\" data-icon=\"phone\" title=\"Phone\"/>"
+msgstr ""
+"<i class=\"oi oi-filled text-primary me-2\" data-icon=\"phone\" "
+"title=\"Telefon\"/>"

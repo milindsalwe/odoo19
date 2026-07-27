@@ -234,3 +234,17 @@ msgstr "ウェブサイト絶対URL"
 #: model:ir.model.fields,field_description:website_partnership.field_res_partner_grade__website_url
 msgid "Website URL"
 msgstr "ウェブサイトURL"
+
+#. module: website_partnership
+#: model_terms:ir.ui.view,arch_db:website_partnership.res_config_settings_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                    Edit Page"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                    ページを編集"
+
+#. module: website_partnership
+#: model_terms:ir.ui.view,arch_db:website_partnership.partner_detail
+msgid "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>Back"
+msgstr "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>戻る"

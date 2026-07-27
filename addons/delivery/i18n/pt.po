@@ -1307,3 +1307,8 @@ msgstr ""
 
 #~ msgid "Your payment has been processed."
 #~ msgstr "O seu pagamento foi processado."
+
+#. module: delivery
+#: model_terms:ir.ui.view,arch_db:delivery.choose_delivery_carrier_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Get rate"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"/>Obter preço"

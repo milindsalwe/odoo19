@@ -5424,3 +5424,22 @@ msgstr "⚠️ لقد تم وضع هذا السؤال قبل بعض العوام
 
 #~ msgid "minutes"
 #~ msgstr "دقائق"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> It is currently not possible to pass"
+" this assessment because no question is configured to give any points."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> لا يمكن حالياً اجتياز هذا التقييم "
+"لأنه لم تتم تهيئة أي سؤال لإعطاء أي نقاط."
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
+msgid "<i class=\"oi mx-2\" data-icon=\"east\" aria-label=\"Arrow icon\" title=\"Arrow\"/>"
+msgstr "<i class=\"oi mx-2\" data-icon=\"east\" aria-label=\"Arrow icon\" title=\"سهم \"/>"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
+msgid "<i class=\"oi oi-fw\" data-icon=\"east\"/>Go to Survey"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"east\"/>اذهب إلى الاستطلاع"

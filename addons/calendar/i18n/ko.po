@@ -3886,3 +3886,8 @@ msgstr "{{object.name}}: 행사 업데이트"
 
 #~ msgid "Today's Meetings"
 #~ msgstr "오늘의 회의"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"close\" title=\"Remove\"/>"
+msgstr "<i class=\"oi\" data-icon=\"close\" title=\"Remove\"/>"

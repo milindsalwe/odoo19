@@ -2980,3 +2980,8 @@ msgstr ""
 #~ msgstr ""
 #~ "Zaczep holowniczy to urządzenie mocowane do podwozia pojazdu w celu "
 #~ "holowania,             przyczep, łodzi lub innych pojazdów."
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"

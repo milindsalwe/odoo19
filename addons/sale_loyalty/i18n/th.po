@@ -613,3 +613,8 @@ msgstr ""
 #~ msgid ""
 #~ "A minimum of %(amount)s %(currency)s should be purchased to get the reward"
 #~ msgstr "ขั้นต่ำของ %(amount)s %(currency)s ที่ควรซื้อเพื่อรับรางวัล"
+
+#. module: sale_loyalty
+#: model_terms:ir.ui.view,arch_db:sale_loyalty.sale_purchased_gift_card
+msgid "<span class=\"oi\" data-icon=\"assignment\"/> Copy"
+msgstr "<span class=\"oi\" data-icon=\"assignment\"/> คัดลอก"

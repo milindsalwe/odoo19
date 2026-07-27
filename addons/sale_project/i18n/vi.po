@@ -1002,3 +1002,31 @@ msgstr "sale_line_id"
 #~ msgstr ""
 #~ "Tạo hóa đơn, ghi nhận thanh toán và tiếp tục theo dõi cuộc trò chuyện với "
 #~ "nhà cung cấp của bạn."
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_edit_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this project has been cancelled. We recommend either "
+"updating the sales order item or cancelling this project in alignment with "
+"the cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"Đơn bán hàng "
+"liên kết với dự án này đã bị hủy. Chúng tôi khuyên bạn nên cập nhật mục đơn "
+"bán hàng hoặc hủy dự án này cho phù hợp với việc hủy đơn bán hàng.\" "
+"invisible=\"sale_order_state != 'cancel'\"/>"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_sale_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this task has been cancelled. We recommend either "
+"updating the sales order item or cancelling this task in alignment with the "
+"cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"Đơn bán hàng "
+"liên kết với nhiệm vụ này đã bị hủy. Chúng tôi khuyên bạn nên cập nhật mục "
+"đơn bán hàng hoặc hủy nhiệm vụ này cho phù hợp với việc hủy đơn bán hàng.\" "
+"invisible=\"sale_order_state != 'cancel'\"/>"

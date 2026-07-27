@@ -1055,3 +1055,31 @@ msgstr "sökväg"
 
 #~ msgid "Website communication history"
 #~ msgstr "Webbplatsens kommunikationshistorik"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr ""
+"<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" "
+"title=\"Åtgärder\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> Standardinställningen för att hämta "
+"målposter fungerar direkt för alla webhook som kommer från en annan Odoo-"
+"instans."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automatiseringsregler som utlöses av"
+" ändringar i användargränssnittet kommer att utföras <em>varje gång</em> de "
+"bevakade fälten ändras, <em> oavsett om du sparar eller inte</em>."

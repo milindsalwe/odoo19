@@ -1294,3 +1294,21 @@ msgstr "z. B. Warum sollte Menschen auf sozialen Netzwerken posten?"
 
 #~ msgid "Website communication history"
 #~ msgstr "Website-Kommunikationsverlauf"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\""
+" title=\"Clicks\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\""
+" title=\"Clicks\"/>"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Shares\" role=\"img\""
+" title=\"Shares\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Shares\" role=\"img\""
+" title=\"Shares\"/>"

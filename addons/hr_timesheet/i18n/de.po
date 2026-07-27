@@ -1528,3 +1528,8 @@ msgstr ""
 
 #~ msgid "Research and Development/New Portal System"
 #~ msgstr "Forschung und Entwicklung/Neues Portalsystem"
+
+#. module: hr_timesheet
+#: model_terms:ir.ui.view,arch_db:hr_timesheet.portal_my_task
+msgid "<i class=\"oi\" data-icon=\"print\"/> View Details"
+msgstr "<i class=\"oi\" data-icon=\"print\"/> Details ansehen"

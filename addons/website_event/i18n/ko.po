@@ -2047,3 +2047,77 @@ msgstr "w-100 py-sm-3 mt-sm-2"
 #~ "                                        <i class=\"fa fa-ban me-2\"/>판매 "
 #~ "완료\n"
 #~ "                                    </span>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.modal_ticket_registration
+msgid "<i class=\"oi me-2\" data-icon=\"block\"/>Sold Out"
+msgstr "<i class=\"oi me-2\" data-icon=\"block\"/>품절"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.modal_slot_registration
+msgid "<i class=\"oi me-2\" data-icon=\"arrow_left\"/><small>Previous</small>"
+msgstr "<i class=\"oi me-2\" data-icon=\"arrow_left\"/><small>이전</small>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.event_description_full
+msgid "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/>Registered"
+msgstr "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/>등록됨"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.event_card
+msgid "<i class=\"oi me-2\" data-icon=\"check\"/>Registered"
+msgstr "<i class=\"oi me-2\" data-icon=\"check\"/>등록됨"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.registration_configure_tickets_button
+msgid ""
+"<i class=\"oi oi-filled me-1\" data-icon=\"settings\" role=\"img\" aria-"
+"label=\"Configure\" title=\"Configure event tickets\"/><em>Configure "
+"Tickets</em>"
+msgstr ""
+"<i class=\"oi oi-filled me-1\" data-icon=\"settings\" role=\"img\" aria-"
+"label=\"설정\" title=\"행사 티켓 설정\"/><em>티켓 설정</em>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.event_pages_kanban_view
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.event_description_full
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/> Online event"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"위치\"/> 온라인 행사"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.navbar
+msgid ""
+"<i class=\"oi\" data-icon=\"chevron_backward\"/>\n"
+"                <span>All Events</span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"chevron_backward\"/>\n"
+"                <span>모든 행사</span>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.modal_slot_registration
+msgid "<small>Next</small><i class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
+msgstr "<small>다음</small><i class=\"oi ms-2\" data-icon=\"arrow_right\"/>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.events_list
+msgid "<span class=\"oi me-1\" data-icon=\"add\"/> Create an Event"
+msgstr "<span class=\"oi me-1\" data-icon=\"add\"/> 행사 만들기"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.event_card
+msgid "Event Info <i class=\"oi\" data-icon=\"chevron_right\"/>"
+msgstr "행사 정보 <i class=\"oi\" data-icon=\"chevron_right\"/>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.event_card
+msgid "Get Tickets <i class=\"oi\" data-icon=\"chevron_right\"/>"
+msgstr "티켓 예매 <i class=\"oi\" data-icon=\"chevron_right\"/>"
+
+#. module: website_event
+#: model_terms:ir.ui.view,arch_db:website_event.registration_ticket_access
+msgid "Join online <i class=\"oi ms-1\" data-icon=\"public\"/>"
+msgstr "온라인 가입 <i class=\"oi ms-1\" data-icon=\"public\"/>"

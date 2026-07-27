@@ -389,3 +389,32 @@ msgstr "علامات تصنيف الموقع الالكتروني"
 #: model_terms:ir.ui.view,arch_db:website_customer.opt_country
 msgid "World Map"
 msgstr "خريطة العالم"
+
+#. module: website_customer
+#: model_terms:ir.ui.view,arch_db:website_customer.index
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"info\"/>\n"
+"                        There are no matching customers found for the selected country. Displaying results across all countries instead."
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"info\"/>\n"
+"                        لم يتم العثور على عملاء مطابقين للدولة المحددة. سيتم عرض النتائج لكافة الدول عوضاً عن ذلك."
+
+#. module: website_customer
+#: model_terms:ir.ui.view,arch_db:website_customer.opt_country
+msgid ""
+"<i class=\"oi\" data-icon=\"location_on\" role=\"img\" aria-label=\"Open "
+"map\" title=\"Open map\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"location_on\" role=\"img\" aria-label=\"Open "
+"map\" title=\"فتح الخريطة \"/>"
+
+#. module: website_customer
+#: model_terms:ir.ui.view,arch_db:website_customer.details
+msgid "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>Back to references"
+msgstr "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>العودة إلى التفضيلات"
+
+#. module: website_customer
+#: model_terms:ir.ui.view,arch_db:website_customer.index
+#: model_terms:ir.ui.view,arch_db:website_customer.opt_tag_list
+msgid "<span class=\"oi oi-1x\" data-icon=\"sell\"/> All"
+msgstr "<span class=\"oi oi-1x\" data-icon=\"sell\"/> الكل"

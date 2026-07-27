@@ -79,3 +79,21 @@ msgstr "웹사이트"
 #: model:ir.model.fields,field_description:website_sale_autocomplete.field_res_config_settings__website_google_places_api_key
 msgid "Website's Google Places API Key"
 msgstr "웹사이트의 Google Places API 키"
+
+#. module: website_sale_autocomplete
+#: model_terms:ir.ui.view,arch_db:website_sale_autocomplete.res_config_settings_view_form_inherit_autocomplete_googleplaces
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Create a Google Project and get a key"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Google 프로젝트 생성 및 키 얻기"
+
+#. module: website_sale_autocomplete
+#: model_terms:ir.ui.view,arch_db:website_sale_autocomplete.res_config_settings_view_form_inherit_autocomplete_googleplaces
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Enable billing on your Google Project"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Google 프로젝트에서 청구 사용 설정"

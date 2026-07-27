@@ -288,3 +288,44 @@ msgstr "网站活动菜单"
 #: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration
 msgid "if you have any question."
 msgstr "如果您有任何问题。"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration_details
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"warning\" role=\"img\" aria-label=\"Error\" title=\"Error\"/>\n"
+"                    <span class=\"o_wbooth_registration_error_message\"/>"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"warning\" role=\"img\" aria-label=\"Error\" title=\"Error\"/>\n"
+"                <span class=\"o_wbooth_registration_error_message\"/>"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                                        <span>Sorry, several booths are now sold out. Please change your choices before validating again.</span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                                        <span>很抱歉，有几个展位已经售罄。请更改您的选择后再重新验证。</span>"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_layout
+msgid "<span class=\"oi oi-filled me-1\" data-icon=\"settings\"/> Configure Booths"
+msgstr "<span class=\"oi oi-filled me-1\" data-icon=\"settings\"/> 设置展位"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_order_progress
+msgid ""
+"<span>Booth Selection</span><span class=\"oi d-inline-block align-middle "
+"mx-2 mx-lg-3 opacity-75\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"<span>展位选择</span><span class=\"oi d-inline-block align-middle mx-2 mx-lg-3 "
+"opacity-75\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_order_progress
+msgid ""
+"Contact Details<span class=\"oi d-inline-block align-middle mx-2 mx-lg-3 "
+"opacity-75\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"联络资料<span class=\"oi d-inline-block align-middle mx-2 mx-lg-3 opacity-75\" "
+"data-icon=\"keyboard_arrow_right\"/>"

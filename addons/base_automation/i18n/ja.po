@@ -1042,3 +1042,29 @@ msgstr "パス"
 
 #~ msgid "Website communication history"
 #~ msgstr "ウェブサイト通信履歴"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr ""
+"<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" "
+"title=\"Actions\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-"
+"icon=\"info\"/>デフォルトのターゲットレコードゲッターは、他のOdooインスタンスからのWebhookに対してすぐに動作します。"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> "
+"UIの変更によってトリガされる自動化ルールは監視されているフィールドが変更されるたびに<em>常に</em>、<em>保存の有無にかかわらず</em>実行されます。"

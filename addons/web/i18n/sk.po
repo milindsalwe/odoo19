@@ -27409,3 +27409,12 @@ msgstr ""
 #~ msgstr ""
 #~ "Kruhový diagram nemôže miešať záporné a kladné čísla. Skúste zmeniť svoju "
 #~ "doménu pre zobrazenie iba kladných výsledkov"
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.login
+msgid ""
+"Select <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"
+msgstr ""
+"Vybrať <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Databáza\" title=\"Database\"/>"

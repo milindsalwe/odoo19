@@ -5276,3 +5276,8 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Webová historie komunikace"
+
+#. module: hr_holidays
+#: model_terms:ir.ui.view,arch_db:hr_holidays.hr_leave_view_activity
+msgid "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"
+msgstr "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"

@@ -1827,3 +1827,74 @@ msgstr "iş modelimizi değiştirdik"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
 msgid "with 1549% growth of the turnover between 2007 and 2011)."
 msgstr "2007 ile 2011 arasında %1549 ciro büyümesiyle)."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"<i class=\"oi\" data-icon=\"location_on\" contenteditable=\"false\"/> "
+"London, United Kingdom"
+msgstr ""
+"<i class=\"oi\" data-icon=\"location_on\" contenteditable=\"false\"/> "
+"Londra, Birleşik Krallık"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;WATCH VIDEO"
+msgstr "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;VİDEO İZLE"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Delicious recipes from around the world&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Dünyanın dört bir yanından lezzetli tarifler &amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Destinations for an eco-holiday&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Eko-tatil&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Find out more&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Daha fazla bilgi edinin&amp;nbsp;<span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Interview with Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Interview with Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Rainy day ideas&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Yağmurlu gün fikirleri &amp;nbsp;\n"
+"<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Read More&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr "Devamını Oku&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Top 5 energy-boosting morning routines&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"En iyi 5 enerji artırıcı sabah rutini&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"

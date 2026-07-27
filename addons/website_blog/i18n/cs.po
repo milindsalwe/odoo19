@@ -2798,3 +2798,17 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Webová historie komunikace"
+
+#. module: website_blog
+#: model_terms:ir.ui.view,arch_db:website_blog.blog_post_complete
+msgid ""
+"<i class=\"oi oi-3x text-white\" data-icon=\"keyboard_arrow_down\" aria-"
+"label=\"To blog content\" title=\"To blog content\"/>"
+msgstr ""
+"<i class=\"oi oi-3x text-white\" data-icon=\"keyboard_arrow_down\" aria-"
+"label=\"To blog content\" title=\"K obsahu blogu\"/>"
+
+#. module: website_blog
+#: model_terms:ir.ui.view,arch_db:website_blog.blog_post_view_kanban
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"

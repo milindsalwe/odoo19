@@ -326,3 +326,19 @@ msgstr "Nieznany błąd."
 #: model:ir.model,name:microsoft_outlook.model_res_users
 msgid "User"
 msgstr "Użytkownik"
+
+#. module: microsoft_outlook
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.fetchmail_server_view_form
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.ir_mail_server_view_form
+msgid "<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Edit Settings\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Edytuj ustawienia\"/>"
+
+#. module: microsoft_outlook
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.fetchmail_server_view_form
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.ir_mail_server_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                        Connect your Outlook account"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                        Połącz swoje konto Outlook"

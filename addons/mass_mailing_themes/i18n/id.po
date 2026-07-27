@@ -1810,3 +1810,67 @@ msgstr "kami mengganti model bisnis kami"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
 msgid "with 1549% growth of the turnover between 2007 and 2011)."
 msgstr "dengan perkembangan omset sebesar 1549% di antara 2007 dan 2011)."
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;WATCH VIDEO"
+msgstr "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;TONTON VIDEO"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Delicious recipes from around the world&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Resep-resep lezat dari seluruh dunia&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Destinations for an eco-holiday&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Tempat tujuan untuk eco-holiday&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Find out more&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Temukan lebih banyak lagi&amp;nbsp;<span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Interview with Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Wawancara dengan Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Rainy day ideas&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Ideas for a rainy day&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Read More&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Baca Lebih Banyak&amp;nbsp;<span class=\"oi\" data-"
+"icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Top 5 energy-boosting morning routines&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Top 5 energy-boosting morning routines&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"

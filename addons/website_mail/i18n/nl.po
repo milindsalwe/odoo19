@@ -70,3 +70,13 @@ msgstr "Afmelden"
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
 msgid "your email..."
 msgstr "je e-mail..."
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Follow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>Volgen</small><i class=\"oi oi-fw ms-1\"/>"
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Unfollow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>Ontvolgen</small><i class=\"oi oi-fw ms-1\"/>"

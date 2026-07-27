@@ -1041,3 +1041,33 @@ msgstr "sale_line_id"
 
 #~ msgid "Timesheets (Time & Materials)"
 #~ msgstr "Urenstaten (Tijd & Materialen)"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_edit_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this project has been cancelled. We recommend either "
+"updating the sales order item or cancelling this project in alignment with "
+"the cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"De "
+"verkooporder voor dit project is geannuleerd. We raden aan om de "
+"verkooporderregel bij te werken of dit project te annuleren in lijn met de "
+"annulering van de verkooporder.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_sale_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this task has been cancelled. We recommend either "
+"updating the sales order item or cancelling this task in alignment with the "
+"cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"De "
+"verkooporder voor deze taak is geannuleerd. We raden aan om de "
+"verkooporderregel bij te werken of deze taak te annuleren in lijn met de "
+"annulering van de verkooporder.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"

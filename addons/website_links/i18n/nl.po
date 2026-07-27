@@ -390,3 +390,22 @@ msgstr "Bijv. https://www.odoo.com/contactus"
 #~ "class=\"o_website_links_cancel_edit o_translate_inline\" "
 #~ "href=\"#\">annuleren</a>\n"
 #~ "                                        </span>"
+
+#. module: website_links
+#: model_terms:ir.ui.view,arch_db:website_links.create_shorten_url
+msgid ""
+"<a class=\"copy-to-clipboard btn btn-success text-nowrap o_translate_inline\"><i class=\"oi me-2\" data-icon=\"content_copy\"/>Copy</a>\n"
+"                                        <a class=\"download-qr-code btn btn-info text-nowrap o_translate_inline\"><i class=\"oi align-middle me-2\" data-icon=\"qr_code\"/>Download QR Code</a>"
+msgstr ""
+"<a class=\"copy-to-clipboard btn btn-success text-nowrap o_translate_inline\"><i class=\"oi me-2\" data-icon=\"content_copy\"/>Kopiëren</a>\n"
+"                                        <a class=\"download-qr-code btn btn-info text-nowrap o_translate_inline\"><i class=\"oi align-middle me-2\" data-icon=\"qr_code\"/>QR-code downloaden</a>"
+
+#. module: website_links
+#: model_terms:ir.ui.view,arch_db:website_links.graphs
+msgid "<i class=\"oi me-2\" data-icon=\"content_copy\"/>Copy"
+msgstr "<i class=\"oi me-2\" data-icon=\"content_copy\"/>Kopie"
+
+#. module: website_links
+#: model_terms:ir.ui.view,arch_db:website_links.graphs
+msgid "<i class=\"oi align-middle me-2\" data-icon=\"qr_code\"/>Download QR Code"
+msgstr "<i class=\"oi align-middle me-2\" data-icon=\"qr_code\"/>QR-code downloaden"

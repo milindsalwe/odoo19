@@ -290,3 +290,44 @@ msgstr "ウェブサイトイベントメニュー"
 #: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration
 msgid "if you have any question."
 msgstr "ご質問がある場合。"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration_details
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"warning\" role=\"img\" aria-label=\"Error\" title=\"Error\"/>\n"
+"                    <span class=\"o_wbooth_registration_error_message\"/>"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"warning\" role=\"img\" aria-label=\"Error\" title=\"Error\"/>\n"
+"                    <span class=\"o_wbooth_registration_error_message\"/>"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                                        <span>Sorry, several booths are now sold out. Please change your choices before validating again.</span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                                        <span>申し訳ございません。現在、いくつかのブースは完売しています。お手数ですが、選択内容を変更し、再度ご確認下さい。</span>"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_layout
+msgid "<span class=\"oi oi-filled me-1\" data-icon=\"settings\"/> Configure Booths"
+msgstr "<span class=\"oi oi-filled me-1\" data-icon=\"settings\"/>ブース設定"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_order_progress
+msgid ""
+"<span>Booth Selection</span><span class=\"oi d-inline-block align-middle "
+"mx-2 mx-lg-3 opacity-75\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"<span>ブース選択</span><span class=\"oi d-inline-block align-middle mx-2 mx-lg-3 "
+"opacity-75\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: website_event_booth
+#: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_order_progress
+msgid ""
+"Contact Details<span class=\"oi d-inline-block align-middle mx-2 mx-lg-3 "
+"opacity-75\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"連絡先詳細<span class=\"oi d-inline-block align-middle mx-2 mx-lg-3 opacity-75\" "
+"data-icon=\"keyboard_arrow_right\"/>"

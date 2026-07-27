@@ -1700,3 +1700,29 @@ msgstr "project_id"
 
 #~ msgid "Timesheets for the"
 #~ msgstr "Timesheet untuk"
+
+#. module: sale_timesheet
+#: model_terms:ir.ui.view,arch_db:sale_timesheet.project_project_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                        <span>\n"
+"                            Define the rate at which an employee's time is billed based on their expertise, skills, or experience.\n"
+"                            To bill the same service at a different rate, create separate sales order items.\n"
+"                        </span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                        <span>\n"
+"                            Definisikan bagaimana waktu karyawan ditagih berdasarkan keahlian, ketrampilan, atau pengalaman.\n"
+"                            Untuk menagih layanan yang sama dengan jumlah yang berbeda, buat item sale order yang terpisah.\n"
+"                        </span>"
+
+#. module: sale_timesheet
+#: model_terms:ir.ui.view,arch_db:sale_timesheet.hr_timesheet_line_form_inherit
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this timesheet entry has been cancelled.\" "
+"invisible=\"sale_order_state != 'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"Sale order "
+"terkait project ini telah dibatalkan.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"

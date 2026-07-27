@@ -3918,3 +3918,13 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Webová historie komunikace"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.view_hr_job_kanban
+msgid "<i class=\"oi oi-2x\" data-icon=\"schedule\" role=\"img\" aria-label=\"Activities\"/>"
+msgstr "<i class=\"oi oi-2x\" data-icon=\"schedule\" role=\"img\" aria-label=\"Aktivity\"/>"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_kanban_view_applicant
+msgid "<i class=\"oi\" data-icon=\"attach_file\" role=\"img\" aria-label=\"Documents\"/>"
+msgstr "<i class=\"oi\" data-icon=\"attach_file\" role=\"img\" aria-label=\"Documents\"/>"

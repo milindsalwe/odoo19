@@ -2559,3 +2559,8 @@ msgstr ""
 
 #~ msgid "Select countries. Leave empty to make available everywhere."
 #~ msgstr "Valige riigid. Jätke tühjaks, et teha kõikjal kättesaadavaks."
+
+#. module: payment
+#: model_terms:ir.ui.view,arch_db:payment.portal_breadcrumb
+msgid "<i class=\"oi\" data-icon=\"home\" role=\"img\" title=\"Home\" aria-label=\"Home\"/>"
+msgstr "<i class=\"oi\" data-icon=\"home\" role=\"img\" title=\"Home\" aria-label=\"Home\"/>"

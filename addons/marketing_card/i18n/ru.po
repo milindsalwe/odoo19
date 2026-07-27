@@ -1290,3 +1290,21 @@ msgstr "например, Почему люди должны делиться э
 
 #~ msgid "Website communication history"
 #~ msgstr "История общений с сайта"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\""
+" title=\"Clicks\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Клики\" role=\"img\" "
+"title=\"Клики\"/>"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Shares\" role=\"img\""
+" title=\"Shares\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Shares\" role=\"img\""
+" title=\"Shares\"/>"

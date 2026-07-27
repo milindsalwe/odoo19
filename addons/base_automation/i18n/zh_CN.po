@@ -1015,3 +1015,27 @@ msgstr "路径"
 
 #~ msgid "Website communication history"
 #~ msgstr "网站沟通记录"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"动作\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> 对于来自其他 Odoo 实例的任何 "
+"webhook，默认目标记录获取器都将立即生效。"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> "
+"<em>无论保存与否</em>，用户界面更改触发的自动化规则都会在<em>每次</em>观察字段更改时执行。"

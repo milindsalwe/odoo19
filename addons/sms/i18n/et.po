@@ -1637,3 +1637,12 @@ msgstr "dokument"
 
 #~ msgid "Base"
 #~ msgstr "Baas"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Register"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Registreeri"

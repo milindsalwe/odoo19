@@ -3642,3 +3642,8 @@ msgstr "{{object.name}}: Actualizare eveniment"
 
 #~ msgid "Today's Meetings"
 #~ msgstr "Întâlnirile de astăzi"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"close\" title=\"Remove\"/>"
+msgstr "<i class=\"oi\" data-icon=\"close\" title=\"Șterge\"/>"

@@ -449,3 +449,12 @@ msgstr "2要素承認を有効化しています"
 
 #~ msgid "XXXXXX"
 #~ msgstr "XXXXXX"
+
+#. module: auth_totp_mail
+#: model_terms:ir.ui.view,arch_db:auth_totp_mail.auth_totp_mail_form
+msgid ""
+"<i class=\"oi\" data-icon=\"mail\"/>\n"
+"                To login, enter below the six-digit authentication code just sent via email to"
+msgstr ""
+"<i class=\"oi\" data-icon=\"mail\"/>\n"
+"                ログインするには、電子メールで送信された6桁の認証コードを以下に入力して下さい。"

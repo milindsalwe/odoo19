@@ -208,3 +208,12 @@ msgstr "คุณไม่สามารถเพิ่มจำนวนตั
 #: model_terms:ir.ui.view,arch_db:website_event_sale.modal_ticket_registration
 msgid "to"
 msgstr "ถึง"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.registration_attendee_details
+msgid ""
+"<span>Sign In</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"
+msgstr ""
+"<span>เข้าสู่ระบบ</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"

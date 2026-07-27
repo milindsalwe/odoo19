@@ -1717,3 +1717,39 @@ msgstr "kayıt:"
 
 #~ msgid "Base"
 #~ msgstr "Temel"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> An error occurred with your account."
+" Please contact the support for more information..."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Hesabınızla ilgili bir hata oluştu. "
+"Daha fazla bilgi için lütfen destek ekibiyle iletişime geçin..."
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> You cannot send SMS while your "
+"account is not registered."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Hesabınız kayıtlı değilken SMS "
+"gönderemezsiniz."
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Register"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Kayıt Olun"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Set Sender Name"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Gönderen Adını Ayarla"

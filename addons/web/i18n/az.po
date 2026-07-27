@@ -27509,3 +27509,17 @@ msgstr ""
 #~ msgstr ""
 #~ "Dairəvi diaqram  müsbət və mənfi rəqəmləri qarışdıra bilməz. Yalnız "
 #~ "müsbət nəticələr göstərmək üçün domeninizi dəyişdirməyə çalışın"
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
+msgid "<i class=\"oi\" data-icon=\"redo\"/> Reset"
+msgstr "<i class=\"oi\" data-icon=\"redo\"/> Sıfırlayın"
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.login
+msgid ""
+"Select <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"database\" role=\"img\" aria-label=\"Database\" "
+"title=\"Database\"/>Seçin"

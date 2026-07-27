@@ -8428,3 +8428,156 @@ msgstr ""
 
 #~ msgid "publish_date desc"
 #~ msgstr "publish_date desc"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.suggested_products_list
+msgid ""
+"<i class=\"oi d-md-none\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                    <span class=\"d-none d-md-inline\">Add to cart</span>"
+msgstr ""
+"<i class=\"oi d-md-none\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                    <span class=\"d-none d-md-inline\">Añadir a la cesta</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.navigation_buttons
+msgid ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    Continue shopping"
+msgstr ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    Seguir comprando"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_buy_now
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Buy now"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Comprar ahora"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_buttons
+msgid ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">Add to Cart</span>"
+msgstr ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">Añadir a la cesta</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.template_footer_website_sale
+msgid "<i class=\"oi\" data-icon=\"east\"/> All Products"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Todos los productos"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Editar"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Want an invoice?"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>¿Necesita una factura?"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.quick_reorder_button
+msgid "<i class=\"oi me-2\" data-icon=\"undo\"/>Quick reorder"
+msgstr "<i class=\"oi me-2\" data-icon=\"undo\"/>Volver a pedir"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Pedir de nuevo"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cta_wrapper
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    Add to cart"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    Añadir a la cesta"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Previous\" "
+"title=\"Previous\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Anterior\" "
+"title=\"Anterior\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Next\" title=\"Next\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Siguiente\" "
+"title=\"Siguiente\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.billing_address_list
+#: model_terms:ir.ui.view,arch_db:website_sale.delivery_address_list
+msgid "<i class=\"oi me-2\" data-icon=\"add\"/>Add Address"
+msgstr "<i class=\"oi me-2\" data-icon=\"add\"/>Añadir dirección"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.products
+msgid ""
+"<small class=\"mx-auto\"><b>Clear Filters</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"
+msgstr ""
+"<small class=\"mx-auto\"><b>Borrar filtros</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.template_footer_website_sale
+msgid ""
+"<span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"attach_money\"/> Low Prices\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_basket\"/>\n"
+"                                    Easy Returns\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"local_shipping\"/> Fast Shipping\n"
+"                                </span>"
+msgstr ""
+"<span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"attach_money\"/> Precios bajos\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_basket\"/>\n"
+"                                    Devoluciones fáciles\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"local_shipping\"/> Envío rápido\n"
+"                                </span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.checkout_layout
+msgid ""
+"items - Scroll for more\n"
+"                                    <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+msgstr ""
+"artículos - Desplázate para ver más\n"
+"                                    <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cart_summary_content
+msgid ""
+"items - Scroll for more\n"
+"                        <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+msgstr ""
+"artículos - Desplázate para ver más\n"
+"                        <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"

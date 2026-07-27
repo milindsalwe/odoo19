@@ -1789,3 +1789,63 @@ msgstr "이에 따라 비즈니스 모델을 변경하여"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
 msgid "with 1549% growth of the turnover between 2007 and 2011)."
 msgstr "벨기에에서 가장 빠르게 성장하는 회사로 선정했습니다.)"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;WATCH VIDEO"
+msgstr "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;동영상 보기"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Delicious recipes from around the world&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"세계 각국의 미식 레시피&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Destinations for an eco-holiday&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"환경친화적인 휴가를 위한 장소&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Find out more&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr "더 알아보기&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Interview with Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Janet James 님과의 인터뷰&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Rainy day ideas&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"비오는 날을 위한 아이디어 제안&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Read More&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr "더 보기&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Top 5 energy-boosting morning routines&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"에너지를 채워주는 5가지 아침 루틴&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"

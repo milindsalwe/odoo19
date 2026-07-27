@@ -157,3 +157,8 @@ msgid ""
 msgstr ""
 "Funkcja reCAPTCHA została wyłączona lub nie skonfigurowano klucza witryny. "
 "Sprawdź swoje ustawienia."
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Generate reCAPTCHA v3 keys"
+msgstr "<i class=\"oi\" data-icon=\"east\"/>Wygeneruj klucze reCAPTCHA v3"

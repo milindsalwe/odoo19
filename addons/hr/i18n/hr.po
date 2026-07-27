@@ -6381,3 +6381,12 @@ msgstr "naziv_radne_dozvole"
 
 #~ msgid "Website communication history"
 #~ msgstr "Povijest komunikacije Web stranice"
+
+#. module: hr
+#: model_terms:ir.ui.view,arch_db:hr.hr_department_view_kanban
+msgid ""
+"<i class=\"oi\" data-icon=\"business\" role=\"img\" aria-label=\"Company\" "
+"title=\"Company\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"business\" role=\"img\" aria-label=\"Company\" "
+"title=\"Tvrtka\"/>"

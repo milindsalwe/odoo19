@@ -385,3 +385,8 @@ msgstr "رابط الموقع الإلكتروني"
 msgid "“%s” is not a valid link, links cannot redirect to the current page."
 msgstr ""
 "\"%s\" ليس رابطاً صالحاً. لا يمكن للروابط إعادة التوجيه إلى الصفحة الحالية."
+
+#. module: link_tracker
+#: model_terms:ir.ui.view,arch_db:link_tracker.utm_campaign_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\"/>"

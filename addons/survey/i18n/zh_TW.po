@@ -5368,3 +5368,20 @@ msgstr "⚠️ 此問題放置在它部份或全部觸發問題之前，故此�
 
 #~ msgid "minutes"
 #~ msgstr "分鐘"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> It is currently not possible to pass"
+" this assessment because no question is configured to give any points."
+msgstr "<i class=\"oi\" data-icon=\"warning\"/> 目前無法通過此評估，因為未有配置任何問題用作計算分數。"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
+msgid "<i class=\"oi mx-2\" data-icon=\"east\" aria-label=\"Arrow icon\" title=\"Arrow\"/>"
+msgstr "<i class=\"oi mx-2\" data-icon=\"east\" aria-label=\"箭嘴圖示\" title=\"箭嘴\"/>"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
+msgid "<i class=\"oi oi-fw\" data-icon=\"east\"/>Go to Survey"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"east\"/> 前往調查"

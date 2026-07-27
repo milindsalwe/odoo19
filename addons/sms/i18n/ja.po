@@ -1686,3 +1686,35 @@ msgstr "レコード:"
 
 #~ msgid "Base"
 #~ msgstr "ベース"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> An error occurred with your account."
+" Please contact the support for more information..."
+msgstr "<i class=\"oi\" data-icon=\"warning\"/>アカウントでエラーが発生しました。詳細については、サポートまでご連絡下さい。"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> You cannot send SMS while your "
+"account is not registered."
+msgstr "<i class=\"oi\" data-icon=\"warning\"/> アカウントが登録されるまではSMSを送信できません。"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Register"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            登録"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Set Sender Name"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            送信者名を設定"

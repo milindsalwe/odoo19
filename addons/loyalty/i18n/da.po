@@ -2258,3 +2258,30 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Hjemmesidens kommunikationshistorik"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_kanban
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"deployed_code\" title=\"Products\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"deployed_code\" title=\"Products\"/>"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"deployed_code\" "
+"title=\"Products\"/><span>All Products</span>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"deployed_code\" "
+"title=\"Products\"/><span>Alle produkter</span>"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_kanban
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"inventory_2\" title=\"Product Categories\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"inventory_2\" title=\"Product Categories\"/>"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_kanban
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"sell\" title=\"Product Tags\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"sell\" title=\"Product Tags\"/>"

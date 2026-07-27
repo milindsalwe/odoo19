@@ -1656,3 +1656,35 @@ msgstr "記錄："
 
 #~ msgid "Base"
 #~ msgstr "計稅基數"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> An error occurred with your account."
+" Please contact the support for more information..."
+msgstr "<i class=\"oi\" data-icon=\"warning\"/> 你的帳戶發生錯誤。請聯絡技術支援人員，以獲取更多資訊。"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> You cannot send SMS while your "
+"account is not registered."
+msgstr "<i class=\"oi\" data-icon=\"warning\"/> 帳戶未註冊時，無法發送短信。"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Register"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            註冊"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Set Sender Name"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            設定發訊人名稱"

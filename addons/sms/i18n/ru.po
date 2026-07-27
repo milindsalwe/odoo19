@@ -1684,3 +1684,40 @@ msgstr "рекорд:"
 
 #~ msgid "Base"
 #~ msgstr "База"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> An error occurred with your account."
+" Please contact the support for more information..."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Произошла ошибка с вашим аккаунтом. "
+"Пожалуйста, свяжитесь со службой поддержки для получения дополнительной "
+"информации..."
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> You cannot send SMS while your "
+"account is not registered."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Вы не можете отправлять СМС, пока "
+"ваш аккаунт не зарегистрирован."
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Register"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Зарегистрировать"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Set Sender Name"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                            Установить имя отправителя"

@@ -394,3 +394,8 @@ msgid "“%s” is not a valid link, links cannot redirect to the current page."
 msgstr ""
 "“%s” nie jest ważnym linkiem, linki nie mogą przekierowywać na aktualną "
 "stronę."
+
+#. module: link_tracker
+#: model_terms:ir.ui.view,arch_db:link_tracker.utm_campaign_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Kliknięcia\" role=\"img\"/>"

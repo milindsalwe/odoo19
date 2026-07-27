@@ -69,3 +69,13 @@ msgstr "購読解除"
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
 msgid "your email..."
 msgstr "あなたのメールアドレス..."
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Follow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>フォロー</small><i class=\"oi oi-fw ms-1\"/>"
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Unfollow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>フォロー解除</small><i class=\"oi oi-fw ms-1\"/>"

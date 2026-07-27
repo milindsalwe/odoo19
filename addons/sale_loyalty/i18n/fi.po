@@ -632,3 +632,8 @@ msgstr "order_id"
 
 #~ msgid "Used :"
 #~ msgstr "Käytetty :"
+
+#. module: sale_loyalty
+#: model_terms:ir.ui.view,arch_db:sale_loyalty.sale_purchased_gift_card
+msgid "<span class=\"oi\" data-icon=\"assignment\"/> Copy"
+msgstr "<span class=\"oi\" data-icon=\"assignment\"/> Kopioi"

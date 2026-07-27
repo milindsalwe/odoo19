@@ -1036,3 +1036,27 @@ msgstr "경로"
 
 #~ msgid "Website communication history"
 #~ msgstr "웹사이트 대화 이력"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"작업\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> 기본 대상 레코드 가져오기는 다른 Odoo 인스턴스에서 오는 모든 "
+"웹후크에 대해 즉시 작동합니다."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> UI 변경에 의해 트리거되는 자동화 규칙은 감시 필드가 "
+"<em>변경될 때마다</em>, <em>저장 여부에 관계없이</em> 실행됩니다."

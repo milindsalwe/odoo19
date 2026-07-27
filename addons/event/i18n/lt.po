@@ -5353,3 +5353,17 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Svetainės komunikacijos istorija"
+
+#. module: event
+#: model_terms:event.event,description:event.event_0
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"info\"></i>This event and all the "
+"conferences are in <b>English</b>!"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"info\"></i>Šis renginys ir visa "
+"konferencija vyksta <b>anglų kalba</b>!"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_report_template_full_page_ticket
+msgid "Download Tickets <i class=\"oi ms-1\" data-icon=\"download\"/>"
+msgstr "Atsisiųsti bilietus <i class=\"oi ms-1\" data-icon=\"download\"/>"

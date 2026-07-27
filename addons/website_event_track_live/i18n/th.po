@@ -113,3 +113,12 @@ msgstr "ลิงค์วิดีโอ YouTube"
 #: model:ir.model.fields,field_description:website_event_track_live.field_event_track__youtube_video_id
 msgid "YouTube video ID"
 msgstr "รหัสวิดีโอ YouTube"
+
+#. module: website_event_track_live
+#: model_terms:ir.ui.view,arch_db:website_event_track_live.event_track_content
+msgid ""
+"<i class=\"oi oi-spin position-relative\" data-icon=\"autorenew\"/>\n"
+"                <span class=\"ps-2\">Loading Video...</span>"
+msgstr ""
+"<i class=\"oi oi-spin position-relative\" data-icon=\"autorenew\"/>\n"
+"                <span class=\"ps-2\">กำลังโหลดวิดีโอ...</span>"

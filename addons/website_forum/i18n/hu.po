@@ -4249,3 +4249,8 @@ msgstr "emailje..."
 
 #~ msgid "Website communication history"
 #~ msgstr "Weboldal kommunikációs előzmények"
+
+#. module: website_forum
+#: model_terms:ir.ui.view,arch_db:website_forum.show_flag_validator
+msgid "<i class=\"oi\" data-icon=\"close\"/> Reject"
+msgstr "<i class=\"oi\" data-icon=\"close\"/> Elutasít"

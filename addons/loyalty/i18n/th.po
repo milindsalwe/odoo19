@@ -2293,3 +2293,30 @@ msgstr "คำสั่งซื้อของคุณ"
 
 #~ msgid "Website communication history"
 #~ msgstr "ประวัติการสื่อสารของเว็บไซต์"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_kanban
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"deployed_code\" title=\"Products\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"deployed_code\" title=\"ผลิตภัณฑ์\"/>"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"deployed_code\" "
+"title=\"Products\"/><span>All Products</span>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"deployed_code\" "
+"title=\"ผลิตภัณฑ์\"/><span>ผลิตภัณฑ์ทั้งหมด</span>"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_kanban
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"inventory_2\" title=\"Product Categories\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"inventory_2\" title=\"หมวดหมู่ผลิตภัณฑ์\"/>"
+
+#. module: loyalty
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_reward_view_kanban
+#: model_terms:ir.ui.view,arch_db:loyalty.loyalty_rule_view_kanban
+msgid "<i class=\"oi oi-fw\" data-icon=\"sell\" title=\"Product Tags\"/>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"sell\" title=\"แท็กผลิตภัณฑ์\"/>"

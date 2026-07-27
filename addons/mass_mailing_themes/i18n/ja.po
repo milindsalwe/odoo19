@@ -1796,3 +1796,70 @@ msgstr "当社はビジネスモデルを変えました"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
 msgid "with 1549% growth of the turnover between 2007 and 2011)."
 msgstr "2007年から2011年にかけての売上高の伸びは1549％でした)"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_training_template
+msgid ""
+"<i class=\"oi\" data-icon=\"location_on\" contenteditable=\"false\"/> "
+"London, United Kingdom"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" contenteditable=\"false\"/> イギリス、ロンドン"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_blogging_template
+msgid "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;WATCH VIDEO"
+msgstr "<span class=\"oi\" data-icon=\"play_arrow\"/>&amp;nbsp;&amp;nbsp;動画を見る"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Delicious recipes from around the world&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"世界中の美味しいレシピ&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Destinations for an eco-holiday&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"エコホリデーの行先&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Find out more&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr "もっと知る&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Interview with Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"インタビュー: ジャネット・ジェームス&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Rainy day ideas&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"雨の日のアイディア&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid "Read More&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr "さらに読む&amp;nbsp;<span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Top 5 energy-boosting morning routines&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"エネルギーを高める朝の習慣トップ5&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"

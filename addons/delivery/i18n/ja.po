@@ -1323,3 +1323,8 @@ msgstr ""
 
 #~ msgid "cash on delivery not allowed by selected delivery method"
 #~ msgstr "選択された配送方法では代金引換はご利用いただけません"
+
+#. module: delivery
+#: model_terms:ir.ui.view,arch_db:delivery.choose_delivery_carrier_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Get rate"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"/>レート取得"

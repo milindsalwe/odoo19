@@ -1294,3 +1294,30 @@ msgstr "ex.: Por que as pessoas devem compartilhar em sua rede?"
 
 #~ msgid "Website communication history"
 #~ msgstr "Histórico de comunicação do site"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_linkedin_share_composer
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                    <span>We were not able to get an authorization to post in your stead.</span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                    <span>Não conseguimos obter autorização para publicar em seu nome.</span>"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\""
+" title=\"Clicks\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\""
+" title=\"Clicks\"/>"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Shares\" role=\"img\""
+" title=\"Shares\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Shares\" role=\"img\""
+" title=\"Shares\"/>"

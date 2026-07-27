@@ -12035,3 +12035,26 @@ msgstr ""
 #~ "蓋。\n"
 #~ "\n"
 #~ "訂單將會連同此裝置所作的最新修改，一併發送至伺服器。"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"info\" title=\"This setting is common to "
+"all PoS.\" pos-data-toggle=\"tooltip\"/>"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"info\" title=\"此設定將在所有銷售點通用。\" pos-data-"
+"toggle=\"tooltip\"/>"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.ticket_validation_screen
+msgid "<i class=\"oi oi-filled\" data-icon=\"edit\"/> Edit"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"edit\"/> 編輯"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+msgid ""
+"<span class=\"o_form_label\">Barcodes</span>\n"
+"                                    <i class=\"oi oi-filled me-1\" data-icon=\"info\" title=\"This setting is common to all PoS.\" pos-data-toggle=\"tooltip\"/>"
+msgstr ""
+"<span class=\"o_form_label\">條碼</span>\n"
+"                                    <i class=\"oi oi-filled me-1\" data-icon=\"info\" title=\"此設定將適用於所有 POS 銷售點。\" pos-data-toggle=\"tooltip\"/>"

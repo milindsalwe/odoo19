@@ -443,3 +443,12 @@ msgstr "你的雙重要素身份驗證碼"
 #: model_terms:ir.ui.view,arch_db:auth_totp_mail.account_security_alert
 msgid "activating Two-factor Authentication"
 msgstr "啟用雙重要素身份驗證"
+
+#. module: auth_totp_mail
+#: model_terms:ir.ui.view,arch_db:auth_totp_mail.auth_totp_mail_form
+msgid ""
+"<i class=\"oi\" data-icon=\"mail\"/>\n"
+"                To login, enter below the six-digit authentication code just sent via email to"
+msgstr ""
+"<i class=\"oi\" data-icon=\"mail\"/>\n"
+"                要登入，請在下面輸入剛剛通過電子郵件發送的六位數認證碼，以"

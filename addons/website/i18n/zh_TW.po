@@ -23548,3 +23548,114 @@ msgstr "✽ 我們提供的服務"
 
 #~ msgid "Add predefined error message"
 #~ msgstr "加入預先設定的錯誤訊息"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>\n"
+"                        <span class=\"o_force_ltr\"><small>+1 555-555-5556</small></span>"
+msgstr ""
+"<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>\n"
+"                        <span class=\"o_force_ltr\"><small>+1 555-555-5556</small></span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid "<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>͏"
+msgstr "<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>͏"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_kanban_view
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"URL\"/>"
+msgstr "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"網址\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
+msgid ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-danger\" data-"
+"icon=\"circle\" title=\"Offline\"/>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-danger\" data-"
+"icon=\"circle\" title=\"離線\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
+msgid ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-success\" data-"
+"icon=\"circle\" title=\"Connected\"/>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-success\" data-"
+"icon=\"circle\" title=\"已連線\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_pages_kanban_view
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"網站\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">A password is required to access this page.</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">存取此頁需要密碼.</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">Wrong password</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">密碼錯誤</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"attach_money\"/>\n"
+"                        Low Price Guarantee\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"shopping_basket\"/>\n"
+"                        30 Days Online Returns\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"local_shipping\"/>\n"
+"                        Standard Shipping\n"
+"                    </small>"
+msgstr ""
+"<small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"attach_money\"/>\n"
+"                        低價保證\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"shopping_basket\"/>\n"
+"                        30 天網上退貨\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"local_shipping\"/>\n"
+"                        標準送貨\n"
+"                    </small>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<small>\n"
+"                            <i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+msgstr ""
+"<small>\n"
+"                            <i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<small><i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/> "
+"info@yourcompany.example.com</small>"
+msgstr ""
+"<small><i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/> "
+"info@yourcompany.example.com</small>"

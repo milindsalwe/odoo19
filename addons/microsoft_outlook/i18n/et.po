@@ -304,3 +304,9 @@ msgstr "Tundmatu viga."
 #: model:ir.model,name:microsoft_outlook.model_res_users
 msgid "User"
 msgstr "Kasutaja"
+
+#. module: microsoft_outlook
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.fetchmail_server_view_form
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.ir_mail_server_view_form
+msgid "<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Edit Settings\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Edit Settings\"/>"

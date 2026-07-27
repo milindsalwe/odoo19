@@ -2719,3 +2719,8 @@ msgstr "동일한 영수증이 이미 존재합니다."
 
 #~ msgid "Website communication history"
 #~ msgstr "웹사이트 대화 이력"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Setup your alias domain"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> 별칭 도메인 설정"

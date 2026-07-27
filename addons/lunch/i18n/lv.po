@@ -2271,3 +2271,12 @@ msgstr "līdz"
 #: code:addons/lunch/static/src/components/lunch_dashboard.xml:0
 msgid "x"
 msgstr ""
+
+#. module: lunch
+#: model_terms:ir.ui.view,arch_db:lunch.lunch_order_view_kanban
+#: model_terms:ir.ui.view,arch_db:lunch.view_lunch_cashmove_kanban
+#: model_terms:ir.ui.view,arch_db:lunch.view_lunch_cashmove_report_kanban
+msgid "<i class=\"oi\" data-icon=\"schedule\" role=\"img\" aria-label=\"Date\" title=\"Date\"/>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"schedule\" role=\"img\" aria-label=\"Date\" "
+"title=\"Date\"/>(Kopija)"

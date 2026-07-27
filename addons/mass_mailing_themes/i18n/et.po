@@ -1674,3 +1674,12 @@ msgstr "muutsime oma ärimudelit"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
 msgid "with 1549% growth of the turnover between 2007 and 2011)."
 msgstr ""
+
+#. module: mass_mailing_themes
+#: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_magazine_template
+msgid ""
+"Interview with Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"
+msgstr ""
+"Intervjuu Janet James&amp;nbsp;\n"
+"                                <span class=\"oi\" data-icon=\"keyboard_arrow_right\"/>"

@@ -69,3 +69,13 @@ msgstr "ยกเลิกการเป็นสมาชิก"
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
 msgid "your email..."
 msgstr "อีเมลของคุณ..."
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Follow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>ติดตาม</small><i class=\"oi oi-fw ms-1\"/>"
+
+#. module: website_mail
+#: model_terms:ir.ui.view,arch_db:website_mail.follow
+msgid "<small>Unfollow</small><i class=\"oi oi-fw ms-1\"/>"
+msgstr "<small>เลิกติดตาม</small><i class=\"oi oi-fw ms-1\"/>"

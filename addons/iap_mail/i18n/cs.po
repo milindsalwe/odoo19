@@ -269,3 +269,30 @@ msgstr "sledující"
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
 msgid "http://www.twitter.com/"
 msgstr ""
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"mail\"/>\n"
+"                    <b>Email</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"mail\"/>\n"
+"                    <b>Email</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Sectors</b>"
+msgstr ""
+"<i class=\"oi oi-fw me-2 text-primary\" data-icon=\"factory\"/>\n"
+"                    <b>Sektory</b>"
+
+#. module: iap_mail
+#: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company
+msgid ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Phone</b>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled me-2 text-primary\" data-icon=\"phone\"/>\n"
+"                    <b>Telefon</b>"

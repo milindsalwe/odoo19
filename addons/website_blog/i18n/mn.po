@@ -2716,3 +2716,12 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Вебсайтын харилцааны түүх"
+
+#. module: website_blog
+#: model_terms:ir.ui.view,arch_db:website_blog.blog_post_complete
+msgid ""
+"<i class=\"oi oi-3x text-white\" data-icon=\"keyboard_arrow_down\" aria-"
+"label=\"To blog content\" title=\"To blog content\"/>"
+msgstr ""
+"<i class=\"oi oi-3x text-white\" data-icon=\"keyboard_arrow_down\" aria-"
+"label=\"To blog content\" title=\"To blog content\"/>"

@@ -8009,3 +8009,19 @@ msgstr ""
 
 #~ msgid "Add To Cart Action"
 #~ msgstr "Legg i handlekurv funksjon"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_buy_now
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Buy now"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Kjøp nå"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr "<i class=\"oi me-1\" data-icon=\"redo\"/> Bestill på nytt"

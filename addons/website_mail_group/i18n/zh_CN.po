@@ -98,3 +98,12 @@ msgstr "退订"
 #: model_terms:ir.ui.view,arch_db:website_mail_group.s_group
 msgid "your email..."
 msgstr "您的EMail..."
+
+#. module: website_mail_group
+#: model_terms:ir.ui.view,arch_db:website_mail_group.mail_group_view_form
+msgid ""
+"<i class=\"o_button_icon oi oi-fw text-success\" data-icon=\"public\" "
+"title=\"Mail group accessible on website\"/>"
+msgstr ""
+"<i class=\"o_button_icon oi oi-fw text-success\" data-icon=\"public\" "
+"title=\"可在网站上访问邮件组\"/>"

@@ -2984,3 +2984,8 @@ msgstr "user_id"
 #~ "Un enganche de remolque es un dispositivo que se adhiere al chasis de un "
 #~ "vehículo con fines de remolcado            para arrastrar remolques, "
 #~ "botes u otros vehículos."
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"Ubicación\"/>"

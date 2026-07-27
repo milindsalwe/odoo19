@@ -2953,3 +2953,8 @@ msgstr ""
 #~ msgstr ""
 #~ "وصلة المقطورة عبارة عن جهاز متصل بهيكل السيارة يُستخدم في "
 #~ "القَطر،            مثل سحب المقطورات أو القوارب أو المركبات الأخرى."
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"الموقع \"/>"

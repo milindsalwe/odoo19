@@ -2753,3 +2753,8 @@ msgstr "aynı makbuzla zaten mevcut."
 
 #~ msgid "Website communication history"
 #~ msgstr "Websitesi iletişim geçmişi"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Setup your alias domain"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Takma ad alan adınızı oluşturun"

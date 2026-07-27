@@ -5325,3 +5325,12 @@ msgstr ""
 
 #~ msgid "Price:"
 #~ msgstr "Үнэ:"
+
+#. module: product
+#: model_terms:ir.ui.view,arch_db:product.product_pricelist_item_form_view
+msgid ""
+"<i class=\"oi mx-2 oe_edit_only\" data-icon=\"east\" aria-label=\"Arrow "
+"icon\" title=\"Arrow\"/>"
+msgstr ""
+"<i class=\"oi mx-2 oe_edit_only\" data-icon=\"east\" aria-label=\"Сум icon\""
+" title=\"Сум\"/>"

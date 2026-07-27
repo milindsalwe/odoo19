@@ -27408,3 +27408,12 @@ msgstr ""
 #~ msgstr ""
 #~ "Kakediagrammet kan ikke blande positive og negative tall. Prøv å endre "
 #~ "domenet til bare å vise positive resultater."
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.login
+msgid ""
+"Select <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"
+msgstr ""
+"Velg <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"

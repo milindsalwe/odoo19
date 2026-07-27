@@ -11777,3 +11777,8 @@ msgstr ""
 
 #~ msgid "Point Of Sale"
 #~ msgstr "Prodajna točka"
+
+#. module: point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.ticket_validation_screen
+msgid "<i class=\"oi oi-filled\" data-icon=\"edit\"/> Edit"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"edit\"/> Urejanje"

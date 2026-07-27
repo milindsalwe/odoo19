@@ -4968,3 +4968,8 @@ msgstr "{{object.name}}: Tapahtuman päivitys"
 
 #~ msgid "Today's Meetings"
 #~ msgstr "Tämän päivän kokoukset"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"close\" title=\"Remove\"/>"
+msgstr "<i class=\"oi\" data-icon=\"close\" title=\"Poista\"/>"

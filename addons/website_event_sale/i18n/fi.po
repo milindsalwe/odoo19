@@ -219,3 +219,17 @@ msgstr "Et voi lisätä ostoskorissa olevien lippujen määrää manuaalisesti"
 #: model_terms:ir.ui.view,arch_db:website_event_sale.modal_ticket_registration
 msgid "to"
 msgstr "-"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.event_confirmation
+msgid "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/>Registered"
+msgstr "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/>Rekisteröitynyt"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.registration_attendee_details
+msgid ""
+"<span>Sign In</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"
+msgstr ""
+"<span>Kirjaudu sisään</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"

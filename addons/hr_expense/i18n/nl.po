@@ -2763,3 +2763,8 @@ msgstr "met hetzelfde bewijs bestaat al."
 
 #~ msgid "Website communication history"
 #~ msgstr "Website communicatiegeschiedenis"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Setup your alias domain"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Stel je aliasdomein in"

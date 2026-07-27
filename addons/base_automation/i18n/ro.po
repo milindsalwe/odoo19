@@ -1060,3 +1060,31 @@ msgstr "cale"
 
 #~ msgid "Website communication history"
 #~ msgstr "Istoric comunicare website"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr ""
+"<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" "
+"title=\"Actions\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> Instrumentul implicit de obținere a "
+"înregistrărilor țintă va funcționa imediat pentru orice webhook care provine"
+" dintr-o altă instanță Odoo."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"Regulile de<i class=\"oi\" data-icon=\"warning\"/> automatizare declanșate "
+"de modificările UI vor fi executate de <em>fiecare dată</em> când se "
+"modifică câmpurile urmărite, <em>indiferent dacă salvați sau nu</em>."

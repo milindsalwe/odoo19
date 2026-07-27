@@ -1046,3 +1046,29 @@ msgstr "pot"
 
 #~ msgid "Website communication history"
 #~ msgstr "Kronologija komunikacij spletne strani"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr ""
+"<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" "
+"title=\"Actions\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> Privzeti ciljni pridobivalec zapisov bo"
+" deloval takoj za vsak spletni kavelj, ki prihaja iz druge instance Odoo."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Pravila avtomatizacije, ki jih sprožijo spremembe uporabniškega vmesnika, bodo izvedena <em>vsakič\n"
+"</em> ko se opazovana polja spreminjajo, <em>ali shranite ali ne </em>."

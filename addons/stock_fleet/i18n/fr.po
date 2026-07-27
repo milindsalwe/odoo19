@@ -634,3 +634,22 @@ msgstr "Code postal"
 #: model_terms:ir.ui.view,arch_db:stock_fleet.stock_picking_batch_form
 msgid "semi-truck"
 msgstr "semi-remorque"
+
+#. module: stock_fleet
+#: model_terms:ir.ui.view,arch_db:stock_fleet.stock_picking_batch_card
+msgid "<i class=\"oi text-primary me-2\" data-icon=\"inventory_2\" title=\"Location\"/>"
+msgstr ""
+"<i class=\"oi text-primary me-2\" data-icon=\"inventory_2\" "
+"title=\"Emplacement\"/>"
+
+#. module: stock_fleet
+#: model_terms:ir.ui.view,arch_db:stock_fleet.stock_picking_batch_card
+msgid "<i class=\"oi mx-2\" data-icon=\"east\" title=\"Arrow\"/>"
+msgstr "<i class=\"oi mx-2\" data-icon=\"east\" title=\"Flèche\"/>"
+
+#. module: stock_fleet
+#: model_terms:ir.ui.view,arch_db:stock_fleet.stock_picking_batch_card
+msgid "<i class=\"oi text-primary me-2\" data-icon=\"local_shipping\" title=\"Vehicle\"/>"
+msgstr ""
+"<i class=\"oi text-primary me-2\" data-icon=\"local_shipping\" "
+"title=\"Véhicule\"/>"

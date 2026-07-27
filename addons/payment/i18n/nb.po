@@ -2541,3 +2541,8 @@ msgstr ""
 
 #~ msgid "Reason:"
 #~ msgstr "Årsak:"
+
+#. module: payment
+#: model_terms:ir.actions.act_window,help:payment.action_payment_method
+msgid "<i class=\"oi me-1\" data-icon=\"east\"></i> Configure a payment provider"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"></i> Sett opp en betalingsleverandør"

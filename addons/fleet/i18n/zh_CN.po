@@ -2938,3 +2938,8 @@ msgstr ""
 #~ "purposes,            such as pulling trailers, boats, or other vehicles."
 #~ msgstr ""
 #~ "拖车挂钩 ，一种安装在车辆底盘上的牵引装置，用于拖曳拖车、船只或其他车辆。"
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"

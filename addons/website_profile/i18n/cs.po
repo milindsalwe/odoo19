@@ -689,3 +689,13 @@ msgstr "└ Uživatelé"
 #~ "Na konci každého obsahu kurzu můžete získat více bodů zodpovídáním kvízů. "
 #~ "Body lze také získat na fóru. Postupujte podle tohoto odkazu podle pokynů "
 #~ "fóra."
+
+#. module: website_profile
+#: model_terms:ir.ui.view,arch_db:website_profile.user_profile_header
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>EDIT"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>UPRAVIT"
+
+#. module: website_profile
+#: model_terms:ir.ui.view,arch_db:website_profile.user_profile_header
+msgid "<i class=\"oi oi-filled me-2\" data-icon=\"edit\"/>EDIT PROFILE"
+msgstr "<i class=\"oi oi-filled me-2\" data-icon=\"edit\"/>UPRAVIT PROFIL"

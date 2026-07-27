@@ -23726,3 +23726,114 @@ msgstr "✽  제공하는 서비스"
 
 #~ msgid "Add predefined error message"
 #~ msgstr "오류 메시지 사전 지정 후 추가"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>\n"
+"                        <span class=\"o_force_ltr\"><small>+1 555-555-5556</small></span>"
+msgstr ""
+"<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>\n"
+"                        <span class=\"o_force_ltr\"><small>+1 555-555-5556</small></span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid "<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>͏"
+msgstr "<i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"phone\"/>͏"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_kanban_view
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"URL\"/>"
+msgstr "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"URL\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
+msgid ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-danger\" data-"
+"icon=\"circle\" title=\"Offline\"/>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-danger\" data-"
+"icon=\"circle\" title=\"오프라인\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_form
+msgid ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-success\" data-"
+"icon=\"circle\" title=\"Connected\"/>"
+msgstr ""
+"<i class=\"oi oi-filled oi-fw o_button_icon text-success\" data-"
+"icon=\"circle\" title=\"연결됨\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_pages_kanban_view
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">A password is required to access this page.</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">이 페이지에 접근하려면 비밀번호가 필요합니다.</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">Wrong password</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">잘못된 비밀번호</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"attach_money\"/>\n"
+"                        Low Price Guarantee\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"shopping_basket\"/>\n"
+"                        30 Days Online Returns\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"local_shipping\"/>\n"
+"                        Standard Shipping\n"
+"                    </small>"
+msgstr ""
+"<small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"attach_money\"/>\n"
+"                        최저가 보장\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"shopping_basket\"/>\n"
+"                        30일 온라인 반품\n"
+"                    </small>\n"
+"                    <small class=\"d-flex align-items-center\">\n"
+"                        <i class=\"oi oi-1x oi-fw oi-stack me-1\" data-icon=\"local_shipping\"/>\n"
+"                        일반 배송\n"
+"                    </small>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<small>\n"
+"                            <i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+msgstr ""
+"<small>\n"
+"                            <i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/>\n"
+"                            info@yourcompany.example.com\n"
+"                        </small>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.header_text_element
+msgid ""
+"<small><i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/> "
+"info@yourcompany.example.com</small>"
+msgstr ""
+"<small><i class=\"oi oi-1x oi-fw oi-filled me-1\" data-icon=\"mail\"/> "
+"info@yourcompany.example.com</small>"

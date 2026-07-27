@@ -603,3 +603,18 @@ msgstr "per"
 #: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban
 msgid "on"
 msgstr "en"
+
+#. module: rating
+#: model_terms:ir.ui.view,arch_db:rating.rating_external_page_view
+msgid "<i class=\"oi me-1\" data-icon=\"arrow_back\"/> Back to the Homepage"
+msgstr "<i class=\"oi me-1\" data-icon=\"arrow_back\"/> Tornar a la pàgina principal"
+
+#. module: rating
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
+msgid "<i class=\"oi me-2\" data-icon=\"schedule\" aria-label=\"Create date\"/>"
+msgstr "<i class=\"oi me-2\" data-icon=\"schedule\" aria-label=\"Create date\"/>"
+
+#. module: rating
+#: model_terms:ir.ui.view,arch_db:rating.rating_rating_view_kanban_stars
+msgid "<i class=\"oi oi-filled me-2\" data-icon=\"folder\" aria-label=\"Open folder\"/>"
+msgstr "<i class=\"oi oi-filled me-2\" data-icon=\"folder\" aria-label=\"Open folder\"/>"

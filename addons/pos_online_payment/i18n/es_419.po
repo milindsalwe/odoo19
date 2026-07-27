@@ -595,3 +595,8 @@ msgstr "para permitir pagos en línea."
 #~ msgstr ""
 #~ "Use este método de pago para pagos en línea (pagos realizados en una "
 #~ "página de internet con proveedores de pagos en línea)."
+
+#. module: pos_online_payment
+#: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
+msgid "Skip <i class=\"oi ms-1\" data-icon=\"east\"/>"
+msgstr "Omitir <i class=\"oi ms-1\" data-icon=\"east\"/>"

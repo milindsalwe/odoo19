@@ -2738,3 +2738,8 @@ msgstr "z istim računom že obstaja."
 
 #~ msgid "Website communication history"
 #~ msgstr "Kronologija komunikacij spletne strani"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Setup your alias domain"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Nastavite svojo domeno alias"

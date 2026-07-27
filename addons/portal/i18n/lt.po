@@ -1479,3 +1479,8 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Svetainės komunikacijos istorija"
+
+#. module: portal
+#: model_terms:ir.ui.view,arch_db:portal.address_footer
+msgid "<i class=\"fw-light oi me-2\" data-icon=\"keyboard_arrow_left\"/>Discard"
+msgstr "<i class=\"fw-light oi me-2\" data-icon=\"keyboard_arrow_left\"/>Atšaukti"

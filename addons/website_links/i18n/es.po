@@ -388,3 +388,8 @@ msgstr "p. ej. https://www.odoo.com/contactus"
 #~ "class=\"o_website_links_cancel_edit o_translate_inline\" "
 #~ "href=\"#\">cancelar</a>\n"
 #~ "                                        </span>"
+
+#. module: website_links
+#: model_terms:ir.ui.view,arch_db:website_links.graphs
+msgid "<i class=\"oi me-2\" data-icon=\"content_copy\"/>Copy"
+msgstr "<i class=\"oi me-2\" data-icon=\"content_copy\"/>Copiar"

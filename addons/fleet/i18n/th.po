@@ -2940,3 +2940,8 @@ msgstr ""
 #~ "purposes,            such as pulling trailers, boats, or other vehicles."
 #~ msgstr ""
 #~ "ขอเกี่ยวรถพ่วงคืออุปกรณ์ที่ติดอยู่กับตัวถังรถเพื่อการลากจูง เช่น ลากรถพ่วง เรือ หรือยานพาหนะอื่นๆ"
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"ตำแหน่ง\"/>"

@@ -1705,3 +1705,29 @@ msgstr "project_id"
 
 #~ msgid "Timesheets for the"
 #~ msgstr "以下用のタイムシート"
+
+#. module: sale_timesheet
+#: model_terms:ir.ui.view,arch_db:sale_timesheet.project_project_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                        <span>\n"
+"                            Define the rate at which an employee's time is billed based on their expertise, skills, or experience.\n"
+"                            To bill the same service at a different rate, create separate sales order items.\n"
+"                        </span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                        <span>\n"
+"                            従業員の専門知識、スキル、または経験に基づいて、従業員の時間を請求するレートを定義します。\n"
+"                            同じサービスを異なる料金で請求するには、別々の販売オーダ項目を作成します。\n"
+"                        </span>"
+
+#. module: sale_timesheet
+#: model_terms:ir.ui.view,arch_db:sale_timesheet.hr_timesheet_line_form_inherit
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this timesheet entry has been cancelled.\" "
+"invisible=\"sale_order_state != 'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this timesheet entry has been cancelled.\" "
+"invisible=\"sale_order_state != 'cancel'\"/>"

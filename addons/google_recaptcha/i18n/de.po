@@ -156,3 +156,8 @@ msgid ""
 msgstr ""
 "reCAPTCHA deaktiviert oder kein Seitenschlüssel konfiguriert. Bitte "
 "überprüfen Sie Ihre Einstellungen."
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Generate reCAPTCHA v3 keys"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> reCAPTCHA-v3-Schlüssel generieren"

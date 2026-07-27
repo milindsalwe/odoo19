@@ -4933,3 +4933,13 @@ msgstr "{{object.name}}: イベント更新"
 
 #~ msgid "Today's Meetings"
 #~ msgstr "今日のミーティング"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"close\" title=\"Remove\"/>"
+msgstr "<i class=\"oi\" data-icon=\"close\" title=\"削除\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<span class=\"oi me-1\" data-icon=\"add\"/>Video conference"
+msgstr "<span class=\"oi me-1\" data-icon=\"add\"/>ビデオ会議"

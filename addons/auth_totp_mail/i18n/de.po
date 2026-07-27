@@ -462,3 +462,12 @@ msgstr "die Zwei-Faktoren-Authentifizierung zu aktivieren"
 
 #~ msgid "XXXXXX"
 #~ msgstr "XXXXXX"
+
+#. module: auth_totp_mail
+#: model_terms:ir.ui.view,arch_db:auth_totp_mail.auth_totp_mail_form
+msgid ""
+"<i class=\"oi\" data-icon=\"mail\"/>\n"
+"                To login, enter below the six-digit authentication code just sent via email to"
+msgstr ""
+"<i class=\"oi\" data-icon=\"mail\"/>\n"
+"                Um sich anzumelden, geben Sie unten den sechsstelligen Authentifizierungscode ein, der soeben per E-Mail versandt wurde an"

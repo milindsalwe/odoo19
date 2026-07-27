@@ -2959,3 +2959,8 @@ msgstr "user_id"
 #~ msgstr ""
 #~ "トレーラーヒッチは、トレーラーやボート、その他の車両を牽引するために、車両"
 #~ "の骨組みに取り付けられる装置です。"
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"

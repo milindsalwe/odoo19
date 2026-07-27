@@ -331,3 +331,19 @@ msgstr "Користувач"
 #: code:addons/google_gmail/tools.py:0
 msgid "You don't have an active subscription"
 msgstr ""
+
+#. module: google_gmail
+#: model_terms:ir.ui.view,arch_db:google_gmail.fetchmail_server_view_form
+#: model_terms:ir.ui.view,arch_db:google_gmail.ir_mail_server_view_form
+msgid "<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Edit Settings\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Edit Settings\"/>"
+
+#. module: google_gmail
+#: model_terms:ir.ui.view,arch_db:google_gmail.fetchmail_server_view_form
+#: model_terms:ir.ui.view,arch_db:google_gmail.ir_mail_server_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                        Connect your Gmail account"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                        Підключіться до вашого облікового запису Gmail"

@@ -1345,3 +1345,8 @@ msgstr ""
 #~ msgstr ""
 #~ "Le paiement à la livraison n’est pas autorisé avec le mode de livraison "
 #~ "sélectionné."
+
+#. module: delivery
+#: model_terms:ir.ui.view,arch_db:delivery.choose_delivery_carrier_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Get rate"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"/>Obtenir le tarif"

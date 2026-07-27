@@ -232,3 +232,8 @@ msgstr ""
 #: model:ir.model.fields,field_description:website_partnership.field_res_partner_grade__website_url
 msgid "Website URL"
 msgstr ""
+
+#. module: website_partnership
+#: model_terms:ir.ui.view,arch_db:website_partnership.partner_detail
+msgid "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>Back"
+msgstr "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/> 返回"

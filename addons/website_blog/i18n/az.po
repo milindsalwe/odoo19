@@ -2691,3 +2691,8 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Veb saytın kommunikasiya tarixçəsi"
+
+#. module: website_blog
+#: model_terms:ir.ui.view,arch_db:website_blog.blog_post_view_kanban
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"

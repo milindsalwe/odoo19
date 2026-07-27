@@ -1287,3 +1287,21 @@ msgstr "ex: De ce ar trebui oamenii să partajeze pe rețeaua lor?"
 
 #~ msgid "Website communication history"
 #~ msgstr "Istoric comunicare website"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Clicks\" role=\"img\""
+" title=\"Clicks\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"mouse\" aria-label=\"Click-uri\" "
+"role=\"img\" title=\"Click-uri\"/>"
+
+#. module: marketing_card
+#: model_terms:ir.ui.view,arch_db:marketing_card.card_campaign_view_kanban
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Shares\" role=\"img\""
+" title=\"Shares\"/>"
+msgstr ""
+"<i class=\"oi oi-fw\" data-icon=\"share\" aria-label=\"Partajări\" "
+"role=\"img\" title=\"Partajări\"/>"

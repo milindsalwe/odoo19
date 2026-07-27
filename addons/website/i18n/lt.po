@@ -21909,3 +21909,26 @@ msgstr ""
 
 #~ msgid "UTM Source"
 #~ msgstr "UTM šaltinis"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_pages_kanban_view
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">A password is required to access this page.</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">Norint pasiekti šį puslapį, privalomas slaptažodis.</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">Wrong password</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">Neteisingas slaptažodis</span>"

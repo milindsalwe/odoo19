@@ -5382,3 +5382,23 @@ msgstr "⚠️ คำถามนี้อยู่ในตำแหน่ง�
 
 #~ msgid "minutes"
 #~ msgstr "นาที"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> It is currently not possible to pass"
+" this assessment because no question is configured to give any points."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> "
+"ขณะนี้ยังไม่สามารถผ่านการประเมินนี้ได้ "
+"เนื่องจากไม่มีการกำหนดคำถามการให้คะแนนใดๆ"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_question_form
+msgid "<i class=\"oi mx-2\" data-icon=\"east\" aria-label=\"Arrow icon\" title=\"Arrow\"/>"
+msgstr "<i class=\"oi mx-2\" data-icon=\"east\" aria-label=\"Arrow icon\" title=\"ลูกศร\"/>"
+
+#. module: survey
+#: model_terms:ir.ui.view,arch_db:survey.survey_button_form_view
+msgid "<i class=\"oi oi-fw\" data-icon=\"east\"/>Go to Survey"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"east\"/>ไปที่แบบสอบถาม"

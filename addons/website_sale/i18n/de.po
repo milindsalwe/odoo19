@@ -8953,3 +8953,253 @@ msgstr ""
 
 #~ msgid "publish_date desc"
 #~ msgstr "publish_date abst."
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.suggested_products_list
+msgid ""
+"<i class=\"oi d-md-none\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                    <span class=\"d-none d-md-inline\">Add to cart</span>"
+msgstr ""
+"<i class=\"oi d-md-none\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                    <span class=\"d-none d-md-inline\">In den Warenkorb</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.navigation_buttons
+msgid ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    Continue shopping"
+msgstr ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    Weiter einkaufen"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_buy_now
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Buy now"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Jetzt kaufen"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.confirmation
+msgid "<i class=\"oi me-2\" data-icon=\"shopping_cart_checkout\"/>Order"
+msgstr "<i class=\"oi me-2\" data-icon=\"shopping_cart_checkout\"/>Bestellung"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_wishlist
+msgid ""
+"<i class=\"oi oi-filled text-danger me-1\" data-icon=\"circle\" aria-hidden=\"true\"/>\n"
+"                                            Out of stock"
+msgstr ""
+"<i class=\"oi oi-filled text-danger me-1\" data-icon=\"circle\" aria-hidden=\"true\"/>\n"
+"                                            Nicht vorrätig"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.confirmation
+msgid "<i class=\"oi me-2\" data-icon=\"download\"/>Download"
+msgstr "<i class=\"oi me-2\" data-icon=\"download\"/>Herunterladen"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.confirmation
+msgid "<i class=\"oi me-2\" data-icon=\"article\"/>Invoice"
+msgstr "<i class=\"oi me-2\" data-icon=\"article\"/>Rechnung"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_buttons
+msgid ""
+"<i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">Contact Us</span>"
+msgstr ""
+"<i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">Kontakt</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_buttons
+msgid ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">Add to Cart</span>"
+msgstr ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">In den Warenkorb</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_add_to_wishlist
+msgid ""
+"<i class=\"oi me-2 me-lg-0\" data-icon=\"favorite\" role=\"img\" aria-"
+"label=\"Add to wishlist\"/>"
+msgstr ""
+"<i class=\"oi me-2 me-lg-0\" data-icon=\"favorite\" role=\"img\" aria-"
+"label=\"Auf die Wunschliste\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.template_footer_website_sale
+msgid "<i class=\"oi\" data-icon=\"east\"/> All Products"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Alle Produkte"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Bearbeiten"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Want an invoice?"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Möchten Sie eine Rechnung?"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.quick_reorder_button
+msgid "<i class=\"oi me-2\" data-icon=\"undo\"/>Quick reorder"
+msgstr "<i class=\"oi me-2\" data-icon=\"undo\"/>Schnell erneut bestellen"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Nochmal bestellen"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_compare
+msgid "<i class=\"oi me-2\" data-icon=\"shopping_cart\" aria-hidden=\"true\"/>Add to Cart"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\" aria-hidden=\"true\"/>In "
+"den Warenkorb"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cta_wrapper
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    Add to cart"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    In den Warenkorb"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_compare
+msgid "<i class=\"oi me-1\" data-icon=\"chevron_backward\"/> Back to shop"
+msgstr "<i class=\"oi me-1\" data-icon=\"chevron_backward\"/> Zurück zum Shop"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Previous\" "
+"title=\"Previous\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Zurück\" "
+"title=\"Zurück\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Next\" title=\"Next\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Weiter\" "
+"title=\"Weiter\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.billing_address_list
+#: model_terms:ir.ui.view,arch_db:website_sale.delivery_address_list
+msgid "<i class=\"oi me-2\" data-icon=\"add\"/>Add Address"
+msgstr "<i class=\"oi me-2\" data-icon=\"add\"/>Adresse hinzufügen"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.products
+msgid ""
+"<small class=\"mx-auto\"><b>Clear Filters</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"
+msgstr ""
+"<small class=\"mx-auto\"><b>Filter entfernen</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_wishlist
+msgid ""
+"<span class=\"d-inline-flex align-items-baseline\">\n"
+"                                                    <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                                                    <span class=\"o_label small ms-1\">\n"
+"                                                        Contact Us\n"
+"                                                    </span>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"d-inline-flex align-items-baseline\">\n"
+"                                                    <i class=\"oi oi-fw oi-filled o_not-animable\" data-icon=\"mail\" role=\"presentation\"/>\n"
+"                                                    <span class=\"o_label small ms-1\">\n"
+"                                                        Kontakt\n"
+"                                                    </span>\n"
+"                                                </span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_wishlist
+msgid ""
+"<span class=\"d-inline-flex align-items-baseline\">\n"
+"                                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                                    <span class=\"o_label small ms-1\">\n"
+"                                                        Add to Cart\n"
+"                                                    </span>\n"
+"                                                </span>"
+msgstr ""
+"<span class=\"d-inline-flex align-items-baseline\">\n"
+"                                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                                   <span class=\"o_label small ms-1\"> \n"
+"                                                        In den Warenkorb\n"
+"                                                   </span>\n"
+"                                                </span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.comparison_button
+msgid ""
+"<span class=\"oi oi-fw o_not-animable\" data-icon=\"swap_horiz\"/>\n"
+"            <span class=\"o_label small ms-2\">Compare</span>"
+msgstr ""
+"<span class=\"oi oi-fw o_not-animable\" data-icon=\"swap_horiz\"/>\n"
+"            <span class=\"o_label small ms-2\">Vergleichen</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.template_footer_website_sale
+msgid ""
+"<span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"attach_money\"/> Low Prices\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_basket\"/>\n"
+"                                    Easy Returns\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"local_shipping\"/> Fast Shipping\n"
+"                                </span>"
+msgstr ""
+"<span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"attach_money\"/> Niedrige Preise\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_basket\"/>\n"
+"                                    Easy Returns\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"local_shipping\"/> Schneller Versand\n"
+"                                </span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.checkout_layout
+msgid ""
+"items - Scroll for more\n"
+"                                    <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+msgstr ""
+"Artikel – Scrollen für mehr\n"
+"                                   <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cart_summary_content
+msgid ""
+"items - Scroll for more\n"
+"                        <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+msgstr ""
+"Artikel – Scrollen für mehr\n"
+"                                   <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"

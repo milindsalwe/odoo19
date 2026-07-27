@@ -2971,3 +2971,8 @@ msgstr ""
 #~ msgstr ""
 #~ "En släpvagnskoppling är en anordning som fästs på ett fordons chassi för "
 #~ "bogseringsändamål, t.ex. för att dra släpvagnar, båtar eller andra fordon."
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"Plats\"/>"

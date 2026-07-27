@@ -514,3 +514,12 @@ msgid ""
 msgstr ""
 "您的答案是伴随着问题提供，您希望有更多的答案：“我为________用____________的，"
 "您用什么？”"
+
+#. module: website_slides_forum
+#: model_terms:ir.ui.view,arch_db:website_slides_forum.slide_fullscreen
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">Forum</span>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">论坛</span>"

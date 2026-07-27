@@ -117,3 +117,30 @@ msgstr "Двофакторна аутентифікація"
 #: model:ir.model,name:auth_totp_portal.model_res_users
 msgid "User"
 msgstr "Користувач"
+
+#. module: auth_totp_portal
+#: model_terms:ir.ui.view,arch_db:auth_totp_portal.totp_portal_hook
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                        Two-factor authentication not enabled"
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
+"                        Двофакторна аутентифікація вимкнена"
+
+#. module: auth_totp_portal
+#: model_terms:ir.ui.view,arch_db:auth_totp_portal.totp_portal_hook
+msgid "<i title=\"Documentation\" class=\"oi oi-fw o_button_icon\" data-icon=\"info\"/>"
+msgstr "<i title=\"Documentation\" class=\"oi oi-fw o_button_icon\" data-icon=\"info\"/>"
+
+#. module: auth_totp_portal
+#: model_terms:ir.ui.view,arch_db:auth_totp_portal.totp_portal_hook
+msgid ""
+"<span class=\"text-success\">\n"
+"                        <i class=\"oi oi-filled\" data-icon=\"check_circle\"/>\n"
+"                        Two-factor authentication enabled\n"
+"                    </span>"
+msgstr ""
+"<span class=\"text-success\">\n"
+"                        <i class=\"oi oi-filled\" data-icon=\"check_circle\"/>\n"
+"                        Двофакторна аутентифікація вимкнута\n"
+"                    </span>"

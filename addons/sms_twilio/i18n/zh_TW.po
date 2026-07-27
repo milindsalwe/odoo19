@@ -421,3 +421,12 @@ msgstr "更新帳戶"
 #: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "abcde12345abcde12345abcde12345ab"
 msgstr "abcde12345abcde12345abcde12345ab"
+
+#. module: sms_twilio
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
+msgid ""
+"Need help ?\n"
+"                            <i class=\"oi\" data-icon=\"open_in_new\" aria-hidden=\"true\"/>"
+msgstr ""
+"需要幫忙？\n"
+"                            <i class=\"oi\" data-icon=\"open_in_new\" aria-hidden=\"true\"/>"

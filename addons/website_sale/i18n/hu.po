@@ -8009,3 +8009,13 @@ msgstr ""
 
 #~ msgid "Add To Cart Action"
 #~ msgstr "Kosárba rakás akció"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Szerkesztés"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.quick_reorder_button
+msgid "<i class=\"oi me-2\" data-icon=\"undo\"/>Quick reorder"
+msgstr "<i class=\"oi me-2\" data-icon=\"undo\"/>Gyors újrarendelés"

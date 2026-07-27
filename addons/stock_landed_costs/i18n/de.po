@@ -776,3 +776,8 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Website-Kommunikationsverlauf"
+
+#. module: stock_landed_costs
+#: model_terms:ir.ui.view,arch_db:stock_landed_costs.stock_landed_cost_view_kanban
+msgid "<i class=\"oi\" data-icon=\"schedule\" title=\"Date\" role=\"img\" aria-label=\"Date\"/>"
+msgstr "<i class=\"oi\" data-icon=\"schedule\" title=\"Date\" role=\"img\" aria-label=\"Date\"/>"

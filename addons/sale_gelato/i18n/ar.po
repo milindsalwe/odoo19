@@ -455,3 +455,12 @@ msgstr ""
 #: model:mail.template,subject:sale_gelato.order_status_update
 msgid "{{ object.reference }}"
 msgstr "{{ object.reference }}"
+
+#. module: sale_gelato
+#: model_terms:ir.ui.view,arch_db:sale_gelato.product_template_form
+msgid ""
+"<i title=\"All print images are set\" invisible=\"gelato_missing_images\" class=\"oi oi-filled text-success fs-3 me-3\" data-icon=\"check_circle\"/>\n"
+"                        <i title=\"Some print images are missing\" invisible=\"not gelato_missing_images\" class=\"oi text-danger fs-3 me-3\" data-icon=\"help\"/>"
+msgstr ""
+"<i title=\"تم إعداد كافة الصور المطبوعة\" invisible=\"gelato_missing_images\" class=\"oi oi-filled text-success fs-3 me-3\" data-icon=\"check_circle\"/>\n"
+"                        <i title=\"بعض الصور المطبوعة مفقودة \" invisible=\"not gelato_missing_images\" class=\"oi text-danger fs-3 me-3\" data-icon=\"help\"/>"

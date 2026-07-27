@@ -3868,3 +3868,8 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Hjemmesidens kommunikationshistorik"
+
+#. module: hr_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_kanban_view_applicant
+msgid "<i class=\"oi\" data-icon=\"attach_file\" role=\"img\" aria-label=\"Documents\"/>"
+msgstr "<i class=\"oi\" data-icon=\"attach_file\" role=\"img\" aria-label=\"Dokumenter\"/>"

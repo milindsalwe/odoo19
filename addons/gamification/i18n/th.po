@@ -3207,3 +3207,21 @@ msgstr "เดือนนี้"
 #: code:addons/gamification/models/gamification_badge_user.py:0
 msgid "🎉 You've earned the %(badge)s badge!"
 msgstr ""
+
+#. module: gamification
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
+msgid ""
+"<i role=\"img\" class=\"text-danger oi oi-3x\" data-icon=\"close\" "
+"title=\"Goal Failed\" aria-label=\"Goal Failed\"/>"
+msgstr ""
+"<i role=\"รูปภาพ\" class=\"text-danger oi oi-3x\" data-icon=\"close\" "
+"title=\"เป้าหมายล้มเหลว\" aria-label=\"เป้าหมายล้มเหลว\"/>"
+
+#. module: gamification
+#: model_terms:ir.ui.view,arch_db:gamification.goal_kanban_view
+msgid ""
+"<i role=\"img\" class=\"text-success oi oi-3x\" data-icon=\"check\" "
+"title=\"Goal Reached\" aria-label=\"Goal Reached\"/>"
+msgstr ""
+"<i role=\"รูปภาพ\" class=\"text-success oi oi-3x\" data-icon=\"check\" "
+"title=\"บรรลุเป้าหมายแล้ว\" aria-label=\"บรรลุเป้าหมายแล้ว\"/>"

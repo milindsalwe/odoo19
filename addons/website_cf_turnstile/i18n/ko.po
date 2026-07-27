@@ -125,3 +125,8 @@ msgstr ""
 #: code:addons/website_cf_turnstile/models/ir_http.py:0
 msgid "Your request has timed out, please retry."
 msgstr "요청 시간이 초과되었습니다. 다시 시도해 주십시오."
+
+#. module: website_cf_turnstile
+#: model_terms:ir.ui.view,arch_db:website_cf_turnstile.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> More info"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> 자세한 정보"

@@ -477,3 +477,12 @@ msgstr ""
 
 #~ msgid "User's Existing Events"
 #~ msgstr "Eventos existentes del usuario"
+
+#. module: google_calendar
+#: model_terms:ir.ui.view,arch_db:google_calendar.res_config_settings_view_form
+msgid ""
+"<i class=\"oi oi-filled oi-sm me-1\" data-icon=\"info\"/>\n"
+"                                When checked, Google Calendar will not automatically add a video call link to events without a location."
+msgstr ""
+" <i class=\"oi oi-filled oi-sm me-1\" data-icon=\"info\"/>\n"
+"                            Si esta opción está seleccionada, el calendario de Google no agregará un enlace de videollamada de forma automática a los eventos sin ubicación."

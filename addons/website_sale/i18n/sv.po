@@ -8117,3 +8117,44 @@ msgstr ""
 
 #~ msgid "What should be done on \"Add to Cart\"?"
 #~ msgstr "Vad ska göras på \"Lägg till i varukorgen\"?"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_buy_now
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Buy now"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Köp nu"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Redigera"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr "<i class=\"oi me-1\" data-icon=\"redo\"/> Beställ igen"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Previous\" "
+"title=\"Previous\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Previous\" "
+"title=\"Previous\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Next\" title=\"Next\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Next\" title=\"Next\"/>"

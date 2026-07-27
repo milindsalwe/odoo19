@@ -375,3 +375,19 @@ msgstr "角子機"
 #: code:addons/pos_event/static/src/app/components/product_card/product_card.xml:0
 msgid "slots"
 msgstr "時段"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.pos_order_form_view_inherit
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-"
+"hidden=\"true\"/>Print Event Badges"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/> "
+"列印活動嘉賓識別證"
+
+#. module: pos_event
+#: model_terms:ir.ui.view,arch_db:pos_event.pos_order_form_view_inherit
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-"
+"hidden=\"true\"/>Print Event Tickets"
+msgstr "<i class=\"oi me-1\" data-icon=\"picture_as_pdf\" aria-hidden=\"true\"/> 列印活動門票"

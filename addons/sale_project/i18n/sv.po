@@ -989,3 +989,33 @@ msgstr ""
 #~ msgstr ""
 #~ "Skapa fakturor, registrera betalningar och håll koll på diskussionerna "
 #~ "med dina leverantörer."
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_edit_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this project has been cancelled. We recommend either "
+"updating the sales order item or cancelling this project in alignment with "
+"the cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"Den "
+"försäljningsorder som är kopplad till det här projektet har annullerats. Vi "
+"rekommenderar att du antingen uppdaterar försäljningsorderposten eller "
+"avbryter detta projekt i linje med avbokningen av försäljningsordern.\" "
+"invisible=\"sale_order_state != 'cancel'\"/>"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_sale_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this task has been cancelled. We recommend either "
+"updating the sales order item or cancelling this task in alignment with the "
+"cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"Den "
+"försäljningsorder som är kopplad till den här uppgiften har annullerats. Vi "
+"rekommenderar att du antingen uppdaterar försäljningsorderposten eller "
+"annullerar den här uppgiften i linje med annulleringen av "
+"försäljningsordern.\" invisible=\"sale_order_state != 'cancel'\"/>"

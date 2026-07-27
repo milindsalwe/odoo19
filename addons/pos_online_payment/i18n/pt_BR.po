@@ -591,3 +591,8 @@ msgstr "para permitir pagamentos online."
 #~ msgstr ""
 #~ "Use esse método para pagamentos online (pagamentos feitos em uma página "
 #~ "da Web com provedores de pagamento online)"
+
+#. module: pos_online_payment
+#: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
+msgid "Skip <i class=\"oi ms-1\" data-icon=\"east\"/>"
+msgstr "Pular <i class=\"oi ms-1\" data-icon=\"east\"/>"

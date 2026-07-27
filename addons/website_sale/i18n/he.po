@@ -8024,3 +8024,26 @@ msgstr ""
 
 #~ msgid "What should be done on \"Add to Cart\"?"
 #~ msgstr "מה צריך לעשות ב\"הוסף לעגלה\"?"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_buy_now
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Buy now"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                קנה עכשיו"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>ערוך"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    הזמן שוב"

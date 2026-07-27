@@ -27429,3 +27429,12 @@ msgstr ""
 #~ msgstr ""
 #~ "Skritulinė diagrama negali maišyti teigiamų ir neigiamų skaičių. "
 #~ "Pabandykite pakeisti rezultatus tik į teigiamus."
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.login
+msgid ""
+"Select <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"
+msgstr ""
+"Pasirinkti <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"

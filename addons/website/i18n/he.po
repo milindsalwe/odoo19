@@ -22154,3 +22154,26 @@ msgstr ""
 
 #~ msgid "UTM Source"
 #~ msgstr "מקור UTM"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.website_pages_kanban_view
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">A password is required to access this page.</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"<span class=\"mt-1\">נדרשת סיסמה כדי לגשת לדף זה.</span>"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">Wrong password</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"<span class=\"mt-1\">סיסמה שגויה</span>"

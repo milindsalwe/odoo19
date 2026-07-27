@@ -558,3 +558,12 @@ msgid ""
 msgstr ""
 "su respuesta se proporciona junto con la pregunta, y espera más respuestas: "
 "\"Yo uso ______ para ______, ¿qué usáis vosotros?\""
+
+#. module: website_slides_forum
+#: model_terms:ir.ui.view,arch_db:website_slides_forum.slide_fullscreen
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">Forum</span>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">Foro</span>"

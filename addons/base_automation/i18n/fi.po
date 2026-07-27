@@ -1059,3 +1059,30 @@ msgstr "polku"
 
 #~ msgid "Website communication history"
 #~ msgstr "Verkkosivun viestihistoria"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr ""
+"<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" "
+"title=\"Toimenpiteet\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> Oletuskohdetietueen hakija toimii heti,"
+" kun kyseessä on toisesta Odoo-instanssista tuleva webhook."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Käyttöliittymämuutosten käynnistämät"
+" automaatiosäännöt suoritetaan <em>aina, kun</em> seurattavat kentät "
+"muuttuvat, <em>riippumatta siitä, tallennatko vai et</em>."

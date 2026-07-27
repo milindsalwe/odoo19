@@ -8030,3 +8030,12 @@ msgstr ""
 
 #~ msgid "What should be done on \"Add to Cart\"?"
 #~ msgstr "\"Сагсанд нэмэх\" дээр юу хийх ёстой вэ?"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Дахин захиалах"

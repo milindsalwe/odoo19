@@ -787,3 +787,8 @@ msgstr ""
 
 #~ msgid "Stock Valuation"
 #~ msgstr "Zboží na skladě a v prodejnách"
+
+#. module: sale_stock
+#: model_terms:ir.ui.view,arch_db:sale_stock.sale_order_portal_content_inherit_sale_stock
+msgid "<i class=\"oi oi-fw\" data-icon=\"schedule\"/>Preparation"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"schedule\"/>Příprava"

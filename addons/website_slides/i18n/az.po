@@ -6964,3 +6964,8 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Veb saytın kommunikasiya tarixçəsi"
+
+#. module: website_slides
+#: model_terms:ir.ui.view,arch_db:website_slides.slide_channel_pages_kanban_view
+msgid "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"
+msgstr "<i class=\"oi me-1\" data-icon=\"public\" title=\"Website\"/>"

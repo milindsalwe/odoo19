@@ -1676,3 +1676,28 @@ msgstr "project_id"
 
 #~ msgid "Timesheets for the"
 #~ msgstr "작업기록"
+
+#. module: sale_timesheet
+#: model_terms:ir.ui.view,arch_db:sale_timesheet.project_project_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                        <span>\n"
+"                            Define the rate at which an employee's time is billed based on their expertise, skills, or experience.\n"
+"                            To bill the same service at a different rate, create separate sales order items.\n"
+"                        </span>"
+msgstr ""
+"<i class=\"oi\" data-icon=\"lightbulb\"/>\n"
+"                        <span>\n"
+"                            직원이 보유하고 있는 전문 지식, 기술 또는 경험에 따라 시간 청구 요율을 정의합니다.\n"
+"                            동일한 서비스를 다른 요금으로 청구하려면 별도의 판매 주문 항목을 생성하세요.\n"
+"                        </span>"
+
+#. module: sale_timesheet
+#: model_terms:ir.ui.view,arch_db:sale_timesheet.hr_timesheet_line_form_inherit
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this timesheet entry has been cancelled.\" "
+"invisible=\"sale_order_state != 'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"이 작업표 항목과 연결된 "
+"판매 주문이 취소되었습니다.\" invisible=\"sale_order_state != 'cancel'\"/>"

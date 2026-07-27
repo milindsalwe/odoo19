@@ -4939,3 +4939,71 @@ msgstr "{{object.name}}: Aktualisierung der Veranstaltung"
 
 #~ msgid "Today's Meetings"
 #~ msgstr "Heutige Meetings"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi oi-filled\" data-icon=\"circle\" title=\"Show as\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"circle\" title=\"Anzeigen als\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi mt-1\" data-icon=\"schedule\" title=\"Dates\"/>"
+msgstr "<i class=\"oi mt-1\" data-icon=\"schedule\" title=\"Daten\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"lock\" title=\"Visibility\"/>"
+msgstr "<i class=\"oi\" data-icon=\"lock\" title=\"Sichtbarkeit\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"map\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"map\" title=\"Ort\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"close\" title=\"Remove\"/>"
+msgstr "<i class=\"oi\" data-icon=\"close\" title=\"Entfernen\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi oi-filled\" data-icon=\"sticky_note_2\" title=\"Notes\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"sticky_note_2\" title=\"Notizen\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi\" data-icon=\"label\" title=\"Booking Name\"/>"
+msgstr "<i class=\"oi\" data-icon=\"label\" title=\"Name der Buchung\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi oi-filled\" data-icon=\"person\" title=\"Participants\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"person\" title=\"Teilnehmer\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<i class=\"oi oi-filled\" data-icon=\"videocam\" title=\"Videocall URL\"/>"
+msgstr "<i class=\"oi oi-filled\" data-icon=\"videocam\" title=\"URL des Videoanrufs\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
+msgid ""
+"<i title=\"Clear meeting\" data-tooltip=\"Clear meeting\" class=\"oi\" data-"
+"icon=\"close\"/>"
+msgstr ""
+"<i title=\"Clear meeting\" data-tooltip=\"Meeting löschen\" class=\"oi\" "
+"data-icon=\"close\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form
+msgid ""
+"<i title=\"Join Video Call\" data-tooltip=\"Join video call\" class=\"oi\" "
+"data-icon=\"login\"/>"
+msgstr ""
+"<i title=\"Videoanruf beitreten\" data-tooltip=\"Videoanruf beitreten\" "
+"class=\"oi\" data-icon=\"login\"/>"
+
+#. module: calendar
+#: model_terms:ir.ui.view,arch_db:calendar.view_calendar_event_form_quick_create
+msgid "<span class=\"oi me-1\" data-icon=\"add\"/>Video conference"
+msgstr "<span class=\"oi me-1\" data-icon=\"add\"/>Videokonferenz"

@@ -361,3 +361,8 @@ msgstr ""
 
 #~ msgid "no in-store delivery methods available"
 #~ msgstr "店内配送オプションなし"
+
+#. module: website_sale_collect
+#: model_terms:ir.ui.view,arch_db:website_sale_collect.unavailable_products_warning
+msgid "<i class=\"oi oi-fw oi-filled\" data-icon=\"favorite\"/> In wishlist"
+msgstr "<i class=\"oi oi-fw oi-filled\" data-icon=\"favorite\"/> ウィッシュリスト内"

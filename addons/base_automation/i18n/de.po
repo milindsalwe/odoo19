@@ -1063,3 +1063,32 @@ msgstr "Pfad"
 
 #~ msgid "Website communication history"
 #~ msgstr "Website-Kommunikationsverlauf"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr ""
+"<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" "
+"title=\"Aktionen\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> Der Standard-Abfragemethode für "
+"Zieldatensätze funktioniert sofort für jeden Webhook, der von einer anderen "
+"Odoo-Instanz kommt."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/>Automatisierungsregeln, die durch "
+"Änderungen der Benutzeroberfläche ausgelöst werden, werden <em>jedes "
+"Mal</em> ausgeführt, wenn sich die überwachten Felder ändern, <em>ob Sie "
+"speichern oder nicht</em>."

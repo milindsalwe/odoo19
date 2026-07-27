@@ -1642,3 +1642,12 @@ msgstr "registre:"
 
 #~ msgid "Base"
 #~ msgstr "Base"
+
+#. module: sms
+#: model_terms:ir.ui.view,arch_db:sms.iap_account_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> An error occurred with your account."
+" Please contact the support for more information..."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> S'ha produït un error amb el teu "
+"compte. Contacta amb l'equip de suport per obtindre més informació."

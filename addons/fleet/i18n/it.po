@@ -2978,3 +2978,8 @@ msgstr "user_id"
 #~ "Il gancio di traino è un dispositivo collegato al telaio di un veicolo a "
 #~ "scopo di traino,            come nel caso di rimorchi, barche o altri "
 #~ "veicoli."
+
+#. module: fleet
+#: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
+msgid "<i class=\"oi\" data-icon=\"location_on\" title=\"Location\"/>"
+msgstr "<i class=\"oi\" data-icon=\"location_on\" title=\"Luogo\"/>"

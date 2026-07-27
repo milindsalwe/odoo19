@@ -154,3 +154,8 @@ msgid ""
 msgstr ""
 "reCAPTCHAが無効になっているか、サイトキーが設定されていません。設定をご確認下"
 "さい。"
+
+#. module: google_recaptcha
+#: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Generate reCAPTCHA v3 keys"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> reCAPTCHA v3キーを生成"

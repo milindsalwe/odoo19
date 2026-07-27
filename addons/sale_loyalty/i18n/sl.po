@@ -616,3 +616,8 @@ msgstr ""
 #~ msgid ""
 #~ "A minimum of %(amount)s %(currency)s should be purchased to get the reward"
 #~ msgstr "Nakupiti morate najmanj %(amount)s %(currency)s za to nagrado"
+
+#. module: sale_loyalty
+#: model_terms:ir.ui.view,arch_db:sale_loyalty.sale_purchased_gift_card
+msgid "<span class=\"oi\" data-icon=\"assignment\"/> Copy"
+msgstr "<span class=\"oi\" data-icon=\"assignment\"/> Kopiraj"

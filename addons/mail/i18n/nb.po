@@ -15693,3 +15693,8 @@ msgstr ""
 
 #~ msgid "Search button"
 #~ msgstr "Søkeknapp"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.view_document_file_kanban
+msgid "<i class=\"oi\" data-icon=\"public\" aria-label=\"Document url\"/>"
+msgstr "<i class=\"oi\" data-icon=\"public\" aria-label=\"Document url\"/>"

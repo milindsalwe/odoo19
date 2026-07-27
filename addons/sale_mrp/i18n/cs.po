@@ -169,3 +169,23 @@ msgstr "Zásobovací pravidlo"
 
 #~ msgid "Product Moves (Stock Move Line)"
 #~ msgstr "Pohyby produktu (položka pohybu zásob)"
+
+#. module: sale_mrp
+#: model_terms:ir.ui.view,arch_db:sale_mrp.sale_order_portal_content_inherit_sale_mrp
+msgid "<i class=\"oi oi-fw\" data-icon=\"check\"/> <b>Manufactured</b>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"check\"/> <b>Vyrobeno</b>"
+
+#. module: sale_mrp
+#: model_terms:ir.ui.view,arch_db:sale_mrp.sale_order_portal_content_inherit_sale_mrp
+msgid "<i class=\"oi oi-fw\" data-icon=\"schedule\"/> <b>Confirmed</b>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"schedule\"/> <b>Potvrzeno</b>"
+
+#. module: sale_mrp
+#: model_terms:ir.ui.view,arch_db:sale_mrp.sale_order_portal_content_inherit_sale_mrp
+msgid "<i class=\"oi oi-fw\" data-icon=\"schedule\"/> <b>In progress</b>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"schedule\"/> <b>Probíhá</b>"
+
+#. module: sale_mrp
+#: model_terms:ir.ui.view,arch_db:sale_mrp.sale_order_portal_content_inherit_sale_mrp
+msgid "<i class=\"oi oi-fw\" data-icon=\"close\"/> <b>Cancelled</b>"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"close\"/> <b>Zrušeno</b>"

@@ -5491,3 +5491,62 @@ msgstr "{{ object.event_id.name }}: {{ object.event_date_range }}"
 
 #~ msgid "Website communication history"
 #~ msgstr "سجل تواصل الموقع الإلكتروني"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.view_event_slot_form
+msgid "<i class=\"oi mx-2\" data-icon=\"arrow_forward\" title=\"to\"/>"
+msgstr "<i class=\"oi mx-2\" data-icon=\"arrow_forward\" title=\"to\"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_registration_view_kanban
+msgid "<i class=\"oi\" data-icon=\"business\" title=\"Attendee Company\"/>"
+msgstr "<i class=\"oi\" data-icon=\"business\" title=\"شركة الحاضر \"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_registration_view_kanban
+msgid "<i class=\"oi oi-filled\" data-icon=\"calendar_today\" title=\"Slot\"/>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"calendar_today\" title=\"الخانة "
+"الزمنية \"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.view_event_kanban
+msgid ""
+"<i class=\"oi oi-filled mt-1 me-2 text-center\" data-icon=\"group\" "
+"title=\"Attendees\"/>"
+msgstr ""
+"<i class=\"oi oi-filled mt-1 me-2 text-center\" data-icon=\"group\" "
+"title=\"الحاضرون \"/>"
+
+#. module: event
+#: model_terms:event.event,description:event.event_0
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"info\"></i>This event and all the "
+"conferences are in <b>English</b>!"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"info\"></i>هذه الفعالية وكافة المؤتمرات هي "
+"باللغة <b>الإنجليزية</b>!"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.view_event_kanban
+msgid ""
+"<i class=\"oi mt-1 me-2 text-center ps-1\" data-icon=\"location_on\" "
+"title=\"Location\"/>"
+msgstr ""
+"<i class=\"oi mt-1 me-2 text-center ps-1\" data-icon=\"location_on\" "
+"title=\"الموقع \"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_registration_view_kanban
+msgid "<i class=\"oi\" data-icon=\"confirmation_number\" title=\"Ticket type\"/>"
+msgstr "<i class=\"oi\" data-icon=\"confirmation_number\" title=\"نوع التذكرة \"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.view_event_kanban
+msgid "<i class=\"oi me-2\" data-icon=\"east\" title=\"End date\"/>"
+msgstr "<i class=\"oi me-2\" data-icon=\"east\" title=\"تاريخ الانتهاء \"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_report_template_full_page_ticket
+msgid "Download Tickets <i class=\"oi ms-1\" data-icon=\"download\"/>"
+msgstr "تنزيل التذاكر <i class=\"oi ms-1\" data-icon=\"download\"/>"

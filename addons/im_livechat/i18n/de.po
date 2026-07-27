@@ -3177,3 +3177,13 @@ msgstr "width:40px; height:40px; border-radius:0.5rem; display:block;"
 #, fuzzy
 #~ msgid "View or join live chat channels"
 #~ msgstr "Livechat-Kanäle anzeigen oder beitreten"
+
+#. module: im_livechat
+#: model_terms:ir.ui.view,arch_db:im_livechat.chatbot_test_script_page
+msgid "<i class=\"oi oi-fw\" data-icon=\"east\"/>Back to edit mode"
+msgstr "<i class=\"oi oi-fw\" data-icon=\"east\"/>Zurück zum Bearbeitungsmodus"
+
+#. module: im_livechat
+#: model_terms:ir.ui.view,arch_db:im_livechat.im_livechat_channel_view_form
+msgid "<i title=\"Remove operator\" class=\"oi oi-fw oi-lg\" data-icon=\"close\"/>"
+msgstr "<i title=\"Remove operator\" class=\"oi oi-fw oi-lg\" data-icon=\"close\"/>"

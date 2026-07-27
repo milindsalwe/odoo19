@@ -424,3 +424,12 @@ msgstr "계정 업데이트"
 #: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
 msgid "abcde12345abcde12345abcde12345ab"
 msgstr "abcde12345abcde12345abcde12345ab"
+
+#. module: sms_twilio
+#: model_terms:ir.ui.view,arch_db:sms_twilio.sms_twilio_account_manage_view_form
+msgid ""
+"Need help ?\n"
+"                            <i class=\"oi\" data-icon=\"open_in_new\" aria-hidden=\"true\"/>"
+msgstr ""
+"도움이 필요하신가요?\n"
+"                            <i class=\"oi\" data-icon=\"open_in_new\" aria-hidden=\"true\"/>"

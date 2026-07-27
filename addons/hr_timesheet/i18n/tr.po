@@ -1526,3 +1526,8 @@ msgstr ""
 
 #~ msgid "Research and Development/New Portal System"
 #~ msgstr "Ar-Ge/Yeni Portal Sistemi"
+
+#. module: hr_timesheet
+#: model_terms:ir.ui.view,arch_db:hr_timesheet.portal_my_task
+msgid "<i class=\"oi\" data-icon=\"print\"/> View Details"
+msgstr "<i class=\"oi\" data-icon=\"print\"/> Ayrıntıları Gör"

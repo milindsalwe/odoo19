@@ -2752,3 +2752,8 @@ msgstr "có cùng biên lai đã tồn tại."
 
 #~ msgid "Website communication history"
 #~ msgstr "Lịch sử trao đổi qua trang web"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
+msgid "<i class=\"oi\" data-icon=\"east\"/> Setup your alias domain"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> Thiết lập miền bí danh của bạn"

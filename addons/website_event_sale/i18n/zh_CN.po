@@ -209,3 +209,17 @@ msgstr "您不能手动提高您购物车中的活动门票数量"
 #: model_terms:ir.ui.view,arch_db:website_event_sale.modal_ticket_registration
 msgid "to"
 msgstr "到"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.event_confirmation
+msgid "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/>Registered"
+msgstr "<i class=\"oi me-2\" data-icon=\"check\" role=\"img\"/> 已登记"
+
+#. module: website_event_sale
+#: model_terms:ir.ui.view,arch_db:website_event_sale.registration_attendee_details
+msgid ""
+"<span>Sign In</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"
+msgstr ""
+"<span>登录</span>\n"
+"                <span class=\"oi\" data-icon=\"login\"/>"

@@ -27421,3 +27421,17 @@ msgstr ""
 #~ msgstr ""
 #~ "תרשים עוגה לא יכול לערבב מספרים חיוביים ושליליים. נסה לשנות את התחום כך "
 #~ "שיציג תוצאות חיוביות בלבד"
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.view_base_document_layout
+msgid "<i class=\"oi\" data-icon=\"redo\"/> Reset"
+msgstr "<i class=\"oi\" data-icon=\"redo\"/> איפוס"
+
+#. module: web
+#: model_terms:ir.ui.view,arch_db:web.login
+msgid ""
+"Select <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"
+msgstr ""
+"בחר <i class=\"oi\" data-icon=\"database\" role=\"img\" aria-"
+"label=\"Database\" title=\"Database\"/>"

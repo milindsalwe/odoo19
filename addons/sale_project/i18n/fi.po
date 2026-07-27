@@ -1009,3 +1009,29 @@ msgstr "sale_line_id"
 
 #~ msgid "Create Sales Order"
 #~ msgstr "Luo myyntitilaus"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_edit_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this project has been cancelled. We recommend either "
+"updating the sales order item or cancelling this project in alignment with "
+"the cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"Tähän "
+"projektiin liittyvä myyntitilaus on peruttu. Päivitä myyntitilausrivi tai "
+"peru tämä projekti.\" invisible=\"sale_order_state != 'cancel'\"/>"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_sale_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this task has been cancelled. We recommend either "
+"updating the sales order item or cancelling this task in alignment with the "
+"cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"Tähän "
+"tehtävään liittyvä myyntitilaus on peruttu. Päivitä myyntitilausrivi tai "
+"peru tämä tehtävä.\" invisible=\"sale_order_state != 'cancel'\"/>"

@@ -116,3 +116,10 @@ msgstr "查看發票"
 #: model:ir.model.fields.selection,name:snailmail_account.selection__res_partner__invoice_sending_method__snailmail
 msgid "by Post"
 msgstr "郵寄"
+
+#. module: snailmail_account
+#: model_terms:ir.ui.view,arch_db:snailmail_account.res_config_settings_view_form
+msgid ""
+"<span class=\"oi oi-lg\" data-icon=\"business\" title=\"Values set here are "
+"company-specific.\"/>"
+msgstr "<span class=\"oi oi-lg\" data-icon=\"business\" title=\"此處設定的值是特定於每間公司的。\"/>"

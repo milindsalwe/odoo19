@@ -551,3 +551,12 @@ msgid ""
 msgstr ""
 "dit svar gives sammen med spørgsmålet, og du forventer flere svar: \"Jeg "
 "bruger _____ til ____. Hvad bruger du?\""
+
+#. module: website_slides_forum
+#: model_terms:ir.ui.view,arch_db:website_slides_forum.slide_fullscreen
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">Forum</span>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"forum\"/><span class=\"ms-1 d-none "
+"d-md-inline-block\">Forum</span>"

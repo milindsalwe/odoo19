@@ -1368,3 +1368,12 @@ msgstr "shipping_weight"
 
 #~ msgid "Website communication history"
 #~ msgstr "Website-Kommunikationsverlauf"
+
+#. module: stock_picking_batch
+#: model_terms:ir.ui.view,arch_db:stock_picking_batch.stock_picking_batch_card
+msgid ""
+"<i class=\"oi oi-filled text-primary me-2\" data-icon=\"calendar_today\" "
+"title=\"Calendar\"/>"
+msgstr ""
+"<i class=\"oi oi-filled text-primary me-2\" data-icon=\"calendar_today\" "
+"title=\"Kalender\"/>"

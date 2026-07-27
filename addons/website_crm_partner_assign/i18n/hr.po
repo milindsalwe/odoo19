@@ -1305,3 +1305,8 @@ msgstr ""
 
 #~ msgid "Communication history"
 #~ msgstr "Povijest komunikacije"
+
+#. module: website_crm_partner_assign
+#: model_terms:ir.ui.view,arch_db:website_crm_partner_assign.portal_my_opportunity
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Uredi"

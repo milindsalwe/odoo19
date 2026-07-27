@@ -8162,3 +8162,78 @@ msgstr ""
 
 #~ msgid "publish_date desc"
 #~ msgstr "publish_date decr"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.navigation_buttons
+msgid ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    Continue shopping"
+msgstr ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    Continuar comprando"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_buy_now
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Buy now"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Comprar agora"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Editar"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Want an invoice?"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Quer a fatura?"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Re-encomendar"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cta_wrapper
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    Add to cart"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    Adicionar ao carrinho"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Previous\" "
+"title=\"Previous\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Previous\" "
+"title=\"Previous\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Next\" title=\"Next\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Next\" title=\"Next\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.products
+msgid ""
+"<small class=\"mx-auto\"><b>Clear Filters</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"
+msgstr ""
+"<small class=\"mx-auto\"><b>Limpar filtros</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"

@@ -8233,3 +8233,154 @@ msgstr ""
 
 #~ msgid "publish_date desc"
 #~ msgstr "publish_date desc"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.suggested_products_list
+msgid ""
+"<i class=\"oi d-md-none\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                    <span class=\"d-none d-md-inline\">Add to cart</span>"
+msgstr ""
+"<i class=\"oi d-md-none\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                                    <span class=\"d-none d-md-inline\">加入購物車</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.navigation_buttons
+msgid ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    Continue shopping"
+msgstr ""
+"<i class=\"oi me-2 fw-light\" data-icon=\"keyboard_arrow_left\"/>\n"
+"                    繼續購物"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.product_buy_now
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                Buy now"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"flash_on\"/>\n"
+"                現在購買"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_buttons
+msgid ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">Add to Cart</span>"
+msgstr ""
+"<i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_cart\" role=\"presentation\"/>\n"
+"                    <span class=\"o_label small ms-1\">加入購物車</span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.template_footer_website_sale
+msgid "<i class=\"oi\" data-icon=\"east\"/> All Products"
+msgstr "<i class=\"oi\" data-icon=\"east\"/> 所有產品"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Edit"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/> 編輯"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.address_edit_button
+msgid "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>Want an invoice?"
+msgstr "<i class=\"oi oi-filled me-1\" data-icon=\"edit\"/>需要發票？"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.quick_reorder_button
+msgid "<i class=\"oi me-2\" data-icon=\"undo\"/>Quick reorder"
+msgstr "<i class=\"oi me-2\" data-icon=\"undo\"/> 快速重購"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.sale_order_re_order_btn
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    Order Again"
+msgstr ""
+"<i class=\"oi me-1\" data-icon=\"redo\"/>\n"
+"                    再次訂購"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cta_wrapper
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    Add to cart"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"shopping_cart\"/>\n"
+"                    加入購物車"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"Previous\" "
+"title=\"Previous\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_backward\" role=\"img\" aria-label=\"上一個\" title=\"上一個\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.shop_product_carousel
+msgid ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"Next\" title=\"Next\"/>"
+msgstr ""
+"<i class=\"oi oe_unmovable border bg-white text-900\" data-"
+"icon=\"chevron_forward\" role=\"img\" aria-label=\"下一個\" title=\"下一個\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.billing_address_list
+#: model_terms:ir.ui.view,arch_db:website_sale.delivery_address_list
+msgid "<i class=\"oi me-2\" data-icon=\"add\"/>Add Address"
+msgstr "<i class=\"oi me-2\" data-icon=\"add\"/> 加入地址"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.products
+msgid ""
+"<small class=\"mx-auto\"><b>Clear Filters</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"
+msgstr ""
+"<small class=\"mx-auto\"><b>清除篩選器</b></small>\n"
+"                                        <i class=\"oi\" data-icon=\"close_small\" role=\"presentation\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.template_footer_website_sale
+msgid ""
+"<span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"attach_money\"/> Low Prices\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_basket\"/>\n"
+"                                    Easy Returns\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"local_shipping\"/> Fast Shipping\n"
+"                                </span>"
+msgstr ""
+"<span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"attach_money\"/> 超值低價\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"shopping_basket\"/>\n"
+"                                    退貨簡便\n"
+"                                </span>\n"
+"                                <span class=\"s_badge badge text-bg-primary o_animable\" data-name=\"Badge\">\n"
+"                                    <i class=\"oi oi-fw o_not-animable\" data-icon=\"local_shipping\"/> 送貨快捷\n"
+"                                </span>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.checkout_layout
+msgid ""
+"items - Scroll for more\n"
+"                                    <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+msgstr ""
+"個項目 - 向下捲動以查看更多\n"
+"                                    <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+
+#. module: website_sale
+#: model_terms:ir.ui.view,arch_db:website_sale.cart_summary_content
+msgid ""
+"items - Scroll for more\n"
+"                        <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"
+msgstr ""
+"個項目 - 向下捲動以查看更多\n"
+"                        <i class=\"oi ms-1\" data-icon=\"south\" aria-hidden=\"true\"/>"

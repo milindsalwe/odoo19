@@ -5893,3 +5893,8 @@ msgstr ""
 
 #~ msgid "Communication history"
 #~ msgstr "Kommunikasjonshistorikk"
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Back to edit mode"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"/> Tilbake til redigering"

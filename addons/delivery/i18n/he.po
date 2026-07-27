@@ -1293,3 +1293,8 @@ msgstr ""
 
 #~ msgid "Payment Transaction"
 #~ msgstr "עסקת תשלום"
+
+#. module: delivery
+#: model_terms:ir.ui.view,arch_db:delivery.choose_delivery_carrier_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Get rate"
+msgstr "<i class=\"oi me-1\" data-icon=\"east\"/>קבל תעריף"

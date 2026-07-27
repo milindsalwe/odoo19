@@ -1036,3 +1036,30 @@ msgstr "المسار"
 
 #~ msgid "Website communication history"
 #~ msgstr "سجل تواصل الموقع الإلكتروني"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr ""
+"<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" "
+"title=\"الإجراءات \"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> ستعمل أداة إحضار السجل المستهدف "
+"الافتراضي مباشرة مع أي ويبهوك قادم من مثيل أودو آخر."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> سيتم تنفيذ قواعد الأتمتة الناتجة عن "
+"تغييرات واجهة المستخدم <em>في كل مرة</em> تتغير فيها الحقول المراقَبة "
+"<em>سواءً قمت بالحفظ أم لا</em>."

@@ -5547,3 +5547,13 @@ msgstr ""
 
 #~ msgid "<span class=\"mx-2\">up to</span>"
 #~ msgstr "<span class=\"mx-2\">hasta</span>"
+
+#. module: hr_holidays
+#: model_terms:ir.ui.view,arch_db:hr_holidays.hr_leave_view_activity
+msgid "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"
+msgstr "<i class=\"oi\" data-icon=\"east\" title=\"a\"/>"
+
+#. module: hr_holidays
+#: model_terms:ir.ui.view,arch_db:hr_holidays.hr_leave_view_kanban
+msgid "<i class=\"oi\" data-icon=\"attach_file\" title=\"Attachments\"/>"
+msgstr "<i class=\"oi\" data-icon=\"attach_file\" title=\"Archivos adjuntos\"/>"

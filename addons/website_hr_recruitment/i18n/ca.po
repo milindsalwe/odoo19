@@ -1042,3 +1042,10 @@ msgstr "vacants disponibles"
 #: model_terms:ir.ui.view,arch_db:website_hr_recruitment.job_card
 msgid "scheduled"
 msgstr ""
+
+#. module: website_hr_recruitment
+#: model_terms:ir.ui.view,arch_db:website_hr_recruitment.detail
+msgid "<i class=\"oi text-primary me-2\" data-icon=\"west\"/>All Jobs"
+msgstr ""
+"<i class=\"oi text-primary me-2\" data-icon=\"west\"/>Tots els llocs de "
+"treball"

@@ -5442,3 +5442,45 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "Історія бесіди на сайті"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_registration_view_kanban
+msgid "<i class=\"oi\" data-icon=\"business\" title=\"Attendee Company\"/>"
+msgstr "<i class=\"oi\" data-icon=\"business\" title=\"Attendee Company\"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.view_event_kanban
+msgid ""
+"<i class=\"oi oi-filled mt-1 me-2 text-center\" data-icon=\"group\" "
+"title=\"Attendees\"/>"
+msgstr ""
+"<i class=\"oi oi-filled mt-1 me-2 text-center\" data-icon=\"group\" "
+"title=\"Attendees\"/>"
+
+#. module: event
+#: model_terms:event.event,description:event.event_0
+msgid ""
+"<i class=\"oi me-2\" data-icon=\"info\"></i>This event and all the "
+"conferences are in <b>English</b>!"
+msgstr ""
+"<i class=\"oi me-2\" data-icon=\"info\"></i>Ця подія та всі конференції "
+"ведуться <b>англійською</b>!"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.view_event_kanban
+msgid ""
+"<i class=\"oi mt-1 me-2 text-center ps-1\" data-icon=\"location_on\" "
+"title=\"Location\"/>"
+msgstr ""
+"<i class=\"oi mt-1 me-2 text-center ps-1\" data-icon=\"location_on\" "
+"title=\"Location\"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_registration_view_kanban
+msgid "<i class=\"oi\" data-icon=\"confirmation_number\" title=\"Ticket type\"/>"
+msgstr "<i class=\"oi\" data-icon=\"confirmation_number\" title=\"Ticket type\"/>"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_report_template_full_page_ticket
+msgid "Download Tickets <i class=\"oi ms-1\" data-icon=\"download\"/>"
+msgstr "Завантажити квитки <i class=\"oi ms-1\" data-icon=\"download\"/>"

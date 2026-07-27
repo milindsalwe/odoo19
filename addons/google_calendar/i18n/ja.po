@@ -476,3 +476,12 @@ msgstr "Googleカレンダ上でこのイベントを変更する権限がない
 
 #~ msgid "User's Existing Events"
 #~ msgstr "ユーザーの既存のイベント"
+
+#. module: google_calendar
+#: model_terms:ir.ui.view,arch_db:google_calendar.res_config_settings_view_form
+msgid ""
+"<i class=\"oi oi-filled oi-sm me-1\" data-icon=\"info\"/>\n"
+"                                When checked, Google Calendar will not automatically add a video call link to events without a location."
+msgstr ""
+"<i class=\"oi oi-filled oi-sm me-1\" data-icon=\"info\"/>\n"
+"                                このチェックボックスをオンにすると、Googleカレンダーは場所が指定されていないイベントにビデオ通話リンクを自動的に追加しなくなります。"

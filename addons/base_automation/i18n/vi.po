@@ -1045,3 +1045,29 @@ msgstr "đường dẫn"
 
 #~ msgid "Website communication history"
 #~ msgstr "Lịch sử trao đổi qua trang web"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+msgid "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Actions\"/>"
+msgstr "<i class=\"oi oi-2x text-primary\" data-icon=\"arrow_forward\" title=\"Tác vụ\"/>"
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"info\"/> The default target record getter will "
+"work out-of-the-box for any webhook coming from another Odoo instance."
+msgstr ""
+"<i class=\"oi\" data-icon=\"info\"/> Trình lấy bản ghi mục tiêu mặc định sẽ "
+"hoạt động ngay lập tức đối với mọi webhook đến từ một phiên bản Odoo khác."
+
+#. module: base_automation
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form
+msgid ""
+"<i class=\"oi\" data-icon=\"warning\"/> Automation rules triggered by UI "
+"changes will be executed <em>every time</em> the watched fields change, "
+"<em>whether you save or not</em>."
+msgstr ""
+"<i class=\"oi\" data-icon=\"warning\"/> Những quy tắc tự động hóa được kích "
+"hoạt bởi các thay đổi về giao diện người dùng sẽ được thực thi <em>mỗi "
+"khi</em> các trường được theo dõi thay đổi, <em>cho dù bạn có lưu hay "
+"không</em>."

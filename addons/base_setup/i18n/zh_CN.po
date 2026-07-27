@@ -618,3 +618,10 @@ msgstr "您必须安装 Discuss 应用程序才能使用此功能。"
 #: model:ir.model.fields,field_description:base_setup.field_res_config_settings__module_google_recaptcha
 msgid "reCAPTCHA"
 msgstr "验证码"
+
+#. module: base_setup
+#: model_terms:ir.ui.view,arch_db:base_setup.res_config_settings_view_form
+msgid ""
+"<span class=\"oi oi-lg oi-filled\" data-icon=\"group\" aria-label=\"Number "
+"of active users\"/>"
+msgstr "<span class=\"oi oi-lg oi-filled\" data-icon=\"group\" aria-label=\"有效用户数量\"/>"

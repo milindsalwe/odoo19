@@ -1170,3 +1170,21 @@ msgstr "📵 Na lista de bloqueio"
 
 #~ msgid "Website communication history"
 #~ msgstr "Histórico de comunicação do site"
+
+#. module: mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_list_view_kanban
+msgid ""
+"<br/>\n"
+"                    <span class=\"text-muted\">\n"
+"                        <i class=\"oi oi-filled\" data-icon=\"phone\"/> Contacts\n"
+"                    </span>"
+msgstr ""
+"<br/>\n"
+"                    <span class=\"text-muted\">\n"
+"                        <i class=\"oi oi-filled\" data-icon=\"phone\"/> Contatos\n"
+"                    </span>"
+
+#. module: mass_mailing_sms
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_kanban
+msgid "<i class=\"oi oi-filled text-primary me-2\" data-icon=\"phone\" title=\"Phone\"/>"
+msgstr "<i class=\"oi oi-filled text-primary me-2\" data-icon=\"phone\" title=\"Phone\"/>"

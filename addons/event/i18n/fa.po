@@ -5304,3 +5304,8 @@ msgstr ""
 
 #~ msgid "Website communication history"
 #~ msgstr "تاریخچه ارتباط با وبسایت"
+
+#. module: event
+#: model_terms:ir.ui.view,arch_db:event.event_report_template_full_page_ticket
+msgid "Download Tickets <i class=\"oi ms-1\" data-icon=\"download\"/>"
+msgstr "دانلود بلیط ها <i class=\"oi ms-1\" data-icon=\"download\"/>"

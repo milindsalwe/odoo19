@@ -1030,3 +1030,31 @@ msgstr "sale_line_id"
 
 #~ msgid "Timesheets (Time & Materials)"
 #~ msgstr "Feuilles de temps (temps & matériaux)"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_edit_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this project has been cancelled. We recommend either "
+"updating the sales order item or cancelling this project in alignment with "
+"the cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"La commande "
+"client associée à ce projet a été annulée. Nous vous conseillons de mettre à"
+" jour l'article de commande ou d'annuler ce projet en même temps que "
+"l'annulation de la commande.\" invisible=\"sale_order_state != 'cancel'\"/>"
+
+#. module: sale_project
+#: model_terms:ir.ui.view,arch_db:sale_project.view_sale_project_inherit_form
+msgid ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"The sales "
+"order associated with this task has been cancelled. We recommend either "
+"updating the sales order item or cancelling this task in alignment with the "
+"cancellation of the sales order.\" invisible=\"sale_order_state != "
+"'cancel'\"/>"
+msgstr ""
+"<span class=\"oi text-warning\" data-icon=\"warning\" title=\"La commande "
+"client associée à cette tâche a été annulée. Nous vous conseillons de mettre"
+" à jour l'article de commande ou d'annuler cette tâche en même temps que "
+"l'annulation de la commande.\" invisible=\"sale_order_state != 'cancel'\"/>"

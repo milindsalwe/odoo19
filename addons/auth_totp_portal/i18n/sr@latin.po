@@ -111,3 +111,8 @@ msgstr ""
 #: model:ir.model,name:auth_totp_portal.model_res_users
 msgid "User"
 msgstr "Korisnik"
+
+#. module: auth_totp_portal
+#: model_terms:ir.ui.view,arch_db:auth_totp_portal.totp_portal_hook
+msgid "<i title=\"Documentation\" class=\"oi oi-fw o_button_icon\" data-icon=\"info\"/>"
+msgstr "<i title=\"Dokumentacija\" class=\"oi oi-fw o_button_icon\" data-icon=\"info\"/>"

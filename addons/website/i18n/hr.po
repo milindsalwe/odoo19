@@ -21867,3 +21867,12 @@ msgstr ""
 
 #~ msgid "UTM Campaign"
 #~ msgstr "UTM kampanja"
+
+#. module: website
+#: model_terms:ir.ui.view,arch_db:website.protected_403
+msgid ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">A password is required to access this page.</span>"
+msgstr ""
+"<i class=\"oi oi-2x\" data-icon=\"lock\"/><br/>\n"
+"                            <span class=\"mt-1\">Za pristup ovoj stranici potrebna je lozinka.</span>"

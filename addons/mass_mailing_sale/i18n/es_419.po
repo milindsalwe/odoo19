@@ -258,3 +258,10 @@ msgstr "Campaña UTM"
 #: model:ir.model.fields,field_description:mass_mailing_sale.field_utm_campaign__ab_testing_winner_selection
 msgid "Winner Selection"
 msgstr "Selección del ganador"
+
+#. module: mass_mailing_sale
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_aside
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_card
+#: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_columns
+msgid "<i class=\"oi\" data-icon=\"shopping_cart\"/> Buy Now"
+msgstr "<i class=\"oi\" data-icon=\"shopping_cart\"/> Compra ahora"

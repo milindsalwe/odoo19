@@ -325,3 +325,21 @@ msgstr "Onbekende fout."
 #: model:ir.model,name:microsoft_outlook.model_res_users
 msgid "User"
 msgstr "Gebruiker"
+
+#. module: microsoft_outlook
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.fetchmail_server_view_form
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.ir_mail_server_view_form
+msgid "<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Edit Settings\"/>"
+msgstr ""
+"<i class=\"oi oi-filled\" data-icon=\"settings\" title=\"Instellingen "
+"bewerken\"/>"
+
+#. module: microsoft_outlook
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.fetchmail_server_view_form
+#: model_terms:ir.ui.view,arch_db:microsoft_outlook.ir_mail_server_view_form
+msgid ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                        Connect your Outlook account"
+msgstr ""
+"<i class=\"oi\" data-icon=\"east\"/>\n"
+"                        Verbind je Outlook-account"
