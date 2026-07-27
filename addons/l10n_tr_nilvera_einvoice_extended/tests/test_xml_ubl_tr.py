@@ -2,6 +2,7 @@ from freezegun import freeze_time
 
 from odoo.tests import tagged
 from odoo.tools import file_open
+
 from odoo.addons.l10n_tr_nilvera_einvoice.tests.test_xml_ubl_tr_common import TestUBLTRCommon
 
 
@@ -98,3 +99,53 @@ class TestUBLTR(TestUBLTRCommon):
             expected_xml = expected_xml_file.read()
 
         self.assertXmlTreeEqual(self.get_xml_tree_from_string(generated_xml), self.get_xml_tree_from_string(expected_xml))
+
+    def test_xml_item_description_uses_reference_and_description(self):
+        self.product_a.write({"default_code": "SCRW-01", "description_sale": "Stainless steel screw"})
+        with freeze_time("2025-03-05"):
+            generated_xml = self._generate_invoice_xml(self.einvoice_partner)
+
+        self.assertIn(b"<cbc:Description>SCRW-01 Stainless steel screw</cbc:Description>", generated_xml)
+        self.assertIn(b"<cbc:Name>product_a</cbc:Name>", generated_xml)
+
+    def test_xml_return_invoice_amount_in_words_uses_total(self):
+        with freeze_time("2025-03-05"):
+            _, invoice = self._generate_invoice_xml(self.einvoice_partner, include_invoice=True)
+            refund = invoice._reverse_moves([{"invoice_date": invoice.invoice_date}], cancel=True)
+            generated_xml = self.env["account.edi.xml.ubl.tr"]._export_invoice(refund)[0]
+
+        self.assertEqual(refund.move_type, "out_refund")
+        self.assertTrue(refund.currency_id.is_zero(refund.amount_residual), "the return must be fully reconciled")
+
+        note_model = self.env["account.edi.xml.ubl.tr"]
+        try_currency = self.env.ref("base.TRY")
+
+        expected_note = note_model._l10n_tr_get_amount_integer_partn_text_note(refund.amount_total_signed, try_currency)
+        zero_note = note_model._l10n_tr_get_amount_integer_partn_text_note(0.0, try_currency)
+        self.assertIn(expected_note.encode(), generated_xml)
+        self.assertNotIn(zero_note.encode(), generated_xml)
+
+    def test_import_bill_description_from_product(self):
+        product = self.env["product.product"].create(
+            {
+                "name": "Imported Product",
+                "default_code": "DECODE-1",
+                "description_purchase": "Purchased widget",
+            }
+        )
+        with file_open("l10n_tr_nilvera_einvoice_extended/tests/test_files/import_bill.xml", "rb") as xml_file:
+            xml = xml_file.read()
+
+        attachment = self.env["ir.attachment"].create(
+            {
+                "name": "import_bill.xml",
+                "raw": xml,
+                "mimetype": "application/xml",
+            }
+        )
+
+        journal = self.company_data["default_journal_purchase"]
+        bill = journal.with_context(default_move_type="in_invoice")._create_document_from_attachment(attachment.id)
+
+        self.assertEqual(bill.invoice_line_ids.product_id, product)
+        self.assertEqual(bill.invoice_line_ids.name, "DECODE-1 Purchased widget")

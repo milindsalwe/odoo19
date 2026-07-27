@@ -286,6 +286,35 @@ class AccountEdiXmlUblTr(models.AbstractModel):
             vals['withholding_tax_total_vals_list'] = self._get_tr_tax_totals(line.move_id, taxes_vals, withholding=True)
         return vals
 
+    def _get_invoice_line_item_vals(self, line, taxes_vals):
+        """Extend the invoice line Item values with a Turkish product description.
+
+        Replaces the default description (the invoice line label, which duplicates the
+        product name reported in <cbc:Name>) with the internal reference and the product's
+        commercial description.
+
+        :param line: The invoice line.
+        :param taxes_vals: The tax details for the current invoice line.
+        :return: A dictionary of invoice line item values.
+        """
+        line_item_vals = super()._get_invoice_line_item_vals(line, taxes_vals)
+        line_item_vals["description"] = self._l10n_tr_get_item_description(line)
+        return line_item_vals
+
+    def _l10n_tr_get_item_description(self, line):
+        """Build the <cbc:Description> value from the product reference and description.
+
+        Uses the purchase description for purchase documents and the sale description
+        otherwise, so the node is dropped when neither the reference nor the description
+        is set.
+
+        :param line: The invoice line.
+        :return: The description string, or ``False`` when there is nothing to report.
+        """
+        product = line.product_id
+        description = product.description_purchase if line.move_id.is_purchase_document() else product.description_sale
+        return " ".join(part for part in (product.default_code, description) if part) or False
+
     def _get_invoice_monetary_total_vals(self, invoice, taxes_vals, line_extension_amount, allowance_total_amount, charge_total_amount):
         # EXTENDS account.edi.xml.ubl_20
         vals = super()._get_invoice_monetary_total_vals(invoice, taxes_vals, line_extension_amount, allowance_total_amount, charge_total_amount)
@@ -349,3 +378,10 @@ class AccountEdiXmlUblTr(models.AbstractModel):
             if element.text == "NO_ID":
                 element.text = ""
         return etree.tostring(xml_root, xml_declaration=True, encoding="UTF-8"), errors
+
+    def _import_fill_invoice(self, invoice, tree, qty_factor):
+        logs = super()._import_fill_invoice(invoice, tree, qty_factor)
+        for line in invoice.invoice_line_ids:
+            if line.product_id and (description := self._l10n_tr_get_item_description(line)):
+                line.name = description
+        return logs
