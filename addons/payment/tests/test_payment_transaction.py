@@ -18,6 +18,10 @@ class TestPaymentTransaction(PaymentCommon):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
+
+        cls.IrCron = cls.registry["ir.cron"]
+        cls.PaymentTransaction = cls.registry["payment.transaction"]
+
         cls.enable_post_process_patcher = False
 
     def test_is_live_when_created_by_live_provider(self):
@@ -273,16 +277,16 @@ class TestPaymentTransaction(PaymentCommon):
         )
 
     def test_action_confirm_post_processes_tx(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
-        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+        with patch.object(self.PaymentTransaction, "_post_process") as post_process_mock:
             tx.action_confirm()
         self.assertEqual(post_process_mock.call_count, 1)
 
     def test_action_post_process_acquires_lock(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
-        with patch.object(PaymentTransaction, "try_lock_for_update") as try_lock_for_update_mock:
+        with patch.object(
+            self.PaymentTransaction, "try_lock_for_update"
+        ) as try_lock_for_update_mock:
             tx.action_post_process()
         self.assertEqual(try_lock_for_update_mock.call_count, 1)
 
@@ -296,22 +300,19 @@ class TestPaymentTransaction(PaymentCommon):
 
     def test_recording_payment_data_triggers_processing_cron(self):
         tx = self._create_transaction("redirect")
-        IrCron = self.registry["ir.cron"]
-        with patch.object(IrCron, "_trigger") as trigger_mock:
+        with patch.object(self.IrCron, "_trigger") as trigger_mock:
             tx._record({"key", "value"})
         self.assertEqual(trigger_mock.call_count, 1)
 
     def test_run_processing_triggers_cron_if_not_already_running(self):
-        IrCron = self.registry["ir.cron"]
-        with patch.object(IrCron, "method_direct_trigger") as direct_trigger_mock:
+        with patch.object(self.IrCron, "method_direct_trigger") as direct_trigger_mock:
             self.env["payment.transaction"]._run_processing()
         self.assertEqual(direct_trigger_mock.call_count, 1)
 
     def test_run_processing_does_not_trigger_cron_if_already_running(self):
-        IrCron = self.registry["ir.cron"]
         with (
-            patch.object(IrCron, "lock_for_update", side_effect=LockError("dummy")),
-            patch.object(IrCron, "method_direct_trigger") as direct_trigger_mock,
+            patch.object(self.IrCron, "lock_for_update", side_effect=LockError("dummy")),
+            patch.object(self.IrCron, "method_direct_trigger") as direct_trigger_mock,
         ):
             self.env["payment.transaction"]._run_processing()
         self.assertEqual(direct_trigger_mock.call_count, 0)
@@ -442,55 +443,54 @@ class TestPaymentTransaction(PaymentCommon):
         self.assertNotEqual(tx.state, "error")
 
     def test_post_processing_cron_post_processes_transactions(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         self._create_transaction("redirect", state="done")
-        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+        with patch.object(self.PaymentTransaction, "_post_process") as post_process_mock:
             self._run_post_processing()
         self.assertEqual(post_process_mock.call_count, 1)
 
     def test_post_processing_cron_skips_old_transactions(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         self._create_transaction(
             "redirect", state="done", last_state_change=fields.Datetime.now() - timedelta(days=2)
         )
-        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+        with patch.object(self.PaymentTransaction, "_post_process") as post_process_mock:
             self._run_post_processing()
         self.assertEqual(post_process_mock.call_count, 0)
 
     def test_post_processing_cron_locks_records(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
         with (
-            patch.object(PaymentTransaction, "try_lock_for_update", return_value=tx) as lock_mock,
-            patch.object(PaymentTransaction, "_post_process"),
+            patch.object(
+                self.PaymentTransaction, "try_lock_for_update", return_value=tx
+            ) as lock_mock,
+            patch.object(self.PaymentTransaction, "_post_process"),
         ):
             self._run_post_processing()
         self.assertEqual(lock_mock.call_count, 1)
 
     @mute_logger("odoo.addons.payment.models.payment_transaction")
     def test_post_processing_cron_releases_locks_when_post_processing_fails(self):
-        PaymentTransaction = self.registry["payment.transaction"]
-        IrCron = self.registry["ir.cron"]
         self._create_transaction("redirect", state="done")
-        with patch.object(IrCron, "_rollback_progress") as rollback_mock:
-            with patch.object(PaymentTransaction, "_post_process", side_effect=OperationalError):
+        with patch.object(self.IrCron, "_rollback_progress") as rollback_mock:
+            with patch.object(
+                self.PaymentTransaction, "_post_process", side_effect=OperationalError
+            ):
                 self._run_post_processing()
-            with patch.object(PaymentTransaction, "_post_process", side_effect=Exception):
+            with patch.object(self.PaymentTransaction, "_post_process", side_effect=Exception):
                 self._run_post_processing()
         self.assertEqual(rollback_mock.call_count, 2)
 
     def test_try_post_process_post_processes_transaction(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
-        with patch.object(PaymentTransaction, "_post_process") as post_process_mock:
+        with patch.object(self.PaymentTransaction, "_post_process") as post_process_mock:
             tx._try_post_process()
         self.assertEqual(post_process_mock.call_count, 1)
 
     def test_try_post_process_post_includes_source_transaction(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         source_tx = self._create_transaction("redirect", state="done")
         child_tx = source_tx._create_child_transaction(source_tx.amount)
-        with patch.object(PaymentTransaction, "_post_process", autospec=True) as post_process_mock:
+        with patch.object(
+            self.PaymentTransaction, "_post_process", autospec=True
+        ) as post_process_mock:
             child_tx._try_post_process()
         self.assertEqual(post_process_mock.call_args[0][0], child_tx + source_tx)
 
@@ -501,22 +501,20 @@ class TestPaymentTransaction(PaymentCommon):
             tx_.is_post_processed = True  # Have something to roll back
             raise ValidationError
 
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
-        with patch.object(PaymentTransaction, "_post_process", new=post_process_mock):
+        with patch.object(self.PaymentTransaction, "_post_process", new=post_process_mock):
             tx._try_post_process()
         self.assertFalse(tx.is_post_processed)
 
     @mute_logger("odoo.addons.payment.models.payment_transaction")
     def test_try_post_process_defers_to_cron_on_failure(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
         post_processing_cron = self.env.ref("payment.post_processing_cron")
         post_processing_cron.active = True  # Allow triggering the cron
         trigger_count = self.env["ir.cron.trigger"].search_count([
             ("cron_id", "=", post_processing_cron.id)
         ])
-        with patch.object(PaymentTransaction, "_post_process", side_effect=Exception):
+        with patch.object(self.PaymentTransaction, "_post_process", side_effect=Exception):
             tx._try_post_process()
         new_trigger_count = self.env["ir.cron.trigger"].search_count([
             ("cron_id", "=", post_processing_cron.id)
@@ -524,32 +522,32 @@ class TestPaymentTransaction(PaymentCommon):
         self.assertEqual(new_trigger_count, trigger_count + 1)
 
     def test_try_post_process_notifies_client_on_success(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
-        with patch.object(PaymentTransaction, "_notify_status") as notify_status_mock:
+        with patch.object(self.PaymentTransaction, "_notify_status") as notify_status_mock:
             tx._try_post_process()
         self.assertEqual(notify_status_mock.call_count, 1)
 
     def test_try_post_process_notifies_client_on_failure(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
         with (
-            patch.object(PaymentTransaction, "_post_process", side_effect=Exception),
-            patch.object(PaymentTransaction, "_notify_status") as notify_status_mock,
+            patch.object(self.PaymentTransaction, "_post_process", side_effect=Exception),
+            patch.object(self.PaymentTransaction, "_notify_status") as notify_status_mock,
         ):
             tx._try_post_process()
         self.assertEqual(notify_status_mock.call_count, 1)
 
     def test_post_process_with_lock_skips_post_processed_transactions(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done", is_post_processed=True)
-        with patch.object(PaymentTransaction, "_post_process", autospec=True) as post_process_mock:
+        with patch.object(
+            self.PaymentTransaction, "_post_process", autospec=True
+        ) as post_process_mock:
             tx._post_process_with_lock()
         self.assertFalse(post_process_mock.call_args.args[0])
 
     def test_post_process_with_lock_acquires_lock(self):
-        PaymentTransaction = self.registry["payment.transaction"]
         tx = self._create_transaction("redirect", state="done")
-        with patch.object(PaymentTransaction, "try_lock_for_update") as try_lock_for_update_mock:
+        with patch.object(
+            self.PaymentTransaction, "try_lock_for_update"
+        ) as try_lock_for_update_mock:
             tx._post_process_with_lock()
         self.assertEqual(try_lock_for_update_mock.call_count, 1)
