@@ -55,8 +55,12 @@ class WebsocketClient(Thread):
         """Synchronously handle messages received by the websocket."""
         for message in json.loads(messages):
             self.last_message_id = message["id"]
-            payload = message['message']['payload']
-            message_type = message['message']['type']
+            data = message['message']
+            if isinstance(data, str):
+                # From 19.4, the server sends the notification content as a JSON string.
+                data = json.loads(data)
+            payload = data['payload']
+            message_type = data['type']
 
             if payload.get('iot_identifier') != IOT_IDENTIFIER:
                 continue

@@ -5,7 +5,7 @@ import json
 from freezegun import freeze_time
 
 from odoo.addons.bus.tests.common import WebsocketCase
-from odoo.addons.bus.websocket import Websocket
+from odoo.addons.bus.bus_dispatcher import ChannelTopic
 
 
 class TestWebsocketDispatching(WebsocketCase):
@@ -31,7 +31,7 @@ class TestWebsocketDispatching(WebsocketCase):
         # Make sure the min_id kept by the server advances in order to ensure the server
         # will fetch oldest notifications for the new channel and not retrieve them by
         # luck.
-        clock.tick(Websocket.MAX_NOTIFICATION_HISTORY_SEC + 1)
+        clock.tick(ChannelTopic.MAX_HISTORY_SEC + 1)
         self.env["bus.bus"]._sendone("channel_A", "channel_a_notification", None)
         self.trigger_notification_dispatching()
         self.assertEqual(len(json.loads(client.recv())), 1)
@@ -48,7 +48,7 @@ class TestWebsocketDispatching(WebsocketCase):
         self.trigger_notification_dispatching()
         self.assertEqual(len(json.loads(client.recv())), 1)
         # Ensure the server state advances in order to avoid fresh state luck.
-        clock.tick(Websocket.MAX_NOTIFICATION_HISTORY_SEC + 1)
+        clock.tick(ChannelTopic.MAX_HISTORY_SEC + 1)
         self.env["bus.bus"]._sendone("channel_A", "channel_a_notification", None)
         self.trigger_notification_dispatching()
         self.assertEqual(len(json.loads(client.recv())), 1)

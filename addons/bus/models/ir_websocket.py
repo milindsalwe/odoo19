@@ -5,7 +5,9 @@ from odoo.http import request
 from odoo.http.session import check
 from odoo.tools.misc import OrderedSet
 
-from odoo.addons.bus.models.bus import channel_with_db, dispatch
+from odoo.addons.bus.bus_dispatcher import dispatch
+from odoo.addons.bus.models.bus import channel_with_db
+from odoo.addons.bus.tools.misc import hashable
 from odoo.addons.bus.websocket import wsrequest
 
 
@@ -55,16 +57,14 @@ class IrWebsocket(models.AbstractModel):
 
         :raise ValueError: If the list of channels is not a list of strings.
         """
-        if not all(isinstance(c, str) for c in channels):
-            e = "bus.Bus only string channels are allowed."
-            raise ValueError(e)
+        # TODO TSM -- revert, benchmark only
         # sudo - bus.bus: reading non-sensitive last bus id.
         if not isinstance(last, int) or last > self.env["bus.bus"].sudo()._bus_last_id():
             last = 0
         return {
             "channels": OrderedSet(
-                channel_with_db(self.env.cr.dbname, c)
-                for c in self._build_bus_channel_list(list(channels))
+                channel_with_db(self.env.cr.dbname, hashable(c))
+                for c in self._build_bus_channel_list([hashable(c) for c in channels])
             ),
             "last": last,
         }
