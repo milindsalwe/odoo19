@@ -1303,8 +1303,8 @@ class SaleOrder(models.Model):
     @api.onchange("pricelist_id")
     def _onchange_pricelist_id_recompute_prices(self):
         # DO NOT ADD the `pricelist_id` as dependency to the order lines compute methods as it
-        # would trigger unwanted recomputations as the orm recomputes all depending fields regardless
-        # of whether the field was effectively modified.
+        # would trigger unwanted recomputations as the orm recomputes all depending fields
+        # regardless of whether the field was effectively modified.
         if self.order_line:
             self._recompute_prices()
 
@@ -1784,10 +1784,10 @@ class SaleOrder(models.Model):
 
         txs_to_be_linked = self.sudo().transaction_ids.filtered(
             lambda tx: (
-                tx.state in ('pending', 'authorized')
+                tx.state in ("pending", "authorized")
                 or (
-                    tx.state == 'done'
-                    and tx.payment_id.move_id.state == 'posted'
+                    tx.state == "done"
+                    and tx.payment_id.move_id.state == "posted"
                     and not tx.payment_id.is_reconciled
                 )
             )
@@ -2715,6 +2715,44 @@ class SaleOrder(models.Model):
         """
         self.ensure_one()
         return self.currency_id.compare_amounts(self.amount_paid, self.amount_total) >= 0
+
+    # TODO-PDA right place?
+    def _is_awaiting_split_payment(self):
+        """Return whether the order still needs more payment to be fully paid.
+
+        This is the case when the last transaction was paid with a payment method that supports
+        split payments, but the sum of all transactions doesn't match the total amount.
+        # TODO-PDA adapt docstring.
+        # there is at least one done transaction but not all the order is paid
+        # last_tx can be canceled/error but we're still waiting the next payments.
+        :return: Whether the order is awaiting an additional split payment.
+        :rtype: bool
+        """
+        if self:
+            self.ensure_one()
+        one_successful_tx = any(tx.state == "done" for tx in self.transaction_ids)
+        last_tx = self.transaction_ids._get_last()
+        if last_tx.state == "pending":
+            # The last payment (e.g. a wire transfer) is awaiting external confirmation; the
+            # customer has nothing left to do, so don't send them back to pay again.
+            return False
+        # The order is partially paid
+        # TODO-PDA do we need to ensure it's partially paid BY a split payment method?
+        return bool(one_successful_tx and not self._is_paid())
+
+    def _get_paid_transactions_providers(self):
+        """Return the providers used to pay this order.
+
+        Considers all transactions in case the order was paid through a split payment.
+
+        :return: The providers, in the order they were paid.
+        :rtype: recordset of `payment.provider`
+        """
+        self.ensure_one()
+        paid_transactions = self.sudo().transaction_ids.filtered(
+            lambda tx: tx.state in ("authorized", "done")
+        )
+        return paid_transactions.sorted("id").mapped("provider_id")
 
     def _get_lang(self):
         self.ensure_one()
