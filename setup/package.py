@@ -411,10 +411,38 @@ class DockerWine(Docker):
         logging.info('Start building %s package', self.package_name)
         winver = "%s.%s" % (VERSION.replace('~', '_').replace('+', ''), TSTAMP)
         container_python = '/var/lib/odoo/.wine/drive_c/odoobuild/WinPy64/python-3.12.3.amd64/python.exe'
+<<<<<<< f338cbe5d66a24775259ee015870a839f987d082
         nsis_args = f'/DVERSION={winver} /DMAJOR_VERSION={version_info[0]} /DMINOR_VERSION={version_info[1]} /DSERVICENAME={self.nt_service_name} /DPYTHONVERSION=3.12.3'
+||||||| 4806c3d28aed0e9e41e0a0585c7af2f5d22e1a87
+        nsis_args = f'/DVERSION={winver} /DMAJOR_VERSION={version_info[0]} /DMINOR_VERSION={version_info[1]} /DSERVICENAME={nt_service_name} /DPYTHONVERSION=3.12.3'
+=======
+        nsis_args = f'/DVERSION={winver} /DMAJOR_VERSION={version_info[0]} /DMINOR_VERSION={version_info[1]} /DSERVICENAME={nt_service_name} /DPYTHONVERSION=3.12.3'
+
+        bundle_po_files_cmd = (
+            'cd /data/src && '
+            'find odoo/addons -name "*.po" > .i18n_list.txt && '
+            '7zz a -mx=9 -ms=on i18n_bundle.7z @.i18n_list.txt && '
+            'xargs -a .i18n_list.txt rm && '
+            'rm .i18n_list.txt'
+        )
+
+>>>>>>> 06f4632381d15fbd2f90e8da6a490b6621259c15
         cmds = [
+<<<<<<< f338cbe5d66a24775259ee015870a839f987d082
             rf'wine {container_python} -m pip list',
             rf'wine "c:\nsis-3.11\makensis.exe" {nsis_args} "{self.nsi_filepath}"'
+||||||| 4806c3d28aed0e9e41e0a0585c7af2f5d22e1a87
+            rf'wine {container_python} -m pip install --upgrade pip',
+            rf'cat /data/src/requirements*.txt  | while read PACKAGE; do wine {container_python} -m pip install "${{PACKAGE%%#*}}" ; done',
+            rf'wine "c:\nsis-3.11\makensis.exe" {nsis_args} "c:\odoobuild\server\setup\win32\setup.nsi"',
+            rf'wine {container_python} -m pip list'
+=======
+            bundle_po_files_cmd,
+            rf'wine {container_python} -m pip install --upgrade pip',
+            rf'cat /data/src/requirements*.txt  | while read PACKAGE; do wine {container_python} -m pip install "${{PACKAGE%%#*}}" ; done',
+            rf'wine "c:\nsis\makensis.exe" {nsis_args} "c:\odoobuild\server\setup\win32\setup.nsi"',
+            rf'wine {container_python} -m pip list',
+>>>>>>> 06f4632381d15fbd2f90e8da6a490b6621259c15
         ]
         self.run(' && '.join(cmds), self.args.build_dir, 'odoo-win-build-%s' % TSTAMP)
         logging.info('Finished building %s package', self.package_name)
