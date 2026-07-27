@@ -3,6 +3,9 @@
 
     <t t-name="mail.FollowerList">
         <div t-ref="this.rootRef">
+            <div t-if="this.canSearchFollowers || this.search.searchTerm" class="px-1 pb-1">
+                <SearchInput search="this.search" placeholder.translate="Search by name or email" autofocus="true" onClear="() => this.search.reset()"/>
+            </div>
             <DropdownItem t-if="this.props.thread.selfFollower" class="'d-flex px-1 o-mail-FollowerList-unfollow'" onSelected="() => this.onClickUnfollow()">
                 <span class="o-mail-FollowerList-unfollowBtn text-danger d-flex align-items-center flex-grow-1 px-3 fw-bold">
                     Unfollow
@@ -28,6 +31,9 @@
                     </div>
                 </t>
                 <span t-if="!this.followerListView.isFullyLoaded" class="btn btn-link" t-on-click="() => this.onLoadMoreFollowers()">Load more</span>
+            </div>
+            <div t-elif="this.search.searchTerm" class="dropdown-item disabled">
+                No matching followers
             </div>
             <div t-elif="!this.props.thread.hasWriteAccess" class="dropdown-item disabled">
                 No Followers

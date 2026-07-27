@@ -5,13 +5,15 @@ import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 import { DropdownState } from "@web/core/dropdown/dropdown_hooks";
 import { Follower } from "@mail/core/web/follower";
 import { FollowerSubtypeDialog } from "@mail/core/web/follower_subtype_dialog";
-import { useOnBottomScrolled } from "@mail/utils/common/hooks";
+import { SearchInput } from "@mail/core/common/search_input";
+import { useOnBottomScrolled, useSearch } from "@mail/utils/common/hooks";
 
+const DEFAULT_SEARCH_THRESHOLD = 20;
 let nextId = 0;
 
 export class FollowerList extends Component {
     static template = "mail.FollowerList";
-    static components = { DropdownItem, Follower };
+    static components = { DropdownItem, Follower, SearchInput };
 
     isLoadingMoreFollowers = false;
     rootRef = signal.ref();
@@ -32,7 +34,13 @@ export class FollowerList extends Component {
             id: ++nextId,
             thread: this.props.thread,
         });
-        void this.followerListView.loadFollowers();
+        this.search = useSearch({
+            fetch: async (term) => {
+                await this.followerListView.loadFollowers({ reset: true, searchTerm: term });
+                return term ? this.followerListView.followers.length > 0 : undefined;
+            },
+            isActive: () => true,
+        });
         useOnBottomScrolled(this.scrollContainerRef, () => this.onLoadMoreFollowers());
         onWillUnmount(() => this.followerListView.delete());
         onPatched(() => {
@@ -50,6 +58,13 @@ export class FollowerList extends Component {
         });
     }
 
+    get canSearchFollowers() {
+        const otherFollowersCount = this.props.thread.selfFollower
+            ? this.props.thread.followersCount - 1
+            : this.props.thread.followersCount;
+        return otherFollowersCount > DEFAULT_SEARCH_THRESHOLD;
+    }
+
     async onLoadMoreFollowers() {
         if (this.followerListView.isFullyLoaded || this.isLoadingMoreFollowers) {
             return;
@@ -57,7 +72,7 @@ export class FollowerList extends Component {
         this.isLoadingMoreFollowers = true;
         this.scrollTop = this.scrollContainerRef()?.scrollTop ?? null;
         try {
-            await this.followerListView.loadFollowers();
+            await this.followerListView.loadFollowers({ searchTerm: this.search.searchTerm });
         } finally {
             this.isLoadingMoreFollowers = false;
         }

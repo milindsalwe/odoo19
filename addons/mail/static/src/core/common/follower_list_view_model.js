@@ -13,13 +13,14 @@ export class FollowerListView extends Record {
         return this.followers.length >= this.followersCount;
     }
 
-    async loadFollowers() {
+    async loadFollowers({ searchTerm, reset = false } = {}) {
         const { follower_ids, followers_count, store_data } = await rpc(
             "/mail/thread/get_followers",
             {
                 thread_id: this.thread.id,
                 thread_model: this.thread.model,
-                offset: this.followers.length,
+                offset: reset ? 0 : this.followers.length,
+                search_term: searchTerm || undefined,
             }
         );
         if (!this.exists()) {
@@ -27,7 +28,11 @@ export class FollowerListView extends Record {
         }
         this.store.insert(store_data);
         this.followersCount = followers_count ?? this.followersCount;
-        this.followers.add(...follower_ids);
+        if (reset) {
+            this.followers = follower_ids;
+        } else {
+            this.followers.add(...follower_ids);
+        }
     }
 }
 
