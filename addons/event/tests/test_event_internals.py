@@ -588,6 +588,40 @@ class TestEventData(TestEventInternalsCommon):
 @tagged('event_registration')
 class TestEventRegistrationData(TestEventInternalsCommon):
 
+    def test_registration_display_name(self):
+        """ Test display_name for new and saved registrations. """
+        event = self.event_0.with_user(self.env.user)
+
+        # Unsaved registration without name -> "New" (not "#NewId_...")
+        new_registration = self.env['event.registration'].new({
+            'event_id': event.id,
+        })
+        self.assertFalse(new_registration.name)
+        self.assertFalse(new_registration.id)
+        self.assertEqual(new_registration.display_name, "New")
+        self.assertNotIn("NewId", new_registration.display_name)
+
+        # Unsaved registration with a name -> attendee name
+        new_named = self.env['event.registration'].new({
+            'event_id': event.id,
+            'name': 'John Doe',
+        })
+        self.assertEqual(new_named.display_name, "John Doe")
+
+        # Saved registration without name -> "#<id>"
+        registration = self.env['event.registration'].create({
+            'event_id': event.id,
+        })
+        self.assertFalse(registration.name)
+        self.assertEqual(registration.display_name, f"#{registration.id}")
+
+        # Saved registration with a name -> attendee name
+        named_registration = self.env['event.registration'].create({
+            'event_id': event.id,
+            'name': 'Jane Doe',
+        })
+        self.assertEqual(named_registration.display_name, "Jane Doe")
+
     @users('user_eventmanager')
     def test_registration_partner_sync(self):
         """ Test registration computed fields about partner """
