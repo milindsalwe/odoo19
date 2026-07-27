@@ -41,12 +41,14 @@ class HrLeave(models.Model):
         for leave in self:
             contracts = leave.employee_id.sudo()._get_versions_with_contract_overlap_with_period(leave.date_from.date(), leave.date_to.date())
             for contract in contracts:
-                # Generate only if it has aleady been generated
-                if leave.date_to >= contract.date_generated_from and leave.date_from <= contract.date_generated_to:
-                    work_entries_vals_list += contracts._get_work_entries_values(
-                        datetime.combine(leave.date_from, time.min),
-                        datetime.combine(leave.date_to, time.max),
-                    )
+                leave_date_from = leave.date_from.date()
+                leave_date_to = leave.date_to.date()
+                if not (leave.date_to >= contract.date_generated_from and leave.date_from <= contract.date_generated_to):
+                    contract.generate_work_entries(leave_date_from, leave_date_to, force=True)
+                work_entries_vals_list += contract._get_work_entries_values(
+                    datetime.combine(leave_date_from, time.min),
+                    datetime.combine(leave_date_to, time.max),
+                )
 
         work_entries_vals_list = self.env['hr.version']._generate_work_entries_postprocess(work_entries_vals_list)
         new_leave_work_entries = self.env['hr.work.entry'].create(work_entries_vals_list)
