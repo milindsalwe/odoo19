@@ -279,7 +279,7 @@ class AccountMove(models.Model):
         return wizard._get_records_action(name=self.env._("Send Response Message"), target='new')
 
     def _post(self, soft=True):
-        res = super(AccountMove, self.with_context(l10n_fr_pdp_skip_ereporting_tracking=True))._post(soft)
+        res = super()._post(soft)
         pdp_moves = self.filtered(lambda move: move.state == 'posted')
         # The e-reporting chatter message must use the final values in the same transaction.
         # Recompute the chained fields in dependency order before logging it.
@@ -297,23 +297,10 @@ class AccountMove(models.Model):
             company.account_peppol_edi_user._pdp_send_response(moves, 'AP')
         return res
 
-    def _message_track(self, fields_iter, initial_values_dict):
-        tracked_fields = set(fields_iter)
-        pdp_fields = tracked_fields & PDP_TRACKED_FIELDS
-        if not pdp_fields:
-            return super()._message_track(fields_iter, initial_values_dict)
-
-        tracking = super()._message_track(tracked_fields - pdp_fields, initial_values_dict)
-        if self.env.context.get('l10n_fr_pdp_skip_ereporting_tracking'):
-            return tracking
-        for move in self:
-            initial_values = initial_values_dict.get(move.id, {})
-            if any(
-                field_name in initial_values and initial_values[field_name] != move[field_name]
-                for field_name in pdp_fields
-            ):
-                move._l10n_fr_pdp_message_log_ereporting_status()
-        return tracking
+    def _track_get_fields(self):
+        # These fields get a dedicated, human-readable chatter log via
+        # _l10n_fr_pdp_message_log_ereporting_status() instead of a generic tracking value.
+        return super()._track_get_fields() - PDP_TRACKED_FIELDS
 
     def _l10n_fr_pdp_message_log_ereporting_status(self):
         self.ensure_one()
