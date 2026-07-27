@@ -74,7 +74,7 @@ class ProductCatalogMixin(models.AbstractModel):
 
         :return: A dictionary with newly created section's 'id' and 'sequence'.
         """
-        self = self.with_company(self.company_id)
+        self = self.with_company(self.company_id)  # noqa: PLW0642
 
         if not self._has_sections():
             raise ValidationError(self.env._("This model does not support (sub)sections"))
@@ -177,7 +177,9 @@ class ProductCatalogMixin(models.AbstractModel):
                 'name': line.name,
                 'sequence': line.sequence,
                 'parent_id': line.parent_id.id,
-                'subtotal': line._get_section_totals('price_subtotal'),
+                'subtotal': sum(
+                    self._get_section_lines(child_field, line.id).mapped('price_subtotal')
+                ),
             }
             for line in lines.sorted('sequence')
             if line.display_type in ('line_section', 'line_subsection')
