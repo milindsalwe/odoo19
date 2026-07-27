@@ -440,7 +440,11 @@ class PdpFlow10XMLBuilder(models.AbstractModel):
         }
 
     @api.model
-    def _get_tax_summary(self, move_lines, buyer=None, seller=None, line_validation_function=False, agregation_function=False):
+    def _get_tax_summary(
+        self, move_lines, buyer=None, seller=None,
+        line_validation_function=False, agregation_function=False,
+        pos_entry_ids=None,
+    ):
         '''Returns tax summary for given move lines.
         If line_validation_function is given, only lines for which the function returns True
         are included in the summary.
@@ -468,7 +472,7 @@ class PdpFlow10XMLBuilder(models.AbstractModel):
             summary = summaries[agregation_function(line) if agregation_function else None]
 
             if line.move_id.move_type == 'entry':
-                price_unit = self._get_entry_line_price_unit(line)
+                price_unit = self._get_entry_line_price_unit(line, pos_entry_ids=pos_entry_ids)
                 quantity = 1.0
             else:
                 price_unit = line.price_unit * (1 - line.discount / 100.0)
@@ -506,7 +510,7 @@ class PdpFlow10XMLBuilder(models.AbstractModel):
         return summaries if agregation_function else summaries[None]
 
     @api.model
-    def _get_entry_line_price_unit(self, line):
+    def _get_entry_line_price_unit(self, line, pos_entry_ids=None):
         return abs(line.amount_currency)
 
     @api.model
