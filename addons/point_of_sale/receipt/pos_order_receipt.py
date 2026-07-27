@@ -239,12 +239,128 @@ class PosOrderReceipt(models.AbstractModel):
             changes[printer] = self._generate_preparation_receipt_data(data)
         return changes
 
+<<<<<<< a2adcf69659bbda8510d6f166c661e706833750f
     def _generate_preparation_change_for_categories(self, prep_categ_ids):
         changes = {
             "category_count": {},
             "added_quantity": [],
             "removed_quantity": [],
             "note_update": [],
+||||||| 10f215604fbae9265af57b5c5484778de43f5dea
+    def _order_change_receipt_generate_data(self, prep_categ_ids=None):
+        """Mirror of JS generatePreparationData"""
+        self.ensure_one()
+
+        order_changes = self._order_change_compute_changes(prep_categ_ids)
+        receipts_data = []
+
+        if order_changes['new']:
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': _("NEW"),
+                'data': order_changes['new'],
+            }))
+
+        if order_changes['cancelled']:
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': _("CANCELLED"),
+                'data': order_changes['cancelled'],
+            }))
+
+        if order_changes.get('noteUpdate'):
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': _("NOTE UPDATE"),
+                'data': order_changes['noteUpdate'],
+            }))
+
+        # Print a separate order note ticket only if no other tickets exist
+        if len(receipts_data) == 0 and (order_changes.get('internal_note') or order_changes.get('general_customer_note')):
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': '',
+                'data': [],
+            }))
+
+        order_fields = self.env['pos.order']._load_pos_data_fields(self.config_id)
+        config_fields = self.env['pos.config']._load_pos_data_fields(self.config_id)
+        preset_fields = self.env['pos.preset']._load_pos_data_fields(self.config_id)
+        preset = self.preset_id if self.preset_id else False
+        preset_time = self.preset_time or False
+
+        base = {
+            'order': self.read(order_fields, load=False)[0],
+            'config': self.config_id.read(config_fields, load=False)[0],
+            'company': self.company_id.read([], load=False)[0],
+            'partner': self.partner_id.read([], load=False)[0] if self.partner_id else False,
+            'preset': preset.read(preset_fields, load=False)[0] if preset else False,
+            'extra_data': {
+                'time': format_datetime(self.env, self.date_order),
+                'employee_name': self.user_id.name if self.user_id else '',
+                'preset_time': format_datetime(self.env, preset_time) if preset_time else False,
+                'reprint': False,
+                'internal_note': _get_str_notes(order_changes.get('internal_note', '')),
+                'general_customer_note': order_changes.get('general_customer_note', ''),
+            },
+            'conditions': {
+                'module_pos_restaurant': self.config_id.module_pos_restaurant,
+            },
+=======
+    def _order_change_receipt_generate_data(self, prep_categ_ids=None):
+        """Mirror of JS generatePreparationData"""
+        self.ensure_one()
+
+        order_changes = self._order_change_compute_changes(prep_categ_ids)
+        receipts_data = []
+
+        if order_changes['new']:
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': _("NEW"),
+                'data': order_changes['new'],
+            }))
+
+        if order_changes['cancelled']:
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': _("CANCELLED"),
+                'data': order_changes['cancelled'],
+            }))
+
+        if order_changes.get('noteUpdate'):
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': _("NOTE UPDATE"),
+                'data': order_changes['noteUpdate'],
+            }))
+
+        # Print a separate order note ticket only if no other tickets exist
+        if len(receipts_data) == 0 and (order_changes.get('internal_note') or order_changes.get('general_customer_note')):
+            receipts_data.append(self._prepare_preparation_grouped_data({
+                'title': '',
+                'data': [],
+            }))
+
+        order_fields = self.env['pos.order']._load_pos_data_fields(self.config_id)
+        config_fields = self.env['pos.config']._load_pos_data_fields(self.config_id)
+        preset_fields = self.env['pos.preset']._load_pos_data_fields(self.config_id)
+        preset = self.preset_id if self.preset_id else False
+        preset_time = self.preset_time or False
+
+        base = {
+            'order': self.read(order_fields, load=False)[0],
+            'config': self.config_id.read(config_fields, load=False)[0],
+            'company': self.company_id.read([], load=False)[0],
+            'partner': self.partner_id.read([], load=False)[0] if self.partner_id else False,
+            'preset': preset.read(preset_fields, load=False)[0] if preset else False,
+            'extra_data': {
+                'time': format_datetime(self.env, self.date_order),
+                'employee_name': self.user_id.name if self.user_id else '',
+                'preset_time': format_datetime(self.env, preset_time) if preset_time else False,
+                'prefix': _("Order"),
+                'order_label': self.floating_order_name,
+                'reprint': False,
+                'internal_note': _get_str_notes(order_changes.get('internal_note', '')),
+                'general_customer_note': order_changes.get('general_customer_note', ''),
+            },
+            'conditions': {
+                'module_pos_restaurant': self.config_id.module_pos_restaurant,
+            },
+>>>>>>> 4db80d34153fab76df96e16f114be851b8d3549a
         }
 
         def _key_maker(prep_line):
