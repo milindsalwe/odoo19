@@ -1830,39 +1830,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Hisobni bo‘lishga ruxsat berish"
-
-#, fuzzy
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Sotuv nuqtasida hisob-kitobni bo‘lish imkoniyatini yoqadi"
-
-#, fuzzy
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "POS hisob bo‘lish interfeysi"
-
-#, fuzzy
-#~ msgid "Split total or order lines"
-#~ msgstr "Umumiy yoki buyurtma qatorlarini bo‘lish"
-
-#, fuzzy
-#~ msgid "Options"
-#~ msgstr "Parametrlar"
-
-#, fuzzy
-#~ msgid "Sides"
-#~ msgstr "Tomonlar"
-
-#, fuzzy
-#~ msgid "Message"
-#~ msgstr "Xabar"
-
-#, fuzzy
-#~ msgid "Note"
-#~ msgstr "Izoh"
-
-#, fuzzy
-#~ msgid "Split"
-#~ msgstr "Bo‘lish"

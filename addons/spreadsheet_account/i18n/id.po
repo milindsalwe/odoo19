@@ -300,8 +300,8 @@ msgid ""
 "The date range. Supported formats are \"21/12/2022\", \"Q1/2022\", "
 "\"12/2022\", and \"2022\"."
 msgstr ""
-"Rentang tanggal. Format yang valid adalah \"21/12/2022\", \"Q1/2022\", \"12/"
-"2022\", dan \"2022\"."
+"Rentang tanggal. Format yang valid adalah \"21/12/2022\", \"Q1/2022\", "
+"\"12/2022\", dan \"2022\"."
 
 #. module: spreadsheet_account
 #. odoo-javascript

@@ -486,8 +486,8 @@ msgid ""
 "understand why this answer is correct / incorrect."
 msgstr ""
 "퀴즈를 제출한 후 이 답을 선택한 사용자에게 설명이 표시됩니다.\n"
-"                이 답변이 왜 정답인지 또는 오답인지를 이해하는 데 도움이 "
-"될만한 정보 제공 텍스트로 사용됩니다."
+"                이 답변이 왜 정답인지 또는 오답인지를 이해하는 데 도움이 될만"
+"한 정보 제공 텍스트로 사용됩니다."
 
 #. module: website_event_track_quiz
 #. odoo-javascript

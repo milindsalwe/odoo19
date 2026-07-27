@@ -119,25 +119,3 @@ msgid ""
 msgstr ""
 "Nem lehet megváltoztatni a több rendelési soron is szereplő termékek "
 "mennyiségét."
-
-#~ msgid "Add product mode"
-#~ msgstr "Termék mód hozzáadása"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Konfigurátor: válasszon termékjellemző értékeket a termékváltozat "
-#~ "rendeléshez adásához.\n"
-#~ "Táblázat: adjon egyszerre több termékváltozatot a termékjellemzők "
-#~ "táblázatából"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Rendelés rács tétel"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Termék konfigurátor"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Értékesítési változat kiválasztás"

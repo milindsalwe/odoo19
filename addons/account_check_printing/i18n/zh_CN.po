@@ -375,8 +375,8 @@ msgstr "检查布局出现问题，请在开票/记账设置中选择其他布�
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0
 msgid ""
-"The check number you entered (%(num)s) exceeds the maximum allowed value of %"
-"(max)d. Please enter a smaller number."
+"The check number you entered (%(num)s) exceeds the maximum allowed value of "
+"%(max)d. Please enter a smaller number."
 msgstr ""
 
 #. module: account_check_printing
@@ -447,7 +447,8 @@ msgstr "作废支票"
 msgid ""
 "You have to choose a check layout. For this, go in Invoicing/Accounting "
 "Settings, search for 'Checks layout' and set one."
-msgstr "您必须选择检查布局。为此，请进入开票/记账设置，搜索\"检查布局\"并设置一个。"
+msgstr ""
+"您必须选择检查布局。为此，请进入开票/记账设置，搜索\"检查布局\"并设置一个。"
 
 #. module: account_check_printing
 #. odoo-python

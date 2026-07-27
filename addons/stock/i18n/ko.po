@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 04:41+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Korean <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -553,13 +553,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -594,7 +594,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1844,8 +1844,8 @@ msgstr "일반 경로 %s를 찾을 수 없습니다."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1965,8 +1965,8 @@ msgstr "품목 변경은 '초안' 상태에서만 허용됩니다."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "집계 바코드(즉, 여러 바코드 인코딩이 포함된 바코드) 내의 데이터를 구분하는 "
 "데 사용되는 문자입니다."
@@ -3556,12 +3556,6 @@ msgstr "팔로워"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "팔로워 (협력사)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "멋진 아이콘 폰트 예: fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5383,6 +5377,12 @@ msgstr "3월"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -8109,8 +8109,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "%(rule)s 규칙은 %(rule_company)s에 속하고 경로는 %(route_company)s에 포함됩니"
 "다."
@@ -8448,11 +8448,11 @@ msgstr "일련번호"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"일련번호 (%(serial_number)s)가 이미 다음 위치에 존재합니다: %"
-"(location_list)s. 인코딩된 일련번호를 수정하세요."
+"일련번호 (%(serial_number)s)가 이미 다음 위치에 존재합니다: "
+"%(location_list)s. 인코딩된 일련번호를 수정하세요."
 
 #. module: stock
 #. odoo-python
@@ -9322,8 +9322,8 @@ msgstr "로트/일련 번호(%s)가 다른 제품에 연결되어 있습니다."
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9331,8 +9331,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"다음 위치에서 일련번호 (%(serial_number)s)를 이미 사용하고 있습니다: %"
-"(location_list)s.\n"
+"다음 위치에서 일련번호 (%(serial_number)s)를 이미 사용하고 있습니다: "
+"%(location_list)s.\n"
 "\n"
 "확인하시기 바랍니다. 예를 들어, 관련한 수취 작업이 승인되기 전에 배송 작업이 "
 "승인되는 경우에 이런 상황이 발생할 수 있습니다. 이 경우 해당 문제는 전체 단계"
@@ -10274,11 +10274,11 @@ msgstr "레코드에 있는 예외 활동의 유형입니다."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"사용할 수 없는 일련번호. 인코딩된 일련번호를 수정하세요: %"
-"(serial_numbers_to_locations)s"
+"사용할 수 없는 일련번호. 인코딩된 일련번호를 수정하세요: "
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -10781,8 +10781,8 @@ msgstr "품목 도착 위치"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "품목이 <b>%(destination)s</b> 위치에서 필요한 경우, <br> <b>%(operation)s</"
 "b> 항목이 <b>%(source_location)s</b> 위치에서 %(suffix)s 필요에 맞게 생성됩니"
@@ -10801,8 +10801,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "True로 설정하면 stock.move의 대상 위치가 규칙이 됩니다. 그렇지 않으면 피킹 유"
 "형에서 가져옵니다."
@@ -11046,8 +11046,8 @@ msgstr "%s 위치에는 여전히 품목이 포함되어 있으므로 비활성�
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "%(location)s 위치는 %(warehouse)s 창고에서 사용 중이므로 보관할 수 없습니다."
 
@@ -11564,256 +11564,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} 배송 주문서 (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "날짜 선택"
-
-#~ msgid "Location Barcode"
-#~ msgstr "위치 바코드"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "품목 카탈로그 믹스인"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "재고 수량 이력"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "데모용 표시명"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "배차 관리 시스템"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "예상 배송일:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "이 체크박스를 선택하면, Odoo에서 유효성 검사 시 수신된 보고서 (할당된 이"
-#~ "동 내역이 있는 경우)를 자동으로 표시합니다."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%s 선택된 내용이 없거나 배송주문서를 선택하였습니다."
-
-#~ msgid "Print Label"
-#~ msgstr "라벨 인쇄"
-
-#~ msgid "Reason"
-#~ msgstr "사유"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "승인 시 수취 보고서 표시"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "재고 수취 보고서"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "이 보고서는 %s 항목을 동시에 완료 및 미완료로 사용할 수 없습니다."
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr "운송 관리: 차량 또는 화물 운송업체를 통해 소포를 정리하세요."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "수취 보고서 사용"
-
-#~ msgid "View and allocate received quantities"
-#~ msgstr "입고 수량을 확인 후 할당합니다"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                모든 품목을 예약할 수 없습니다. 품목 예약"
-#~ "을 시도하려면 \"사용 가능 확인\" 버튼을 클릭합니다."
-
-#~ msgid "Check Availability"
-#~ msgstr "사용 가능 확인"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "클릭하거나 엔터키를 눌러 설명을 추가합니다."
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "DHL로 배송비를 계산 및 배송합니다."
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "배송비 계산 후 DHL로 발송하세요.<br/>\n"
-#~ "                                    <strong>(홈&gt;앱 으로 이동하여 설치하"
-#~ "세요)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Easypost로 배송비를 계산 및 배송합니다."
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "배송비 계산 후 Envia.com으로 배송하기"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "FedEx로 배송비를 계산 및 배송합니다."
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "배송비 계산 후 FedEx로 발송하세요.<br/>\n"
-#~ "                                    <strong>(홈&gt;앱 으로 이동하여 설치하"
-#~ "세요)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Sendcloud로 배송비를 계산 및 배송합니다."
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Shiprocket으로 배송비를 계산 및 배송합니다."
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Starshipit로 배송비 계산 및 배송"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "UPS로 배송비를 계산 및 배송합니다."
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "배송비 계산 후 UPS로 발송하세요.<br/>\n"
-#~ "                                    <strong>(홈&gt;앱 으로 이동하여 설치하"
-#~ "세요)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "USPS로 배송비를 계산 및 배송합니다."
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "배송비 계산 후 USPS로 발송하세요.<br/>\n"
-#~ "                                    <strong>(홈&gt;앱 으로 이동하여 설치하"
-#~ "세요)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "bpost로 배송비를 계산 및 배송합니다."
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHL 커넥터"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL 익스프레스 배송"
-
-#~ msgid "Default Return Name"
-#~ msgstr "반품명 기본값"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "데모용 주소 및 이름"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost 배송"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com 커넥터"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx 배송"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "일련번호/로트 생성"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "일련번호 및 로트번호 가져오기"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "사용 가능한 재고가 없습니다."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "이 문서를 반품 택배 안에 동봉하여 주십시오.<br/>\n"
-#~ "                                반품 주소:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud 배송"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "배송업체"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket 배송"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit 커넥터"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "\"가용성 확인\" 버튼을 표시해야 하는지 여부를 계산하는 데 사용되는 기술 필"
-#~ "드입니다."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS 배송"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS 배송"
-
-#~ msgid "Website Messages"
-#~ msgstr "웹사이트 메시지"
-
-#~ msgid "Website communication history"
-#~ msgstr "웹사이트 대화 이력"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost 배송"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "데모 로트/일련번호"
-
-#~ msgid "Demo Product"
-#~ msgstr "데모용 품목"
-
-#~ msgid "Final Location"
-#~ msgstr "최종 위치"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "이 작업은 제품을 중간 위치로 이동합니다. 그러나 이 작업은 최종 위치에 도달"
-#~ "하기 위한 일련의 작업 중 일부입니다."
-
-#~ msgid "On hand:"
-#~ msgstr "보유 :"
-
-#~ msgid "Real Quantity"
-#~ msgstr "실수량"

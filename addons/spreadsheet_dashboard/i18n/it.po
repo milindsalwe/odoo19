@@ -652,9 +652,3 @@ msgstr ""
 #: code:addons/spreadsheet_dashboard/static/src/public/public_dashboard.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "Group"
-#~ msgstr "Gruppo"
-
-#~ msgid "Is Published"
-#~ msgstr "È pubblicato"

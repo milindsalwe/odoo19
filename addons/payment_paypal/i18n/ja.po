@@ -191,6 +191,3 @@ msgstr "Webhook ID"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "Webhookを作成するにはHTTPS接続が必要です。"
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "PayPalアカウントをどのように設定すればよいですか？"

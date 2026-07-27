@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 11.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-19 06:08+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Lao <https://translate.odoo.com/projects/odoo-master/mrp/lo/"
@@ -52,8 +52,9 @@ msgstr " <br/><br/> ສ່ວນປະກອບຈະຖືກນຳມາຈາ
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 
 #. module: mrp
@@ -285,38 +286,45 @@ msgid ":  hours"
 msgstr ""
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2827,15 +2835,6 @@ msgid "Followers (Partners)"
 msgstr "ຜູ້ຕິດຕາມ (ຄູ່ຄ້າ)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-#, fuzzy
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "ໄອຄອນ Font awesome ເຊັ່ນ fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 #, fuzzy
@@ -3986,6 +3985,14 @@ msgstr "ຕາຕະລາງການຜະລິດຫຼັກ"
 #, fuzzy
 msgid "Material Availability"
 msgstr "ວັດສະດຸທີ່ມີຢູ່"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -6330,8 +6337,8 @@ msgid ""
 "The attribute value %(attribute)s set on product %(product)s does not match "
 "the BoM product %(bom_product)s."
 msgstr ""
-"ຄ່າຄຸນລັກສະນະ %(attribute)s ທີ່ຕັ້ງໃນສິນຄ້າ %(product)s ບໍ່ກົງກັບລາຍການວັດສະດຸສິນຄ້າ %"
-"(bom_product)s."
+"ຄ່າຄຸນລັກສະນະ %(attribute)s ທີ່ຕັ້ງໃນສິນຄ້າ %(product)s ບໍ່ກົງກັບລາຍການວັດສະດຸສິນຄ້າ "
+"%(bom_product)s."
 
 #. module: mrp
 #. odoo-python
@@ -7846,8 +7853,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
 
 #. module: mrp
@@ -7993,78 +8000,3 @@ msgstr "ໄລຍະເວລາຕົວຈິງ"
 #, fuzzy
 msgid "split"
 msgstr "ແຍກ"
-
-#, fuzzy
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "ລາຍງານການຈັດສັນສຳລັບໃບສັ່ງຜະລິດ"
-
-#, fuzzy
-#~ msgid "Create backorder"
-#~ msgstr "ສ້າງໃບສັ່ງຄ້າງສົ່ງ"
-
-#, fuzzy
-#~ msgid "MRP Reception Report"
-#~ msgstr "ລາຍງານການຮັບ MRP"
-
-#, fuzzy
-#~ msgid "No Backorder"
-#~ msgstr "ບໍ່ມີລາຍການສັ່ງຄ້າງ"
-
-#, fuzzy
-#~ msgid "Produce All"
-#~ msgstr "ຜະລິດທັງໝົດ"
-
-#, fuzzy
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "ຕັ້ງຈຳນວນ ແລະ ຢືນຢັນ"
-
-#, fuzzy
-#~ msgid "Show Produce"
-#~ msgstr "ສະແດງການຜະລິດ"
-
-#, fuzzy
-#~ msgid "Show Produce All"
-#~ msgstr "ສະແດງການຜະລິດທັງໝົດ"
-
-#, fuzzy
-#~ msgid "Stock Reception Report"
-#~ msgstr "ລາຍງານການຮັບສິນຄ້າເຂົ້າສາງ"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr "ຟິວເຕັກນິກເພື່ອຢັ້ງຢືນວ່າສາມາດສະແດງປຸ່ມຜະລິດທັງໝົດໄດ້ຫຼືບໍ່"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr "ຟິວເຕັກນິກເພື່ອຢັ້ງຢືນວ່າສາມາດສະແດງປຸ່ມຜະລິດໄດ້ຫຼືບໍ່"
-
-#, fuzzy
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "ໃຊ້ບົດລາຍງານການຮັບເຄື່ອງກັບໃບສັ່ງຜະລິດ"
-
-#, fuzzy
-#~ msgid "Check availability"
-#~ msgstr "ກວດສອບຄວາມພ້ອມ"
-
-#, fuzzy
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "ຈຳນວນສິນຄ້າທີ່ໄດ້ດຳເນີນການແລ້ວໂດຍໃບສັ່ງງານນີ້"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "ເວລາທີ່ເຫຼືອ"
-
-#, fuzzy
-#~ msgid "Unbuild: %s"
-#~ msgstr "ຮື້ຖອນ: %s"
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "ຂໍ້ຄວາມຈາກເວັບໄຊ"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "ປະຫວັດການສື່ສານຜ່ານເວັບໄຊ"
-
-#~ msgid "days"
-#~ msgstr "ມື້"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.4a1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-20 00:52+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Lao <https://translate.odoo.com/projects/odoo-master/"
@@ -6177,8 +6177,8 @@ msgstr "ສູດຈຸດປ່ຽນຄ່າຕໍ່າສຸດບໍ່ຖ
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "ຈຳນວນຕົວປ່ຽນສຳລັບຟັງຊັນ %(functionName)s ບໍ່ຖືກຕ້ອງ. ຄາດວ່າສູງສຸດແມ່ນ %(maxArgPossible)s, "
 "ແຕ່ໄດ້ຮັບ %(nbrArgSupplied)s ແທນ."
@@ -6188,11 +6188,11 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"ຈຳນວນຕົວປ່ຽນສຳລັບຟັງຊັນ %(functionName)s ບໍ່ຖືກຕ້ອງ. ຄາດວ່າຢ່າງໜ້ອຍແມ່ນ %"
-"(minArgRequired)s, ແຕ່ໄດ້ຮັບ %(nbrArgSupplied)s ແທນ."
+"ຈຳນວນຕົວປ່ຽນສຳລັບຟັງຊັນ %(functionName)s ບໍ່ຖືກຕ້ອງ. ຄາດວ່າຢ່າງໜ້ອຍແມ່ນ "
+"%(minArgRequired)s, ແຕ່ໄດ້ຮັບ %(nbrArgSupplied)s ແທນ."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -6200,12 +6200,12 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
-"ຈຳນວນຕົວປ່ຽນສຳລັບຟັງຊັນ %(functionName)s ບໍ່ຖືກຕ້ອງ. ຕົວປ່ຽນທີ່ເຮັດຊໍ້າໄດ້ຄວນລະບຸເປັນກຸ່ມຂອງ %"
-"(nbrArgRepeating)s, ໂດຍມີທາງເລືອກເສີມໄດ້ເຖິງ %(nbrArgOptional)s. ລະບຸເກີນມາ %"
-"(nbrValueRemaining)s."
+"ຈຳນວນຕົວປ່ຽນສຳລັບຟັງຊັນ %(functionName)s ບໍ່ຖືກຕ້ອງ. ຕົວປ່ຽນທີ່ເຮັດຊໍ້າໄດ້ຄວນລະບຸເປັນກຸ່ມຂອງ "
+"%(nbrArgRepeating)s, ໂດຍມີທາງເລືອກເສີມໄດ້ເຖິງ %(nbrArgOptional)s. ລະບຸເກີນມາ "
+"%(nbrValueRemaining)s."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -8869,6 +8869,12 @@ msgstr "ສົ່ງຄືນຄ່າປັດຈຸບັນຂອງຕົວ
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "Return unique columns"
@@ -10821,8 +10827,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "ຮູບແບບຂອງຜົນໄດ້ຮັບ (ກວດສອບຕົວພິມໃຫຍ່-ນ້ອຍ), ໃສ່ໃນເຄື່ອງໝາຍຄຳເວົ້າ. ຕົວຢ່າງ: \"0.00\" "
 "ປັດເປັນທົດສະນິຍົມ 2 ຕຳແໜ່ງ, \"hh:mm:ss\" ສຳລັບ ຊົ່ວໂມງ:ນາທີ:ວິນາທີ."
@@ -11571,8 +11577,8 @@ msgstr "ຄ່າທຳອິດ."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr "ງວດທຳອິດ (%(first)s) ຕ້ອງນ້ອຍກວ່າ ຫຼື ເທົ່າກັບ ງວດສຸດທ້າຍ (%(last)s)."
 
 #. module: spreadsheet
@@ -11974,8 +11980,8 @@ msgstr "ມາຕຣິກນີ້ບໍ່ສາມາດຫາຕົວປ່
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr "ມື້ຄົບກຳນົດ (%(maturity)s) ຕ້ອງຫຼາຍກວ່າ ມື້ຊຳລະເງິນ (%(settlement)s) ເທົ່ານັ້ນ."
 
 #. module: spreadsheet
@@ -12875,8 +12881,8 @@ msgstr "ລາຄາອ້າງອີງທີ່ລະບຸໂດຍໃຊ້
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr "ວັນທີຊື້ (%(purchaseDate)s) ຕ້ອງມາກ່ອນ ມື້ສິ້ນສຸດງວດທຳອິດ (%(firstPeriodEnd)s)."
 
 #. module: spreadsheet
@@ -13553,8 +13559,8 @@ msgstr "ວັນທີເລີ່ມຕົ້ນ (%s) ຕ້ອງເປັນ
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr "ງວດເລີ່ມຕົ້ນ (%(start)s) ຕ້ອງນ້ອຍກວ່າ ຫຼື ເທົ່າກັບງວດສິ້ນສຸດ (%(end)s)."
 
 #. module: spreadsheet
@@ -15841,8 +15847,8 @@ msgstr "ໝາຍເລກສັບປະດາຂອງປີ."
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 #, fuzzy
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr "ຄ່າສັບປະດາຕ້ອງເປັນຂໍ້ຄວາມໃນຮູບແບບ %(example)s, ແຕ່ໄດ້ຮັບ %(received_value)s ແທນ."
 
 #. module: spreadsheet
@@ -16733,27 +16739,3 @@ msgstr "ມື້ອື່ນ"
 #, fuzzy
 msgid "yesterday"
 msgstr "ມື້ວານນີ້"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "ພົບ %(matches)s ລາຍການ ໃນ %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "ພົບ %(matches)s ລາຍການ ໃນຊ່ວງ %(range)s ຂອງ %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "ພົບ %s ລາຍການ ໃນທຸກແຜ່ນງານ"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "ປ່ຽນສີ"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "ມື້ທຳອິດຂອງເດືອນກ່ອນວັນທີໃດໜຶ່ງ."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "ວັນສຸດທ້າຍຂອງເດືອນຖັດຈາກວັນທີໃດໜຶ່ງ."

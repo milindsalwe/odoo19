@@ -168,10 +168,3 @@ msgstr "Cod de stare necunoscut: %s"
 #: model:payment.method,name:payment_redsys.payment_method_visa
 msgid "VISA"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%s). Please try "
-#~ "again."
-#~ msgstr ""
-#~ "A apărut o eroare în timpul procesării plății dumneavoastră (%s). Vă "
-#~ "rugăm să încercați din nou."

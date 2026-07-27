@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-23 22:53+0000\n"
 "Last-Translator: Nusara Boonma <nuboo@odoo.com>\n"
 "Language-Team: Thai <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -49,8 +49,8 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"การโอน %(transfer_list)s: คุณต้องระบุล็อต/หมายเลขซีเรียลสำหรับผลิตภัณฑ์ %"
-"(product_list)s"
+"การโอน %(transfer_list)s: คุณต้องระบุล็อต/หมายเลขซีเรียลสำหรับผลิตภัณฑ์ "
+"%(product_list)s"
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_product_product__serial_prefix_format
@@ -249,8 +249,8 @@ msgid ""
 "%(warehouse)s can only provide %(free_qty)s %(uom)s, while the quantity to "
 "order is %(qty_to_order)s %(uom)s."
 msgstr ""
-"%(warehouse)sสามารถระบุได้เพียง %(free_qty)s %(uom)s ในขณะที่ปริมาณการสั่งซื้อคือ %"
-"(qty_to_order)s %(uom)s"
+"%(warehouse)sสามารถระบุได้เพียง %(free_qty)s %(uom)s ในขณะที่ปริมาณการสั่งซื้อคือ "
+"%(qty_to_order)s %(uom)s"
 
 #. module: stock
 #. odoo-python
@@ -524,8 +524,8 @@ msgid ""
 "<br>The products will be moved towards <b>%(destination)s</b>, <br/> as "
 "specified from <b>%(operation)s</b> destination."
 msgstr ""
-"<br>สินค้าจะถูกเคลื่อนย้ายไปยังตาม <b>%(destination)s</b><br/> ที่ระบุจาก<b>%"
-"(operation)s</b>ปลายทาง"
+"<br>สินค้าจะถูกเคลื่อนย้ายไปยังตาม <b>%(destination)s</b><br/> "
+"ที่ระบุจาก<b>%(operation)s</b>ปลายทาง"
 
 #. module: stock
 #: model:mail.template,body_html:stock.mail_template_data_delivery_confirmation
@@ -541,13 +541,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -582,7 +582,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1828,8 +1828,8 @@ msgstr "ไม่พบเส้นทางทั่วไป %s"
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1948,8 +1948,8 @@ msgstr "อนุญาตให้เปลี่ยนสินค้าได
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "อักขระที่ใช้ในการแยกข้อมูลที่อยู่ในบาร์โค้ดรวม (เช่น บาร์โค้ดที่มีการเข้ารหัสบาร์โค้ดหลายรายการ)"
 
@@ -3531,12 +3531,6 @@ msgstr "ผู้ติดตาม"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "ผู้ติดตาม (พาร์ทเนอร์)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "ไอคอนแบบฟอนต์ที่ยอดเยี่ยมเช่น fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5353,6 +5347,12 @@ msgstr "มีนาคม"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -8071,8 +8071,8 @@ msgstr "เส้นทางจะถูกสร้างสำหรับก
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "กฎ %(rule)s เป็นของ %(rule_company)s ในขณะที่เส้นทางเป็นของ %(route_company)s"
 
@@ -8408,8 +8408,8 @@ msgstr "หมายเลขซีเรียล"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 "หมายเลขซีเรียล (%(serial_number)s) มีอยู่แล้วในตำแหน่ง: %(location_list)s "
 "โปรดแก้ไขหมายเลขซีเรียลที่เข้ารหัส"
@@ -8423,8 +8423,8 @@ msgid ""
 "\n"
 "Please correct this to prevent inconsistent data."
 msgstr ""
-"หมายเลขซีเรียล (%(serial_number)s) ไม่ได้อยู่ใน %(source_location)s แต่อยู่ในตำแหน่ง: %"
-"(other_locations)s\n"
+"หมายเลขซีเรียล (%(serial_number)s) ไม่ได้อยู่ใน %(source_location)s แต่อยู่ในตำแหน่ง: "
+"%(other_locations)s\n"
 "\n"
 "โปรดแก้ไขสิ่งนี้เพื่อป้องกันข้อมูลที่ไม่สอดคล้องกัน"
 
@@ -8437,8 +8437,8 @@ msgid ""
 "\n"
 "Source location for this move will be changed to %(recommended_location)s"
 msgstr ""
-"หมายเลขซีเรียล (%(serial_number)s) ไม่ได้อยู่ใน %(source_location)s แต่อยู่ในตำแหน่ง: %"
-"(other_locations)s\n"
+"หมายเลขซีเรียล (%(serial_number)s) ไม่ได้อยู่ใน %(source_location)s แต่อยู่ในตำแหน่ง: "
+"%(other_locations)s\n"
 "\n"
 "ตำแหน่งต้นทางสำหรับการย้ายครั้งนี้จะเปลี่ยนเป็น %(recommended_location)s"
 
@@ -9272,8 +9272,8 @@ msgstr "หมายเลขล็อต/หมายเลขซีเรี�
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -10211,11 +10211,11 @@ msgstr "ประเภทกิจกรรมข้อยกเว้นบน
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"หมายเลขซีเรียลไม่พร้อมใช้งาน โปรดแก้ไขหมายเลขซีเรียลที่เข้ารหัส: %"
-"(serial_numbers_to_locations)s"
+"หมายเลขซีเรียลไม่พร้อมใช้งาน โปรดแก้ไขหมายเลขซีเรียลที่เข้ารหัส: "
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -10716,8 +10716,8 @@ msgstr "เมื่อสินค้ามาถึงที่"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 
 #. module: stock
@@ -10733,8 +10733,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "เมื่อตั้งค่าเป็น True ตำแหน่งปลายทางของ stock.move จะเป็นกฎ ไม่เช่นนั้น "
 "จะใช้จากประเภทการเบิกสินค้า"
@@ -10976,8 +10976,8 @@ msgstr "คุณไม่สามารถปิดการใช้งาน
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "คุณไม่สามารถเก็บถาวรตำแหน่ง %(location)s ได้ เนื่องจากถูกใช้โดยคลังสินค้า %(warehouse)s"
 
@@ -11173,8 +11173,8 @@ msgid ""
 "You still have ongoing operations for operation types %(operations)s in "
 "warehouse %(warehouse)s"
 msgstr ""
-"คุณยังคงมีการดำเนินงานอย่างต่อเนื่องสำหรับประเภทการดำเนินงาน %(operations)s ในคลังสินค้า %"
-"(warehouse)s"
+"คุณยังคงมีการดำเนินงานอย่างต่อเนื่องสำหรับประเภทการดำเนินงาน %(operations)s ในคลังสินค้า "
+"%(warehouse)s"
 
 #. module: stock
 #. odoo-javascript
@@ -11488,201 +11488,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} คำสั่งในการจัดส่ง (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "เลือกวันที่"
-
-#~ msgid "Location Barcode"
-#~ msgstr "บาร์โค้ดสถานที่"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "แคตตาล็อกสินค้า Mixin"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "ประวัติปริมาณสต็อก"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "ชื่อที่แสดงการสาธิต"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "การส่งมอบที่คาดหวัง:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "หากทำเครื่องหมายที่ช่องนี้ Odoo จะแสดงรายงานการรับโดยอัตโนมัติ "
-#~ "(หากมีการเคลื่อนไหวที่ต้องจัดสรร) เมื่อตรวจสอบความถูกต้อง"
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "ไม่ได้เลือก %s หรือคำสั่งการจัดส่งที่เลือก"
-
-#~ msgid "Print Label"
-#~ msgstr "พิมพ์ฉลาก"
-
-#~ msgid "Reason"
-#~ msgstr "เหตุผล"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "แสดงรายงานการรับเมื่อตรวจสอบความถูกต้อง"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "รายงานการรับสต็อก"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "รายงานนี้ไม่สามารถใช้สำหรับ %s ที่เสร็จสิ้นและยังไม่เสร็จสิ้นในเวลาเดียวกันได้"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr "การจัดการการขนส่ง: จัดระเบียบแพ็คเกจในยานพาหนะหรือผู้ให้บริการของคุณ"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "ใช้รายงานการรับ"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                ไม่สามารถสำรองสินค้าทั้งหมดได้ คลิกที่ปุ่ม "
-#~ "\"ตรวจสอบสินค้าที่มีจำหน่าย\" เพื่อลองสำรองสินค้า"
-
-#~ msgid "Check Availability"
-#~ msgstr "ตรวจสอบความพร้อมจำหน่ายสินค้า"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "คลิกหรือกด Enter เพื่อเพิ่มคำอธิบาย"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "คำนวณค่าจัดส่งและจัดส่งด้วย Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "คํานวณค่าใช้จ่ายการขนส่งและจัดส่งกับ bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "ตัวเชื่อมต่อ DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "ชื่อการส่งคืนเริ่มต้น"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "ที่อยู่และชื่อการสาธิต"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "ตัวเชื่อมต่อ Easypost"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "ตัวเชื่อมต่อ FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "สร้างหมายเลขซีเรียล/ล็อต"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "นำเข้าหมายเลขซีเรียล/ล็อต"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "ไม่มีอะไรให้ตรวจสอบความพร้อม"
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "กรุณาใส่เอกสารนี้ไว้ในพัสดุส่งคืนของคุณ<br/>\n"
-#~ "                                พัสดุของคุณจะต้องส่งไปยังที่อยู่นี้:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "ตัวเชื่อมต่อ Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "ตัวเชื่อมต่อการจัดส่งสินค้า"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "ตัวเชื่อมต่อ Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit Connector"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "ข้อมูลทางเทคนิคที่ใช้ในการคำนวณว่าควรแสดงปุ่ม \"ตรวจสอบความพร้อมจำหน่ายสินค้า\" หรือไม่"
-
-#~ msgid "UPS Connector"
-#~ msgstr "ตัวเชื่อมต่อ UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "ตัวเชื่อมต่อ USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "ข้อความเว็บไซต์"
-
-#~ msgid "Website communication history"
-#~ msgstr "ประวัติการสื่อสารของเว็บไซต์"
-
-#~ msgid "bpost Connector"
-#~ msgstr "ตัวเชื่อมต่อ bpost"
-
-#~ msgid "Demo Product"
-#~ msgstr "สาธิตการใช้งานสินค้า"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "การดำเนินการนำผลิตภัณฑ์ไปยังตำแหน่งกลาง "
-#~ "แต่การดำเนินการนี้เป็นส่วนหนึ่งของห่วงโซ่การดำเนินการที่กำหนดเป้าหมายไปยังตำแหน่งสุดท้าย"
-
-#~ msgid "On hand:"
-#~ msgstr "ในมือ:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "ปริมาณจริง"

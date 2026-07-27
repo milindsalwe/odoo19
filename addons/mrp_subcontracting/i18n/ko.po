@@ -608,9 +608,3 @@ msgstr "예: PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "시/도"
-
-#~ msgid "Check Availability"
-#~ msgstr "가능 여부 확인"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "기록됨"

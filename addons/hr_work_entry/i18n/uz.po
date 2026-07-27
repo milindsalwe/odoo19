@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-21 21:05+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -32,8 +32,8 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 
@@ -1098,11 +1098,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr ""
@@ -1652,6 +1647,11 @@ msgstr "Nikoh ta'tili"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3706,59 +3706,3 @@ msgstr ""
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Xizmat davridagi ta'tilni naqd pulga almashtirish"
-
-#, fuzzy
-#~ msgid "Other Paid Leave"
-#~ msgstr "Boshqa haq to‘lanadigan ta'til"
-
-#, fuzzy
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Qo‘shimcha ish vaqti: Dam olish kuni"
-
-#, fuzzy
-#~ msgid "Overtime: Regular"
-#~ msgstr "Qo‘shimcha ish vaqti: Oddiy"
-
-#, fuzzy
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Qo‘shimcha ish vaqti: Shanba va dam olish kuni"
-
-#, fuzzy
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Qo‘shimcha ish vaqti: Yakshanba va dam olish kuni"
-
-#, fuzzy
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Ishdan bo‘shaganda foydalanilmagan ta'til"
-
-#, fuzzy
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Qisqa bayram (tug‘ilish)"
-
-#, fuzzy
-#~ msgid "Double Time Hours"
-#~ msgstr "Ikki barobar vaqt soatlari"
-
-#, fuzzy
-#~ msgid "Overtime Hours (Paid at 150%)"
-#~ msgstr "Qo‘shimcha ish soatlari (150% to‘lov bilan)"
-
-#, fuzzy
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Orqa sana bilan hisoblangan qo‘shimcha ish soatlari"
-
-#, fuzzy
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Orqa sana bilan hisoblangan oddiy ish soatlari"
-
-#, fuzzy
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Qisqa muddatli ishsizlik (qisqa ta'til)"
-
-#, fuzzy
-#~ msgid "Work Entry Type"
-#~ msgstr "Ish yozuvi turi"

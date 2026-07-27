@@ -340,7 +340,8 @@ msgstr "Bildirim sıklığı 0'dan büyük olmalıdır"
 #. odoo-python
 #: code:addons/data_recycle/models/data_recycle_model.py:0
 msgid "This model doesn't manage archived records. Only deletion is possible."
-msgstr "Bu model arşivlenmiş kayıtları yönetmez. Sadece silme işlemi mümkündür."
+msgstr ""
+"Bu model arşivlenmiş kayıtları yönetmez. Sadece silme işlemi mümkündür."
 
 #. module: data_recycle
 #: model:ir.model.fields,field_description:data_recycle.field_data_recycle_model__time_field_id
@@ -393,9 +394,3 @@ msgstr "burya"
 #: model_terms:ir.ui.view,arch_db:data_recycle.notification
 msgid "records to clean with the '"
 msgstr "ile temizlenecek kayıtlar '"
-
-#~ msgid "Discard"
-#~ msgstr "Sil"
-
-#~ msgid "Discarded"
-#~ msgstr "Geri çevrilen"

@@ -197,8 +197,8 @@ msgstr "Services associés aux véhicules"
 #. odoo-python
 #: code:addons/hr_fleet/models/hr_employee_departure.py:0
 msgid ""
-"The future driver has been removed due to the end of collaboration with %"
-"(employee)s"
+"The future driver has been removed due to the end of collaboration with "
+"%(employee)s"
 msgstr ""
 "Le futur conducteur a été retiré en raison de la fin de la collaboration "
 "avec %(employee)s"
@@ -215,8 +215,8 @@ msgstr "Le véhicule %(car)s a été libéré"
 msgid ""
 "The vehicle has been freed due to the end of collaboration with %(employee)s"
 msgstr ""
-"Le véhicule a été libéré en raison de la fin de la collaboration avec %"
-"(employee)s"
+"Le véhicule a été libéré en raison de la fin de la collaboration avec "
+"%(employee)s"
 
 #. module: hr_fleet
 #. odoo-python

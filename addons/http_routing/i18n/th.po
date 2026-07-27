@@ -43,8 +43,7 @@ msgstr ""
 msgid ""
 "<b>Don't panic.</b> If you think it's our mistake, please send us a message "
 "on"
-msgstr ""
-"<b>ไม่ต้องกังวลไป</b> หากคุณคิดว่าเป็นความผิดพลาดของเรา โปรดส่งข้อความถึงเราที่"
+msgstr "<b>ไม่ต้องกังวลไป</b> หากคุณคิดว่าเป็นความผิดพลาดของเรา โปรดส่งข้อความถึงเราที่"
 
 #. module: http_routing
 #: model_terms:ir.ui.view,arch_db:http_routing.error_message

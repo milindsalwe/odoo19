@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 00:50+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/mrp/uz/"
@@ -58,8 +58,9 @@ msgstr "<br/><br/> Komponentlar <b>%s</b> dan olinadi."
 #: code:addons/mrp/models/stock_rule.py:0
 #, fuzzy
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 "<br/><br/> Ishlab chiqarilgan mahsulotlar <b>%(operation)s</b> manzilidan "
 "belgilanganidek, <b>%(destination)s</b> tomon <br/> ko‘chiriladi."
@@ -311,38 +312,45 @@ msgid ":  hours"
 msgstr ": soat"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -1113,8 +1121,8 @@ msgid ""
 "been used for this product, the change of unit of measure can not be done.If "
 "you want to change it, please archive the product and create a new one."
 msgstr ""
-"Ushbu mahsulot uchun %(uom)s dan boshqa o‘lchov birliklari (masalan: %"
-"(problem_uom)s) ishlatilganligi sababli, o‘lchov birligini o‘zgartirib "
+"Ushbu mahsulot uchun %(uom)s dan boshqa o‘lchov birliklari (masalan: "
+"%(problem_uom)s) ishlatilganligi sababli, o‘lchov birligini o‘zgartirib "
 "bo‘lmaydi. Agar uni o‘zgartirmoqchi bo‘lsangiz, mahsulotni arxivlang va "
 "yangisini yarating."
 
@@ -2974,15 +2982,6 @@ msgid "Followers (Partners)"
 msgstr "Kuzatuvchilar (hamkorlar)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-#, fuzzy
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font Awesome belgisi, masalan fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 #, fuzzy
@@ -4188,6 +4187,14 @@ msgstr "Asosiy ishlab chiqarish jadvali"
 #, fuzzy
 msgid "Material Availability"
 msgstr "Materiallarning mavjudligi"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -8205,8 +8212,8 @@ msgstr ""
 #: code:addons/mrp/models/mrp_production.py:0
 #, fuzzy
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
 "Mahsulotlar uchun partiya/seriya raqamini taqdim etishingiz va ularni "
 "\"sarflashingiz\" kerak: %(missing_products)s"
@@ -8361,192 +8368,3 @@ msgstr "haqiqiy davomiylik"
 #, fuzzy
 msgid "split"
 msgstr "ajratish"
-
-#, fuzzy
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "Ishlab chiqarish buyurtmalari uchun taqsimot hisoboti"
-
-#, fuzzy
-#~ msgid "Create backorder"
-#~ msgstr "Orqa buyurtma yaratish"
-
-#, fuzzy
-#~ msgid "MRP Reception Report"
-#~ msgstr "MRP qabul qilish hisoboti"
-
-#, fuzzy
-#~ msgid "No Backorder"
-#~ msgstr "Orqa buyurtma yo‘q"
-
-#, fuzzy
-#~ msgid "Produce All"
-#~ msgstr "Barcha mahsulotlarni ishlab chiqarish"
-
-#, fuzzy
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "Miqdorlarni belgilash va tasdiqlash"
-
-#, fuzzy
-#~ msgid "Show Produce"
-#~ msgstr "Ishlab chiqarishni ko‘rsatish"
-
-#, fuzzy
-#~ msgid "Show Produce All"
-#~ msgstr "Hammasini ishlab chiqarishni ko‘rsatish"
-
-#, fuzzy
-#~ msgid "Stock Reception Report"
-#~ msgstr "Zaxira qabul qilish hisoboti"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "Barcha mahsulotlarni ishlab chiqarish tugmasini ko‘rsatish mumkinligini "
-#~ "tekshirish uchun texnik maydon"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr ""
-#~ "Ishlab chiqarish tugmasini ko‘rsatish mumkinligini tekshirish uchun "
-#~ "texnik maydon"
-
-#, fuzzy
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr ""
-#~ "Ishlab chiqarish buyurtmalari bilan qabul qilish hisobotidan foydalanish"
-
-#, fuzzy
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr ""
-#~ "Mijozlar buyurtmalari yoki boshqa ishlab chiqarish buyurtmalariga ishlab "
-#~ "chiqarish miqdorlarini ko‘rish va taqsimlash"
-
-#, fuzzy
-#~ msgid "Check availability"
-#~ msgstr "Mavjudligini tekshirish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "MO tasdiqlanganda ham rejalashtirishga, ham ish buyruqlari holatiga "
-#~ "ta'sir ko‘rsatadigan operatsiyalar darajasidagi bog‘liqliklarni yarating. "
-#~ "Agar bu funksiya belgilansa va hech narsa ko‘rsatilmasa, Odoo barcha "
-#~ "operatsiyalarni bir vaqtda boshlash mumkin deb hisoblaydi."
-
-#, fuzzy
-#~ msgid "MO Cancelled"
-#~ msgstr "Ishlab chiqarish buyurtmasi bekor qilindi"
-
-#, fuzzy
-#~ msgid "MO Confirmed"
-#~ msgstr "Ishlab chiqarish buyurtmasi tasdiqlandi"
-
-#, fuzzy
-#~ msgid "MO Done"
-#~ msgstr "Ishlab chiqarish buyurtmasi bajarildi"
-
-#, fuzzy
-#~ msgid "MO Progress"
-#~ msgstr "Ishlab chiqarish buyurtmasi jarayoni"
-
-#, fuzzy
-#~ msgid "MO To Close"
-#~ msgstr "Yopilishi kerak bo‘lgan ishlab chiqarish buyurtmasi"
-
-#, fuzzy
-#~ msgid "Operation Dependencies"
-#~ msgstr "Operatsiya bog‘liqliklari"
-
-#, fuzzy
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "Ish buyurtmalarining bajarilish tartibini o‘rnating. Bu xususiyatni har "
-#~ "bir materiallar ro‘yxatining \"Turli\" ichki oynasida faollashtiring"
-
-#, fuzzy
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr ""
-#~ "Ushbu ish buyurtmasi tomonidan allaqachon qayta ishlangan mahsulotlar soni"
-
-#, fuzzy
-#~ msgid "Total To Consume"
-#~ msgstr "Jami iste'mol qilinadigan"
-
-#, fuzzy
-#~ msgid "Unbuild: %s"
-#~ msgstr "Qurilmani yechish: %s"
-
-#, fuzzy
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "Operatsiya bog‘liqliklaridan foydalanish"
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "Veb-sayt xabarlari"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "Veb-sayt muloqot tarixi"
-
-#, fuzzy
-#~ msgid "days"
-#~ msgstr "kun"
-
-#, fuzzy
-#~ msgid "Final Location from procurement"
-#~ msgstr "Ta'minotdan keyin oxirgi joylashuv"
-
-#, fuzzy
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">Mahsulotingizga fayllarni "
-#~ "yuklang</p><p>Chizmalar yoki xususiyatlar kabi har qanday faylni saqlash "
-#~ "uchun ushbu imkoniyatdan foydalaning.</p>"
-
-#, fuzzy
-#~ msgid "Attachments Count"
-#~ msgstr "Ilovalar soni"
-
-#, fuzzy
-#~ msgid "Files attached to the product."
-#~ msgstr "Mahsulotga biriktirilgan fayllar."
-
-#, fuzzy
-#~ msgid "Hidden"
-#~ msgstr "Yashirin"
-
-#, fuzzy
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "Agar hujjat faqat mahsulot shaklida mavjud bo‘lsa, yashirin qoldiring. "
-#~ "Ushbu hujjatni mahsulot materiallar ro‘yxatida bo‘lganida mahsulot "
-#~ "ilovasi sifatida ko‘rsatish uchun \"Materiallar ro‘yxati\"ni tanlang."
-
-#, fuzzy
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRPda ko‘rinadi"
-
-#, fuzzy
-#~ msgid "Product Attachments"
-#~ msgstr "Mahsulot ilovalari"
-
-#, fuzzy
-#~ msgid "Product Document"
-#~ msgstr "Mahsulot hujjati"

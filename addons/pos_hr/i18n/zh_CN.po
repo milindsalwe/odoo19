@@ -407,6 +407,3 @@ msgid ""
 "You cannot delete an employee that may be used in an active PoS session, "
 "close the session(s) first: \n"
 msgstr "您无法删除可能在有效PoS会话中使用的员工，请先关闭会话： \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "关闭收银机"

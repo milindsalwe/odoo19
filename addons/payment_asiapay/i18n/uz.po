@@ -418,13 +418,3 @@ msgstr ""
 #: model:payment.method,name:payment_asiapay.payment_method_enets
 msgid "eNETS"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (success code %"
-#~ "(success_code)s; primary response code %(response_code)s). Please try "
-#~ "again."
-#~ msgstr ""
-#~ "To‘lovingizni qayta ishlash jarayonida xatolik yuz berdi (muvaffaqiyat "
-#~ "kodi %(success_code)s; asosiy javob kodi %(response_code)s). Iltimos, "
-#~ "qaytadan urinib ko‘ring."

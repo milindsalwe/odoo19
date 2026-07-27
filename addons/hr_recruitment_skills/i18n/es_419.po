@@ -321,7 +321,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "indefinido"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr ""
-#~ "Este puntaje refleja el nivel de habilidades y compatibilidad de grado"

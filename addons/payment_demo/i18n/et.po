@@ -335,7 +335,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Leia kogusummad käsitsi"

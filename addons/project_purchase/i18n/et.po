@@ -70,13 +70,3 @@ msgstr "Ostutellimused"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Liiv"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Ostutellimusi ei leitud. Loome ühe."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Kui Te olete enda tooted tanijalt ära tellinud, kinnitage enda "
-#~ "hinnapäring ning see muutub ostutellimuseks."

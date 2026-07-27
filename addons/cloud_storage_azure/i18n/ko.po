@@ -104,7 +104,8 @@ msgstr ""
 msgid ""
 "The connection string is not allowed to download blobs from the container.\n"
 "%s"
-msgstr "연결 문자열에 컨테이너에서 Blob을 다운로드할 수 있는 권한이 없습니다. %s"
+msgstr ""
+"연결 문자열에 컨테이너에서 Blob을 다운로드할 수 있는 권한이 없습니다. %s"
 
 #. module: cloud_storage_azure
 #. odoo-python

@@ -87,14 +87,3 @@ msgstr "ย้ายสต็อก"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "กฎสต็อก"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "รายการวัสดุช่วยให้คุณกำหนดรายการวัตถุดิบที่จำเป็นที่ใช้ในการผลิตผลิตภัณฑ์สำเร็จรูปได้ "
-#~ "ไม่ว่าจะผ่านใบสั่งผลิตหรือบรรจุภัณฑ์ผลิตภัณฑ์"
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "ไม่พบรายการวัสดุ มาสร้างกันเถอะ"

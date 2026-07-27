@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-16 18:37+0000\n"
+"POT-Creation-Date: 2026-07-26 19:11+0000\n"
 "PO-Revision-Date: 2022-09-22 05:56+0000\n"
 "Language-Team: Icelandic (https://www.transifex.com/odoo/teams/41243/is/)\n"
 "Language: is\n"
@@ -17,12 +17,12 @@ msgstr ""
 
 #. module: website_mail
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
-msgid "<small>Follow</small><i class=\"fa fa-fw ms-1\"/>"
+msgid "<small>Follow</small><i class=\"oi oi-fw ms-1\"/>"
 msgstr ""
 
 #. module: website_mail
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
-msgid "<small>Unfollow</small><i class=\"fa fa-fw ms-1\"/>"
+msgid "<small>Unfollow</small><i class=\"oi oi-fw ms-1\"/>"
 msgstr ""
 
 #. module: website_mail

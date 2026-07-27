@@ -71,13 +71,3 @@ msgstr "Satınalma Siparişleri"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Kum"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Satın alma siparişi bulunamadı. Bir tane oluşturalım."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Ürünlerinizi tedarikçinizden sipariş ettikten sonra fiyatlandırma "
-#~ "talebinizi onaylayın; böylece bu bir satın alma siparişine dönüşecektir."

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-19 16:32+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -583,8 +583,8 @@ msgid ""
 "<br>The products will be moved towards <b>%(destination)s</b>, <br/> as "
 "specified from <b>%(operation)s</b> destination."
 msgstr ""
-"<br>Mahsulotlar <b>%(operation)s</b> manzilidan belgilanganidek <b>%"
-"(destination)s</b> tomon <br/> ko‘chiriladi."
+"<br>Mahsulotlar <b>%(operation)s</b> manzilidan belgilanganidek "
+"<b>%(destination)s</b> tomon <br/> ko‘chiriladi."
 
 #. module: stock
 #: model:mail.template,body_html:stock.mail_template_data_delivery_confirmation
@@ -600,13 +600,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -641,7 +641,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1657,8 +1657,8 @@ msgid ""
 "been used for this product, the change of unit of measure can not be done.If "
 "you want to change it, please archive the product and create a new one."
 msgstr ""
-"Bu mahsulot uchun %(uom)s dan boshqa o‘lchov birliklari (masalan: %"
-"(problem_uom)s) ishlatilganligi sababli, o‘lchov birligini o‘zgartirib "
+"Bu mahsulot uchun %(uom)s dan boshqa o‘lchov birliklari (masalan: "
+"%(problem_uom)s) ishlatilganligi sababli, o‘lchov birligini o‘zgartirib "
 "bo‘lmaydi. Agar uni o‘zgartirmoqchi bo‘lsangiz, mahsulotni arxivlang va "
 "yangisini yarating."
 
@@ -2098,8 +2098,8 @@ msgstr "%s umumiy yo‘nalishi topilmadi."
 #: code:addons/stock/models/stock_package.py:0
 #, fuzzy
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 "Boshqa joylashuvda (%(old_location)s) paketlari bo‘lgan konteynerni boshqa "
 "joylashuvga (%(new_location)s) ko‘chirish mumkin emas."
@@ -2242,8 +2242,8 @@ msgstr "Mahsulotni o‘zgartirish faqat \"Qoralama\" holatida ruxsat etiladi."
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 #, fuzzy
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Yig‘ma shtrix-kod (ya'ni bir nechta shtrix-kod kodlashtiruvlarini o‘z ichiga "
 "olgan shtrix-kod) tarkibidagi ma'lumotlarni ajratish uchun ishlatiladigan "
@@ -4078,13 +4078,6 @@ msgstr "Kuzatuvchilar"
 #, fuzzy
 msgid "Followers (Partners)"
 msgstr "Kuzatuvchilar (Hamkorlar)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-#, fuzzy
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font awesome belgisi, masalan fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -6205,6 +6198,12 @@ msgid "Mark as To Do"
 msgstr ""
 
 #. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse_orderpoint_tree_editable
 #, fuzzy
@@ -7237,11 +7236,11 @@ msgid ""
 msgstr ""
 "Agar hisob-fakturada yoki buyurtmada boshqa to‘lov muddati ko‘rsatilmagan "
 "bo‘lsa, bizning hisob-fakturalarimiz 21 ish kuni ichida to‘lanishi kerak. "
-"To‘lov muddati o‘tganda to‘lanmagan taqdirda, \"Mening kompaniyam\" "
-"(Chikago) qolgan summaning 10 foizi miqdorida belgilangan foiz to‘lovini "
-"talab qilish huquqini o‘zida saqlab qoladi. To‘lov kechiktirilgan taqdirda, "
-"\"Mening kompaniyam\" (Chikago) oldindan ogohlantirishsiz har qanday "
-"xizmatlar ko‘rsatishni to‘xtatib qo‘yishga haqli bo‘ladi."
+"To‘lov muddati o‘tganda to‘lanmagan taqdirda, \"Mening "
+"kompaniyam\" (Chikago) qolgan summaning 10 foizi miqdorida belgilangan foiz "
+"to‘lovini talab qilish huquqini o‘zida saqlab qoladi. To‘lov kechiktirilgan "
+"taqdirda, \"Mening kompaniyam\" (Chikago) oldindan ogohlantirishsiz har "
+"qanday xizmatlar ko‘rsatishni to‘xtatib qo‘yishga haqli bo‘ladi."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_warehouse__out_type_id
@@ -9371,11 +9370,11 @@ msgstr ""
 #: code:addons/stock/models/stock_rule.py:0
 #, fuzzy
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
-"%(rule)s qoidasi %(rule_company)s kompaniyasiga tegishli, yo‘nalish esa %"
-"(route_company)s kompaniyasiga tegishli."
+"%(rule)s qoidasi %(rule_company)s kompaniyasiga tegishli, yo‘nalish esa "
+"%(route_company)s kompaniyasiga tegishli."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
@@ -9771,11 +9770,11 @@ msgstr "Seriya raqamlari"
 #: code:addons/stock/models/stock_move_line.py:0
 #, fuzzy
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"Seriya raqami (%(serial_number)s) quyidagi joylarda allaqachon mavjud: %"
-"(location_list)s. Iltimos, kiritilgan seriya raqamini to‘g‘rilang"
+"Seriya raqami (%(serial_number)s) quyidagi joylarda allaqachon mavjud: "
+"%(location_list)s. Iltimos, kiritilgan seriya raqamini to‘g‘rilang"
 
 #. module: stock
 #. odoo-python
@@ -9802,8 +9801,8 @@ msgid ""
 "Source location for this move will be changed to %(recommended_location)s"
 msgstr ""
 "Seriya raqami (%(serial_number)s) %(source_location)s joyida emas, balki "
-"quyidagi joylarda: %(other_locations)s.  Bu harakat uchun manba joylashuvi %"
-"(recommended_location)s ga o‘zgartiriladi"
+"quyidagi joylarda: %(other_locations)s.  Bu harakat uchun manba joylashuvi "
+"%(recommended_location)s ga o‘zgartiriladi"
 
 #. module: stock
 #. odoo-javascript
@@ -10774,8 +10773,8 @@ msgstr "Partiya/seriya raqami (%s) boshqa mahsulot bilan bog‘langan."
 #: code:addons/stock/models/stock_quant.py:0
 #, fuzzy
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -11061,8 +11060,8 @@ msgid ""
 "The serial number has already been assigned: \n"
 " Product: %(product)s, Serial Number: %(serial_number)s"
 msgstr ""
-"Seriya raqami allaqachon berilgan: Mahsulot: %(product)s, Seriya raqami: %"
-"(serial_number)s"
+"Seriya raqami allaqachon berilgan: Mahsulot: %(product)s, Seriya raqami: "
+"%(serial_number)s"
 
 #. module: stock
 #: model:ir.model.constraint,message:stock.constraint_stock_warehouse_warehouse_code_uniq
@@ -11889,8 +11888,8 @@ msgstr "Qaydda istisnoli faoliyat turi."
 #: code:addons/stock/models/stock_move.py:0
 #, fuzzy
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 "Mavjud bo‘lmagan seriya raqamlari. Iltimos, kodlangan seriya raqamlarini "
 "tuzating: %(serial_numbers_to_locations)s"
@@ -12477,8 +12476,8 @@ msgstr "Mahsulot kelganda"
 #, fuzzy
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "<b>%(destination)s</b> da mahsulotlar kerak bo‘lganda, <br> ehtiyojni "
 "qondirish uchun <b>%(source_location)s</b> dan <b>%(operation)s</b> "
@@ -12492,15 +12491,15 @@ msgid ""
 "When products arrive in <b>%(source_location)s</b>, <br> <b>%(operation)s</"
 "b> are created to send them to <b>%(destination)s</b>."
 msgstr ""
-"Mahsulotlar <b>%(source_location)s</b> ga yetib kelganda, <br> ularni <b>%"
-"(destination)s</b> ga yuborish uchun <b>%(operation)s</b> yaratiladi."
+"Mahsulotlar <b>%(source_location)s</b> ga yetib kelganda, <br> ularni "
+"<b>%(destination)s</b> ga yuborish uchun <b>%(operation)s</b> yaratiladi."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 #, fuzzy
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "Rost qiymatga o‘rnatilganda, stock.move manzili qoida bo‘yicha aniqlanadi. "
 "Aks holda, u tanlash turidan olinadi."
@@ -12792,8 +12791,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #, fuzzy
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "%(location)s joyini arxivlay olmaysiz, chunki u %(warehouse)s ombori "
 "tomonidan ishlatilmoqda."
@@ -13010,8 +13009,8 @@ msgid ""
 "You need to supply a Lot/Serial Number for product:\n"
 "%(products)s"
 msgstr ""
-"Quyidagi mahsulot uchun partiya/seriya raqamini kiritishingiz kerak: %"
-"(products)s"
+"Quyidagi mahsulot uchun partiya/seriya raqamini kiritishingiz kerak: "
+"%(products)s"
 
 #. module: stock
 #. odoo-python
@@ -13401,333 +13400,5 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
-"{{ object.company_id.name }} Yetkazib berish buyurtmasi (Havola "
-"{{ object.name or 'mavjud emas' }})"
-
-#, fuzzy
-#~ msgid "Choose your date"
-#~ msgstr "Sanani tanlang"
-
-#, fuzzy
-#~ msgid "Location Barcode"
-#~ msgstr "Joylashuv shtrix-kodi"
-
-#, fuzzy
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mahsulot katalogi aralashmasi"
-
-#, fuzzy
-#~ msgid "Stock Quantity History"
-#~ msgstr "Zaxira miqdori tarixi"
-
-#, fuzzy
-#~ msgid "Andrwep"
-#~ msgstr "Antverpen"
-
-#, fuzzy
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#, fuzzy
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#, fuzzy
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_SHERIK_NOMI"
-
-#, fuzzy
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#, fuzzy
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_MIQDORI"
-
-#, fuzzy
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#, fuzzy
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#, fuzzy
-#~ msgid "Demo Display Name"
-#~ msgstr "Namoyish ko‘rsatish nomi"
-
-#, fuzzy
-#~ msgid "Dispatch Management System"
-#~ msgstr "Jo‘natmalarni boshqarish tizimi"
-
-#, fuzzy
-#~ msgid "Expected Delivery:"
-#~ msgstr "Kutilayotgan yetkazib berish:"
-
-#, fuzzy
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Agar ushbu katakcha belgilangan bo‘lsa, Odoo tasdiqlash paytida qabul "
-#~ "qilish hisobotini (agar taqsimlanadigan harakatlar mavjud bo‘lsa) "
-#~ "avtomatik ravishda ko‘rsatadi."
-
-#, fuzzy
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%s tanlanmagan yoki yetkazib berish buyurtmasi tanlanmagan"
-
-#, fuzzy
-#~ msgid "Print Label"
-#~ msgstr "Yorliq chop etish"
-
-#, fuzzy
-#~ msgid "Reason"
-#~ msgstr "Sabab"
-
-#, fuzzy
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Tasdiqlashda qabul qilish hisobotini ko‘rsatish"
-
-#, fuzzy
-#~ msgid "Stock Reception Report"
-#~ msgstr "Zaxirani qabul qilish hisoboti"
-
-#, fuzzy
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Bu hisobotdan bir vaqtning o‘zida bajarilgan va bajarilmagan %s uchun "
-#~ "foydalanib bo‘lmaydi"
-
-#, fuzzy
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Transport boshqaruvi: transport vositalaringiz yoki tashuvchilardagi "
-#~ "paketlarni tashkil eting."
-
-#, fuzzy
-#~ msgid "Use Reception Report"
-#~ msgstr "Qabul qilish hisobotidan foydalanish"
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/> Hamma mahsulotlarni band qilib "
-#~ "bo‘lmadi. Mahsulotlarni band qilishga qayta urinish uchun \"Mavjudligini "
-#~ "tekshirish\" tugmasini bosing."
-
-#, fuzzy
-#~ msgid "Check Availability"
-#~ msgstr "Mavjudligini tekshirish"
-
-#, fuzzy
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Tavsif qo‘shish uchun bosing yoki Enter tugmasini bosing"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va DHL orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va DHL orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Easypost orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Envia.com orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va FedEx orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va FedEx orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Sendcloud orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Shiprocket orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va Starshipit orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va UPS orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va UPS orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va USPS orqali jo‘natish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Yetkazib berish xarajatlarini hisoblash va USPS orqali jo‘natish<br/> "
-#~ "<strong>(o‘rnatish uchun Asosiy sahifa > Ilovalar bo‘limiga o‘ting)</"
-#~ "strong>"
-
-#, fuzzy
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Yetkazib berish xarajatlarini hisoblash va bpost orqali jo‘natish"
-
-#, fuzzy
-#~ msgid "DHL Connector"
-#~ msgstr "DHL ulagichi"
-
-#, fuzzy
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL tezkor ulagichi"
-
-#, fuzzy
-#~ msgid "Default Return Name"
-#~ msgstr "Standart qaytarish nomi"
-
-#, fuzzy
-#~ msgid "Demo Address and Name"
-#~ msgstr "Namoyish manzili va nomi"
-
-#, fuzzy
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost ulagichi"
-
-#, fuzzy
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com ulagichi"
-
-#, fuzzy
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx ulagichi"
-
-#, fuzzy
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Seriyalar/partiyalar yaratish"
-
-#, fuzzy
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Seriya raqamlari/Partiyalarni import qilish"
-
-#, fuzzy
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Mavjudligini tekshirish uchun hech narsa yo‘q."
-
-#, fuzzy
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Iltimos, bu hujjatni qaytarish paketingiz ichiga joylang.<br/> Paketingiz "
-#~ "quyidagi manzilga yuborilishi shart:"
-
-#, fuzzy
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud ulagichi"
-
-#, fuzzy
-#~ msgid "Shipping Connectors"
-#~ msgstr "Yuk tashish ulagichlari"
-
-#, fuzzy
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket ulagichi"
-
-#, fuzzy
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit ulagichi"
-
-#, fuzzy
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "\"Mavjudligini tekshirish\" tugmasi ko‘rsatilishi kerakligini hisoblash "
-#~ "uchun ishlatiladigan texnik maydon."
-
-#, fuzzy
-#~ msgid "UPS Connector"
-#~ msgstr "UPS ulagichi"
-
-#, fuzzy
-#~ msgid "USPS Connector"
-#~ msgstr "USPS ulagichi"
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "Veb-sayt xabarlari"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "Veb-sayt muloqot tarixi"
-
-#, fuzzy
-#~ msgid "bpost Connector"
-#~ msgstr "bpost ulanishi"
-
-#, fuzzy
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Namoyish partiya/seriya raqami"
-
-#, fuzzy
-#~ msgid "Demo Product"
-#~ msgstr "Namoyish mahsulot"
-
-#, fuzzy
-#~ msgid "Final Location"
-#~ msgstr "Yakuniy joy"
-
-#, fuzzy
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Bu operatsiya mahsulotlarni oraliq joyga olib keladi. Ammo bu operatsiya "
-#~ "yakuniy joyga yo‘naltirilgan operatsiyalar zanjirining bir qismidir."
-
-#, fuzzy
-#~ msgid "On hand:"
-#~ msgstr "Mavjud:"
-
-#, fuzzy
-#~ msgid "Real Quantity"
-#~ msgstr "Haqiqiy miqdor"
+"{{ object.company_id.name }} Yetkazib berish buyurtmasi (Havola {{ object."
+"name or 'mavjud emas' }})"

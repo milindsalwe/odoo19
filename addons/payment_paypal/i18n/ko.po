@@ -189,6 +189,3 @@ msgstr "웹훅 ID"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "웹훅을 생성하려면 HTTPS 연결이 필요합니다."
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "어떻게 Paypal 계정을 설정하나요?"

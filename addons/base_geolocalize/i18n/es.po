@@ -159,7 +159,8 @@ msgstr "No se encontró coincidencia para las direcciones de %(partner_names)s."
 #. odoo-python
 #: code:addons/base_geolocalize/models/base_geocoder.py:0
 msgid "OpenStreetMap calls disabled in testing environment."
-msgstr "Llamadas de OpenStreetMap están deshabilitadas en el entorno de prueba."
+msgstr ""
+"Llamadas de OpenStreetMap están deshabilitadas en el entorno de prueba."
 
 #. module: base_geolocalize
 #: model_terms:ir.ui.view,arch_db:base_geolocalize.view_crm_partner_geo_form

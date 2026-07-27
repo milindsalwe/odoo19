@@ -2724,17 +2724,3 @@ msgstr ""
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "Description"
-#~ msgstr "Описание"
-
-#~ msgid "Edit media description"
-#~ msgstr "Редактирай описание"
-
-#~ msgid "Tooltip"
-#~ msgstr "Изскачащо съобщение"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr ""
-#~ "Трансформирайте картината (натиснете два пъти, за да пренастроите "
-#~ "трансформацията)"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-18 22:45+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://translate.odoo.com/projects/odoo-master/"
@@ -63,7 +63,7 @@ msgstr ""
 
 #. module: resource
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_multi_create_form
-msgid "<i class=\"fa fa-long-arrow-right\" title=\"to\"/>"
+msgid "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"
 msgstr ""
 
 #. module: resource
@@ -992,50 +992,3 @@ msgstr ""
 #: code:addons/resource/models/resource_calendar.py:0
 msgid "You cannot compute the intervals without a calendar on no resource."
 msgstr ""
-
-#~ msgid ""
-#~ "Are you sure you want to switch to a 1-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr ""
-#~ "Вы уверены, что хотите переключиться на 1-недельный календарь? Все "
-#~ "рабочие записи будут удалены."
-
-#~ msgid ""
-#~ "Are you sure you want to switch to a 2-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr ""
-#~ "Вы уверены, что хотите переключиться на 2-недельный календарь? Все "
-#~ "рабочие записи будут удалены."
-
-#~ msgid "Attendances can't overlap."
-#~ msgstr "Посещаемость не может пересекаться."
-
-#~ msgid "Avg"
-#~ msgstr "Среднее"
-
-#~ msgid "Calendar in 2 weeks mode"
-#~ msgstr "Календарь в режиме 2 недели"
-
-#~ msgid "Explanation"
-#~ msgstr "Объяснение"
-
-#~ msgid "First"
-#~ msgstr "Первый"
-
-#~ msgid "First week"
-#~ msgstr "Первая неделя"
-
-#~ msgid "Second"
-#~ msgstr "Секунда"
-
-#~ msgid "Second week"
-#~ msgstr "Вторая неделя"
-
-#~ msgid "Switch"
-#~ msgstr "Переключатель"
-
-#~ msgid "Total"
-#~ msgstr "Всего"
-
-#~ msgid "Week Number"
-#~ msgstr "Неделя года"

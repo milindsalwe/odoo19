@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.5alpha1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-06-05 19:33+0000\n"
 "PO-Revision-Date: 2026-06-21 13:17+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese <https://translate.odoo.com/projects/odoo-master/"
@@ -147,11 +147,11 @@ msgstr "A coluna %(column)s contém valores incorretos (valor: %(value)s)"
 #. odoo-python
 #: code:addons/base_import/models/base_import.py:0
 msgid ""
-"Column %(column)s contains incorrect values. Error in line %(line)d: %"
-"(error)s"
+"Column %(column)s contains incorrect values. Error in line %(line)d: "
+"%(error)s"
 msgstr ""
-"A coluna %(column)s contém valores incorretos. Erro na linha %(line)d: %"
-"(error)s"
+"A coluna %(column)s contém valores incorretos. Erro na linha %(line)d: "
+"%(error)s"
 
 #. module: base_import
 #: model:ir.model.fields,field_description:base_import.field_base_import_mapping__column_name
@@ -170,8 +170,8 @@ msgstr "Vírgula"
 msgid ""
 "Could not retrieve URL: %(url)s [%(field_name)s: L%(line_number)d]: %(error)s"
 msgstr ""
-"Não foi possível recuperar a URL: %(url)s [%(field_name)s: L%(line_number)"
-"d]: %(error)s"
+"Não foi possível recuperar a URL: %(url)s [%(field_name)s: "
+"L%(line_number)d]: %(error)s"
 
 #. module: base_import
 #. odoo-javascript
@@ -291,15 +291,16 @@ msgstr "Erro na linha %(row)s: \"%(error)s\""
 #: code:addons/base_import/models/base_import.py:0
 msgid ""
 "Error while importing records: Text Delimiter should be a single character."
-msgstr "Erro ao importar registos: o Delimitador de Texto deve um só caractere."
+msgstr ""
+"Erro ao importar registos: o Delimitador de Texto deve um só caractere."
 
 #. module: base_import
 #. odoo-python
 #: code:addons/base_import/models/base_import.py:0
 msgid ""
 "Error while importing records: all rows should be of the same size, but the "
-"title row has %(title_row_entries)d entries while the first row has %"
-"(first_row_entries)d. You may need to change the separator character."
+"title row has %(title_row_entries)d entries while the first row has "
+"%(first_row_entries)d. You may need to change the separator character."
 msgstr ""
 "Erro ao importar registos: todas as linhas deviam ser do mesmo tamanho mas a "
 "do cabeçalho tem %(title_row_entries)d entradas enquanto a primeiro linha "
@@ -497,6 +498,18 @@ msgstr ""
 "Valor de célula inválido na linha %(row)s, coluna %(col)s: %(cell_value)s"
 
 #. module: base_import
+#. odoo-javascript
+#: code:addons/base_import/static/src/import_data_content/import_data_content.xml:0
+msgid "Lang:"
+msgstr ""
+
+#. module: base_import
+#. odoo-javascript
+#: code:addons/base_import/static/src/import_data_content/import_data_content.xml:0
+msgid "Language"
+msgstr ""
+
+#. module: base_import
 #: model:ir.model.fields,field_description:base_import.field_base_import_import__write_uid
 #: model:ir.model.fields,field_description:base_import.field_base_import_mapping__write_uid
 msgid "Last Updated by"
@@ -644,6 +657,12 @@ msgstr "Resumo"
 #: code:addons/base_import/static/src/import_data_content/import_data_content.xml:0
 msgid "Search a field..."
 msgstr "Pesquisar um campo..."
+
+#. module: base_import
+#. odoo-javascript
+#: code:addons/base_import/static/src/import_data_content/import_data_content.xml:0
+msgid "Search a language..."
+msgstr ""
 
 #. module: base_import
 #. odoo-javascript
@@ -799,8 +818,8 @@ msgstr ""
 msgid ""
 "Unable to load \"{extension}\" file: requires Python module \"{modname}\""
 msgstr ""
-"Não foi possível carregar o arquivo \"{extension}\": o módulo Python \""
-"{modname}\" é necessário"
+"Não foi possível carregar o arquivo \"{extension}\": o módulo Python "
+"\"{modname}\" é necessário"
 
 #. module: base_import
 #. odoo-python

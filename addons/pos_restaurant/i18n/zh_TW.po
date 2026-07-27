@@ -1650,30 +1650,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "允許分拆賬單"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "在POS中啟用帳單拆分。"
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "銷售點介面分拆賬單"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "可分拆訂單總額或個別資料行"
-
-#~ msgid "Options"
-#~ msgstr "選項"
-
-#~ msgid "Sides"
-#~ msgstr "配菜/小菜"
-
-#~ msgid "Message"
-#~ msgstr "訊息"
-
-#~ msgid "Note"
-#~ msgstr "備註"
-
-#~ msgid "Split"
-#~ msgstr "拆分"

@@ -26,8 +26,8 @@ msgid ""
 "<span> No company data found based on the email address or email address is "
 "one of an email provider. No credit was consumed. </span>"
 msgstr ""
-"<span> ไม่พบข้อมูลบริษัทตามที่อยู่อีเมล หรือที่อยู่อีเมลที่เป็นหนึ่งในผู้ให้บริการอีเมล ซึ่งไม่มีการใช้เครดิ"
-"ต </span>"
+"<span> ไม่พบข้อมูลบริษัทตามที่อยู่อีเมล หรือที่อยู่อีเมลที่เป็นหนึ่งในผู้ให้บริการอีเมล "
+"ซึ่งไม่มีการใช้เครดิต </span>"
 
 #. module: crm_iap_enrich
 #: model_terms:ir.ui.view,arch_db:crm_iap_enrich.mail_message_lead_enrich_no_email

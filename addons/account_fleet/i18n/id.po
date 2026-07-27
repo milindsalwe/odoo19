@@ -38,8 +38,8 @@ msgstr ""
 "<span class=\"o_stat_text text-success\" invisible=\"account_move_state != "
 "'posted'\" title=\"Service's Bill\">Tagihan Layanan</span>\n"
 "                            <span class=\"o_stat_text text-warning\" "
-"invisible=\"account_move_state == 'posted'\" title=\"Service's Bill\">"
-"Tagihan Layanan\n"
+"invisible=\"account_move_state == 'posted'\" title=\"Service's "
+"Bill\">Tagihan Layanan\n"
 "</span>"
 
 #. module: account_fleet

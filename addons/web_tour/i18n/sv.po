@@ -51,7 +51,8 @@ msgstr "(kör:"
 #. module: web_tour
 #: model:ir.model.constraint,message:web_tour.constraint_web_tour_tour_uniq_name
 msgid "A tour already exists with this name . Tour's name must be unique!"
-msgstr "Det finns redan en resa med detta namn . Turnéns namn måste vara unikt!"
+msgstr ""
+"Det finns redan en resa med detta namn . Turnéns namn måste vara unikt!"
 
 #. module: web_tour
 #. odoo-javascript

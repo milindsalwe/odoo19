@@ -72,8 +72,8 @@ msgid ""
 "The Sales Order %(order)s linked to the Project %(project)s is cancelled. "
 "You cannot validate a stock picking on a cancelled Sales Order."
 msgstr ""
-"A(z) %(order)s vevői rendelés visszavonásra került ebben a projektben:  %"
-"(project)s. Nem lehetséges visszavont vevői rendeléshez kapcsolt "
+"A(z) %(order)s vevői rendelés visszavonásra került ebben a projektben:  "
+"%(project)s. Nem lehetséges visszavont vevői rendeléshez kapcsolt "
 "készletkiszedés jóváhagyása."
 
 #. module: sale_project_stock

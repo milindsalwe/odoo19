@@ -52,8 +52,8 @@ msgstr "Afegeix una pàgina de portada"
 msgid ""
 "An error occurred when sending a letter with Snailmail on “%(record_name)s”"
 msgstr ""
-"S'ha produït un error en enviar una carta per correu postal en “%"
-"(record_name)s”"
+"S'ha produït un error en enviar una carta per correu postal en "
+"“%(record_name)s”"
 
 #. module: snailmail
 #. odoo-javascript

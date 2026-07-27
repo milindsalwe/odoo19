@@ -41,7 +41,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 06:00+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Turkish <https://translate.odoo.com/projects/odoo-master/"
@@ -590,13 +590,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -631,7 +631,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1890,8 +1890,8 @@ msgstr "Genel bir %srotası bulunamadı."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 "Başka bir konumda (%(old_location)s) paketleri olan bir konteyneri farklı "
 "bir konuma (%(new_location)s) taşıyamıyorum."
@@ -2015,8 +2015,8 @@ msgstr "Ürünün değiştirilmesine yalnızca 'Taslak' durumunda izin verilir."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Bir bileşik barkod (yani birden fazla barkod kodlaması içeren barkod) "
 "içindeki verileri ayırmak için kullanılan karakter(ler)"
@@ -3637,12 +3637,6 @@ msgstr "Takipçiler"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Takipçiler (İş ortakları)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Yazı tipi harika simgesi ör. fa-görevler"
 
 #. module: stock
 #. odoo-javascript
@@ -5487,6 +5481,12 @@ msgstr "Mart"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -8231,8 +8231,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "%(rule)s kuralı %(rule_company)s şirketine aitken, rota %(route_company)s "
 "şirketine aittir."
@@ -8575,8 +8575,8 @@ msgstr "Seri Numaraları"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 "Seri numarası (%(serial_number)s) zaten konum %(location_list)s'de "
 "mevcuttur. Lütfen kodlanan seri numarasını düzeltiniz."
@@ -9397,8 +9397,8 @@ msgid ""
 "Technical Field: The Ir.Sequence record that is used to generate serial/lot "
 "numbers for this product"
 msgstr ""
-"Teknik Alan: Bu ürünün seri/lot numaralarını oluşturmak için kullanılan "
-"Ir.Sequence kaydı"
+"Teknik Alan: Bu ürünün seri/lot numaralarını oluşturmak için kullanılan Ir."
+"Sequence kaydı"
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse
@@ -9453,8 +9453,8 @@ msgstr "Parti/Seri numarası (%s), başka bir ürünle ilişkilendirilmiş."
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9462,8 +9462,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"Seri Numarası (%(serial_number)s) şu konum(lar)da zaten kullanılmış: %"
-"(location_list)s.\n"
+"Seri Numarası (%(serial_number)s) şu konum(lar)da zaten kullanılmış: "
+"%(location_list)s.\n"
 "\n"
 "Bu beklenen bir durum mu? Örneğin, bu, ilgili alım operasyonu onaylanmadan "
 "önce bir teslimat operasyonu onaylandığında meydana gelebilir. Bu durumda, "
@@ -10420,11 +10420,11 @@ msgstr "Kayıtlardaki istisna etkinliğinin türü."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"Kullanılamayan Seri numaraları. Lütfen girilen seri numaralarını düzeltin: %"
-"(serial_numbers_to_locations)s"
+"Kullanılamayan Seri numaraları. Lütfen girilen seri numaralarını düzeltin: "
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -10932,8 +10932,8 @@ msgstr "Ürün Geldiğinde"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "Ürünlere <b>%(destination)s</b> konumunda ihtiyaç duyulduğunda, bu ihtiyacı "
 "karşılamak için <b>%(source_location)s</b> konumundan <b>%(operation)s</b> "
@@ -10946,14 +10946,15 @@ msgid ""
 "When products arrive in <b>%(source_location)s</b>, <br> <b>%(operation)s</"
 "b> are created to send them to <b>%(destination)s</b>."
 msgstr ""
-"Ürünler <b>%(source_location)s</b> konumuna ulaştığında, bunları <b>%"
-"(destination)s</b> konumuna göndermek için <b>%(operation)s</b> oluşturulur."
+"Ürünler <b>%(source_location)s</b> konumuna ulaştığında, bunları "
+"<b>%(destination)s</b> konumuna göndermek için <b>%(operation)s</b> "
+"oluşturulur."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "'True' olarak ayarlandığında, stok hareketinin hedef konumu kuraldan alınır. "
 "Aksi halde, toplama tipinden alınır."
@@ -11208,8 +11209,8 @@ msgstr "Hala ürün içerdiklerinden, %s konumlarını devre dışı bırakamazs
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "%(warehouse)s deposu tarafından kullanılmakta olduğundan, %(location)s "
 "konumunu arşivleyemezsiniz"
@@ -11740,254 +11741,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr "{{ object.company_id.name }} Teslimat (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Tarihinizi seçin"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Konum Barkodu"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Ürün Kataloğu Karışımı"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Stok Miktarının Geçmişi"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Demo Görünen Ad"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sevkiyat Yönetim Sistemi"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Öngörülen Teslimat:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Bu onay kutusu işaretlenirse, doğrulama sırasında Odoo alım raporunu "
-#~ "(tahsis edilecek hareketler varsa) otomatik olarak gösterecektir."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%s seçili değil veya bir Teslimat seçili"
-
-#~ msgid "Print Label"
-#~ msgstr "Etiket Yazdır"
-
-#~ msgid "Reason"
-#~ msgstr "Sebep"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Doğrulamada Alım Raporunu Göster"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Stok Alım Raporu"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "Bu rapor, aynı anda yapılan ve yapılmayan %s için kullanılamaz."
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Taşıma yönetimi: Paketleri filonuzda veya taşıyıcılarda organize edin."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Alım Raporunu Kullan"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Tüm ürünler rezerve edilemedi. Ürünleri "
-#~ "rezerve etmeyi denemek için \"Uygunluk Kontrolü\" düğmesine tıklayın."
-
-#~ msgid "Check Availability"
-#~ msgstr "Uygunluk Kontrolü"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Açıklama eklemek için tıklayın veya 'enter' tuşuna basın"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Teslim maliyetlerini hesaplayın ve DHL ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "DHL ile kargo maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana "
-#~ "Sayfa&gt;Uygulamalar'a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve Easypost ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Gönderim maliyetlerini hesaplayın ve Envia.com ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve FedEx ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "FedEx ile kargo maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana "
-#~ "Sayfa&gt;Uygulamalar'a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Gönderim maliyetlerini hesaplayın ve Sendcloud ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Nakliye masraflarını hesaplayın ve Shiprocket ile gönderin"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Starshipit ile kargo maliyetlerini hesapla ve gönder"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve UPS ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "UPS ile kargo maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana "
-#~ "Sayfa&gt;Uygulamalar'a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve USPS ile gönderin"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "USPS ile gönderim maliyetlerini hesapla ve gönder<br/>\n"
-#~ "                                    <strong>(yüklemek için Ana Sayfa > "
-#~ "Uygulamalar’a gidin)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Teslimat maliyetlerini hesaplayın ve bpost ile gönderin"
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHL Bağlayıcısı"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Ekspres Bağlayıcı"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Varsayılan İade Adı"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo Adres ve Ad"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost Bağlantısı"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com Bağlayıcı"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx Bağlantısı"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Seri/Lot Oluştur"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Serileri/Lotları İçe Aktar"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Uygunluğu kontrol edebilecek bir şey yok."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Lütfen bu belgeyi iade paketinizin içine koyun.<br/>\n"
-#~ "                                Paketiniz şu adrese gönderilmelidir:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud Connector"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Sevkiyat Bağlayıcıları"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket Bağlantısı"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit Bağlantısı"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "\"Kullanılabilirlik Kontrolü\" düğmesinin gösterilip gösterilmeyeceğini "
-#~ "hesaplamak için kullanılan teknik alan"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS Bağlantısı"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS Bağlantısı"
-
-#~ msgid "Website Messages"
-#~ msgstr "Websitesi Mesajları"
-
-#~ msgid "Website communication history"
-#~ msgstr "Websitesi iletişim geçmişi"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost Bağlantısı"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo Lot/Seri No"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo Ürün"
-
-#~ msgid "Final Location"
-#~ msgstr "Nihai Konum"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Bu operasyon ürünleri ara konuma taşır. Ancak bu operasyon, nihai konumu "
-#~ "hedefleyen operasyon zincirinin bir parçasıdır."
-
-#~ msgid "On hand:"
-#~ msgstr "Stokta:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Gerçek Miktar"

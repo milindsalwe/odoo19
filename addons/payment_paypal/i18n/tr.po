@@ -196,6 +196,3 @@ msgstr "Web kancası kimliği"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "Bir web kancası oluşturmak için HTTPS bağlantınız olmalıdır."
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "Paypal hesabınız nasıl ayarlanır?"

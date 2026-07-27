@@ -1657,27 +1657,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Povolit rozdělení účtu"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Umožňuje rozdělení účtu na prodejním místě."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Rozdělený účet místa prodeje"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Rozdělit součet nebo řádky objednávky"
-
-#~ msgid "Options"
-#~ msgstr "Možnosti"
-
-#~ msgid "Message"
-#~ msgstr "Zpráva"
-
-#~ msgid "Note"
-#~ msgstr "Poznámka"
-
-#~ msgid "Split"
-#~ msgstr "Rozdělit"

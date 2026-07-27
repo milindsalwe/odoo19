@@ -81,8 +81,8 @@ msgid ""
 "Invalid attributes (%(invalid_attributes)s) in hierarchy view. Attributes "
 "must be in (%(valid_attributes)s)"
 msgstr ""
-"แอตทริบิวต์ไม่ถูกต้อง (%(invalid_attributes)s) ในมุมมองลำดับชั้น แอตทริบิวต์ต้องอยู่ใน (%"
-"(valid_attributes)s)"
+"แอตทริบิวต์ไม่ถูกต้อง (%(invalid_attributes)s) ในมุมมองลำดับชั้น แอตทริบิวต์ต้องอยู่ใน "
+"(%(valid_attributes)s)"
 
 #. module: web_hierarchy
 #. odoo-javascript
@@ -97,8 +97,7 @@ msgstr "ใหม่"
 msgid ""
 "The parent of \"%s\" was successfully updated. Reloading records to account "
 "for other changes."
-msgstr ""
-"อัปเดตพาเรนต์ของ \"%s\" สำเร็จแล้ว กำลังโหลดบันทึกใหม่เพื่อพิจารณาการเปลี่ยนแปลงอื่นๆ"
+msgstr "อัปเดตพาเรนต์ของ \"%s\" สำเร็จแล้ว กำลังโหลดบันทึกใหม่เพื่อพิจารณาการเปลี่ยนแปลงอื่นๆ"
 
 #. module: web_hierarchy
 #. odoo-javascript

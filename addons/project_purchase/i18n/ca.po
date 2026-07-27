@@ -70,14 +70,3 @@ msgstr "Comandes de compra"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr ""
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "No s'ha trobat cap comanda de compra. Creem-ne una."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Un cop hagis sol·licitat els productes al proveïdor, confirma la "
-#~ "sol·licitud de pressupost i aquesta es convertirà en una comanda de "
-#~ "compra."

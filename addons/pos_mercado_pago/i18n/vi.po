@@ -102,17 +102,17 @@ msgid ""
 "Mercado Pago customer production user token: https://www.mercadopago.com.mx/"
 "developers/en/reference"
 msgstr ""
-"Token người dùng production khách hàng Mercado Pago: https://"
-"www.mercadopago.com.mx/developers/en/reference"
+"Token người dùng production khách hàng Mercado Pago: https://www.mercadopago."
+"com.mx/developers/en/reference"
 
 #. module: pos_mercado_pago
 #: model:ir.model.fields,help:pos_mercado_pago.field_pos_payment_method__mp_webhook_secret_key
 msgid ""
-"Mercado Pago production secret key from integration application: https://"
-"www.mercadopago.com.mx/developers/panel/app"
+"Mercado Pago production secret key from integration application: https://www."
+"mercadopago.com.mx/developers/panel/app"
 msgstr ""
-"Khoá bí mật production Mercado Pago từ ứng dụng tích hợp: https://"
-"www.mercadopago.com.mx/developers/panel/app"
+"Khoá bí mật production Mercado Pago từ ứng dụng tích hợp: https://www."
+"mercadopago.com.mx/developers/panel/app"
 
 #. module: pos_mercado_pago
 #. odoo-javascript
@@ -234,10 +234,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_mercado_pago.pos_payment_method_view_form_inherit_pos_mercado_pago
 msgid "c2f3662..."
 msgstr "c2f3662..."
-
-#~ msgid "Payment has to be canceled on terminal"
-#~ msgstr "Thanh toán đã bị huỷ trên thiết bị đầu cuối"
-
-#~ msgid "Payment not found (canceled/finished on terminal)"
-#~ msgstr ""
-#~ "Không tìm thấy thanh toán (đã bị huỷ/hoàn tất trên thiết bị đầu cuối)"

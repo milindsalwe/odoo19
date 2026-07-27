@@ -135,7 +135,3 @@ msgid ""
 msgstr ""
 "Bir nechta xarid qatorlarida mavjud bo‘lgan mahsulot miqdorini o‘zgartira "
 "olmaysiz."
-
-#, fuzzy
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Variantlar yaratmaydigan mahsulot atributi qiymatlari"

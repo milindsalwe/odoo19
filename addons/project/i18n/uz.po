@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 18:24+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -196,9 +196,8 @@ msgid ""
 "            Please take a moment to rate our services related to the <strong "
 "t-out=\"object.name or ''\">Planning and budget</strong> task\n"
 "            <t t-if=\"object._rating_get_operator().name\">\n"
-"                assigned to <strong t-"
-"out=\"object._rating_get_operator().name or ''\">Mitchell Admin</strong>.<br/"
-">\n"
+"                assigned to <strong t-out=\"object._rating_get_operator()."
+"name or ''\">Mitchell Admin</strong>.<br/>\n"
 "            </t>\n"
 "            <t t-else=\"\">\n"
 "                .<br/>\n"
@@ -219,22 +218,25 @@ msgid ""
 "top:2rem;\">\n"
 "                        <tr>\n"
 "                            <td>\n"
-"                                <a t-attf-href=\"/rate/{{ access_token }}/"
-"5\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                <a t-attf-href=\"/rate/"
+"{{ access_token }}/5\" t-att-class=\"'pe-none' if object."
+"_rating_get_operator() else ''\">\n"
 "                                    <img alt=\"Happy\" src=\"/rating/static/"
 "src/img/rating_5.png\" title=\"Happy\"/>\n"
 "                                </a>\n"
 "                            </td>\n"
 "                            <td>\n"
-"                                <a t-attf-href=\"/rate/{{ access_token }}/"
-"3\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                <a t-attf-href=\"/rate/"
+"{{ access_token }}/3\" t-att-class=\"'pe-none' if object."
+"_rating_get_operator() else ''\">\n"
 "                                    <img alt=\"Neutral\" src=\"/rating/"
 "static/src/img/rating_3.png\" title=\"Neutral\"/>\n"
 "                                </a>\n"
 "                            </td>\n"
 "                            <td>\n"
-"                                <a t-attf-href=\"/rate/{{ access_token }}/"
-"1\" t-att-class=\"'pe-none' if object._rating_get_operator() else ''\">\n"
+"                                <a t-attf-href=\"/rate/"
+"{{ access_token }}/1\" t-att-class=\"'pe-none' if object."
+"_rating_get_operator() else ''\">\n"
 "                                    <img alt=\"Unhappy\" src=\"/rating/"
 "static/src/img/rating_1.png\" title=\"Unhappy\"/>\n"
 "                                </a>\n"
@@ -254,10 +256,9 @@ msgid ""
 "            </t>\n"
 "            <t t-if=\"object.stage_id.rating_status == 'periodic'\">\n"
 "                <br/><span style=\"margin: 0; font-size: 12px; opacity: 0.5; "
-"color: #454748;\">This satisfaction survey is sent <b t-"
-"out=\"object.stage_id.rating_status_period or ''\">weekly</b> as long as the "
-"task is in the <b t-out=\"object.stage_id.name or ''\">In progress</b> stage."
-"</span>\n"
+"color: #454748;\">This satisfaction survey is sent <b t-out=\"object."
+"stage_id.rating_status_period or ''\">weekly</b> as long as the task is in "
+"the <b t-out=\"object.stage_id.name or ''\">In progress</b> stage.</span>\n"
 "            </t>\n"
 "        </td></tr>\n"
 "        <tr><td><br/>Best regards,</td></tr>\n"
@@ -269,16 +270,14 @@ msgid ""
 "            <t t-out=\"object.project_id.company_id.phone or ''\">1 "
 "650-123-4567</t>\n"
 "            <t t-if=\"object.project_id.company_id.email\">\n"
-"                | <a t-attf-href=\"mailto:"
-"{{ object.project_id.company_id.email }}\" style=\"text-decoration:none; "
-"color: #454748;\" t-out=\"object.project_id.company_id.email or "
-"''\">info@yourcompany.com</a>\n"
+"                | <a t-attf-href=\"mailto:{{ object.project_id.company_id."
+"email }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"object."
+"project_id.company_id.email or ''\">info@yourcompany.com</a>\n"
 "            </t>\n"
 "            <t t-if=\"object.project_id.company_id.website\">\n"
-"                | <a t-attf-href=\"{{ object.project_id.company_id.website }}"
-"\" style=\"text-decoration:none; color: #454748;\" t-"
-"out=\"object.project_id.company_id.website or ''\">http://www.example.com</"
-"a>\n"
+"                | <a t-attf-href=\"{{ object.project_id.company_id."
+"website }}\" style=\"text-decoration:none; color: #454748;\" t-out=\"object."
+"project_id.company_id.website or ''\">http://www.example.com</a>\n"
 "            </t>\n"
 "        </td></tr>\n"
 "    </tbody>\n"
@@ -286,59 +285,56 @@ msgid ""
 "</div>\n"
 "            "
 msgstr ""
-"<div> <t t-set=\"access_token\" t-value=\"object._rating_get_access_token()"
-"\"/> <t t-set=\"partner\" t-value=\"object._rating_get_partner()\"/> <table "
-"border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\" "
-"style=\"width:100%; margin:0px auto;\"> <tbody> <tr><td valign=\"top\" "
-"style=\"font-size: 13px;\"> <t t-if=\"partner.name\"> Assalomu alaykum, <t t-"
-"out=\"partner.name or ''\">Brandon Freeman</t>,<br/><br/> </t> <t t-"
-"else=\"\"> Assalomu alaykum,<br/><br/> </t> Iltimos, <strong t-"
-"out=\"object.name or ''\">Rejalashtirish va budjet</strong> vazifasi bilan "
-"bog‘liq xizmatlarimizni baholash uchun bir daqiqa ajrating. <t t-"
-"if=\"object._rating_get_operator().name\"> Bu vazifa <strong t-"
+"<div> <t t-set=\"access_token\" t-value=\"object."
+"_rating_get_access_token()\"/> <t t-set=\"partner\" t-value=\"object."
+"_rating_get_partner()\"/> <table border=\"0\" cellpadding=\"0\" "
+"cellspacing=\"0\" width=\"590\" style=\"width:100%; margin:0px auto;\"> "
+"<tbody> <tr><td valign=\"top\" style=\"font-size: 13px;\"> <t t-if=\"partner."
+"name\"> Assalomu alaykum, <t t-out=\"partner.name or ''\">Brandon Freeman</"
+"t>,<br/><br/> </t> <t t-else=\"\"> Assalomu alaykum,<br/><br/> </t> Iltimos, "
+"<strong t-out=\"object.name or ''\">Rejalashtirish va budjet</strong> "
+"vazifasi bilan bog‘liq xizmatlarimizni baholash uchun bir daqiqa ajrating. "
+"<t t-if=\"object._rating_get_operator().name\"> Bu vazifa <strong t-"
 "out=\"object._rating_get_operator().name or ''\">Mitchell Admin</strong>ga "
 "topshirilgan.<br/> </t> <t t-else=\"\"> .<br/> </t> </td></tr> <tr><td "
 "style=\"text-align: center;\"> <table border=\"0\" cellpadding=\"0\" "
 "cellspacing=\"0\" width=\"590\" style=\"width:100%; margin: 32px 0px 32px "
-"0px; display: inline-table;\"> <tr><td style=\"font-size: 13px;text-"
-"align:center;\"> <strong>Xizmatlarimiz haqida fikringizni bildiring</"
-"strong><br/> <span style=\"font-size: 12px; opacity: 0.5; color: "
-"#454748;\">(quyidagi smayliklardan birini tanlang)</span> </td></tr> <tr><td "
-"style=\"font-size: 13px;\"> <table style=\"width:100%;text-"
-"align:center;margin-top:2rem;\"> <tr> <td> <a t-attf-href=\"/rate/"
-"{{ access_token }}/5\" t-att-class=\"'pe-none' if "
-"object._rating_get_operator() else ''\"> <img alt=\"Xursand\" src=\"/rating/"
-"static/src/img/rating_5.png\" title=\"Xursand\"/> </a> </td> <td> <a t-attf-"
-"href=\"/rate/{{ access_token }}/3\" t-att-class=\"'pe-none' if "
-"object._rating_get_operator() else ''\"> <img alt=\"Neytral\" src=\"/rating/"
-"static/src/img/rating_3.png\" title=\"Neytral\"/> </a> </td> <td> <a t-attf-"
-"href=\"/rate/{{ access_token }}/1\" t-att-class=\"'pe-none' if "
-"object._rating_get_operator() else ''\"> <img alt=\"Norozi\" src=\"/rating/"
-"static/src/img/rating_1.png\" title=\"Norozi\"/> </a> </td> </tr> </table> </"
-"td></tr> </table> </td></tr> <tr><td valign=\"top\" style=\"font-size: 13px;"
-"\"> Fikr-mulohazalaringiz uchun tashakkur. Bu bizga doimiy ravishda "
+"0px; display: inline-table;\"> <tr><td style=\"font-size: 13px;text-align:"
+"center;\"> <strong>Xizmatlarimiz haqida fikringizni bildiring</strong><br/> "
+"<span style=\"font-size: 12px; opacity: 0.5; color: #454748;\">(quyidagi "
+"smayliklardan birini tanlang)</span> </td></tr> <tr><td style=\"font-size: "
+"13px;\"> <table style=\"width:100%;text-align:center;margin-top:2rem;\"> "
+"<tr> <td> <a t-attf-href=\"/rate/{{ access_token }}/5\" t-att-class=\"'pe-"
+"none' if object._rating_get_operator() else ''\"> <img alt=\"Xursand\" "
+"src=\"/rating/static/src/img/rating_5.png\" title=\"Xursand\"/> </a> </td> "
+"<td> <a t-attf-href=\"/rate/{{ access_token }}/3\" t-att-class=\"'pe-none' "
+"if object._rating_get_operator() else ''\"> <img alt=\"Neytral\" src=\"/"
+"rating/static/src/img/rating_3.png\" title=\"Neytral\"/> </a> </td> <td> <a "
+"t-attf-href=\"/rate/{{ access_token }}/1\" t-att-class=\"'pe-none' if object."
+"_rating_get_operator() else ''\"> <img alt=\"Norozi\" src=\"/rating/static/"
+"src/img/rating_1.png\" title=\"Norozi\"/> </a> </td> </tr> </table> </td></"
+"tr> </table> </td></tr> <tr><td valign=\"top\" style=\"font-size: 13px;\"> "
+"Fikr-mulohazalaringiz uchun tashakkur. Bu bizga doimiy ravishda "
 "takomillashishga yordam beradi. <t t-if=\"object.stage_id.rating_status == "
 "'stage'\"> <br/><span style=\"margin: 0; font-size: 12px; opacity: 0.5; "
-"color: #454748;\">Ushbu qoniqish so‘rovnomasi vazifangiz <b t-"
-"out=\"object.stage_id.name or ''\">Jarayonda</b> bosqichiga o‘tkazilganligi "
-"sababli yuborildi</span> </t> <t t-if=\"object.stage_id.rating_status == "
+"color: #454748;\">Ushbu qoniqish so‘rovnomasi vazifangiz <b t-out=\"object."
+"stage_id.name or ''\">Jarayonda</b> bosqichiga o‘tkazilganligi sababli "
+"yuborildi</span> </t> <t t-if=\"object.stage_id.rating_status == "
 "'periodic'\"> <br/><span style=\"margin: 0; font-size: 12px; opacity: 0.5; "
-"color: #454748;\">Ushbu qoniqish so‘rovnomasi vazifa <b t-"
-"out=\"object.stage_id.name or ''\">Jarayonda</b> bosqichida bo‘lgan muddatda "
-"<b t-out=\"object.stage_id.rating_status_period or ''\">har hafta</b> "
-"yuboriladi.</span> </t> </td></tr> <tr><td><br/>Hurmat bilan,</td></tr> "
-"<tr><td> <t t-out=\"object.project_id.company_id.name or ''\">Sizning "
-"kompaniyangiz</t> </td></tr> <tr><td style=\"opacity: 0.5;\"> <t t-"
-"out=\"object.project_id.company_id.phone or ''\">1 650-123-4567</t> <t t-"
-"if=\"object.project_id.company_id.email\"> | <a t-attf-href=\"mailto:"
-"{{ object.project_id.company_id.email }}\" style=\"text-decoration:none; "
-"color: #454748;\" t-out=\"object.project_id.company_id.email or "
-"''\">info@yourcompany.com</a> </t> <t t-"
-"if=\"object.project_id.company_id.website\"> | <a t-attf-"
-"href=\"{{ object.project_id.company_id.website }}\" style=\"text-"
-"decoration:none; color: #454748;\" t-"
-"out=\"object.project_id.company_id.website or ''\">http://www.example.com</"
-"a> </t> </td></tr> </tbody> </table> </div>"
+"color: #454748;\">Ushbu qoniqish so‘rovnomasi vazifa <b t-out=\"object."
+"stage_id.name or ''\">Jarayonda</b> bosqichida bo‘lgan muddatda <b t-"
+"out=\"object.stage_id.rating_status_period or ''\">har hafta</b> yuboriladi."
+"</span> </t> </td></tr> <tr><td><br/>Hurmat bilan,</td></tr> <tr><td> <t t-"
+"out=\"object.project_id.company_id.name or ''\">Sizning kompaniyangiz</t> </"
+"td></tr> <tr><td style=\"opacity: 0.5;\"> <t t-out=\"object.project_id."
+"company_id.phone or ''\">1 650-123-4567</t> <t t-if=\"object.project_id."
+"company_id.email\"> | <a t-attf-href=\"mailto:{{ object.project_id."
+"company_id.email }}\" style=\"text-decoration:none; color: #454748;\" t-"
+"out=\"object.project_id.company_id.email or ''\">info@yourcompany.com</a> </"
+"t> <t t-if=\"object.project_id.company_id.website\"> | <a t-attf-"
+"href=\"{{ object.project_id.company_id.website }}\" style=\"text-decoration:"
+"none; color: #454748;\" t-out=\"object.project_id.company_id.website or "
+"''\">http://www.example.com</a> </t> </td></tr> </tbody> </table> </div>"
 
 #. module: project
 #: model:mail.template,body_html:project.project_done_email_template
@@ -387,106 +383,103 @@ msgstr ""
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid ""
-"<i class=\"d-none d-md-inline fa fa-fw fa-user me-2 fa fa-envelope\" "
-"title=\"Email\"/>"
-msgstr ""
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
-msgid ""
-"<i class=\"d-none d-md-inline fa fa-fw fa-user me-2 fa fa-phone\" "
-"title=\"Phone\"/>"
-msgstr ""
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
-msgid ""
-"<i class=\"d-none d-md-inline fa fa-fw fa-user me-2 fa fa-tag\" "
+"<i class=\"d-none d-md-inline oi oi-fw me-2\" data-icon=\"label\" "
 "title=\"Tags\"/>"
 msgstr ""
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.edit_project
 msgid ""
-"<i class=\"d-none d-md-inline fa fa-fw fa-user me-2\" title=\"Customer\" "
-"name=\"partner_id\"/>"
+"<i class=\"d-none d-md-inline oi oi-fw oi-filled me-2\" data-icon=\"mail\" "
+"title=\"Email\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.edit_project
+msgid ""
+"<i class=\"d-none d-md-inline oi oi-fw oi-filled me-2\" data-icon=\"person\" "
+"title=\"Customer\" name=\"partner_id\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.edit_project
+msgid ""
+"<i class=\"d-none d-md-inline oi oi-fw oi-filled me-2\" data-icon=\"phone\" "
+"title=\"Phone\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Back to edit mode"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.edit_project
+msgid ""
+"<i class=\"oi o_button_icon\" data-icon=\"check\" "
+"invisible=\"next_milestone_status == False or next_milestone_status != "
+"'on_track'\" title=\"On Track\"/>\n"
+"                            <i class=\"oi o_button_icon text-success\" data-"
+"icon=\"check\" invisible=\"next_milestone_status != 'next_track'\" "
+"title=\"On Track\"/>\n"
+"                            <i class=\"oi o_button_icon text-danger\" data-"
+"icon=\"check\" invisible=\"next_milestone_status != 'off_track'\" "
+"title=\"Off Track\"/>"
 msgstr ""
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.project_milestone_view_kanban
 msgid ""
-"<i class=\"fa fa-calendar px-1 mt-1\" role=\"img\" aria-label=\"Deadline\"/>"
+"<i class=\"oi oi-filled px-1 mt-1\" data-icon=\"calendar_today\" "
+"role=\"img\" aria-label=\"Deadline\"/>"
 msgstr ""
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.edit_project
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#, fuzzy
 msgid ""
-"<i class=\"fa fa-fw o_button_icon fa-smile-o text-success\" "
-"invisible=\"rating_avg &lt; 3.66\" title=\"Happy\"/>\n"
-"                            <i class=\"fa fa-fw o_button_icon fa-meh-o text-"
-"warning\" invisible=\"rating_avg &lt; 2.33 or rating_avg &gt;= 3.66\" "
-"title=\"Neutral\"/>\n"
-"                            <i class=\"fa fa-fw o_button_icon fa-frown-o "
-"text-danger\" invisible=\"rating_avg &gt;= 2.33\" title=\"Unhappy\"/>"
+"<i class=\"oi oi-fw o_button_icon text-success\" data-"
+"icon=\"sentiment_satisfied\" invisible=\"rating_avg &lt; 3.66\" "
+"title=\"Happy\"/>\n"
+"                            <i class=\"oi oi-fw o_button_icon text-warning\" "
+"data-icon=\"sentiment_neutral\" invisible=\"rating_avg &lt; 2.33 or "
+"rating_avg &gt;= 3.66\" title=\"Neutral\"/>\n"
+"                            <i class=\"oi oi-fw o_button_icon text-danger\" "
+"data-icon=\"sentiment_sad\" invisible=\"rating_avg &gt;= 2.33\" "
+"title=\"Unhappy\"/>"
 msgstr ""
-"<i class=\"fa fa-fw o_button_icon fa-smile-o text-success\" "
-"invisible=\"rating_avg &lt; 3.66\" title=\"Xursand\"/> <i class=\"fa fa-fw "
-"o_button_icon fa-meh-o text-warning\" invisible=\"rating_avg &lt; 2.33 or "
-"rating_avg &gt;= 3.66\" title=\"Betaraf\"/> <i class=\"fa fa-fw "
-"o_button_icon fa-frown-o text-danger\" invisible=\"rating_avg &gt;= 2.33\" "
-"title=\"Xafa\"/>"
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
+msgid ""
+"<i class=\"oi oi-fw o_button_icon\" data-icon=\"sentiment_satisfied\" "
+"invisible=\"rating_avg &lt; 3.66\" title=\"Happy\"/>\n"
+"                            <i class=\"oi oi-fw o_button_icon\" data-"
+"icon=\"sentiment_neutral\" invisible=\"rating_avg &lt; 2.33 or rating_avg "
+"&gt;= 3.66\" title=\"Neutral\"/>\n"
+"                            <i class=\"oi oi-fw o_button_icon\" data-"
+"icon=\"sentiment_sad\" invisible=\"rating_avg &gt;= 2.33\" title=\"Unhappy\"/"
+">"
+msgstr ""
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.edit_project
-#, fuzzy
-msgid "<i class=\"fa fa-lightbulb-o pe-2\" title=\"Info\"/>"
-msgstr "<i class=\"fa fa-lightbulb-o pe-2\" title=\"Ma'lumot\"/>"
+msgid "<i class=\"oi pe-2\" data-icon=\"lightbulb\" title=\"Info\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.edit_project
+msgid "<i class=\"oi pe-2\" data-icon=\"warning\" title=\"Warning\"/>"
+msgstr ""
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.project_task_view_activity
-#, fuzzy
-msgid "<i class=\"fa fa-lock\"/> Private"
-msgstr "<i class=\"fa fa-lock\"/> Shaxsiy"
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
-#, fuzzy
-msgid "<i class=\"fa fa-warning pe-2\" title=\"Warning\"/>"
-msgstr "<i class=\"fa fa-warning pe-2\" title=\"Ogohlantirish\"/>"
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.edit_project
-#, fuzzy
-msgid ""
-"<i class=\"fa o_button_icon fa-check\" invisible=\"next_milestone_status == "
-"False or next_milestone_status != 'on_track'\" title=\"On Track\"/>\n"
-"                            <i class=\"fa o_button_icon fa-check text-"
-"success\" invisible=\"next_milestone_status != 'next_track'\" title=\"On "
-"Track\"/>\n"
-"                            <i class=\"fa o_button_icon fa-check text-"
-"danger\" invisible=\"next_milestone_status != 'off_track'\" title=\"Off "
-"Track\"/>"
+msgid "<i class=\"oi\" data-icon=\"lock\"/> Private"
 msgstr ""
-"<i class=\"fa fa-fw o_button_icon fa-smile-o text-success\" "
-"invisible=\"rating_avg &lt; 3.66\" title=\"Xursand\"/> <i class=\"fa fa-fw "
-"o_button_icon fa-meh-o text-warning\" invisible=\"rating_avg &lt; 2.33 or "
-"rating_avg &gt;= 3.66\" title=\"Betaraf\"/> <i class=\"fa fa-fw "
-"o_button_icon fa-frown-o text-danger\" invisible=\"rating_avg &gt;= 2.33\" "
-"title=\"Xafa\"/>"
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_sharing_project_task_view_form
-#, fuzzy
-msgid "<i class=\"oi oi-arrow-right me-1\"/>Back to edit mode"
-msgstr "<i class=\"oi oi-arrow-right me-1\"/>Tahrirlash rejimiga qaytish"
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.view_task_card
-#, fuzzy
-msgid "<i title=\"Private Task\" class=\"fa fa-lock\"/>"
-msgstr "<i title=\"Shaxsiy vazifa\" class=\"fa fa-lock\"/>"
+msgid "<i title=\"Private Task\" class=\"oi\" data-icon=\"lock\"/>"
+msgstr ""
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.portal_my_task
@@ -505,40 +498,6 @@ msgstr "<small class=\"text-muted\">Topshiriq oluvchilar</small>"
 #, fuzzy
 msgid "<small class=\"text-muted\">Customer</small>"
 msgstr "<small class=\"text-muted\">Mijoz</small>"
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_card
-#, fuzzy
-msgid "<span class=\"fa fa-clock-o me-2\" title=\"Dates\"/>"
-msgstr "<span class=\"fa fa-clock-o me-2\" title=\"Sanalar\"/>"
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_card
-#, fuzzy
-msgid ""
-"<span class=\"fa fa-envelope-o me-2\" aria-label=\"Domain Alias\" "
-"title=\"Domain Alias\"/>"
-msgstr ""
-"<span class=\"fa fa-envelope-o me-2\" aria-label=\"Domen taxallusi\" "
-"title=\"Domen taxallusi\"/>"
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_view_kanban
-msgid "<span class=\"fa fa-fw fa-calendar me-1\" title=\"Date\"/>"
-msgstr ""
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.project_update_view_kanban
-msgid "<span class=\"fa fa-fw fa-check me-1\" title=\"Tasks\"/>"
-msgstr ""
-
-#. module: project
-#: model_terms:ir.ui.view,arch_db:project.view_project_card
-#, fuzzy
-msgid ""
-"<span class=\"fa fa-user me-2\" aria-label=\"Partner\" title=\"Partner\"/>"
-msgstr ""
-"<span class=\"fa fa-user me-2\" aria-label=\"Hamkor\" title=\"Hamkor\"/>"
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.project_milestone_view_form
@@ -637,6 +596,37 @@ msgstr ""
 #, fuzzy
 msgid "<span class=\"o_stat_text\">Sub-tasks</span>"
 msgstr "<span class=\"o_stat_text\">Kichik vazifalar</span>"
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.view_project_card
+msgid ""
+"<span class=\"oi me-2\" data-icon=\"mail\" aria-label=\"Domain Alias\" "
+"title=\"Domain Alias\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.view_project_card
+msgid "<span class=\"oi me-2\" data-icon=\"schedule\" title=\"Dates\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.view_project_card
+msgid ""
+"<span class=\"oi oi-filled me-2\" data-icon=\"person\" aria-"
+"label=\"Partner\" title=\"Partner\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.project_update_view_kanban
+msgid "<span class=\"oi oi-fw me-1\" data-icon=\"check\" title=\"Tasks\"/>"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.project_update_view_kanban
+msgid ""
+"<span class=\"oi oi-fw oi-filled me-1\" data-icon=\"calendar_today\" "
+"title=\"Date\"/>"
+msgstr ""
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
@@ -1273,15 +1263,15 @@ msgstr "Avtomatik Kanban holati"
 msgid ""
 "Automatically modify the state when the customer replies to the feedback for "
 "this stage.\n"
-" * Good feedback from the customer will update the state to 'Approved' "
-"(green bullet).\n"
-" * Neutral or bad feedback will set the kanban state to 'Changes Requested' "
-"(orange bullet).\n"
+" * Good feedback from the customer will update the state to "
+"'Approved' (green bullet).\n"
+" * Neutral or bad feedback will set the kanban state to 'Changes "
+"Requested' (orange bullet).\n"
 msgstr ""
 "Mijoz ushbu bosqich bo‘yicha fikr-mulohaza bildirganida holatni avtomatik "
-"o‘zgartirish.  * Mijozdan olingan ijobiy fikr holatni \"Tasdiqlangan\" "
-"(yashil belgi) ga o‘zgartiradi.  * Neytral yoki salbiy fikr Kanban holatini "
-"\"O‘zgarishlar so‘raldi\" (to‘q sariq belgi) ga o‘zgartiradi."
+"o‘zgartirish.  * Mijozdan olingan ijobiy fikr holatni "
+"\"Tasdiqlangan\" (yashil belgi) ga o‘zgartiradi.  * Neytral yoki salbiy fikr "
+"Kanban holatini \"O‘zgarishlar so‘raldi\" (to‘q sariq belgi) ga o‘zgartiradi."
 
 #. module: project
 #: model:mail.template,description:project.mail_template_data_project_task
@@ -2498,14 +2488,6 @@ msgid "Followers (Partners)"
 msgstr "Kuzatuvchilar (Hamkorlar)"
 
 #. module: project
-#: model:ir.model.fields,help:project.field_project_project__activity_type_icon
-#: model:ir.model.fields,help:project.field_project_task__activity_type_icon
-#: model:ir.model.fields,help:project.field_project_update__activity_type_icon
-#, fuzzy
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font awesome belgisi, masalan fa-tasks"
-
-#. module: project
 #: model:ir.model.fields.selection,name:project.selection__project_task__repeat_type__forever
 #: model:ir.model.fields.selection,name:project.selection__project_task_recurrence__repeat_type__forever
 #, fuzzy
@@ -3229,6 +3211,13 @@ msgstr "Vazifani <b>Bekor qilindi</b> deb belgilash"
 #, fuzzy
 msgid "Material Sourcing"
 msgstr "Material ta'minoti"
+
+#. module: project
+#: model:ir.model.fields,help:project.field_project_project__activity_type_icon
+#: model:ir.model.fields,help:project.field_project_task__activity_type_icon
+#: model:ir.model.fields,help:project.field_project_update__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: project
 #: model_terms:ir.actions.act_window,help:project.rating_rating_action_project_report
@@ -5085,8 +5074,8 @@ msgid ""
 "\n"
 "Are you sure you want to proceed?"
 msgstr ""
-"Tanlangan tahliliy hisoblarning ba'zilari loyiha bilan bog‘liq: %"
-"(accountList)s.  Bu hisoblarni arxivlash ularning tegishli loyihalari uchun "
+"Tanlangan tahliliy hisoblarning ba'zilari loyiha bilan bog‘liq: "
+"%(accountList)s.  Bu hisoblarni arxivlash ularning tegishli loyihalari uchun "
 "vaqt jadvallarini kiritish imkoniyatini yo‘qotadi. Davom etishni xohlaysizmi?"
 
 #. module: project
@@ -5889,8 +5878,8 @@ msgid ""
 "stage. Alternatively, you can update the company information for these "
 "records to align them under the same company."
 msgstr ""
-"Bu loyiha %(project_company)s bilan bog‘langan, tanlangan bosqich esa %"
-"(stage_company)s ga tegishli. Ko‘rib chiqish uchun bir nechta variant "
+"Bu loyiha %(project_company)s bilan bog‘langan, tanlangan bosqich esa "
+"%(stage_company)s ga tegishli. Ko‘rib chiqish uchun bir nechta variant "
 "mavjud: loyihadan yoki bosqichdan kompaniya nomini olib tashlash. Yoki ushbu "
 "yozuvlarni bir xil kompaniyaga moslashtirish uchun kompaniya ma'lumotlarini "
 "yangilashingiz mumkin."
@@ -6566,8 +6555,8 @@ msgstr "Yillar"
 #, fuzzy
 msgid ""
 "You are not able to switch the company of this stage to %(company_name)s "
-"since it currently includes projects associated with %"
-"(project_company_name)s. Please ensure that this stage exclusively consists "
+"since it currently includes projects associated with "
+"%(project_company_name)s. Please ensure that this stage exclusively consists "
 "of projects linked to %(company_name)s."
 msgstr ""
 "Bu bosqichdagi kompaniyani %(company_name)s ga o‘zgartira olmaysiz, chunki u "
@@ -6949,47 +6938,3 @@ msgstr "👤 Tayinlanmagan"
 #, fuzzy
 msgid "🔒 Private"
 msgstr "🔒 Shaxsiy"
-
-#, fuzzy
-#~ msgid "Administrator can manage the employees' schedule"
-#~ msgstr "Administrator xodimlar jadvalini boshqarishi mumkin"
-
-#, fuzzy
-#~ msgid "User can user the your employees' schedule"
-#~ msgstr "Foydalanuvchi xodimlaringiz jadvalidan foydalanishi mumkin"
-
-#, fuzzy
-#~ msgid "Create a Project"
-#~ msgstr "Loyiha yaratish"
-
-#, fuzzy
-#~ msgid "Create a Project from Template %s"
-#~ msgstr "%s shablonidan loyiha yaratish"
-
-#, fuzzy
-#~ msgid "Create tasks by email:"
-#~ msgstr "Vazifalarni elektron pochta orqali yaratish:"
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "Veb-sayt xabarlari"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "Veb-sayt muloqot tarixi"
-
-#, fuzzy
-#~ msgid "Communication history"
-#~ msgstr "Muloqot tarixi"
-
-#, fuzzy
-#~ msgid "State readonly"
-#~ msgstr "Faqat o‘qish uchun holat"
-
-#, fuzzy
-#~ msgid "<span>Progress</span>"
-#~ msgstr "<span>Jarayon</span>"
-
-#, fuzzy
-#~ msgid "<span>Status</span>"
-#~ msgstr "<span>Holat</span>"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-22 01:10+0000\n"
 "Last-Translator: Nusara Boonma <nuboo@odoo.com>\n"
 "Language-Team: Thai <https://translate.odoo.com/projects/odoo-master/"
@@ -5828,22 +5828,22 @@ msgstr "สูตรจุดเปลี่ยนเว้าล่างไม
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"จำนวนอาร์กิวเมนต์สำหรับฟังก์ชัน %(functionName)s ไม่ถูกต้อง คาดว่าจะมี %"
-"(maxArgPossible)s สูงสุด แต่ได้ %(nbrArgSupplied)s แทน"
+"จำนวนอาร์กิวเมนต์สำหรับฟังก์ชัน %(functionName)s ไม่ถูกต้อง คาดว่าจะมี "
+"%(maxArgPossible)s สูงสุด แต่ได้ %(nbrArgSupplied)s แทน"
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"จำนวนอาร์กิวเมนต์สำหรับฟังก์ชัน %(functionName)s ไม่ถูกต้อง คาดว่าจะมี %"
-"(minArgRequired)s ขั้นต่ำ แต่ได้ %(nbrArgSupplied)s แทน"
+"จำนวนอาร์กิวเมนต์สำหรับฟังก์ชัน %(functionName)s ไม่ถูกต้อง คาดว่าจะมี "
+"%(minArgRequired)s ขั้นต่ำ แต่ได้ %(nbrArgSupplied)s แทน"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -5851,12 +5851,12 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
 "จำนวนอาร์กิวเมนต์สำหรับฟังก์ชัน %(functionName)s ไม่ถูกต้อง "
-"อาร์กิวเมนต์ที่ทำซ้ำได้ควรระบุเป็นกลุ่มละ %(nbrArgRepeating)s โดยสามารถเพิ่มหรือลดได้สูงสุด %"
-"(nbrArgOptional)s มี %(nbrValueRemaining)s มากเกินไป"
+"อาร์กิวเมนต์ที่ทำซ้ำได้ควรระบุเป็นกลุ่มละ %(nbrArgRepeating)s โดยสามารถเพิ่มหรือลดได้สูงสุด "
+"%(nbrArgOptional)s มี %(nbrValueRemaining)s มากเกินไป"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -8364,6 +8364,12 @@ msgstr "ส่งคืนค่าปัจจุบันของตัวก
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Return unique columns"
 msgstr ""
@@ -10205,8 +10211,8 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 
 #. module: spreadsheet
@@ -10937,8 +10943,8 @@ msgstr "ค่าแรก"
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 
 #. module: spreadsheet
@@ -11330,8 +11336,8 @@ msgstr "เมทริกซ์ไม่สามารถแปลงกลั
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
 
 #. module: spreadsheet
@@ -12202,8 +12208,8 @@ msgstr "การเสนอราคาที่กำหนดโดยใช
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
 
 #. module: spreadsheet
@@ -12856,8 +12862,8 @@ msgstr "start_date (%s) ต้องเป็นค่าบวกหรือ�
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 
 #. module: spreadsheet
@@ -15048,8 +15054,8 @@ msgstr "หมายเลขสัปดาห์ของปี"
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
 
 #. module: spreadsheet
@@ -15875,17 +15881,3 @@ msgstr "พรุ่งนี้"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "เมื่อวาน"
-
-#~ msgid "Filters"
-#~ msgstr "ตัวกรอง"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "วันแรกของเดือนก่อนวันที่"
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "วันสุดท้ายของเดือนถัดจากวันที่"
-
-#~ msgid "Show Filters"
-#~ msgstr "แสดงตัวกรอง"

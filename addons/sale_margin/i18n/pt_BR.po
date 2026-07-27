@@ -191,11 +191,3 @@ msgstr "Quantidade total vendida"
 #: model:ir.model.fields,field_description:sale_margin.field_sale_order_template_line__purchase_price
 msgid "Unit Cost"
 msgstr "Custo unitário"
-
-#~ msgid "Estimated Margins"
-#~ msgstr "Margens estimadas"
-
-#~ msgid "This report performs analysis on estimated margins of sales orders."
-#~ msgstr ""
-#~ "Este relatório realiza uma análise das margens estimadas dos pedidos de "
-#~ "venda."

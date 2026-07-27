@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-21 18:05+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -68,7 +68,7 @@ msgstr ""
 
 #. module: resource
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_multi_create_form
-msgid "<i class=\"fa fa-long-arrow-right\" title=\"to\"/>"
+msgid "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"
 msgstr ""
 
 #. module: resource
@@ -1093,123 +1093,3 @@ msgstr ""
 #: code:addons/resource/models/resource_calendar.py:0
 msgid "You cannot compute the intervals without a calendar on no resource."
 msgstr ""
-
-#, fuzzy
-#~ msgid "2 Week's Calendar"
-#~ msgstr "2 haftalik taqvim"
-
-#, fuzzy
-#~ msgid "<span class=\"ms-2\">hours/day</span>"
-#~ msgstr "<span class=\"ms-2\">soat/kun</span>"
-
-#, fuzzy
-#~ msgid "<span class=\"ms-2\">hours/week</span>"
-#~ msgstr "<span class=\"ms-2\">soat/hafta</span>"
-
-#, fuzzy
-#~ msgid "<span>hours/week</span>"
-#~ msgstr "<span>soat/hafta</span>"
-
-#, fuzzy
-#~ msgid ""
-#~ "Are you sure you want to switch to a 1-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr ""
-#~ "Rostdan ham 1 haftalik taqvimga o‘tmoqchimisiz? Barcha ish yozuvlari "
-#~ "yo‘qoladi."
-
-#, fuzzy
-#~ msgid ""
-#~ "Are you sure you want to switch to a 2-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr ""
-#~ "Rostdan ham 2 haftalik taqvimga o‘tmoqchimisiz? Barcha ish yozuvlari "
-#~ "yo‘qoladi."
-
-#, fuzzy
-#~ msgid "Attendances can't overlap."
-#~ msgstr "Davomatlar bir-biriga mos kelmasligi kerak."
-
-#, fuzzy
-#~ msgid "Avg"
-#~ msgstr "O‘rtacha"
-
-#, fuzzy
-#~ msgid "Calendar in 2 weeks mode"
-#~ msgstr "2 haftalik rejim taqvimi"
-
-#, fuzzy
-#~ msgid "Explanation"
-#~ msgstr "Tushuntirish"
-
-#, fuzzy
-#~ msgid "First"
-#~ msgstr "Birinchi"
-
-#, fuzzy
-#~ msgid "First week"
-#~ msgstr "Birinchi hafta"
-
-#, fuzzy
-#~ msgid "Required Full Time"
-#~ msgstr "Talab qilingan to‘liq vaqt"
-
-#, fuzzy
-#~ msgid "Second"
-#~ msgstr "Soniya"
-
-#, fuzzy
-#~ msgid "Second week"
-#~ msgstr "Ikkinchi hafta"
-
-#, fuzzy
-#~ msgid "Switch"
-#~ msgstr "Almashtirish"
-
-#, fuzzy
-#~ msgid "Switch to 1-week calendar"
-#~ msgstr "1 haftalik taqvimga o‘tish"
-
-#, fuzzy
-#~ msgid "Switch to 2-weeks calendar"
-#~ msgstr "2 haftalik taqvimga o‘tish"
-
-#, fuzzy
-#~ msgid ""
-#~ "The current week (from %(first_day)s to %(last_day)s) corresponds to %"
-#~ "(number)s week."
-#~ msgstr ""
-#~ "Joriy hafta (%(first_day)s dan %(last_day)s gacha) %(number)s haftaga "
-#~ "to‘g‘ri keladi."
-
-#, fuzzy
-#~ msgid "Total"
-#~ msgstr "Jami"
-
-#, fuzzy
-#~ msgid "Week 1 Working Hours"
-#~ msgstr "1-hafta ish soatlari"
-
-#, fuzzy
-#~ msgid "Week 2 Working Hours"
-#~ msgstr "2-hafta ish soatlari"
-
-#, fuzzy
-#~ msgid "Week Number"
-#~ msgstr "Hafta raqami"
-
-#, fuzzy
-#~ msgid "Working Time 1st Week"
-#~ msgstr "1-hafta ish vaqti"
-
-#, fuzzy
-#~ msgid "Working Time 2nd Week"
-#~ msgstr "2-hafta ish vaqti"
-
-#, fuzzy
-#~ msgid "even"
-#~ msgstr "juft"
-
-#, fuzzy
-#~ msgid "odd"
-#~ msgstr "toq"

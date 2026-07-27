@@ -734,12 +734,12 @@ msgstr "Ponto de pedido"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "Nos últimos x dias; o número de produtos recebidos no prazo dividido pelo "
-"numero de produtos pedidos. X pode ser o parâmetro do sistema "
-"purchase_stock.on_time_delivery_days ou o 365 padrão"
+"numero de produtos pedidos. X pode ser o parâmetro do sistema purchase_stock."
+"on_time_delivery_days ou o 365 padrão"
 
 #. module: purchase_stock
 #: model:ir.model.fields,field_description:purchase_stock.field_product_product__purchase_order_line_ids
@@ -1346,15 +1346,3 @@ msgstr "unidades"
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr "x"
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>Incoterm:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "Localização do Incoterm"
-
-#~ msgid "Location from procurement"
-#~ msgstr "Local da aquisição"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "Valoração de estoque"

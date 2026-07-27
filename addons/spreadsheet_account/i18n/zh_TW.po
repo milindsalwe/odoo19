@@ -300,7 +300,8 @@ msgstr "該公司。"
 msgid ""
 "The date range. Supported formats are \"21/12/2022\", \"Q1/2022\", "
 "\"12/2022\", and \"2022\"."
-msgstr "日期範圍。支援格式包括：「21/12/2022」、「Q1/2022」、「12/2022」及「2022」。"
+msgstr ""
+"日期範圍。支援格式包括：「21/12/2022」、「Q1/2022」、「12/2022」及「2022」。"
 
 #. module: spreadsheet_account
 #. odoo-javascript

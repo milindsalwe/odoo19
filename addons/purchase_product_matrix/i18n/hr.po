@@ -112,6 +112,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple purchase "
 "lines."
 msgstr ""
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Vrijednosti atributa proizvoda koje ne kreiraju varijante."

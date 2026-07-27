@@ -29,9 +29,9 @@ msgid ""
 "<span> No company data found based on the email address or email address is "
 "one of an email provider. No credit was consumed. </span>"
 msgstr ""
-"<span> لم يتم العثور على بيانات الشركة بناءً على عنوان البريد الإلكتروني أو أن "
-"عنوان البريد الإلكتروني تابع لمزود عناوين البريد الإلكتروني. لم يتم استهلاك أي "
-"رصيد. </span>"
+"<span> لم يتم العثور على بيانات الشركة بناءً على عنوان البريد الإلكتروني أو "
+"أن عنوان البريد الإلكتروني تابع لمزود عناوين البريد الإلكتروني. لم يتم "
+"استهلاك أي رصيد. </span>"
 
 #. module: crm_iap_enrich
 #: model_terms:ir.ui.view,arch_db:crm_iap_enrich.mail_message_lead_enrich_no_email
@@ -39,7 +39,8 @@ msgid ""
 "<span>Enrichment could not be done because the email address does not look "
 "valid.</span>"
 msgstr ""
-"<span>تعذر تنفيذ عملية الإثراء لأن عنوان البريد الإلكتروني لا يبدو صالحاً.</span>"
+"<span>تعذر تنفيذ عملية الإثراء لأن عنوان البريد الإلكتروني لا يبدو صالحاً.</"
+"span>"
 
 #. module: crm_iap_enrich
 #: model:ir.model.fields,field_description:crm_iap_enrich.field_crm_lead__show_enrich_button
@@ -55,7 +56,8 @@ msgstr "حدث خطأ أثناء عملية إثراء العميل المهتم
 #. module: crm_iap_enrich
 #: model:ir.actions.server,name:crm_iap_enrich.ir_cron_lead_enrichment_ir_actions_server
 msgid "CRM: enrich leads (IAP)"
-msgstr "إدارة علاقات العملاء: إثراء العملاء المهتمين (الوكيل المدرك للهوية IAP)"
+msgstr ""
+"إدارة علاقات العملاء: إثراء العملاء المهتمين (الوكيل المدرك للهوية IAP)"
 
 #. module: crm_iap_enrich
 #: model:ir.model,name:crm_iap_enrich.model_res_config_settings

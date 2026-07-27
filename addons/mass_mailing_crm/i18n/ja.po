@@ -101,8 +101,8 @@ msgid ""
 "Looking to turn your mailings into leads? Use your sales team's email as the "
 "reply-to address."
 msgstr ""
-"メーリングをリードにつなげたいですか？返信先アドレスに販売チームの"
-"メールアドレスを設定してください。"
+"メーリングをリードにつなげたいですか？返信先アドレスに販売チームのメールアド"
+"レスを設定してください。"
 
 #. module: mass_mailing_crm
 #: model:ir.model,name:mass_mailing_crm.model_mailing_mailing

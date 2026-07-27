@@ -728,8 +728,8 @@ msgstr "Điểm đặt hàng"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "Trong x ngày qua; số lượng sản phẩm đã nhận đúng hạn chia cho số lượng sản "
 "phẩm đã đặt. x là tham số hệ thống purchase_stock.on_time_delivery_days hoặc "
@@ -1080,9 +1080,9 @@ msgid ""
 "location (%(location)s) of reordering rule (%(reordering_rule)s) for product "
 "%(product)s. Change the operation type or cancel the request for quotation."
 msgstr ""
-"Kho thuộc loại hoạt động (%(operation_type)s) không nhất quán với vị trí (%"
-"(location)s) của quy tắc tái sắp xếp (%(reordering_rule)s) cho sản phẩm %"
-"(product)s. Thay đổi loại hoạt động hoặc hủy yêu cầu báo giá."
+"Kho thuộc loại hoạt động (%(operation_type)s) không nhất quán với vị trí "
+"(%(location)s) của quy tắc tái sắp xếp (%(reordering_rule)s) cho sản phẩm "
+"%(product)s. Thay đổi loại hoạt động hoặc hủy yêu cầu báo giá."
 
 #. module: purchase_stock
 #. odoo-python
@@ -1332,15 +1332,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>Incoterm:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "Địa điểm Incoterm"
-
-#~ msgid "Location from procurement"
-#~ msgstr "Vị trí từ đơn mua sắm"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "Định giá tồn kho"

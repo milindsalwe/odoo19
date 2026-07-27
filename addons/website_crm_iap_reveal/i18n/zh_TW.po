@@ -455,7 +455,8 @@ msgstr ""
 msgid ""
 "This will be appended in name of generated lead so you can identify lead/"
 "opportunity is generated with this rule"
-msgstr "這將附加在生成的潛在商機的名稱中，以便您可以識別使用此規則生成的潛在商機/商機"
+msgstr ""
+"這將附加在生成的潛在商機的名稱中，以便您可以識別使用此規則生成的潛在商機/商機"
 
 #. module: website_crm_iap_reveal
 #: model:ir.model.fields.selection,name:website_crm_iap_reveal.selection__crm_reveal_view__reveal_state__to_process
@@ -483,8 +484,8 @@ msgid ""
 "Used to order the rules with same URL and countries. Rules with a lower "
 "sequence number will be processed first."
 msgstr ""
-"用於對具有相同 URL 和國家/地區的規則進行排序。具有較小序號的規則將首先被處理"
-"。"
+"用於對具有相同 URL 和國家/地區的規則進行排序。具有較小序號的規則將首先被處"
+"理。"
 
 #. module: website_crm_iap_reveal
 #: model:ir.model.fields.selection,name:website_crm_iap_reveal.selection__crm_reveal_rule__priority__3

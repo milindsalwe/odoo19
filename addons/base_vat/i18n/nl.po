@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-21 19:48+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/"
@@ -57,6 +57,12 @@ msgid ""
 "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
 msgstr ""
 "12345678 of UA12345678 (EDRPOU), 1234567890 (RNOPP) of 123456789012 (IPN)"
+
+#. module: base_vat
+#. odoo-python
+#: code:addons/base_vat/models/res_partner.py:0
+msgid "123456789 (TIN) or 12345678901234 (PINFL)"
+msgstr ""
 
 #. module: base_vat
 #. odoo-python
@@ -222,11 +228,11 @@ msgstr "VIES controle uitvoeren"
 #. odoo-python
 #: code:addons/base_vat/models/res_partner.py:0
 msgid ""
-"The %(vat_label)s number [%(wrong_vat)s] does not seem to be valid. %"
-"(expected_note)s"
+"The %(vat_label)s number [%(wrong_vat)s] does not seem to be valid. "
+"%(expected_note)s"
 msgstr ""
-"Het %(vat_label)s-nummer [%(wrong_vat)s] lijkt niet geldig te zijn. %"
-"(expected_note)s"
+"Het %(vat_label)s-nummer [%(wrong_vat)s] lijkt niet geldig te zijn. "
+"%(expected_note)s"
 
 #. module: base_vat
 #. odoo-python
@@ -286,12 +292,6 @@ msgstr ""
 #. module: base_vat
 #. odoo-python
 #: code:addons/base_vat/models/res_partner.py:0
-msgid "XXXXXXXXX [9 digits]"
-msgstr "XXXXXXXXX [9 cijfers]"
-
-#. module: base_vat
-#. odoo-python
-#: code:addons/base_vat/models/res_partner.py:0
 msgid "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
 msgstr ""
 "XXXXXXXXX [9 cijfers] en de Luhn-algoritme-controlesom moet worden "
@@ -308,9 +308,3 @@ msgstr ""
 #: code:addons/base_vat/models/res_partner.py:0
 msgid "partner%s"
 msgstr ""
-
-#~ msgid "The Intra-Community validity has been updated."
-#~ msgstr "De intra-community-geldigheid is bijgewerkt."
-
-#~ msgid "partner [%s]"
-#~ msgstr "partner [%s]"

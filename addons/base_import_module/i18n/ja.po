@@ -34,8 +34,8 @@ msgid ""
 "odoo/design-themes.\n"
 msgstr ""
 "\n"
-"データモジュールをインストールするにはエンタープライズ版が必要かもしれません"
-"。詳しくは以下をご覧下さい。 https://www.odoo.com/pricing-plan\n"
+"データモジュールをインストールするにはエンタープライズ版が必要かもしれませ"
+"ん。詳しくは以下をご覧下さい。 https://www.odoo.com/pricing-plan\n"
 "ウェブサイトテーマが必要な場合は、以下よりダウンロードできます:　https://"
 "github.com/odoo/design-themes.\n"
 
@@ -63,14 +63,15 @@ msgstr "閉じる"
 msgid ""
 "Connection to %(url)s failed, the module %(module)s cannot be downloaded."
 msgstr ""
-"%(url)sへの接続に失敗しました。モジュール %(module)s はダウンロードできません"
-"。"
+"%(url)sへの接続に失敗しました。モジュール %(module)s はダウンロードできませ"
+"ん。"
 
 #. module: base_import_module
 #. odoo-python
 #: code:addons/base_import_module/models/ir_module.py:0
 msgid "Connection to %s failed The list of industry modules cannot be fetched"
-msgstr "%sへの接続に失敗しました。インダストリーモジュールのリストを取得できません。"
+msgstr ""
+"%sへの接続に失敗しました。インダストリーモジュールのリストを取得できません。"
 
 #. module: base_import_module
 #. odoo-python
@@ -273,8 +274,8 @@ msgstr ""
 #: model:ir.model.fields,help:base_import_module.field_ir_module_module__total_lines_of_code
 msgid ""
 "Number of lines of code that may be billed under an Enterprise subscription. "
-"For exact pricing details, please contact your account manager or visit "
-"odoo.com/pricing."
+"For exact pricing details, please contact your account manager or visit odoo."
+"com/pricing."
 msgstr ""
 
 #. module: base_import_module

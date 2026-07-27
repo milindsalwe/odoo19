@@ -601,9 +601,3 @@ msgstr "Регистър за производителност на работе
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr ""
-
-#~ msgid "Laptop"
-#~ msgstr "Лаптоп"
-
-#~ msgid "Units"
-#~ msgstr "Единици"

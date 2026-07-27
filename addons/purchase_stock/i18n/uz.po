@@ -809,8 +809,8 @@ msgstr "Buyurtma nuqtasi"
 #, fuzzy
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "O‘tgan x kun davomida; o‘z vaqtida qabul qilingan mahsulotlar sonining "
 "buyurtma qilingan mahsulotlar soniga nisbati. Bu yerda x - tizim parametri "
@@ -1218,8 +1218,8 @@ msgid ""
 "%(product)s. Change the operation type or cancel the request for quotation."
 msgstr ""
 "Operatsiya turi ombori (%(operation_type)s) %(product)s mahsuloti uchun "
-"qayta buyurtma qilish qoidasining (%(reordering_rule)s) joylashuvi (%"
-"(location)s) bilan mos emas. Operatsiya turini o‘zgartiring yoki narx "
+"qayta buyurtma qilish qoidasining (%(reordering_rule)s) joylashuvi "
+"(%(location)s) bilan mos emas. Operatsiya turini o‘zgartiring yoki narx "
 "so‘rovini bekor qiling."
 
 #. module: purchase_stock
@@ -1505,19 +1505,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#, fuzzy
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>Incoterm:</strong>"
-
-#, fuzzy
-#~ msgid "Incoterm Location"
-#~ msgstr "Inkoterm joylashuvi"
-
-#, fuzzy
-#~ msgid "Location from procurement"
-#~ msgstr "Xarid joylashuvi"
-
-#, fuzzy
-#~ msgid "Stock Valuation"
-#~ msgstr "Zaxira baholash"

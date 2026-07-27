@@ -404,6 +404,3 @@ msgid ""
 "You cannot delete an employee that may be used in an active PoS session, "
 "close the session(s) first: \n"
 msgstr "คุณไม่สามารถลบพนักงานที่อาจใช้ในเซสชั่น PoS ที่ใช้งานอยู่ ปิดเซสชั่นก่อน: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "ปิดการลงทะเบียน"

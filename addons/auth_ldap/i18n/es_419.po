@@ -112,8 +112,8 @@ msgstr "Prueba de conexión exitosa."
 #: code:addons/auth_ldap/models/res_company_ldap.py:0
 msgid "Connection to LDAP server at %(server)s:%(port)d timed out"
 msgstr ""
-"Se agotó el tiempo de espera a la conexión del servidor LDAP %(server)s:%"
-"(port)d"
+"Se agotó el tiempo de espera a la conexión del servidor LDAP %(server)s:"
+"%(port)d"
 
 #. module: auth_ldap
 #: model:ir.model.fields,field_description:auth_ldap.field_res_company_ldap__create_user

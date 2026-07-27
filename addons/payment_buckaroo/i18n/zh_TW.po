@@ -254,8 +254,3 @@ msgstr ""
 #: model:payment.method,name:payment_buckaroo.payment_method_in3
 msgid "in3"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during processing of your payment (code %s). Please try "
-#~ "again."
-#~ msgstr "處理付款過程中，發生錯誤（代碼：%s）。請再試一次。"

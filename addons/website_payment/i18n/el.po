@@ -169,39 +169,3 @@ msgstr ""
 #: model:ir.model.fields,field_description:website_payment.field_payment_provider__website_id
 msgid "Website"
 msgstr "Ιστότοπος"
-
-#~ msgid "<strong>Warning</strong> The currency is missing or incorrect."
-#~ msgstr "<strong>Προσοχή</strong> Το νόμισμα λείπει ή είναι λανθασμένο."
-
-#~ msgid "Add"
-#~ msgstr "Προσθήκη"
-
-#~ msgid "Amount"
-#~ msgstr "Ποσό"
-
-#~ msgid "Country"
-#~ msgstr "Χώρα"
-
-#~ msgid "Dear"
-#~ msgstr "Αγαπητέ/η"
-
-#~ msgid "Email"
-#~ msgstr "Email"
-
-#~ msgid "Input"
-#~ msgstr "Εισαγωγή"
-
-#~ msgid "Name"
-#~ msgstr "Περιγραφή"
-
-#~ msgid "None"
-#~ msgstr "Κανένα"
-
-#~ msgid "Payment Transaction"
-#~ msgstr "Συναλλαγή Πληρωμής"
-
-#~ msgid "Step"
-#~ msgstr "Βήμα"
-
-#~ msgid "There is nothing to pay."
-#~ msgstr "Δεν υπάρχει τίποτα να πληρώσετε."

@@ -339,10 +339,10 @@ msgstr ""
 #. odoo-python
 #: code:addons/event_booth_sale/models/product_template.py:0
 msgid ""
-"The \"service_tracking\" for the product template, %(product_template_name)s"
-" cannot be changed because one of its variants is assigned to the Event "
-"Booth Category, %(event_booth_category_name)s. The service_tracking must "
-"remain \"Event Booth\"."
+"The \"service_tracking\" for the product template, %(product_template_name)s "
+"cannot be changed because one of its variants is assigned to the Event Booth "
+"Category, %(event_booth_category_name)s. The service_tracking must remain "
+"\"Event Booth\"."
 msgstr ""
 
 #. module: event_booth_sale
@@ -403,6 +403,5 @@ msgstr ""
 #. odoo-python
 #: code:addons/event_booth_sale/models/event_booth_registration.py:0
 msgid ""
-"Your order has been cancelled because the following booths have been "
-"reserved"
+"Your order has been cancelled because the following booths have been reserved"
 msgstr ""

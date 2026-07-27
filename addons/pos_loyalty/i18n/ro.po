@@ -632,7 +632,8 @@ msgstr "Acest program de cod promoțional nu este încă valabil."
 #. odoo-javascript
 #: code:addons/pos_loyalty/static/src/app/services/pos_store.js:0
 msgid "That promo code program requires a specific pricelist."
-msgstr "Acest program de cod promoțional necesită o listă de prețuri specifică."
+msgstr ""
+"Acest program de cod promoțional necesită o listă de prețuri specifică."
 
 #. module: pos_loyalty
 #. odoo-javascript
@@ -770,7 +771,8 @@ msgstr ""
 #. module: pos_loyalty
 #: model:ir.model.fields,help:pos_loyalty.field_loyalty_program__pos_report_print_id
 msgid "This is used to print the generated gift cards from PoS."
-msgstr "Aceasta este folosită pentru a tipări cardurile cadou generate din PoS."
+msgstr ""
+"Aceasta este folosită pentru a tipări cardurile cadou generate din PoS."
 
 #. module: pos_loyalty
 #. odoo-python
@@ -903,6 +905,3 @@ msgstr ""
 #: code:addons/pos_loyalty/receipt/pos_order_receipt.py:0
 msgid "used"
 msgstr ""
-
-#~ msgid "Reset Programs"
-#~ msgstr "Resetare programe"

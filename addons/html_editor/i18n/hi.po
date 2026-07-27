@@ -2723,16 +2723,3 @@ msgstr ""
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "'ऑल्ट टैग' किसी इमेज के लिए एक वैकल्पिक टेक्स्ट बताता है, अगर वह इमेज नहीं दिखाई जा "
-#~ "सकती (जैसे, धीमा इंटरनेट, इमेज का न होना, स्क्रीन रीडर वगैरह)।"
-
-#~ msgid "Description"
-#~ msgstr "विवरण"
-
-#~ msgid "Tooltip"
-#~ msgstr "टूलटिप"

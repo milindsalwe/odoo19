@@ -312,9 +312,3 @@ msgid ""
 msgstr ""
 "Vous ne pouvez pas établir une note de débit pour une facture qui est déjà "
 "liée à une note de débit."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Cette note de débit a été créée à partir de : %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

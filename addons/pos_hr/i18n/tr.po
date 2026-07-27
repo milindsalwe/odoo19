@@ -421,6 +421,3 @@ msgid ""
 msgstr ""
 "Aktif bir PoS oturumunda kullanılabilecek bir çalışanı silemezsiniz; önce "
 "oturumu/oturumları kapatın: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Kapalı Kasa"

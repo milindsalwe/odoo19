@@ -43,8 +43,8 @@ msgstr "Adăugare Pagină de Copertă"
 msgid ""
 "An error occurred when sending a letter with Snailmail on “%(record_name)s”"
 msgstr ""
-"A apărut o eroare la trimiterea unei scrisori cu Snailmail pentru „%"
-"(record_name)s”"
+"A apărut o eroare la trimiterea unei scrisori cu Snailmail pentru "
+"„%(record_name)s”"
 
 #. module: snailmail
 #. odoo-javascript

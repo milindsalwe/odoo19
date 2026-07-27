@@ -377,8 +377,3 @@ msgid ""
 msgstr ""
 "Son ödemeniz %s yakında işleme alınacaktır. Lütfen tekrar denemeden önce 24 "
 "saate kadar bekleyin veya başka bir ödeme yöntemi kullanın."
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr ""
-#~ "Ödemenizin işlenmesi sırasında bir hata oluştu. Lütfen tekrar deneyin."

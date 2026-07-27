@@ -36,7 +36,8 @@ msgstr "ID"
 #. odoo-python
 #: code:addons/microsoft_account/models/microsoft_service.py:0
 msgid "Method not supported [%s] not in [GET, POST, PUT, PATCH or DELETE]!"
-msgstr "Ez a mód [%s] nem támogatott ezekben [GET, POST, PUT, PATCH or DELETE]!"
+msgstr ""
+"Ez a mód [%s] nem támogatott ezekben [GET, POST, PUT, PATCH or DELETE]!"
 
 #. module: microsoft_account
 #: model:ir.model.fields,field_description:microsoft_account.field_res_users__microsoft_calendar_rtoken

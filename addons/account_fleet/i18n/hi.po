@@ -190,8 +190,7 @@ msgstr "वेंडर बिल"
 msgid ""
 "You cannot delete log services records because one or more of them were bill "
 "created."
-msgstr ""
-"आप लॉग सेवाओं के रिकॉर्ड नहीं मिटा सकते, क्योंकि उनके बिल पहले ही बन चुके हैं।"
+msgstr "आप लॉग सेवाओं के रिकॉर्ड नहीं मिटा सकते, क्योंकि उनके बिल पहले ही बन चुके हैं।"
 
 #. module: account_fleet
 #. odoo-python

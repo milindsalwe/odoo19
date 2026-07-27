@@ -492,20 +492,3 @@ msgstr ""
 #: model:payment.method,name:payment_stripe.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#~ msgid "Connect Stripe"
-#~ msgstr "Stripeに接続"
-
-#~ msgid ""
-#~ "You cannot set the provider state to Enabled until your onboarding to "
-#~ "Stripe is completed."
-#~ msgstr ""
-#~ "Stripeへのオンボーディングが完了するまで、プロバイダーのステータスを有効に"
-#~ "設定することはできません。"
-
-#~ msgid ""
-#~ "You cannot set the provider to Test Mode while it is linked with your "
-#~ "Stripe account."
-#~ msgstr ""
-#~ "Stripeアカウントとリンクしている間は、プロバイダーをテストモードに設定する"
-#~ "ことはできません。"

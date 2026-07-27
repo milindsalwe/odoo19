@@ -198,11 +198,3 @@ msgstr ""
 #, fuzzy
 msgid "Webhook Secret"
 msgstr "Vebhuk siri"
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (status %s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "To‘lovingizni qayta ishlashda xatolik yuz berdi (holat: %s). Iltimos, "
-#~ "qaytadan urinib ko‘ring."

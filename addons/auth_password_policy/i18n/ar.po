@@ -56,7 +56,8 @@ msgstr "الحد الأدنى لطول كلمة المرور"
 #: model:ir.model.fields,help:auth_password_policy.field_res_config_settings__minlength
 msgid ""
 "Minimum number of characters passwords must contain, set to 0 to disable."
-msgstr "الحد الأدنى لعدد الأحرف التي يجب أن تحتويها كلمات المرور. ضع 0 للتعطيل."
+msgstr ""
+"الحد الأدنى لعدد الأحرف التي يجب أن تحتويها كلمات المرور. ضع 0 للتعطيل."
 
 #. module: auth_password_policy
 #. odoo-javascript

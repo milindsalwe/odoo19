@@ -512,23 +512,3 @@ msgid ""
 "promotional, email, subscription, subscribe, mailing-list, news, grid, "
 "image, picture"
 msgstr ""
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Curated Industry "
-#~ "Insights"
-#~ msgstr "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/> 精选行业洞察"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Expert Tips &amp; "
-#~ "How-Tos"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  专家提示和操作方"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guides &amp; "
-#~ "Resources"
-#~ msgstr "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/> 指南和资源"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check-circle-o\" role=\"img\"/> Thanks for registering!"
-#~ msgstr "<i class=\"fa fa-check-circle-o\" role=\"img\"/> 感谢登记！"

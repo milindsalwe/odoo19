@@ -175,10 +175,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:payment_flutterwave.payment_provider_form
 msgid "Webhook Secret"
 msgstr "Mã bí mật Webhook"
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (status %s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "Đã xảy ra lỗi trong quá trình xử lý khoản thanh toán của bạn (trạng thái "
-#~ "%s). Vui lòng thử lại."

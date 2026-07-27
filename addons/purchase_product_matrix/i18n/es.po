@@ -116,6 +116,3 @@ msgid ""
 msgstr ""
 "No puede cambiar la cantidad de un producto presente en varias líneas de "
 "compra."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Valores de atributos del producto que no crean variantes"

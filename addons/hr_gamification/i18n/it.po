@@ -286,10 +286,3 @@ msgstr "Impossibile inviare un riconoscimento a se stessi."
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr "il"
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "Non ci sono badge per questo dipendente.<br/>\n"
-#~ "                                È ora di creare il primo."

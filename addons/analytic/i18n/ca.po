@@ -62,11 +62,11 @@ msgstr "<span class=\"o_stat_text\">El marge brut</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
-"Cal que existeixi un pla 'Projecte' i el seu id ha de ser "
-"`analytic.project_plan` a les variables del sistema"
+"Cal que existeixi un pla 'Projecte' i el seu id ha de ser `analytic."
+"project_plan` a les variables del sistema"
 
 #. module: analytic
 #. odoo-javascript
@@ -574,7 +574,8 @@ msgstr "ID"
 #. module: analytic
 #: model:ir.model.fields,help:analytic.field_account_analytic_account__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr "Si està marcat, hi ha nous missatges que requereixen la vostra atenció."
+msgstr ""
+"Si està marcat, hi ha nous missatges que requereixen la vostra atenció."
 
 #. module: analytic
 #: model:ir.model.fields,help:analytic.field_account_analytic_account__message_has_error

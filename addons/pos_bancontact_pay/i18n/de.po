@@ -43,7 +43,8 @@ msgstr "Eine Zahlung für den Auftrag bzw. die Bestellung %s ist abgelaufen."
 #. odoo-javascript
 #: code:addons/pos_bancontact_pay/static/src/app/pos_store.js:0
 msgid "A payment for order %s has failed."
-msgstr "Eine Zahlung für den Auftrag bzw. die Bestellung %s ist fehlgeschlagen."
+msgstr ""
+"Eine Zahlung für den Auftrag bzw. die Bestellung %s ist fehlgeschlagen."
 
 #. module: pos_bancontact_pay
 #. odoo-javascript

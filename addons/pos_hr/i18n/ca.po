@@ -406,6 +406,3 @@ msgid ""
 msgstr ""
 "No es pot suprimir un empleat que pugui ser utilitzat en una sessió activa "
 "de PoS, tancar primer les session(s): \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Caixa registradora tancada"

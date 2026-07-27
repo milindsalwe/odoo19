@@ -307,12 +307,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "您选择了以下演示付款状态： %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "手动获取金额"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "应永久禁用演示提供商。"
-
-#~ msgid "Test Mode"
-#~ msgstr "测试模式"

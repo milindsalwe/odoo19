@@ -184,7 +184,8 @@ msgstr "Última atualização em"
 #. module: data_recycle
 #: model:ir.model.fields,help:data_recycle.field_data_recycle_model__notify_user_ids
 msgid "List of users to notify when there are new records to recycle"
-msgstr "Lista de usuários a notificar quando houver novos registros para limpar"
+msgstr ""
+"Lista de usuários a notificar quando houver novos registros para limpar"
 
 #. module: data_recycle
 #: model:ir.model.fields.selection,name:data_recycle.selection__data_recycle_model__recycle_mode__manual
@@ -391,12 +392,3 @@ msgstr "aqui"
 #: model_terms:ir.ui.view,arch_db:data_recycle.notification
 msgid "records to clean with the '"
 msgstr "registros para limpar com \""
-
-#~ msgid "Discard"
-#~ msgstr "Descartar"
-
-#~ msgid "Discarded"
-#~ msgstr "Descartado"
-
-#~ msgid "Unselect"
-#~ msgstr "Desmarcar"

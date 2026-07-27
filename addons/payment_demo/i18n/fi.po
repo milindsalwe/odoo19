@@ -306,12 +306,3 @@ msgstr "XXXX XXXX XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Olet valinnut seuraavan demomaksutilanteen: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Kaappaa määrä manuaalisesti"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Demo-tarjoajia ei pitäisi koskaan ottaa käyttöön."
-
-#~ msgid "Test Mode"
-#~ msgstr "Testitila"

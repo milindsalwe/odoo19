@@ -369,7 +369,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "There is a syntax error in the barcode pattern %(pattern)s: empty braces."
-msgstr "%(pattern)s shtrix-kod naqshida sintaksis xatosi mavjud: bo‘sh qavslar."
+msgstr ""
+"%(pattern)s shtrix-kod naqshida sintaksis xatosi mavjud: bo‘sh qavslar."
 
 #. module: barcodes
 #: model:ir.model.fields,help:barcodes.field_barcode_rule__encoding

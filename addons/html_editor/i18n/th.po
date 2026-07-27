@@ -2731,37 +2731,3 @@ msgstr "การจัดการข้อความของ websocket"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "ไม่พบรูปภาพ"
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "ลองค้นหาด้วยคำอื่นๆ"
-
-#~ msgid "Insert your signature"
-#~ msgstr "แทรกลายเซ็นของคุณ"
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "URL ที่ระบุไม่ถูกต้อง"
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "'แท็ก Alt' ระบุข้อความสำรองสำหรับรูปภาพ หากไม่สามารถแสดงรูปภาพได้ (การเชื่อมต่อช้า "
-#~ "รูปภาพหายไป โปรแกรมอ่านหน้าจอ ...)"
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr "'แท็กชื่อ' จะแสดงเป็นคำแนะนำเครื่องมือเมื่อคุณวางเมาส์เหนือรูปภาพ"
-
-#~ msgid "Description"
-#~ msgstr "คำอธิบาย"
-
-#~ msgid "Edit media description"
-#~ msgstr "แก้ไขคำอธิบายสื่อ"
-
-#~ msgid "Tooltip"
-#~ msgstr "ทูลทิป"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "แปลงรูปภาพ (คลิกสองครั้งเพื่อรีเซ็ตการแปลง)"

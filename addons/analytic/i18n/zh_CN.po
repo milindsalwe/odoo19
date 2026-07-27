@@ -53,9 +53,10 @@ msgstr "<span class=\"o_stat_text\">毛利率</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
-msgstr "\"项目\" 计划必须存在，其 id 必须在系统变量中设置为 \"analytic.project_plan\""
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
+msgstr ""
+"\"项目\" 计划必须存在，其 id 必须在系统变量中设置为 \"analytic.project_plan\""
 
 #. module: analytic
 #. odoo-javascript

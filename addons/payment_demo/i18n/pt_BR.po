@@ -304,22 +304,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Você selecionou o seguinte status de pagamento de demonstração: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Capturar valor manualmente"
-
-#~ msgid ""
-#~ "Capture the amount from Odoo, when the delivery is completed. Use this if "
-#~ "you want to charge your customers cards only when you are sure you can "
-#~ "ship the goods to them."
-#~ msgstr ""
-#~ "Capture o valor pelo Odoo quando a entrega for concluída. Use isso se "
-#~ "você quiser cobrar os cartões dos clientes somente quando tiver certeza "
-#~ "de que pode enviar as mercadorias para eles."
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr ""
-#~ "Provedores de pagamento de demonstração nunca devem estar habilitados."
-
-#~ msgid "Test Mode"
-#~ msgstr "Modo de teste"

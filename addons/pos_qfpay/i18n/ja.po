@@ -147,8 +147,8 @@ msgid ""
 "Refunds can only be made on the same day before 23:00 HKT. Use the QFPay "
 "portal to perform this refund"
 msgstr ""
-"返金は同日中、HKT(香港時間)23:00 までにのみ可能です。返金を行うにはQFPay"
-"ポータルをご利用ください"
+"返金は同日中、HKT(香港時間)23:00 までにのみ可能です。返金を行うにはQFPayポー"
+"タルをご利用ください"
 
 #. module: pos_qfpay
 #. odoo-python

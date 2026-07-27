@@ -25,8 +25,7 @@ msgstr ""
 msgid ""
 "A user already exists with theses credentials on our server. Please check "
 "your information."
-msgstr ""
-"มีผู้ใช้ที่มีข้อมูลประจำตัวเหล่านี้อยู่แล้วบนเซิร์ฟเวอร์ของคุณ โปรดตรวจสอบข้อมูลของคุณ"
+msgstr "มีผู้ใช้ที่มีข้อมูลประจำตัวเหล่านี้อยู่แล้วบนเซิร์ฟเวอร์ของคุณ โปรดตรวจสอบข้อมูลของคุณ"
 
 #. module: account_edi_proxy_client
 #: model:ir.model,name:account_edi_proxy_client.model_account_edi_proxy_client_user

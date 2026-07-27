@@ -412,6 +412,3 @@ msgid ""
 msgstr ""
 "Nu puteți șterge un angajat care poate fi utilizat într-o sesiune PoS "
 "activă, închideți mai întâi sesiunea (le): \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Casă închisă"

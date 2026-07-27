@@ -441,30 +441,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "סוד לקוח"
-
-#~ msgid "Confirm"
-#~ msgstr "אשר"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "מחק מהמערכת"
-
-#~ msgid "Delete from both"
-#~ msgstr "מחק משניהם"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "עזוב אותם ללא שינוי"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "הסנכרון הבא"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "סנכרן את כל הארועים הקיימים"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "סנכרן את כל הארועים החדשים"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "ארועים של המשתמש"

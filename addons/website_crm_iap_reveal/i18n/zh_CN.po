@@ -28,7 +28,8 @@ msgstr ""
 msgid ""
 "1 credit is consumed per visitor matching the website traffic conditions and "
 "whose company can be identified.<br/>"
-msgstr "每个访问者使用 1 个信用额度，与网站流量条件相匹配，并且可以识别其。<br/>"
+msgstr ""
+"每个访问者使用 1 个信用额度，与网站流量条件相匹配，并且可以识别其。<br/>"
 
 #. module: website_crm_iap_reveal
 #: model_terms:ir.ui.view,arch_db:website_crm_iap_reveal.enrich_company
@@ -485,8 +486,8 @@ msgid ""
 "Used to order the rules with same URL and countries. Rules with a lower "
 "sequence number will be processed first."
 msgstr ""
-"用于使用相同的 URL 和（国家/地区）对规则进行订购。将首先处理序列号较低的规则"
-"。"
+"用于使用相同的 URL 和（国家/地区）对规则进行订购。将首先处理序列号较低的规"
+"则。"
 
 #. module: website_crm_iap_reveal
 #: model:ir.model.fields.selection,name:website_crm_iap_reveal.selection__crm_reveal_rule__priority__3

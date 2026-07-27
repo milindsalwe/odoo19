@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-19 01:22+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://translate.odoo.com/projects/odoo-"
@@ -31,14 +31,14 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 "\n"
 "Não é possível inserir “%(insert_name)s ”:\n"
-"O tipo de horário “%(name)s ” do código “%(code)s ” já existe para o país “%"
-"(country)s ”.\n"
+"O tipo de horário “%(name)s ” do código “%(code)s ” já existe para o país "
+"“%(country)s ”.\n"
 "                    "
 
 #. module: hr_work_entry
@@ -1082,11 +1082,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr "Acolhimento familiar"
@@ -1630,6 +1625,11 @@ msgstr "Licença marital"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3632,98 +3632,3 @@ msgstr "ex.: WORK100, LEAVE210, OUT, ..."
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "YSO"
-#~ msgstr "YSO"
-
-#~ msgid "Youth / Senior Time Off"
-#~ msgstr "Folga para jovens/idosos"
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Resgate de férias em serviço"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "Outras licenças remuneradas"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Horas extras: Feriados"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "Horas extras: Regular"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Horas extras: Sábado e Feriados"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Horas extras: Domingo e Feriados"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Férias não utilizadas na rescisão"
-
-#~ msgid "Birth Leave (Father / Co-parent)"
-#~ msgstr "Licença paternidade"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Férias breves (Nascimento)"
-
-#~ msgid "Child Adoption / Long-Term Foster Care"
-#~ msgstr "Adoção de Crianças / Acolhimento Familiar de Longo Prazo"
-
-#~ msgid "Child Ceremony (Communion / Secular Youth)"
-#~ msgstr "Cerimônia Infantil (Comunhão / Juventude Secular)"
-
-#~ msgid "Civic or Judicial Duty"
-#~ msgstr "Dever Cívico ou Judicial"
-
-#~ msgid "Death (One Day Leave)"
-#~ msgstr "Falecimento (Licença de um dia)"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "Horas em dobro"
-
-#~ msgid "Overtime Hours (Paid at 150%)"
-#~ msgstr "Horas extras (pagas a 150%)"
-
-#~ msgid "Prophylactic Time Off"
-#~ msgstr "Licença Preventiva"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Horas extras retroativas"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Horas de pagamento regulares retroativas"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Pequeno desemprego (férias breves)"
-
-#~ msgid "VY1"
-#~ msgstr "VY1"
-
-#~ msgid "VY2"
-#~ msgstr "VY2"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the first year following the vacation year"
-#~ msgstr ""
-#~ "Férias que um trabalhador não pôde tirar devido a determinadas suspensões "
-#~ "e que são tiradas durante o primeiro ano seguinte ao ano das férias"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the second year following the vacation year"
-#~ msgstr ""
-#~ "Férias que um trabalhador não pôde tirar devido a certas suspensões e que "
-#~ "são tiradas durante o segundo ano seguinte ao ano das férias"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Tipo de registro de trabalho"
-
-#~ msgid "Configuration"
-#~ msgstr "Configuração"
-
-#~ msgid "Week Days Overtime"
-#~ msgstr "Dias da semana Horas extras"
-
-#~ msgid "Working Schedules"
-#~ msgstr "Horários de trabalho"

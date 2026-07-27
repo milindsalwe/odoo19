@@ -303,8 +303,8 @@ msgid ""
 "The public client key. To generate directly from Odoo or from Authorize.Net "
 "backend."
 msgstr ""
-"De openbare clientsleutel. Om rechtstreeks vanuit Odoo of vanuit "
-"Authorize.Net backend te genereren."
+"De openbare clientsleutel. Om rechtstreeks vanuit Odoo of vanuit Authorize."
+"Net backend te genereren."
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_provider__code
@@ -318,8 +318,8 @@ msgid ""
 "The transaction is not in a status to be refunded. (status: %(status)s, "
 "details: %(message)s)"
 msgstr ""
-"De transactie heeft niet de status om terugbetaald te worden. (status: %"
-"(status)s, details: %(message)s)"
+"De transactie heeft niet de status om terugbetaald te worden. (status: "
+"%(status)s, details: %(message)s)"
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_token__authorize_profile
@@ -356,11 +356,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Hoe betaald te worden met Authorize.Net"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr ""
-#~ "Deze actie kan niet worden uitgevoerd terwijl de provider is "
-#~ "uitgeschakeld."

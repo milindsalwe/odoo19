@@ -311,6 +311,3 @@ msgid ""
 msgstr ""
 "Negalite sukurti debeto faktūros, iš sąskaitos faktūros kuri jau turi "
 "susietą debeto faktūrą."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Debetinė sąskaita buvo sukurta iš: %s"

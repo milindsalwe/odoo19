@@ -28,7 +28,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 22:45+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Persian <https://translate.odoo.com/projects/odoo-master/"
@@ -57,8 +57,8 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"انتقالات %(transfer_list)s: باید یک سری ساخت/شماره سریال برای محصولات %"
-"(product_list)s ارائه کنید."
+"انتقالات %(transfer_list)s: باید یک سری ساخت/شماره سریال برای محصولات "
+"%(product_list)s ارائه کنید."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_product_product__serial_prefix_format
@@ -522,13 +522,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -563,7 +563,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1806,8 +1806,8 @@ msgstr "هیچ مسیر عمومی %s پیدا نمی شود."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1927,8 +1927,8 @@ msgstr "تغییر محصول فقط در حالت \"پیش نویس\" مجاز 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 
 #. module: stock
@@ -3494,12 +3494,6 @@ msgstr "دنبال کنندگان"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "پیروان (شرکاء)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "آیکون فونت عالی به عبارتی fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5319,6 +5313,12 @@ msgstr "مارچ"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -8035,11 +8035,11 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
-"قانون %(rule)s متعلق به %(rule_company)s است در حالی که مسیر متعلق به %"
-"(route_company)s است."
+"قانون %(rule)s متعلق به %(rule_company)s است در حالی که مسیر متعلق به "
+"%(route_company)s است."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
@@ -8378,11 +8378,11 @@ msgstr "شماره های سریال"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"شماره سریال (%(serial_number)s) از قبل در مکان(ها) وجود دارد: %"
-"(location_list)s. لطفا شماره سریال کدگذاری شده را تصحیح کنید."
+"شماره سریال (%(serial_number)s) از قبل در مکان(ها) وجود دارد: "
+"%(location_list)s. لطفا شماره سریال کدگذاری شده را تصحیح کنید."
 
 #. module: stock
 #. odoo-python
@@ -9237,8 +9237,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -10178,8 +10178,8 @@ msgstr "نوع فعالیت استثنایی برای رکورد."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 
 #. module: stock
@@ -10681,8 +10681,8 @@ msgstr "زمانی که محصول وارد می شود"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 
 #. module: stock
@@ -10696,8 +10696,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 
 #. module: stock
@@ -10948,8 +10948,8 @@ msgstr "شما نمی‌توانید مکان‌های %s را غیرفعال ک
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 
 #. module: stock
@@ -11471,188 +11471,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} سفارش تحویل (مرجع {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "انتخاب تاریخ خود"
-
-#~ msgid "Location Barcode"
-#~ msgstr "بارکد مکان"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "تاریخچه کمیت موجودی"
-
-#~ msgid "Andrwep"
-#~ msgstr "اندروپ"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "تاریخ_دمو"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "نمایش نام منشاء دمویی"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "نام_شریک_آزمایشی"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "نام نمایش محصول دمو"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "نام_نمایش_منبع_دمو"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "دمو_واحدی_اندازه‌گیری"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "نمایش نام دمو"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "تحویل مورد انتظار:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "اگر این چک‌باکس انتخاب شود، اودوو گزارش پذیرش را به‌طور خودکار نمایش خواهد "
-#~ "داد (اگر جابجایی‌هایی برای تخصیص وجود داشته باشد) هنگام تأیید."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "هیچ %s انتخاب نشده و یا یک سفارش تحویل انتخاب شده است"
-
-#~ msgid "Print Label"
-#~ msgstr "چاپ لیبل"
-
-#~ msgid "Reason"
-#~ msgstr "علت"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "نمایش گزارش پذیرش در زمان اعتبارسنجی"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "گزارش دریافت موجودی"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "استفاده از این گزارش برای %s انجام شده و انجام نشده به طور همزمان ممکن "
-#~ "نیست"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "استفاده از گزارش رسیدها"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                 همه محصولات قابل رزرو نیستند. برای رزرو "
-#~ "محصولات روی دکمه \"بررسی در دسترس بودن\" کلیک کنید."
-
-#~ msgid "Check Availability"
-#~ msgstr "بررسی موجود بودن"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "برای افزودن توضیح، کلیک کنید یا اینتر را فشار دهید"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با Easypost"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "محاسبه هزینه های حمل و نقل و ارسال توسط Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "هزینه های حمل و نقل را محاسبه کنید و با Starshipit ارسال کنید"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "محاسبه هزینه حمل و نقل و ارسال با bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "کانکتور DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "نام پیش‌فرض بازگشت"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "نام و آدرس نمایشی"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "درگاه ایزی پست"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "درگاه FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "تولید سریال/بچ‌ها"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "ایمپورت سریال‌ها/بچ‌ها"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "چیزی برای بررسی در دسترس بودن وجود ندارد."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "لطفا این سند را داخل بسته‌ی بازگشتی خود قرار دهید.<br/>\n"
-#~ "بسته شما باید به این آدرس ارسال شود:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "کانکتورSendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "کانکتورهای حمل و نقل"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "کانکتور Shiprocket"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "فیلد فنی مورد استفاده برای محاسبه اینکه آیا دکمه \"بررسی در دسترس بودن\" "
-#~ "باید نمایش داده شود یا خیر."
-
-#~ msgid "UPS Connector"
-#~ msgstr "درگاه UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "درگاه USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "پیام های وب سایت"
-
-#~ msgid "Website communication history"
-#~ msgstr "تاریخچه ارتباط با وبسایت"
-
-#~ msgid "bpost Connector"
-#~ msgstr "درگاه bpost"
-
-#~ msgid "Demo Product"
-#~ msgstr "دمو محصول"
-
-#~ msgid "Final Location"
-#~ msgstr "آخرین مکان"
-
-#~ msgid "On hand:"
-#~ msgstr "موجود:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "تعداد واقعی"

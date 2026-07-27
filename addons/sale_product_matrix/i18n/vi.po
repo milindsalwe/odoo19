@@ -118,24 +118,3 @@ msgid ""
 msgstr ""
 "Bạn không thể thay đổi số lượng của một sản phẩm hiển thị trong nhiều dòng "
 "bán hàng."
-
-#~ msgid "Add product mode"
-#~ msgstr "Thêm chế độ sản phẩm"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Cấu hình: chọn giá trị thuộc tính để thêm biến thể sản phẩm thích hợp vào "
-#~ "đơn hàng.\n"
-#~ "Lưới: thêm vài biến thể cùng lúc từ lưới giá trị thuộc tính"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Mục nhập lưới đơn hàng"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Cấu hình sản phẩm"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Lựa chọn biến thể bán hàng"

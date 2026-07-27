@@ -635,8 +635,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -646,8 +646,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -670,26 +670,3 @@ msgstr "วัน"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "เช่น แพ็คเกจที่ปรึกษามาตรฐาน"
-
-#~ msgid "Online Payment"
-#~ msgstr "ชำระเงินออนไลน์"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "เปอร์เซ็นต์การชำระเงินล่วงหน้า"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr "ร้องขอการชำระเงินออนไลน์ให้กับลูกค้าเพื่อยืนยันคำสั่งโดยอัตโนมัติ"
-
-#~ msgid "Config Settings"
-#~ msgstr "ตั้งค่าการกำหนดค่า"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "สร้างข้อเสนอมาตรฐานด้วยค่าสินค้าเริ่มต้น"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr "สินค้าที่จำเป็นและหน่วยวัด ในรายการใบเสนอราคาขายที่รับผิดชอบหายไป"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "สมุดรายวันการออกใบแจ้งหนี้"

@@ -418,6 +418,3 @@ msgid ""
 msgstr ""
 "Mitarbeiter, die in aktiven Kassensitzungen verwendet werden, können nicht "
 "gelöscht werden. Schließen Sie erst die Sitzung(en): \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Geschlossene Kasse"

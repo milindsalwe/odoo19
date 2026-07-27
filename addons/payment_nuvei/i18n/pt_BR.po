@@ -237,10 +237,3 @@ msgstr ""
 #: model:payment.method,name:payment_nuvei.payment_method_webpay
 msgid "WebPay"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%(reason)s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "Ocorreu um erro durante o processamento de seu pagamento (%(reason)s). "
-#~ "Tente novamente."

@@ -323,7 +323,8 @@ msgstr ""
 msgid ""
 "Please enter the number of the first pre-printed check that you are about to "
 "print on."
-msgstr "Syötä ensimmäisen esitulostetun shekin numero, johon olet tulostamassa."
+msgstr ""
+"Syötä ensimmäisen esitulostetun shekin numero, johon olet tulostamassa."
 
 #. module: account_check_printing
 #: model_terms:ir.ui.view,arch_db:account_check_printing.print_pre_numbered_checks_view
@@ -405,8 +406,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0
 msgid ""
-"The check number you entered (%(num)s) exceeds the maximum allowed value of %"
-"(max)d. Please enter a smaller number."
+"The check number you entered (%(num)s) exceeds the maximum allowed value of "
+"%(max)d. Please enter a smaller number."
 msgstr ""
 "Syöttämäsi shekkinumero (%(num)s) ylittää suurimman sallitun arvon %(max)d. "
 "Syötä pienempi numero."

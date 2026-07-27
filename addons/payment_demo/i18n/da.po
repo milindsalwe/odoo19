@@ -331,9 +331,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #, fuzzy
 msgid "You selected the following demo payment status: %s"
 msgstr "Du har valgt følgende demobetalingsstatus: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Indfang mængde manuelt"
-
-#~ msgid "Test Mode"
-#~ msgstr "Test tilstand"

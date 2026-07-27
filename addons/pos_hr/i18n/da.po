@@ -411,6 +411,3 @@ msgid ""
 msgstr ""
 "Det er ikke muligt at slette en medarbejder, som kan bruges i en aktiv "
 "kassesession, luk første sessionen/sessionerne: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Lukket kasse"

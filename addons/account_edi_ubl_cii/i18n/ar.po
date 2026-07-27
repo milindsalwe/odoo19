@@ -109,8 +109,8 @@ msgstr "Andorra VAT"
 #. odoo-python
 #: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
 msgid ""
-"At least one of the following fields %(field_list)s is required on %"
-"(record)s."
+"At least one of the following fields %(field_list)s is required on "
+"%(record)s."
 msgstr ""
 "حقل واحد على الأقل من الحقول التالية %(field_list)s مطلوب في %(record)s."
 
@@ -281,8 +281,8 @@ msgid ""
 "Could not retrieve partner with details: Name: %(name)s, Vat: %(vat)s, "
 "Phone: %(phone)s, Email: %(email)s"
 msgstr ""
-"تعذر استرداد الشريك مع التفاصيل: الاسم:%(name)s، ضريبة القيمة المضافة: %"
-"(vat)s، رقم الهاتف: %(phone)s، عنوان البريد الإلكتروني: %(email)s"
+"تعذر استرداد الشريك مع التفاصيل: الاسم:%(name)s، ضريبة القيمة المضافة: "
+"%(vat)s، رقم الهاتف: %(phone)s، عنوان البريد الإلكتروني: %(email)s"
 
 #. module: account_edi_ubl_cii
 #. odoo-python
@@ -1116,8 +1116,8 @@ msgid ""
 "Tax with matching exigibility could not be retrieved: '%(exigibility)s' for "
 "line '%(line)s'."
 msgstr ""
-"تعذر استرداد الضريبة ذات الاستحقاق المطابق: '%(exigibility)s' للسطر '%"
-"(line)s'."
+"تعذر استرداد الضريبة ذات الاستحقاق المطابق: '%(exigibility)s' للسطر "
+"'%(line)s'."
 
 #. module: account_edi_ubl_cii
 #. odoo-python
@@ -2163,75 +2163,3 @@ msgstr "fx"
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
 msgid "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
 msgstr "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
-
-#~ msgid "Unspported file type via %s"
-#~ msgstr "Unspported file type via %s"
-
-#~ msgid ""
-#~ "%s should have a KVK or OIN number set in Company ID field or as Peppol e-"
-#~ "address (EAS code 0106 or 0190)."
-#~ msgstr ""
-#~ "%s should have a KVK or OIN number set in Company ID field or as Peppol e-"
-#~ "address (EAS code 0106 or 0190)."
-
-#~ msgid "%s should have a valid KBO/BCE number in the Company ID field"
-#~ msgstr "%s should have a valid KBO/BCE number in the Company ID field"
-
-#~ msgid "Available Peppol Eas"
-#~ msgstr "Available Peppol Eas"
-
-#~ msgid ""
-#~ "Code used to identify the Endpoint for BIS Billing 3.0 and its "
-#~ "derivatives.\n"
-#~ "             List available at https://docs.peppol.eu/poacc/billing/3.0/"
-#~ "codelist/eas/"
-#~ msgstr ""
-#~ "Code used to identify the Endpoint for BIS Billing 3.0 and its "
-#~ "derivatives.\n"
-#~ "             List available at https://docs.peppol.eu/poacc/billing/3.0/"
-#~ "codelist/eas/"
-
-#~ msgid "Export XML"
-#~ msgstr "Export XML"
-
-#~ msgid "Is Peppol Edi Format"
-#~ msgstr "Is Peppol Edi Format"
-
-#~ msgid "Peppol Endpoint"
-#~ msgstr "Peppol Endpoint"
-
-#~ msgid "Peppol ID"
-#~ msgstr "Peppol ID"
-
-#~ msgid ""
-#~ "The Peppol endpoint (%s) is not valid. It should contain only letters and "
-#~ "digit."
-#~ msgstr ""
-#~ "The Peppol endpoint (%s) is not valid. It should contain only letters and "
-#~ "digit."
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. It should contain exactly 10 digits "
-#~ "(Company Registry number).The expected format is: 1234567890"
-#~ msgstr ""
-#~ "The Peppol endpoint is not valid. It should contain exactly 10 digits "
-#~ "(Company Registry number).The expected format is: 1234567890"
-
-#~ msgid "The Peppol endpoint is not valid. The expected format is: 0239843188"
-#~ msgstr ""
-#~ "The Peppol endpoint is not valid. The expected format is: 0239843188"
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. The expected format is: 73282932000074"
-#~ msgstr ""
-#~ "The Peppol endpoint is not valid. The expected format is: 73282932000074"
-
-#~ msgid ""
-#~ "Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
-#~ "known as 'Endpoint ID'."
-#~ msgstr ""
-#~ "المعرف الفريد المستخدم بواسطة BIS Billing 3.0 ومشتقاتها، والتي تُعرف أيضاً "
-#~ "بـ 'Endpoint ID'."
-
-#~ msgid "EN 16931"
-#~ msgstr "EN 16931"

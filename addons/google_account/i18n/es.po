@@ -42,7 +42,8 @@ msgstr "ID"
 #. odoo-python
 #: code:addons/google_account/models/google_service.py:0
 msgid "Method not supported [%s] not in [GET, POST, PUT, PATCH or DELETE]!"
-msgstr "¡Método no compatible [%s] no está en [GET, POST, PUT, PATCH o DELETE]!"
+msgstr ""
+"¡Método no compatible [%s] no está en [GET, POST, PUT, PATCH o DELETE]!"
 
 #. module: google_account
 #. odoo-python

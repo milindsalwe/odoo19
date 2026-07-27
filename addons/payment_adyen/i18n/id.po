@@ -622,10 +622,3 @@ msgstr ""
 #: model:payment.method,name:payment_adyen.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr "Terjadi error pada pemrosesan pembayaran Anda. Silakan coba lagi."
-
-#~ msgid "Received data with missing payment state."
-#~ msgstr "Menerima data dengan status pembayaran yang hilang."

@@ -637,8 +637,8 @@ msgid ""
 "UTM Mediums track the mean that was used to attract traffic (e.g. "
 "\"Website\", \"X\", ...)."
 msgstr ""
-"Medium UTM śledzą medium, które zostało użyte do przyciągnięcia ruchu (np. „"
-"Witryna internetowa”, „X”, ...)."
+"Medium UTM śledzą medium, które zostało użyte do przyciągnięcia ruchu (np. "
+"„Witryna internetowa”, „X”, ...)."
 
 #. module: utm
 #: model:ir.model,name:utm.model_utm_mixin

@@ -712,12 +712,12 @@ msgstr "Порядок замовлення"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "За останні x днів; кількість products, отриманих вчасно, поділена на "
-"кількість замовлених products.x є системним параметром "
-"purchase_stock.on_time_delivery_days або 365 за замовчуванням"
+"кількість замовлених products.x є системним параметром purchase_stock."
+"on_time_delivery_days або 365 за замовчуванням"
 
 #. module: purchase_stock
 #: model:ir.model.fields,field_description:purchase_stock.field_product_product__purchase_order_line_ids
@@ -1310,12 +1310,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>Інкотерм:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "Місцезнаходження Incoterm"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "Оцінка складу"

@@ -353,18 +353,18 @@ msgid ""
 "\"Event Booth\"."
 msgstr ""
 "\"Service_tracking\" för produktmallen %(product_template_name)s kan inte "
-"ändras eftersom en av dess varianter är tilldelad kategorin Event Booth %"
-"(event_booth_category_name)s. Service_tracking måste förbli \"Event Booth\"."
+"ändras eftersom en av dess varianter är tilldelad kategorin Event Booth "
+"%(event_booth_category_name)s. Service_tracking måste förbli \"Event Booth\"."
 
 #. module: event_booth_sale
 #. odoo-python
 #: code:addons/event_booth_sale/models/sale_order_line.py:0
 msgid ""
-"The following booths are unavailable, please remove them to continue : %"
-"(booth_names)s"
+"The following booths are unavailable, please remove them to continue : "
+"%(booth_names)s"
 msgstr ""
-"Följande monter är inte tillgängliga, vänligen ta bort dem för att fortsätta "
-": %(booth_names)s"
+"Följande monter är inte tillgängliga, vänligen ta bort dem för att "
+"fortsätta : %(booth_names)s"
 
 #. module: event_booth_sale
 #. odoo-python
@@ -398,8 +398,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/event_booth_sale/models/event_booth.py:0
 msgid ""
-"You can't delete the following booths as they are linked to sales orders: %"
-"(booths)s"
+"You can't delete the following booths as they are linked to sales orders: "
+"%(booths)s"
 msgstr ""
 "Du kan inte ta bort följande monter eftersom de är kopplade till "
 "försäljningsorder: %(booths)s"

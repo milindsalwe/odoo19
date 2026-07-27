@@ -274,11 +274,3 @@ msgstr ""
 #: model:payment.method,name:payment_buckaroo.payment_method_in3
 msgid "in3"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during processing of your payment (code %s). Please try "
-#~ "again."
-#~ msgstr ""
-#~ "To‘lovingizni qayta ishlash jarayonida xatolik yuz berdi (kod %s). "
-#~ "Iltimos, qaytadan urinib ko‘ring."

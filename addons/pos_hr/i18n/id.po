@@ -413,6 +413,3 @@ msgid ""
 msgstr ""
 "Anda tidak dapat menghapus karyawan yang mungkin dapat digunakan di sesi POS "
 "yang aktif, harap tutup sesi tersebut terlebih dahulu: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Tutup Kasir"

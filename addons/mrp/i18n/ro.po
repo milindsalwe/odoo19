@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-22 00:21+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Romanian <https://translate.odoo.com/projects/odoo-master/mrp/"
@@ -63,8 +63,9 @@ msgstr " <br/><br/> Componentele vor fi preluate din <b>%s</b>."
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 " <br/><br/> Produsele fabricate vor fi mutate către <b>%(destination)s</b>, "
 "<br/> conform destinației specificate din <b>%(operation)s</b>."
@@ -282,38 +283,45 @@ msgid ":  hours"
 msgstr ":  ore"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2651,14 +2659,6 @@ msgid "Followers (Partners)"
 msgstr "Urmăritori (Parteneri)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Pictogramă minunată pentru font, de ex. fa-sarcini"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3737,6 +3737,14 @@ msgstr "Program Producție Master"
 #: model_terms:ir.ui.view,arch_db:mrp.view_mrp_production_filter
 msgid "Material Availability"
 msgstr "Disponibilitatea materialului"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -6017,8 +6025,8 @@ msgid ""
 "The serial number %(number)s used for byproduct %(product_name)s has already "
 "been produced"
 msgstr ""
-"Numărul de serie%(number)s utilizat pentru produsul secundar %"
-"(product_name)s a fost deja produs"
+"Numărul de serie%(number)s utilizat pentru produsul secundar "
+"%(product_name)s a fost deja produs"
 
 #. module: mrp
 #. odoo-python
@@ -7291,8 +7299,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
 "Trebuie să furnizați numărul de lot/serie pentru produse și să le "
 "'consumați': %(missing_products)s"
@@ -7427,158 +7435,3 @@ msgstr "durată reală"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "divizat"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "Raport de alocare pentru ordinele de fabricație"
-
-#~ msgid "Create backorder"
-#~ msgstr "Creați restanță"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "Raport de primire MRP"
-
-#~ msgid "No Backorder"
-#~ msgstr "Fără restanță"
-
-#~ msgid "Produce All"
-#~ msgstr "Produce tot"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "Setează cantitățile și validează"
-
-#~ msgid "Show Produce"
-#~ msgstr "Afișează producția"
-
-#~ msgid "Show Produce All"
-#~ msgstr "Afișează producția totală"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Raport de primire stoc"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "Câmp tehnic pentru a verifica dacă butonul „Produce tot” poate fi afișat"
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr ""
-#~ "Câmp tehnic pentru a verifica dacă butonul „Produce” poate fi afișat"
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "Folosește raportul de recepție cu comenzile de producție"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr ""
-#~ "Vezi și alocă cantități de producție către comenzi de client sau alte "
-#~ "comenzi de producție"
-
-#~ msgid "Check availability"
-#~ msgstr "Verifică disponibilitatea"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "Creați dependențe de nivel de operațiune care vor influența atât "
-#~ "planificarea și starea comenzilor de lucru la confirmarea CP. Dacă "
-#~ "această caracteristică este bifată, și nimic nu este specificat, Odoo va "
-#~ "presupune că toate operațiunile pot fi începute simultan."
-
-#~ msgid "MO Cancelled"
-#~ msgstr "CP Anulată"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "CP Confirmată"
-
-#~ msgid "MO Done"
-#~ msgstr "CP Finalizată"
-
-#~ msgid "MO Progress"
-#~ msgstr "CP în desfășurare"
-
-#~ msgid "MO To Close"
-#~ msgstr "CP de închis"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "Dependențe de operație"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "Setează ordinea în care comenzile de lucru trebuie procesate. Activează "
-#~ "funcția în fila Diverse a fiecărei liste de materiale"
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "Numărul de produse deja gestionate de această comandă de lucru"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "Timp rămas"
-
-#~ msgid "Total To Consume"
-#~ msgstr "Total de consumat"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "Dezmembrare: %s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "Folosește dependențe operațiuni"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mesaje Website"
-
-#~ msgid "Website communication history"
-#~ msgstr "Istoric comunicare website"
-
-#~ msgid "days"
-#~ msgstr "zile"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "Locație finală din aprovizionare"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Încărcați fișiere pe produsul dvs.\n"
-#~ "                    </p><p>\n"
-#~ "                        Utilizați această caracteristică pentru a stoca "
-#~ "orice fișier, cum ar fi desene sau specificații.\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "Număr atașamente"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "Fișiere atașate la produs."
-
-#~ msgid "Hidden"
-#~ msgstr "Ascuns"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "Lăsați ascuns dacă documentul este accesibil doar în formularul "
-#~ "produsului.\n"
-#~ "Selectați Lista de materiale pentru a vizualiza acest document ca "
-#~ "atașament la produs când produsul este într-o listă de materiale."
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP : Vizibil la"
-
-#~ msgid "Product Attachments"
-#~ msgstr "Atașamente produs"
-
-#~ msgid "Product Document"
-#~ msgstr "Document produs"

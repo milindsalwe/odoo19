@@ -204,8 +204,7 @@ msgstr ""
 #. module: pos_self_order_event
 #. odoo-javascript
 #: code:addons/pos_self_order_event/static/src/app/pages/cart_page/cart_page.js:0
-msgid ""
-"You cannot change quantity for a line linked with an event registration"
+msgid "You cannot change quantity for a line linked with an event registration"
 msgstr ""
 
 #. module: pos_self_order_event

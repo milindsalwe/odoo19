@@ -273,15 +273,3 @@ msgstr ""
 #: code:addons/portal_rating/static/src/xml/portal_tools.xml:0
 msgid "reviews"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Average"
-#~ msgstr "O‘rtacha"
-
-#, fuzzy
-#~ msgid "Details"
-#~ msgstr "Tafsilotlar"
-
-#, fuzzy
-#~ msgid "Remove Selection"
-#~ msgstr "Tanlovni bekor qilish"

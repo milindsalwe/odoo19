@@ -493,20 +493,3 @@ msgstr ""
 #: model:payment.method,name:payment_stripe.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#~ msgid "Connect Stripe"
-#~ msgstr "Hubungkan Stripe"
-
-#~ msgid ""
-#~ "You cannot set the provider state to Enabled until your onboarding to "
-#~ "Stripe is completed."
-#~ msgstr ""
-#~ "Anda tidak dapat menetapkan status penyedia menjadi Diaktifkan sampai "
-#~ "onboarding Anda dengan Stripe selesai."
-
-#~ msgid ""
-#~ "You cannot set the provider to Test Mode while it is linked with your "
-#~ "Stripe account."
-#~ msgstr ""
-#~ "Anda tidak dapat menetapkan penyedia menjadi Mode Test selagi masih "
-#~ "terhubung ke akun Stripe Anda."

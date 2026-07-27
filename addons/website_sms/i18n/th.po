@@ -48,8 +48,7 @@ msgstr "ส่ง SMS"
 msgid ""
 "There are no contact and/or no phone or mobile numbers linked to this "
 "visitor."
-msgstr ""
-"ไม่มีการติดต่อและ/หรือไม่มีหมายเลขโทรศัพท์หรือโทรศัพท์มือถือที่เชื่อมโยงกับผู้เยี่ยมชมรายนี้"
+msgstr "ไม่มีการติดต่อและ/หรือไม่มีหมายเลขโทรศัพท์หรือโทรศัพท์มือถือที่เชื่อมโยงกับผู้เยี่ยมชมรายนี้"
 
 #. module: website_sms
 #: model:ir.model,name:website_sms.model_website_visitor

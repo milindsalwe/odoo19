@@ -1661,27 +1661,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Luba Arve Poolitamine"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Luba Arve poolitamine kassas."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Pos Iface Arvepoolitus"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Poolita kogusumma või read"
-
-#~ msgid "Options"
-#~ msgstr "Valikud"
-
-#~ msgid "Message"
-#~ msgstr "Sõnum"
-
-#~ msgid "Note"
-#~ msgstr "Märkus"
-
-#~ msgid "Split"
-#~ msgstr "Poolita"

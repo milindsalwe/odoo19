@@ -36,8 +36,8 @@ msgid ""
 "'%s' is not a valid period. Supported formats are \"21/12/2022\", "
 "\"Q1/2022\", \"12/2022\", and \"2022\"."
 msgstr ""
-"'%s' nie jest poprawnym okresem. Wspierane formaty to \"21/12/2022\", \"Q1/"
-"2022\", \"12/2022\", and \"2022\"."
+"'%s' nie jest poprawnym okresem. Wspierane formaty to \"21/12/2022\", "
+"\"Q1/2022\", \"12/2022\", and \"2022\"."
 
 #. module: spreadsheet_account
 #: model:ir.model,name:spreadsheet_account.model_account_account
@@ -144,7 +144,8 @@ msgstr "Uzyskanie całkowitego salda dla określonego konta (kont) i okresu."
 #. odoo-javascript
 #: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
 msgid "Get the total credit for the specified account(s) and period."
-msgstr "Pobierz całkowity kredyt dla określonego rachunku (rachunków) i okresu."
+msgstr ""
+"Pobierz całkowity kredyt dla określonego rachunku (rachunków) i okresu."
 
 #. module: spreadsheet_account
 #. odoo-javascript

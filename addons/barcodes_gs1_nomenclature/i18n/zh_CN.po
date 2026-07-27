@@ -26,7 +26,8 @@ msgstr ""
 msgid ""
 "A GS1 barcode nomenclature pattern was matched. However, the barcode failed "
 "to be converted to a valid date: '%(error_message)s'"
-msgstr "已匹配 GS1 条形码命名模式。但条形码未能转换为有效日期：'%(error_message)s"
+msgstr ""
+"已匹配 GS1 条形码命名模式。但条形码未能转换为有效日期：'%(error_message)s"
 
 #. module: barcodes_gs1_nomenclature
 #: model:ir.model.fields.selection,name:barcodes_gs1_nomenclature.selection__barcode_rule__gs1_content_type__alpha
@@ -38,7 +39,8 @@ msgstr "字母数字名称"
 msgid ""
 "Alternative regex delimiter for the FNC1. The separator must not match the "
 "begin/end of any related rules pattern."
-msgstr "FNC1的替代性正则表达式分隔符。分隔符不能与任何相关规则模式的开始/结束匹配。"
+msgstr ""
+"FNC1的替代性正则表达式分隔符。分隔符不能与任何相关规则模式的开始/结束匹配。"
 
 #. module: barcodes_gs1_nomenclature
 #: model:ir.model.fields,field_description:barcodes_gs1_nomenclature.field_barcode_rule__associated_uom_id

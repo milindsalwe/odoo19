@@ -216,4 +216,5 @@ msgstr ""
 #. odoo-python
 #: code:addons/sale_crm/wizard/crm_opportunity_to_quotation.py:0
 msgid "You can only apply this action from a lead."
-msgstr "Μπορείτε να εφαρμόσετε αυτή την ενέργεια μόνο από έναν δυνητικό πελάτη."
+msgstr ""
+"Μπορείτε να εφαρμόσετε αυτή την ενέργεια μόνο από έναν δυνητικό πελάτη."

@@ -391,15 +391,15 @@ msgid ""
 "Something went wrong with Check Layout, please select another layout in "
 "Invoicing/Accounting Settings and try again."
 msgstr ""
-"チェックレイアウトにて何か問題が起きました、請求書発行/会計設定で別の"
-"レイアウトを選択して、もう一度お試しください。"
+"チェックレイアウトにて何か問題が起きました、請求書発行/会計設定で別のレイアウ"
+"トを選択して、もう一度お試しください。"
 
 #. module: account_check_printing
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0
 msgid ""
-"The check number you entered (%(num)s) exceeds the maximum allowed value of %"
-"(max)d. Please enter a smaller number."
+"The check number you entered (%(num)s) exceeds the maximum allowed value of "
+"%(max)d. Please enter a smaller number."
 msgstr ""
 "入力されたチェック番号（%(num)s ）が最大許容値（%(max)d ）を超えています。 よ"
 "り小さい番号を入力してください。"
@@ -478,8 +478,8 @@ msgid ""
 "You have to choose a check layout. For this, go in Invoicing/Accounting "
 "Settings, search for 'Checks layout' and set one."
 msgstr ""
-"あなたが小切手のレイアウトを選択する必要があります。このため、'小切手の"
-"レイアウト'とセット1を検索し、請求書発行/会計セッティングに行きます。"
+"あなたが小切手のレイアウトを選択する必要があります。このため、'小切手のレイア"
+"ウト'とセット1を検索し、請求書発行/会計セッティングに行きます。"
 
 #. module: account_check_printing
 #. odoo-python

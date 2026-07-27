@@ -321,7 +321,8 @@ msgstr "Applicazioni open source"
 #. module: website_event_track_quiz
 #: model:event.quiz.answer,comment:website_event_track_quiz.event_7_track_1_question_0_2
 msgid "OpenWood is not an Open Source congres about Apps."
-msgstr "OpenWood non è una conferenza che riguarda le applicazioni open source."
+msgstr ""
+"OpenWood non è una conferenza che riguarda le applicazioni open source."
 
 #. module: website_event_track_quiz
 #. odoo-javascript

@@ -41,8 +41,8 @@ msgid ""
 "Check this box to ensure every address created in that country has a 'City' "
 "chosen in the list of the country's cities."
 msgstr ""
-"Установите этот флажок, чтобы каждый адрес, созданный в этой стране, имел «"
-"Город», выбранный в списке городов страны."
+"Установите этот флажок, чтобы каждый адрес, созданный в этой стране, имел "
+"«Город», выбранный в списке городов страны."
 
 #. module: base_address_extended
 #: model:ir.actions.act_window,name:base_address_extended.action_res_city_tree

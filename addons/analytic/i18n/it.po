@@ -51,8 +51,8 @@ msgstr "<span class=\"o_stat_text\">Margine lordo</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
 "Un piano di 'Progetto' deve esistere e l'ID deve essere impostato su "
 "`analytic.project_plan` nella variabili di sistema"
@@ -832,8 +832,8 @@ msgstr ""
 "agli ordini di vendita\n"
 "                (fatturazione a prezzo fisso), ai fogli ore (in base al "
 "lavoro effettuato)\n"
-"                oppure alle spese (es. rifatturazione delle spese di viaggio)"
-"."
+"                oppure alle spese (es. rifatturazione delle spese di "
+"viaggio)."
 
 #. module: analytic
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_plan__root_id

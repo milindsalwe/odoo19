@@ -643,14 +643,14 @@ msgstr "コンボ行を含むセクションをテンプレートとして保存
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
-"テンプレートは会社%(template_company)s に属していますが、会社 (%"
-"(product_company)s) のプロダクトを含んでおり、これらは%(template_company)s か"
-"らアクセスできません。\n"
+"テンプレートは会社%(template_company)s に属していますが、会社 "
+"(%(product_company)s) のプロダクトを含んでおり、これらは%(template_company)s "
+"からアクセスできません。\n"
 "テンプレートの会社を変更するか、他社のプロダクトを削除してください。"
 
 #. module: sale_management
@@ -658,14 +658,14 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
-"テンプレートは会社%(template_company)s に属していますが、他の会社 (%"
-"(product_company)s) のプロダクトを含んでおり、これらは%(template_company)s か"
-"らアクセスできません。\n"
+"テンプレートは会社%(template_company)s に属していますが、他の会社 "
+"(%(product_company)s) のプロダクトを含んでおり、これらは%(template_company)s "
+"からアクセスできません。\n"
 "テンプレートの会社を変更するか、他社のプロダクトを削除してください。"
 
 #. module: sale_management
@@ -689,29 +689,3 @@ msgstr "日"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "例：標準コンサルティング・パッケージ"
-
-#~ msgid "Online Payment"
-#~ msgstr "オンライン支払"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "前払パーセンテージ"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr "顧客にオンライン決済を依頼し、オーダを自動的に確定します。"
-
-#~ msgid "of"
-#~ msgstr ":"
-
-#~ msgid "Config Settings"
-#~ msgstr "構成設定"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "デフォルトプロダクトを設定しオファーを標準化します"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr "計上可能な販売見積明細に必要なプロダクトとUoMがありません。"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "請求仕訳帳"

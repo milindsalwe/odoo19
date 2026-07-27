@@ -173,39 +173,3 @@ msgstr ""
 #: model:ir.model.fields,field_description:website_payment.field_payment_provider__website_id
 msgid "Website"
 msgstr "Уебсайт"
-
-#~ msgid "Add"
-#~ msgstr "Добави"
-
-#~ msgid "Amount"
-#~ msgstr "Количество"
-
-#~ msgid "Country"
-#~ msgstr "Държава"
-
-#~ msgid "Dear"
-#~ msgstr "Уважаеми/а"
-
-#~ msgid "Donation"
-#~ msgstr "Дарение"
-
-#~ msgid "Donation Button"
-#~ msgstr "Бутон за дарение"
-
-#~ msgid "Email"
-#~ msgstr "Имейл"
-
-#~ msgid "Input"
-#~ msgstr "Въведете"
-
-#~ msgid "Name"
-#~ msgstr "Име"
-
-#~ msgid "None"
-#~ msgstr "Никакъв"
-
-#~ msgid "Payment Transaction"
-#~ msgstr "Платежна транзакция"
-
-#~ msgid "Step"
-#~ msgstr "Step"

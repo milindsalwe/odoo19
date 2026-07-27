@@ -152,8 +152,8 @@ msgid ""
 "Could not retrieve the transaction details. (error code: %(error_code)s; "
 "error_details: %(error_message)s)"
 msgstr ""
-"Impossibile recuperare i dettagli della transazione. (Codice errore: %"
-"(error_code)s; error_details: %(error_message)s)"
+"Impossibile recuperare i dettagli della transazione. (Codice errore: "
+"%(error_code)s; error_details: %(error_message)s)"
 
 #. module: payment_authorize
 #: model:payment.method,name:payment_authorize.payment_method_diners
@@ -272,8 +272,8 @@ msgstr ""
 msgid ""
 "Received data with status code \"%(status)s\" and error code \"%(error)s\"."
 msgstr ""
-"Dati ricevuti con codice di stato \"%(status)s\" e codice di errore \"%"
-"(error)s\"."
+"Dati ricevuti con codice di stato \"%(status)s\" e codice di errore "
+"\"%(error)s\"."
 
 #. module: payment_authorize
 #. odoo-python
@@ -318,8 +318,8 @@ msgid ""
 "The transaction is not in a status to be refunded. (status: %(status)s, "
 "details: %(message)s)"
 msgstr ""
-"Lo stato della transazione non permette di effettuare il rimborso. (Stato: %"
-"(status)s, dettagli: %(message)s)"
+"Lo stato della transazione non permette di effettuare il rimborso. (Stato: "
+"%(status)s, dettagli: %(message)s)"
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_token__authorize_profile
@@ -356,9 +356,3 @@ msgstr "AA"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Come essere pagati con Authorize.Net"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr "L'azione non può essere eseguita quando il fornitore è disattivato."

@@ -303,9 +303,3 @@ msgstr ""
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr ""
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Χειροκίνητη Καταγραφή Ποσού"
-
-#~ msgid "Test Mode"
-#~ msgstr "Λειτουργία Δοκιμής"

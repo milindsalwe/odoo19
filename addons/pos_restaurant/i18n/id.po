@@ -1666,33 +1666,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Izinkan Pisah Bon"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Aktifkan Pemisahan Bon pada POS."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Pisah bill POS Iface"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Pisahkan total dari baris pesanan"
-
-#~ msgid "Options"
-#~ msgstr "Opsi"
-
-#~ msgid "Sides"
-#~ msgstr "Sides"
-
-#~ msgid " and $1"
-#~ msgstr " dan $1"
-
-#~ msgid "Message"
-#~ msgstr "Pesan"
-
-#~ msgid "Note"
-#~ msgstr "Catatan"
-
-#~ msgid "Split"
-#~ msgstr "Pisahkan"

@@ -35,7 +35,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 19:47+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Turkish <https://translate.odoo.com/projects/odoo-master/mrp/"
@@ -77,8 +77,9 @@ msgstr " <br/><br/> Bileşenler %s'den alınacaktır. <b></b>."
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 " <br/><br/> Üretim ürünleri <b>%(operation)s</b> varış noktasından "
 "belirtildiği gibi <b>%(destination)s</b> , <br/> yönüne taşınacaktır."
@@ -298,38 +299,45 @@ msgid ":  hours"
 msgstr ":  saat"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2651,14 +2659,6 @@ msgid "Followers (Partners)"
 msgstr "Takipçiler (İş ortakları)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Yazı tipi harika simgesi ör. fa-görevler"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3721,6 +3721,14 @@ msgstr "Ana Üretim Planlama"
 #: model_terms:ir.ui.view,arch_db:mrp.view_mrp_production_filter
 msgid "Material Availability"
 msgstr "Malzeme Uygunluğu"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -7244,11 +7252,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
-"Ürünler için Lot/Seri Numarası sağlamanız ve bunları 'tüketmeniz' gerekir: %"
-"(missing_products)s"
+"Ürünler için Lot/Seri Numarası sağlamanız ve bunları 'tüketmeniz' gerekir: "
+"%(missing_products)s"
 
 #. module: mrp
 #: model:ir.actions.act_window,name:mrp.action_mrp_production_backorder
@@ -7379,159 +7387,3 @@ msgstr "gerçek süre"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "bölünmüş"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "Üretim Emirleri Tahsis Raporu"
-
-#~ msgid "Create backorder"
-#~ msgstr "Ön teslimat oluştur"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "MRP Alım Raporu"
-
-#~ msgid "No Backorder"
-#~ msgstr "Ön Teslimat Yok"
-
-#~ msgid "Produce All"
-#~ msgstr "Tümünü Üret"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "Miktarları Ayarla ve Doğrula"
-
-#~ msgid "Show Produce"
-#~ msgstr "Ürünleri Göster"
-
-#~ msgid "Show Produce All"
-#~ msgstr "Tümünü Üret'i Göster"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Stok Alım Raporu"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "Tümünü üret butonunun gösterilip gösterilemeyeceğini kontrol etmek için "
-#~ "teknik alan"
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr ""
-#~ "Üret düğmesinin gösterilip gösterilemeyeceğini kontrol etmek için teknik "
-#~ "alan"
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "Alım Raporunu Üretim Siparişleri ile Kullanın"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr ""
-#~ "Görüntüle ve üretim miktarlarını müşteri siparişlerine veya diğer üretim "
-#~ "emirlerine tahsis et."
-
-#~ msgid "Check availability"
-#~ msgstr "Uygunluk Kontrolü"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "MO onayı üzerine hem planlamayı hem de iş emirlerinin durumunu "
-#~ "etkileyecek operasyon düzeyinde bağımlılıklar oluşturun. Bu özellik "
-#~ "işaretlenirse ve hiçbir şey belirtilmezse, Odoo tüm operasyonların aynı "
-#~ "anda başlatılabileceğini varsayacaktır."
-
-#~ msgid "MO Cancelled"
-#~ msgstr "MO İptal Edildi"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "MO Onaylandı"
-
-#~ msgid "MO Done"
-#~ msgstr "MO Tamamlandı"
-
-#~ msgid "MO Progress"
-#~ msgstr "MO Süreci"
-
-#~ msgid "MO To Close"
-#~ msgstr "Kapatılacak MO"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "Operasyon Bağımlılıkları"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "İş emirlerinin işlenmesi gereken sırayı ayarlayın. Her BoM'un Çeşitli "
-#~ "sekmesindeki özelliği etkinleştirin"
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "Bu iş emri tarafından halihazırda ele alınan ürünlerin sayısı"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "Kalan Süre"
-
-#~ msgid "Total To Consume"
-#~ msgstr "Tüketilecek Toplam"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "Parçala: %s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "İşlem Bağımlılıklarını Kullanın"
-
-#~ msgid "Website Messages"
-#~ msgstr "Websitesi Mesajları"
-
-#~ msgid "Website communication history"
-#~ msgstr "Websitesi iletişim geçmişi"
-
-#~ msgid "days"
-#~ msgstr "gün"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "Tedarik sürecinden gelen Nihai Konum"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Ürününüze dosya yükleyin\n"
-#~ "                    </p><p>\n"
-#~ "                        Çizimler veya şartnameleler gibi dosyaları "
-#~ "saklamak için bu özelliği kullanın.\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "Ek Sayısı"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "Ürüne ekli dosyalar."
-
-#~ msgid "Hidden"
-#~ msgstr "Gizli"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "Belgeye yalnızca ürün formundan erişilebiliyorsa gizli bırakın.\n"
-#~ "Bu ürün bir ürün reçetesinde yer aldığında, bu belgeyi ürün eki olarak "
-#~ "görüntülemek için Ürün Reçetesini seçin."
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP : Şu adreste görülebilir"
-
-#~ msgid "Product Attachments"
-#~ msgstr "Ürün Ekleri"
-
-#~ msgid "Product Document"
-#~ msgstr "Ürün Dokümanı"

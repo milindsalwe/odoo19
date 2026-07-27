@@ -244,11 +244,3 @@ msgstr ""
 #: model:payment.method,name:payment_nuvei.payment_method_webpay
 msgid "WebPay"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%(reason)s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "Під час обробки вашого платежу сталася помилка (%(reason)s). Будь ласка, "
-#~ "спробуйте ще раз."

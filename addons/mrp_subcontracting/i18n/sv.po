@@ -616,9 +616,3 @@ msgstr "t.ex. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "stat"
-
-#~ msgid "Check Availability"
-#~ msgstr "Kontrollera tillgänglighet"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Har det spelats in?"

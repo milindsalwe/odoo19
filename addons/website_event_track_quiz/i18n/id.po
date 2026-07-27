@@ -544,7 +544,8 @@ msgstr "Peringkat user"
 #. module: website_event_track_quiz
 #: model:event.quiz.answer,comment:website_event_track_quiz.event_7_track_5_question_1_2
 msgid "Well, it could work but you will need a lot of tape!"
-msgstr "Ya, mungkin berfungsi tapi Anda akan membutuhkan banyak sekali selotip!"
+msgstr ""
+"Ya, mungkin berfungsi tapi Anda akan membutuhkan banyak sekali selotip!"
 
 #. module: website_event_track_quiz
 #: model:event.quiz,name:website_event_track_quiz.event_7_track_1_quiz

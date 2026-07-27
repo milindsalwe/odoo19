@@ -176,8 +176,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:payment_flutterwave.payment_provider_form
 msgid "Webhook Secret"
 msgstr "網絡鈎子秘密"
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (status %s). "
-#~ "Please try again."
-#~ msgstr "處理付款過程中，發生錯誤（狀態：%s）。請再試一次。"

@@ -63,7 +63,8 @@ msgstr "Bulutli saqlash yoqilmagan"
 #: code:addons/cloud_storage/controllers/attachment.py:0
 #, fuzzy
 msgid "Cloud storage configuration has been changed. Please refresh the page."
-msgstr "Bulutli saqlash sozlamalari o‘zgartirildi. Iltimos, sahifani yangilang."
+msgstr ""
+"Bulutli saqlash sozlamalari o‘zgartirildi. Iltimos, sahifani yangilang."
 
 #. module: cloud_storage
 #. odoo-javascript

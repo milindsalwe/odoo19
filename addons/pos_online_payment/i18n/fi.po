@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:42+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-21 14:53+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Finnish <https://translate.odoo.com/projects/odoo-master/"
@@ -114,8 +114,8 @@ msgid ""
 "Could not create an online payment method (company_id=%(company_id)d, "
 "pos_config_id=%(pos_config_id)d)"
 msgstr ""
-"Verkkomaksutapaa ei voitu luoda (company_id=%(company_id)d, pos_config_id=%"
-"(pos_config_id)d)"
+"Verkkomaksutapaa ei voitu luoda (company_id=%(company_id)d, "
+"pos_config_id=%(pos_config_id)d)"
 
 #. module: pos_online_payment
 #: model:ir.model.fields,field_description:pos_online_payment.field_account_payment__display_name
@@ -303,7 +303,7 @@ msgstr "Palvelinvirhe"
 
 #. module: pos_online_payment
 #: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
-msgid "Skip <i class=\"fa fa-long-arrow-right ms-1\"/>"
+msgid "Skip <i class=\"oi ms-1\" data-icon=\"east\"/>"
 msgstr ""
 
 #. module: pos_online_payment
@@ -568,16 +568,3 @@ msgstr "maksupalveluntarjojaja"
 #: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_method_view_form_inherit_pos_online_payment
 msgid "to allow online payments."
 msgstr "sallia verkkomaksut."
-
-#~ msgid "Point of Sale Session"
-#~ msgstr "Kassajärjestelmän istunto"
-
-#~ msgid "The partner of the POS online payment (id=%d) could not be found"
-#~ msgstr "Kassan verkkomaksun kumppania (id=%d) ei löydetty"
-
-#~ msgid ""
-#~ "Use this payment method for online payments (payments made on a web page "
-#~ "with online payment providers)"
-#~ msgstr ""
-#~ "Käytä tätä maksutapaa verkkomaksuihin (verkkomaksupalvelujen tarjoajien "
-#~ "verkkosivulla suoritettavat maksut)"

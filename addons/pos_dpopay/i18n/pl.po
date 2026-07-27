@@ -128,8 +128,8 @@ msgstr "Wprowadź wartość nagłówka Chain-ID (np. DPO-DTM-Testing)"
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_mid
 msgid "Enter the Merchant ID assigned by DPO Pay (e.g., 123456789012)."
 msgstr ""
-"Wprowadź identyfikator sprzedawcy przypisany przez DPO Pay (np. 123456789012)"
-"."
+"Wprowadź identyfikator sprzedawcy przypisany przez DPO Pay (np. "
+"123456789012)."
 
 #. module: pos_dpopay
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_tid

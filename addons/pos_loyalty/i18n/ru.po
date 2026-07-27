@@ -867,7 +867,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/pos_loyalty/models/loyalty_program.py:0
 msgid "You must set '%(mail_template)s' before setting '%(report)s'."
-msgstr "Вы должны установить '%(mail_template)s' перед установкой '%(report)s'."
+msgstr ""
+"Вы должны установить '%(mail_template)s' перед установкой '%(report)s'."
 
 #. module: pos_loyalty
 #. odoo-javascript
@@ -903,6 +904,3 @@ msgstr ""
 #: code:addons/pos_loyalty/receipt/pos_order_receipt.py:0
 msgid "used"
 msgstr ""
-
-#~ msgid "Reset Programs"
-#~ msgstr "Сброс программ"

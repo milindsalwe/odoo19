@@ -384,10 +384,3 @@ msgstr "Ogled mojih storitev"
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "View your IAP Services and recharge your credits"
 msgstr "Oglejte si svoje storitve IAP in napolnite svoje kredite"
-
-#~ msgid ""
-#~ "The request to the service timed out. Please contact the author of the "
-#~ "app. The URL it tried to contact was %s"
-#~ msgstr ""
-#~ "Zahteva za storitev je potekla. Obrnite se na avtorja aplikacije. URL, s "
-#~ "katerim se je poskušala povezati, je bil %s"

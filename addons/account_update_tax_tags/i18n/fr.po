@@ -37,7 +37,8 @@ msgstr "Créé le"
 #. module: account_update_tax_tags
 #: model:ir.model.fields,help:account_update_tax_tags.field_account_update_tax_tags_wizard__date_from
 msgid "Date from which journal items will be updated."
-msgstr "Date à partir de laquelle les écritures comptables seront mises à jour."
+msgstr ""
+"Date à partir de laquelle les écritures comptables seront mises à jour."
 
 #. module: account_update_tax_tags
 #: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__display_lock_date_warning

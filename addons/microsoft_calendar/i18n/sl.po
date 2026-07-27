@@ -442,30 +442,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Odjemalčeva tajna šifra"
-
-#~ msgid "Confirm"
-#~ msgstr "Potrdi"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Izbriši iz Odooja"
-
-#~ msgid "Delete from both"
-#~ msgstr "Izbriši iz obeh"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Pustite jih nedotaknjene"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Naslednja sinhronizacija"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Sinhroniziraj vse obstoječe dogodke"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Sinhroniziraj samo nove dogodke"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Obstoječi dogodki uporabnika"

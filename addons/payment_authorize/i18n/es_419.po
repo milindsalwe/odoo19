@@ -148,8 +148,8 @@ msgid ""
 "Could not retrieve the transaction details. (error code: %(error_code)s; "
 "error_details: %(error_message)s)"
 msgstr ""
-"No fue posible obtener los detalles de la transacción. (Código de error: %"
-"(error_code)s; detalles del error: %(error_message)s)"
+"No fue posible obtener los detalles de la transacción. (Código de error: "
+"%(error_code)s; detalles del error: %(error_message)s)"
 
 #. module: payment_authorize
 #: model:payment.method,name:payment_authorize.payment_method_diners
@@ -313,8 +313,8 @@ msgid ""
 "The transaction is not in a status to be refunded. (status: %(status)s, "
 "details: %(message)s)"
 msgstr ""
-"La transacción no está en un estado en el que se pueda reembolsar. (Estado: %"
-"(status)s, detalles: %(message)s)"
+"La transacción no está en un estado en el que se pueda reembolsar. (Estado: "
+"%(status)s, detalles: %(message)s)"
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_token__authorize_profile
@@ -351,10 +351,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr "Tu webhook de Authorize.Net se configuró con éxito."
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Cómo recibir pagos con Authorize.Net"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr ""
-#~ "Esta acción no se puede realizar si el proveedor está deshabilitado."

@@ -83,8 +83,8 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/pos_cashdro/static/src/cashdro_service.js:0
 msgid ""
-"Could not reach cash machine on the network, please check your IP and/or LNA"
-" settings."
+"Could not reach cash machine on the network, please check your IP and/or LNA "
+"settings."
 msgstr ""
 
 #. module: pos_cashdro

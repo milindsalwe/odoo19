@@ -1650,30 +1650,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "อนุญาตให้แยกบิล"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "เปิดใช้การแยกบิลในการขายหน้าร้าน"
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Pos Iface แยกบิล"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "แยกรายการทั้งหมดหรือรายการออเดอร์"
-
-#~ msgid "Options"
-#~ msgstr "ตัวเลือก"
-
-#~ msgid "Sides"
-#~ msgstr "ด้านข้าง"
-
-#~ msgid "Message"
-#~ msgstr "ข้อความ"
-
-#~ msgid "Note"
-#~ msgstr "โน้ต"
-
-#~ msgid "Split"
-#~ msgstr "แยก"

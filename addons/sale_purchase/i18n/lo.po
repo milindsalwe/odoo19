@@ -50,8 +50,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/sale_purchase/models/product_template.py:0
 msgid ""
-"Each time you sell this product through a SO, a RfQ is automatically created"
-" to buy the product. Tip: don't forget to set a vendor on the product."
+"Each time you sell this product through a SO, a RfQ is automatically created "
+"to buy the product. Tip: don't forget to set a vendor on the product."
 msgstr ""
 
 #. module: sale_purchase

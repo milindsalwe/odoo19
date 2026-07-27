@@ -188,7 +188,8 @@ msgstr "アフィリエイトの呼称:"
 #: model:ir.model.fields,help:partnership.field_res_config_settings__partnership_label
 #: model:ir.model.fields,help:partnership.field_res_partner_grade__partners_label
 msgid "Name used to refer to affiliates: partners, members, alumnis, etc..."
-msgstr "アフィリエイトを指す際に使用する呼称 (例:パートナー、メンバー、卒業生など)"
+msgstr ""
+"アフィリエイトを指す際に使用する呼称 (例:パートナー、メンバー、卒業生など)"
 
 #. module: partnership
 #: model_terms:ir.actions.act_window,help:partnership.action_grade_partners
@@ -269,8 +270,8 @@ msgid ""
 "You are trying to assign two different pricelists (one directly and one from "
 "grade (%(grade_name)s))."
 msgstr ""
-"異なる価格表が2つ割り当てられようとしています (1つは直接、もう1つはグレード(%"
-"(grade_name)s)から)。"
+"異なる価格表が2つ割り当てられようとしています (1つは直接、もう1つはグレード"
+"(%(grade_name)s)から)。"
 
 #. module: partnership
 #. odoo-python
@@ -279,8 +280,8 @@ msgid ""
 "You cannot confirm Sale Order %(sale_order_name)s because there are products "
 "assigning different grades."
 msgstr ""
-"異なるグレードが割り当てられているプロダクトが含まれているため、この販売"
-"オーダ%(sale_order_name)sは確定できません。"
+"異なるグレードが割り当てられているプロダクトが含まれているため、この販売オー"
+"ダ%(sale_order_name)sは確定できません。"
 
 #. module: partnership
 #: model_terms:ir.ui.view,arch_db:partnership.view_partner_grade_form

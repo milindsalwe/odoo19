@@ -42,8 +42,8 @@ msgid ""
 "A discount product is needed to use the Global Discount feature. Go to Point "
 "of Sale > Configuration > Settings to set it."
 msgstr ""
-"Diskon produk dibutuhkan untuk menggunakan fitur Diskon Global. Pergi ke "
-"POS > Konfigurasi > Pengaturan."
+"Diskon produk dibutuhkan untuk menggunakan fitur Diskon Global. Pergi ke POS "
+"> Konfigurasi > Pengaturan."
 
 #. module: pos_discount
 #: model:ir.model.fields,help:pos_discount.field_pos_config__iface_discount

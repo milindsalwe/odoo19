@@ -119,6 +119,3 @@ msgid ""
 msgstr ""
 "Sie können die Menge eines Produkts, das in mehreren Einkaufspositionen "
 "vorhanden ist, nicht ändern."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Werte von Produktattributen, die keine Varianten anlegen."

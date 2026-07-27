@@ -113,6 +113,3 @@ msgid ""
 msgstr ""
 "Anda tidak dapat mengganti kuantitas produk yang terdapat di lebih dari satu "
 "baris purchasing."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Value atribut produk yang tidak membuat varian"

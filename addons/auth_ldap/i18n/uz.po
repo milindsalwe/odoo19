@@ -78,7 +78,8 @@ msgstr ""
 #: code:addons/auth_ldap/models/res_company_ldap.py:0
 #, fuzzy
 msgid "Cannot contact LDAP server at %(server)s:%(port)d"
-msgstr "%(server)s:%(port)d manzilida joylashgan LDAP serveriga ulanib bo‘lmadi"
+msgstr ""
+"%(server)s:%(port)d manzilida joylashgan LDAP serveriga ulanib bo‘lmadi"
 
 #. module: auth_ldap
 #: model:ir.model,name:auth_ldap.model_res_company

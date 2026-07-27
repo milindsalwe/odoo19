@@ -85,15 +85,3 @@ msgstr "Movimentação de estoque"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Regra de estoque"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "As listas de materiais permitem definir a lista de matérias-primas "
-#~ "necessárias usadas para fabricar um produto acabado, através de uma ordem "
-#~ "de produção ou de um pacote de produtos."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Nenhuma lista de materiais foi encontrada. Vamos criar uma."

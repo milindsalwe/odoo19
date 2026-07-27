@@ -85,15 +85,3 @@ msgstr "Stok Hareketi"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Stok Kuralı"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Ürün reçeteleri, bir üretim emri veya ürün paketi aracılığıyla bitmiş bir "
-#~ "ürünün üretiminde kullanılacak gerekli hammaddelerin listesini "
-#~ "tanımlamanıza olanak tanır."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Ürün reçetesi bulunamadı. Bir tane oluşturalım."

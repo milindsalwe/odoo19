@@ -189,8 +189,8 @@ msgid ""
 "Terminal %(terminal)s is already used in company %(company)s on payment "
 "method %(payment_method)s."
 msgstr ""
-"Pääte %(terminal)s on jo käytössä yrityksessä %(company)s maksutavalla %"
-"(payment_method)s."
+"Pääte %(terminal)s on jo käytössä yrityksessä %(company)s maksutavalla "
+"%(payment_method)s."
 
 #. module: pos_adyen
 #. odoo-python

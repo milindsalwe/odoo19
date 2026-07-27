@@ -691,7 +691,3 @@ msgstr "napr. PO0032"
 #, fuzzy
 msgid "state"
 msgstr "stav"
-
-#, fuzzy
-#~ msgid "Check Availability"
-#~ msgstr "Kontrola dostupnosti"

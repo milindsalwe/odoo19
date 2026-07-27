@@ -29,8 +29,8 @@ msgstr ""
 msgid ""
 "%(equipments_count)s equipments have been unassigned from %(employee_name)s"
 msgstr ""
-"%(equipments_count)s 장비가 %(employee_name)s 직원 대상으로 지정 "
-"해제되었습니다"
+"%(equipments_count)s 장비가 %(employee_name)s 직원 대상으로 지정 해제되었습니"
+"다"
 
 #. module: hr_maintenance
 #. odoo-python

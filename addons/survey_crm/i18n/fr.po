@@ -336,8 +336,8 @@ msgid ""
 "integration process based on your answers."
 msgstr ""
 "Bienvenue,<br><br>\n"
-"Vous recevez ce sondage car vous pourriez devenir l’un de nos "
-"partenaires.<br>\n"
+"Vous recevez ce sondage car vous pourriez devenir l’un de nos partenaires."
+"<br>\n"
 "Une fois le formulaire envoyé, l’un de nos responsables prendra contact avec "
 "vous pour assurer le suivi du processus d’intégration en fonction de vos "
 "réponses."
@@ -372,7 +372,8 @@ msgstr "Quel est votre effectif total ?"
 #. odoo-python
 #: code:addons/survey_crm/models/templates/survey_survey.py:0
 msgid "Which of the following best describes your main goal?"
-msgstr "Lequel des éléments suivants décrit le mieux votre objectif principal ?"
+msgstr ""
+"Lequel des éléments suivants décrit le mieux votre objectif principal ?"
 
 #. module: survey_crm
 #. odoo-python

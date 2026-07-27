@@ -48,8 +48,8 @@ msgstr " [%s'de hesaplandı]"
 #: code:addons/stock_account/models/stock_lot.py:0
 msgid "%(lot)s price update from %(old_price)s to %(new_price)s by %(user)s"
 msgstr ""
-"%(lot)s %(old_price)s adresinden %(new_price)s adresine fiyat güncellemesi %"
-"(user)s"
+"%(lot)s %(old_price)s adresinden %(new_price)s adresine fiyat güncellemesi "
+"%(user)s"
 
 #. module: stock_account
 #. odoo-python
@@ -1246,14 +1246,3 @@ msgstr "stock_move_id"
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "units"
 msgstr "Birimler"
-
-#~ msgid ""
-#~ "Value of the product (automatically computed in AVCO).\n"
-#~ "        Used to value the product when the purchase cost is not known "
-#~ "(e.g. inventory adjustment).\n"
-#~ "        Used to compute margins on sale orders."
-#~ msgstr ""
-#~ "Ürünün değeri (AVCO'da otomatik olarak hesaplanır).\n"
-#~ "Satın alma maliyeti bilinmediğinde (örneğin stok düzeltmesi) ürünü "
-#~ "değerlemek için kullanılır.\n"
-#~ "Satış siparişlerindeki marjları hesaplamak için kullanılır."

@@ -593,8 +593,8 @@ msgid ""
 "automatically switched your preference to %(new_perioridicy_str)s Digests."
 msgstr ""
 "Nous avons remarqué que vous ne vous étiez pas connecté ces derniers jours. "
-"Nous avons automatiquement changé votre préférence en Digest %"
-"(new_perioridicy_str)s."
+"Nous avons automatiquement changé votre préférence en Digest "
+"%(new_perioridicy_str)s."
 
 #. module: digest
 #: model:ir.model.fields.selection,name:digest.selection__digest_digest__periodicity__weekly
@@ -658,11 +658,3 @@ msgstr "trimestriel"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "hebdomadaire"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Saisissez \"@\" pour notifier quelqu'un dans un message, ou \"#\" pour un "
-#~ "canal de discussion. Essayez de notifier @OdooBot pour tester la "
-#~ "fonctionnalité."

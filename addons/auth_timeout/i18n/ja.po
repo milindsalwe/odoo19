@@ -238,9 +238,3 @@ msgstr "無効状態"
 #: model:ir.model,name:auth_timeout.model_ir_websocket
 msgid "websocket message handling"
 msgstr "WebSocketメッセージ処理"
-
-#~ msgid "Inactivity"
-#~ msgstr "無効時間"
-
-#~ msgid "Session"
-#~ msgstr "セッション"

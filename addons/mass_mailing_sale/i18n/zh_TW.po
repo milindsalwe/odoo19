@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-03 17:37+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-22 00:22+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -36,7 +36,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_aside
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_card
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sale.s_product_columns
-msgid "<i class=\"fa fa-cart\"/> Buy Now"
+msgid "<i class=\"oi\" data-icon=\"shopping_cart\"/> Buy Now"
 msgstr ""
 
 #. module: mass_mailing_sale
@@ -202,7 +202,8 @@ msgstr "報價單"
 msgid ""
 "Quotations will appear here once your customers add products to their Carts "
 "or when your sales reps assign this mailing."
-msgstr "當您的客戶將產品新增至購物車，或您的銷售代表指派此郵件時，報價單將顯示在此。"
+msgstr ""
+"當您的客戶將產品新增至購物車，或您的銷售代表指派此郵件時，報價單將顯示在此。"
 
 #. module: mass_mailing_sale
 #: model:ir.model.fields.selection,name:mass_mailing_sale.selection__utm_campaign__ab_testing_winner_selection__sale_invoiced_amount

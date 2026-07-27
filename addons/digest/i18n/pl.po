@@ -664,11 +664,3 @@ msgstr "kwartalnie"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "tygodniowo"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Wpisz \"@\" aby powiadomić kogoś poprzez wiadomość, lub \"#\" aby "
-#~ "podlinkować kanał. Spróbuj powiadomić @OdooBot aby przetestować tą "
-#~ "funkcję."

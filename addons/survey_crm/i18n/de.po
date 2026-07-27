@@ -218,7 +218,8 @@ msgstr "Lernen wir uns kennen!"
 #. odoo-python
 #: code:addons/survey_crm/models/templates/survey_survey.py:0
 msgid "Let's start with a basic question. What's your email address?"
-msgstr "Beginnen wir mit einer einfachen Frage. Wie lautet Ihre E-Mail-Adresse?"
+msgstr ""
+"Beginnen wir mit einer einfachen Frage. Wie lautet Ihre E-Mail-Adresse?"
 
 #. module: survey_crm
 #: model:survey.question.answer,value:survey_crm.lead_qualification_question_7_question_answer_2

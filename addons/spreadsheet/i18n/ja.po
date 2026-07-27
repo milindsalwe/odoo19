@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-20 01:19+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -5519,8 +5519,8 @@ msgstr "無効な下部変曲点の公式"
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "%(functionName)s関数に対する引数の数が無効です。最大 %(maxArgPossible)sを期待"
 "しましたが、代わりに %(nbrArgSupplied)s が指定されました。"
@@ -5529,11 +5529,11 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"関数 %(functionName)s に対する引数の数が無効です。最低でも %"
-"(minArgRequired)s 個の引数が必要ですが、渡されたのは %(nbrArgSupplied)s 個で"
+"関数 %(functionName)s に対する引数の数が無効です。最低でも "
+"%(minArgRequired)s 個の引数が必要ですが、渡されたのは %(nbrArgSupplied)s 個で"
 "す。"
 
 #. module: spreadsheet
@@ -5541,12 +5541,12 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
-"%(functionName)s関数に対する引数の数が無効です。繰り返し使用される引数は、%"
-"(nbrArgRepeating)sのグループで指定し、最大 %(nbrArgOptional)sまでオプションと"
-"して指定してください。%(nbrValueRemaining)s多く指定されています。"
+"%(functionName)s関数に対する引数の数が無効です。繰り返し使用される引数"
+"は、%(nbrArgRepeating)sのグループで指定し、最大 %(nbrArgOptional)sまでオプ"
+"ションとして指定してください。%(nbrValueRemaining)s多く指定されています。"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -8003,6 +8003,12 @@ msgstr "スプレッドシートフィルタの現在の値を返します。"
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Return unique columns"
 msgstr "一意の列を返す"
@@ -9766,8 +9772,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "大文字と小文字を区別する結果の形式を、引用符で囲んで指定します。例:小数点以"
 "下 2 桁に四捨五入した\"0.00\" 、時:分:秒を表す\"hh:mm:ss\"。"
@@ -10526,8 +10532,8 @@ msgstr "最初の値"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 "開始期間 (first_period (%(first)s)) は終了期間 (last_period (%(last)s)) 以下"
 "でなければなりません。"
@@ -10873,8 +10879,8 @@ msgid ""
 "The last_period (%(last)s) must be smaller or equal to the number_of_periods "
 "(%(nPeriods)s)."
 msgstr ""
-"終了期間 (last_period (%(last)s)) は期間数 (number_of_periods (%"
-"(nPeriods)s)) 以下でなければなりません。"
+"終了期間 (last_period (%(last)s)) は期間数 (number_of_periods "
+"(%(nPeriods)s)) 以下でなければなりません。"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -10942,8 +10948,8 @@ msgstr "行列は反転できません。"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
 "満期日 (%(maturity)s) は受渡日 (%(settlement)s) より後でなければなりません。"
 
@@ -11838,8 +11844,8 @@ msgstr "価格の見積は小数点以下の慣例を使用して提示されま
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
 "購買日 (purchase_date (%(purchaseDate)s)) は最初の期間の終了日 "
 "(first_period_end (%(firstPeriodEnd)s)) より前でなければなりません。"
@@ -12523,8 +12529,8 @@ msgstr "start_date (%s)は正の値またはNULLにして下さい。"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 "開始期間 ( start_period (%(start)s)) は終了期間 (end_period (%(end)s)) 以下で"
 "なければなりません。"
@@ -14766,11 +14772,11 @@ msgstr "年間の週番号。"
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
-"週の値は %%(example)sの形式の文字列でなければなりませんが、代わりに %"
-"(received_value)s を受け取りました。"
+"週の値は %%(example)sの形式の文字列でなければなりませんが、代わりに "
+"%(received_value)s を受け取りました。"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -15631,30 +15637,3 @@ msgstr "明日"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "昨日"
-
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s一致、 %(sheetName)sでの"
-
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s 一致、範囲 %(range)s 、%(sheetName)sでの"
-
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s 一致(全シート内)"
-
-#~ msgid "At least one measure and/or dimension is not correct."
-#~ msgstr "1つ以上の指標またはディメンションが正しくありません。"
-
-#~ msgid "Change color"
-#~ msgstr "色を変更"
-
-#~ msgid "Filters"
-#~ msgstr "フィルタ"
-
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "日付の前月の初日"
-
-#~ msgid "Last day of the month following a date."
-#~ msgstr "日付の翌月末日"
-
-#~ msgid "Show Filters"
-#~ msgstr "フィルタを表示"

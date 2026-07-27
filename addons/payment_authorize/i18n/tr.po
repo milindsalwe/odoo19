@@ -157,8 +157,8 @@ msgid ""
 "Could not retrieve the transaction details. (error code: %(error_code)s; "
 "error_details: %(error_message)s)"
 msgstr ""
-"İşlem ayrıntıları alınamadı. (hata kodu: %(error_code)s; hata_ayrıntıları: %"
-"(error_message)s)"
+"İşlem ayrıntıları alınamadı. (hata kodu: %(error_code)s; hata_ayrıntıları: "
+"%(error_message)s)"
 
 #. module: payment_authorize
 #: model:payment.method,name:payment_authorize.payment_method_diners
@@ -321,8 +321,8 @@ msgid ""
 "The transaction is not in a status to be refunded. (status: %(status)s, "
 "details: %(message)s)"
 msgstr ""
-"İşlem, iade edilebilir bir durumda değil. (durum: %(status)s, detay: %"
-"(message)s)"
+"İşlem, iade edilebilir bir durumda değil. (durum: %(status)s, detay: "
+"%(message)s)"
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_token__authorize_profile
@@ -359,9 +359,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Authorize.Net ile nasıl ödeme yapılır"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr "Bu işlem, sağlayıcı devre dışıyken gerçekleştirilemez."

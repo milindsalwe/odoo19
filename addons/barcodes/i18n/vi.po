@@ -248,8 +248,8 @@ msgstr ""
 "được mã hoá. Các số thập phân cũng\n"
 "                                được hỗ trợ với phần thập phân được biểu thị "
 "bằng các chữ D, ví dụ như <code>{NNNDD}</code>. Trong những trường hợp này,\n"
-"                                trường mã vạch trên các bản ghi liên kết <i>"
-"phải</i> hiển thị những chữ số này\n"
+"                                trường mã vạch trên các bản ghi liên kết "
+"<i>phải</i> hiển thị những chữ số này\n"
 "                                là các số 0."
 
 #. module: barcodes

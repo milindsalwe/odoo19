@@ -1662,30 +1662,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Permet el desglossament de factures"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Permet dividir el compte al punt de venda."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Pos Iface Splitbill"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Divideix les línies totals o d'ordre"
-
-#~ msgid "Options"
-#~ msgstr "Opcions"
-
-#~ msgid "Sides"
-#~ msgstr "Costats"
-
-#~ msgid "Message"
-#~ msgstr "Missatge"
-
-#~ msgid "Note"
-#~ msgstr "Nota"
-
-#~ msgid "Split"
-#~ msgstr "Divideix"

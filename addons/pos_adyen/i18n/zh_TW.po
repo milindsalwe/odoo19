@@ -187,8 +187,8 @@ msgid ""
 "Terminal %(terminal)s is already used in company %(company)s on payment "
 "method %(payment_method)s."
 msgstr ""
-"終端機 %(terminal)s 已在 %(company)s 公司的付款方式 %(payment_method)s 上使用"
-"。"
+"終端機 %(terminal)s 已在 %(company)s 公司的付款方式 %(payment_method)s 上使"
+"用。"
 
 #. module: pos_adyen
 #. odoo-python

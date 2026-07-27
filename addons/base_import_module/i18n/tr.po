@@ -80,7 +80,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base_import_module/models/ir_module.py:0
 msgid "Connection to %s failed The list of industry modules cannot be fetched"
-msgstr "%s adresine bağlantı başarısız oldu. Sektör modülleri listesi alınamadı"
+msgstr ""
+"%s adresine bağlantı başarısız oldu. Sektör modülleri listesi alınamadı"
 
 #. module: base_import_module
 #. odoo-python
@@ -282,8 +283,8 @@ msgstr ""
 #: model:ir.model.fields,help:base_import_module.field_ir_module_module__total_lines_of_code
 msgid ""
 "Number of lines of code that may be billed under an Enterprise subscription. "
-"For exact pricing details, please contact your account manager or visit "
-"odoo.com/pricing."
+"For exact pricing details, please contact your account manager or visit odoo."
+"com/pricing."
 msgstr ""
 
 #. module: base_import_module
@@ -345,7 +346,8 @@ msgstr ""
 #: code:addons/base_import_module/models/ir_module.py:0
 msgid ""
 "The list of industry applications cannot be fetched. Please try again later"
-msgstr "Sektör uygulamaları listesi alınamadı. Lütfen daha sonra tekrar deneyin"
+msgstr ""
+"Sektör uygulamaları listesi alınamadı. Lütfen daha sonra tekrar deneyin"
 
 #. module: base_import_module
 #. odoo-python

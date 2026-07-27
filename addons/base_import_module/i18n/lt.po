@@ -28,8 +28,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=4; plural=(n % 10 == 1 && (n % 100 > 19 || n % 100 < "
-"11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? 1 "
-": n % 1 != 0 ? 2: 3);\n"
+"11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? "
+"1 : n % 1 != 0 ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
 #. module: base_import_module
@@ -277,8 +277,8 @@ msgstr ""
 #: model:ir.model.fields,help:base_import_module.field_ir_module_module__total_lines_of_code
 msgid ""
 "Number of lines of code that may be billed under an Enterprise subscription. "
-"For exact pricing details, please contact your account manager or visit "
-"odoo.com/pricing."
+"For exact pricing details, please contact your account manager or visit odoo."
+"com/pricing."
 msgstr ""
 
 #. module: base_import_module

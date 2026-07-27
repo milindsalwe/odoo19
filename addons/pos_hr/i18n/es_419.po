@@ -414,6 +414,3 @@ msgid ""
 msgstr ""
 "No puede eliminar un empleado que puede estar en uso en una sesión activa de "
 "PdV, primero cierre las sesiones: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Caja registradora cerrada"

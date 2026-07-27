@@ -313,9 +313,3 @@ msgid ""
 "note."
 msgstr ""
 "Za račun, ki je že povezan z bremepisom, ni mogoče ustvariti bremepisa."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Ta bremenitvena opomba je bila ustvarjena iz: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debetna_identifikacija_izvora"

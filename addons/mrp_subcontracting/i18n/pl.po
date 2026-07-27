@@ -644,9 +644,3 @@ msgstr "np. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "stan"
-
-#~ msgid "Check Availability"
-#~ msgstr "Sprawdź dostępność"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Został zarejestrowany?"

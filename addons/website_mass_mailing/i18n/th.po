@@ -490,31 +490,3 @@ msgid ""
 "promotional, email, subscription, subscribe, mailing-list, news, grid, "
 "image, picture"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Curated Industry "
-#~ "Insights"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/"
-#~ ">  ข้อมูลเชิงลึกที่คัดสรรสำหรับอุตสาหกรรม"
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Expert Tips &amp; "
-#~ "How-Tos"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/"
-#~ ">  เคล็ดลับจากผู้เชี่ยวชาญ&amp; วิธีการ"
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guides &amp; "
-#~ "Resources"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  คู่มือ&amp; ทรัพยากร"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check-circle-o\" role=\"img\"/> Thanks for registering!"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check-circle-o\" role=\"img\"/> ขอบคุณสำหรับการลงทะเบียน!"

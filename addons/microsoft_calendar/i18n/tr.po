@@ -474,36 +474,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Müşteri Gizliliği"
-
-#~ msgid "Confirm"
-#~ msgstr "Onayla"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Odoo'dan sil"
-
-#~ msgid "Delete from both"
-#~ msgstr "İkisinden de sil"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Geçerli Microsoft Takvim hesabından sil"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Onları el değmeden bırakın"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Sonraki Senkronizasyon"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Outlook Takvim Hesabını Sıfırla"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Mevcut tüm etkinlikleri senkronize et"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Yalnızca yeni etkinlikleri senkronize et"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Kullanıcının Mevcut Etkinlikleri"

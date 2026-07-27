@@ -336,7 +336,8 @@ msgstr "알림주기는 0보다 커야합니다."
 #. odoo-python
 #: code:addons/data_recycle/models/data_recycle_model.py:0
 msgid "This model doesn't manage archived records. Only deletion is possible."
-msgstr "해당 모델은 보관된 레코드를 관리하지 않습니다. 대신 삭제할 수 있습니다."
+msgstr ""
+"해당 모델은 보관된 레코드를 관리하지 않습니다. 대신 삭제할 수 있습니다."
 
 #. module: data_recycle
 #: model:ir.model.fields,field_description:data_recycle.field_data_recycle_model__time_field_id
@@ -389,9 +390,3 @@ msgstr "여기"
 #: model_terms:ir.ui.view,arch_db:data_recycle.notification
 msgid "records to clean with the '"
 msgstr "정리할 레코드 '"
-
-#~ msgid "Discard"
-#~ msgstr "취소"
-
-#~ msgid "Discarded"
-#~ msgstr "취소됨"

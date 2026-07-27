@@ -48,8 +48,8 @@ msgid ""
 "span>"
 msgstr ""
 "<span class=\"o_stat_value\">New</span>\n"
-"                                                                         "
-"<span class=\"o_stat_text\">서비스 요금</span>"
+"                                                                         <span "
+"class=\"o_stat_text\">서비스 요금</span>"
 
 #. module: account_fleet
 #: model:ir.model,name:account_fleet.model_account_account
@@ -194,7 +194,8 @@ msgstr "공급업체 청구서"
 msgid ""
 "You cannot delete log services records because one or more of them were bill "
 "created."
-msgstr "서비스 항목 중 하나 이상에 청구서가 연결되어 있으므로 삭제할 수 없습니다."
+msgstr ""
+"서비스 항목 중 하나 이상에 청구서가 연결되어 있으므로 삭제할 수 없습니다."
 
 #. module: account_fleet
 #. odoo-python

@@ -71,8 +71,3 @@ msgid ""
 msgstr ""
 "更新, 摘要, 快讯, 宣布, 公告, 通知, 通讯, 推广, 宣传, 促销, sms, 短信, 简讯, "
 "警报, 警示, 对话, 提示, 订阅, 定期订购, 订购, 新消息"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check-circle-o fa-lg\" role=\"img\"/> Thanks for "
-#~ "registering!"
-#~ msgstr "<i class=\"fa fa-check-circle-o fa-lg\" role=\"img\"/> 感谢您注册！"

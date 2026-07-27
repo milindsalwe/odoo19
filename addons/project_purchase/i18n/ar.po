@@ -72,13 +72,3 @@ msgstr "أوامر الشراء"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "رمل"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "لم يتم العثور على أي أمر شراء. فلنقم بإنشاء واحد."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "بمجرد أن قمت بطلب المنتجات من مورّدك، قم بتأكيد طلب عرض السعر وسوف يتحول "
-#~ "إلى أمر شراء."

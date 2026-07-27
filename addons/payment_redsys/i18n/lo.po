@@ -175,9 +175,3 @@ msgstr "ບໍ່ຮູ້ຈັກລະຫັດສະຖານະ: %s"
 #: model:payment.method,name:payment_redsys.payment_method_visa
 msgid "VISA"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%s). Please try "
-#~ "again."
-#~ msgstr "ເກີດຂໍ້ຜິດພາດໃນລະຫວ່າງການປະມວນຜົນການຊຳລະເງິນຂອງທ່ານ (%s). ກະລຸນາລອງໃໝ່ອີກຄັ້ງ."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:40+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-20 06:38+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Hindi <https://translate.odoo.com/projects/odoo-master/"
@@ -40,9 +40,8 @@ msgstr ""
 
 #. module: sale_loyalty
 #: model_terms:ir.ui.view,arch_db:sale_loyalty.sale_purchased_gift_card
-#, fuzzy
-msgid "<span class=\"fa fa-clipboard\"/> Copy"
-msgstr "<span class=\"fa fa-clipboard\"/> कॉपी करें"
+msgid "<span class=\"oi\" data-icon=\"assignment\"/> Copy"
+msgstr ""
 
 #. module: sale_loyalty
 #. odoo-python
@@ -702,9 +701,3 @@ msgstr ""
 #, fuzzy
 msgid "order_id"
 msgstr "order_id"
-
-#, fuzzy
-#~ msgid ""
-#~ "A minimum of %(amount)s %(currency)s should be purchased to get the reward"
-#~ msgstr ""
-#~ "इनाम पाने के लिए न्यूनतम %(amount)s %(currency)s की खरीदारी की जानी चाहिए"

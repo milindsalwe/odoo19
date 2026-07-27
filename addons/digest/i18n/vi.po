@@ -645,10 +645,3 @@ msgstr "hàng quý"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "hàng tuần"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Gõ \"@\" để thông báo cho ai đó trong tin nhắn, hoặc \"#\" để liên kết "
-#~ "với một kênh. Hãy thử thông báo @OdooBot để thử tính năng."

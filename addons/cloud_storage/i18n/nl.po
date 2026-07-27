@@ -76,7 +76,8 @@ msgstr "Weergavenaam"
 #: code:addons/cloud_storage/models/ir_attachment.py:0
 msgid ""
 "Failed to download attachment (%(id)s) from cloud: %(code)s - %(reason)s"
-msgstr "Bijlage (%(id)s) downloaden vanuit cloud mislukt: %(code)s - %(reason)s"
+msgstr ""
+"Bijlage (%(id)s) downloaden vanuit cloud mislukt: %(code)s - %(reason)s"
 
 #. module: cloud_storage
 #: model:ir.model,name:cloud_storage.model_ir_http

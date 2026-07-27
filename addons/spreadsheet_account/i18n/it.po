@@ -227,7 +227,8 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
 msgid "Return the residual amount for the specified account(s) and period"
-msgstr "Restituisce l'importo residuo per il o i conti e il periodo specificati"
+msgstr ""
+"Restituisce l'importo residuo per il o i conti e il periodo specificati"
 
 #. module: spreadsheet_account
 #. odoo-javascript
@@ -302,8 +303,8 @@ msgid ""
 "The date range. Supported formats are \"21/12/2022\", \"Q1/2022\", "
 "\"12/2022\", and \"2022\"."
 msgstr ""
-"L'intervallo della data. I formati supportati sono \"21/12/2022\", \"Q1/"
-"2022\", \"12/2022\" e \"2022\"."
+"L'intervallo della data. I formati supportati sono \"21/12/2022\", "
+"\"Q1/2022\", \"12/2022\" e \"2022\"."
 
 #. module: spreadsheet_account
 #. odoo-javascript

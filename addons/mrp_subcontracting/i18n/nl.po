@@ -621,9 +621,3 @@ msgstr "Bijv. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "status"
-
-#~ msgid "Check Availability"
-#~ msgstr "Controleer beschikbaarheid"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Is opgenomen?"

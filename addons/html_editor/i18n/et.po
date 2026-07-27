@@ -2734,24 +2734,3 @@ msgstr "websocket sõnumite käsitlus"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "Piktogramme ei leitud."
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "Proovi otsida teisi märksõnu."
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "Sisestatud URL on kehtetu."
-
-#~ msgid "Description"
-#~ msgstr "Kirjeldus"
-
-#~ msgid "Edit media description"
-#~ msgstr "Muuda meedia kirjeldust"
-
-#~ msgid "Tooltip"
-#~ msgstr "Vihje"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "Muuda pilti (tee topeltklõps muutuse lähtestamiseks)"

@@ -502,8 +502,7 @@ msgstr ""
 #. module: event_crm
 #: model_terms:ir.actions.act_window,help:event_crm.event_lead_rule_action
 msgid "Those automatically create leads when attendees register."
-msgstr ""
-"هنگامی که شرکت‌کنندگان ثبت‌نام می‌کنند، به‌طور خودکار سرنخ‌ها ایجاد می‌شوند."
+msgstr "هنگامی که شرکت‌کنندگان ثبت‌نام می‌کنند، به‌طور خودکار سرنخ‌ها ایجاد می‌شوند."
 
 #. module: event_crm
 #: model_terms:ir.ui.view,arch_db:event_crm.event_lead_rule_view_search

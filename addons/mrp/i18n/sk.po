@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 04:30+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Slovak <https://translate.odoo.com/projects/odoo-master/mrp/"
@@ -67,8 +67,9 @@ msgstr " <br/><br/> Komponenty budú spotrebované z <b>%s</b>."
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 
 #. module: mrp
@@ -296,38 +297,45 @@ msgid ":  hours"
 msgstr ""
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -1021,8 +1029,8 @@ msgid ""
 "been used for this product, the change of unit of measure can not be done.If "
 "you want to change it, please archive the product and create a new one."
 msgstr ""
-"Keďže pre tento produkt už boli použité iné merné jednotky (napr. %"
-"(problem_uom)s) ako %(uom)s, zmenu merných jednotiek nie je možné vykonať. "
+"Keďže pre tento produkt už boli použité iné merné jednotky (napr. "
+"%(problem_uom)s) ako %(uom)s, zmenu merných jednotiek nie je možné vykonať. "
 "Ak ju chcete zmeniť, archivujte produkt a vytvorte nový."
 
 #. module: mrp
@@ -2712,14 +2720,6 @@ msgid "Followers (Partners)"
 msgstr "Odberatelia (partneri)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Úžasná ikona fronty napr. fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 #, fuzzy
@@ -3847,6 +3847,14 @@ msgstr "Hlavný harmonogram výroby"
 #, fuzzy
 msgid "Material Availability"
 msgstr "Dostupnosť materiálu"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -7654,8 +7662,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
 
 #. module: mrp
@@ -7801,79 +7809,3 @@ msgstr "skutočné trvanie"
 #, fuzzy
 msgid "split"
 msgstr "rozdeliť"
-
-#, fuzzy
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "Prehľad pridelenia pre výrobné objednávky"
-
-#~ msgid "Create backorder"
-#~ msgstr "Vytvorte nevybavené objednávky"
-
-#, fuzzy
-#~ msgid "MRP Reception Report"
-#~ msgstr "Prehľad dokončenej výroby"
-
-#~ msgid "No Backorder"
-#~ msgstr "Žiadna pohľadávka"
-
-#, fuzzy
-#~ msgid "Produce All"
-#~ msgstr "Vyrobiť všetko"
-
-#, fuzzy
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "Nastaviť množstvá a potvrdiť"
-
-#, fuzzy
-#~ msgid "Show Produce"
-#~ msgstr "Zobraziť Vyrobiť"
-
-#, fuzzy
-#~ msgid "Show Produce All"
-#~ msgstr "Zobraziť Vyrobiť všetko"
-
-#, fuzzy
-#~ msgid "Stock Reception Report"
-#~ msgstr "Prehľad príjmov na sklad"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "Technické pole na kontrolu, či je možné zobraziť tlačidlo Vyrobiť všetko"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr "Technické pole na kontrolu, či je možné zobraziť tlačidlo Výroby"
-
-#, fuzzy
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "Používajte prehľad príjmov z výrobných objednávok"
-
-#~ msgid "Check availability"
-#~ msgstr "Skontrolovať dostupnosť"
-
-#, fuzzy
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr ""
-#~ "Počet výrobkov, ktoré už boli spracované v rámci tejto pracovnej "
-#~ "objednávky"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "Zostávajúci čas"
-
-#, fuzzy
-#~ msgid "Unbuild: %s"
-#~ msgstr "Rozobrať: %s"
-
-#~ msgid "Website Messages"
-#~ msgstr "Správy webstránok"
-
-#~ msgid "Website communication history"
-#~ msgstr "História komunikácie webstránok"
-
-#~ msgid "days"
-#~ msgstr "dni"
-
-#~ msgid "Attachments Count"
-#~ msgstr "Počet príloh"

@@ -385,12 +385,12 @@ msgid ""
 "\n"
 "* Digital VAT Book - record design https://www.afip.gob.ar/libro-iva-digital/"
 "documentos/libro-iva-digital-diseno-registros.pdf\n"
-"* CITI - record design (same as the Digital VAT Book): https://"
-"www.afip.gob.ar/comprasyventas/documentos/"
+"* CITI - record design (same as the Digital VAT Book): https://www.afip.gob."
+"ar/comprasyventas/documentos/"
 "RegimendeInformaciondeComprasyVentasDisenosdeRegistros1.xls\n"
 "* CITI - specification (provides more information on how to format the "
-"numbers and the fillings of the numeric / alphanumeric fields): https://"
-"www.afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
+"numbers and the fillings of the numeric / alphanumeric fields): https://www."
+"afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
 "Especificaciones.doc\n"
 "\n"
 msgstr ""
@@ -1226,8 +1226,8 @@ msgid ""
 "=====================================\n"
 "This module includes accounting reports for Czech Republic, including:\n"
 "- VAT Control Statement (creation and XML export). For more information, see "
-"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
-"popis_struktury_detail.faces?zkratka=DPHKH1\n"
+"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/popis_struktury_detail."
+"faces?zkratka=DPHKH1\n"
 "- Souhrnné hlášení VIES Report (creation and XML export). For more "
 "information, see https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
 "popis_struktury_detail.faces?zkratka=DPHSHV\n"
@@ -1620,8 +1620,8 @@ msgid ""
 "=====================================\n"
 "This module includes accounting reports for Slovakia, including:\n"
 "-Balance Sheet + Profit and Loss (XML export)\n"
-"-Tax report (XML export). For more information, see https://"
-"www.financnasprava.sk/sk/podnikatelia/dane/dan-z-pridanej-hodnoty/danove-"
+"-Tax report (XML export). For more information, see https://www."
+"financnasprava.sk/sk/podnikatelia/dane/dan-z-pridanej-hodnoty/danove-"
 "priznanie\n"
 msgstr ""
 
@@ -2646,8 +2646,8 @@ msgstr ""
 "* Prikaži prilogo na vrhu obrazcev\n"
 "* Indeksiranje dokumentov: odt, pdf, xlsx, docx\n"
 "\n"
-"Za indeksiranje datotek PDF je treba namestiti knjižnico Python "
-"`pdfminer.six`.\n"
+"Za indeksiranje datotek PDF je treba namestiti knjižnico Python `pdfminer."
+"six`.\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_au
@@ -2972,12 +2972,12 @@ msgid ""
 "\n"
 "- Generate certificate files from your SSL certificate (.pfx file) that are "
 "needed to create\n"
-"  a technical user (.cer file) and to authenticate remotely to the ONSS "
-"(.pem) file. On a UNIX\n"
+"  a technical user (.cer file) and to authenticate remotely to the ONSS (."
+"pem) file. On a UNIX\n"
 "  system, you may use the following commands:\n"
 "\n"
-"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys "
-"-clcerts\n"
+"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys -"
+"clcerts\n"
 "\n"
 "  - CRT -> CER: openssl x509 -inform pem -in my_cert.crt -outform der -out "
 "my_cert.cer\n"
@@ -2996,8 +2996,8 @@ msgid ""
 "  - Create a technical user + Activate a SFTP channel: Your client must now "
 "create a technical user in the Access management\n"
 "    online service. The follow this procedure: https://www.socialsecurity.be/"
-"site_fr/general/helpcentre/rest/documents/pdf/"
-"webservices_creer_le_canal_FR.pdf\n"
+"site_fr/general/helpcentre/rest/documents/pdf/webservices_creer_le_canal_FR."
+"pdf\n"
 "\n"
 "  - Configure your SFTP client: https://www.socialsecurity.be/site_fr/"
 "general/helpcentre/batch/document/pdf/step6_sftp_F.pdf\n"
@@ -3039,12 +3039,12 @@ msgid ""
 "\n"
 "- Generate certificate files from your SSL certificate (.pfx file) that are "
 "needed to create\n"
-"  a technical user (.cer file) and to authenticate remotely to the ONSS "
-"(.pem) file. On a UNIX\n"
+"  a technical user (.cer file) and to authenticate remotely to the ONSS (."
+"pem) file. On a UNIX\n"
 "  system, you may use the following commands:\n"
 "\n"
-"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys "
-"-clcerts\n"
+"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys -"
+"clcerts\n"
 "\n"
 "  - CRT -> CER: openssl x509 -inform pem -in my_cert.crt -outform der -out "
 "my_cert.cer\n"
@@ -3058,15 +3058,15 @@ msgid ""
 "  available at https://www.socialsecurity.be/site_fr/employer/applics/dimona/"
 "introduction/webservice.htm)\n"
 "\n"
-"  - User account management: Follow the Procedure https://"
-"www.socialsecurity.be/site_fr/general/helpcentre/rest/documents/pdf/"
+"  - User account management: Follow the Procedure https://www.socialsecurity."
+"be/site_fr/general/helpcentre/rest/documents/pdf/"
 "procedure_pour_gestion_des_acces_UMan_FR.pdf\n"
 "\n"
 "  - Create a technical user: Your client must now create a technical user in "
 "the Access management\n"
 "    online service. The follow this procedure: https://www.socialsecurity.be/"
-"site_fr/general/helpcentre/rest/documents/pdf/"
-"webservices_creer_le_canal_FR.pdf\n"
+"site_fr/general/helpcentre/rest/documents/pdf/webservices_creer_le_canal_FR."
+"pdf\n"
 "\n"
 "  - Activate a web service channel: Once the technical user has been "
 "created, your client must\n"
@@ -3526,8 +3526,8 @@ msgid ""
 "* Latvian bank list.\n"
 "\n"
 "author is Allegro IT (visit for more information https://www.allegro.lv)\n"
-"co-author is Chick.Farm (visit for more information https://"
-"www.myacc.cloud)\n"
+"co-author is Chick.Farm (visit for more information https://www.myacc."
+"cloud)\n"
 msgstr ""
 
 #. module: base
@@ -5668,8 +5668,8 @@ msgid ""
 "Step 1: First you need to create an API username and password in the E-"
 "invoice portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting "
-"-> Configuration -> Settings -> Customer Invoices or find \"E-invoice\" in "
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configuration -> Settings -> Customer Invoices or find \"E-invoice\" in "
 "search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
@@ -5690,8 +5690,8 @@ msgid ""
 "Step 1: First you need to create an API username and password in the E-"
 "waybill portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting "
-"-> Configration -> Settings -> Indian Electronic WayBill or find \"E-"
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configration -> Settings -> Indian Electronic WayBill or find \"E-"
 "waybill\" in search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
@@ -5819,8 +5819,8 @@ msgid ""
 "=======================================\n"
 "This module allows for line-level addresses when getting taxes from avatax.\n"
 "\n"
-"A current limitation is a single order line with more than one stock move "
-"(i.e. 10 units of\n"
+"A current limitation is a single order line with more than one stock move (i."
+"e. 10 units of\n"
 "product A, 2 shipped from warehouse #1 and 8 from warehouse #2). In this "
 "case the sale orders should be\n"
 "split per delivery.\n"
@@ -6926,8 +6926,8 @@ msgid ""
 "Remark on CODA V1 support:\n"
 "~~~~~~~~~~~~~~~~~~~~~~~~~~\n"
 "In some cases a transaction code, transaction category or structured\n"
-"communication code has been given a new or clearer description in CODA "
-"V2.The\n"
+"communication code has been given a new or clearer description in CODA V2."
+"The\n"
 "description provided by the CODA configuration tables is based upon the "
 "CODA\n"
 "V2.2 specifications.\n"
@@ -8407,8 +8407,7 @@ msgstr ""
 "\n"
 "Pri razporejanju terminov upoštevajte delovni urnik (bolniške odsotnosti, "
 "krajši delovni čas, ...) zaposlenih\n"
-"--------------------------------------------------------------------------------------------------------------"
-"\n"
+"--------------------------------------------------------------------------------------------------------------\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_tz_account
@@ -8840,8 +8839,8 @@ msgstr ""
 #: model:ir.module.module,description:base.module_website_partner
 msgid ""
 "\n"
-"This is a base module. It holds website-related stuff for Contact model "
-"(res.partner).\n"
+"This is a base module. It holds website-related stuff for Contact model (res."
+"partner).\n"
 msgstr ""
 "\n"
 "To je osnovni modul. Vsebuje stvari, povezane s spletnim mestom, za model "
@@ -9177,8 +9176,8 @@ msgid ""
 "Notes:\n"
 "    * the 2015 chart of taxes is implemented to a large extent,\n"
 "      see the first sheet of tax.xls for details of coverage\n"
-"    * to update the chart of tax template, update tax.xls and run "
-"tax2csv.py\n"
+"    * to update the chart of tax template, update tax.xls and run tax2csv."
+"py\n"
 msgstr ""
 "\n"
 "This is the base module to manage the accounting chart for Luxembourg.\n"
@@ -9193,8 +9192,8 @@ msgstr ""
 "Notes:\n"
 "    * the 2015 chart of taxes is implemented to a large extent,\n"
 "      see the first sheet of tax.xls for details of coverage\n"
-"    * to update the chart of tax template, update tax.xls and run "
-"tax2csv.py\n"
+"    * to update the chart of tax template, update tax.xls and run tax2csv."
+"py\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_my
@@ -9619,8 +9618,8 @@ msgid ""
 "\n"
 "This module adds generic features to register an Odoo DB on the proxy "
 "responsible for receiving data (via requests from web-services).\n"
-"- An edi_proxy_user has a unique identification on a specific proxy type "
-"(e.g. l10n_it_edi, peppol) which\n"
+"- An edi_proxy_user has a unique identification on a specific proxy type (e."
+"g. l10n_it_edi, peppol) which\n"
 "allows to identify him when receiving a document addressed to him. It is "
 "linked to a specific company on a specific\n"
 "Odoo database.\n"
@@ -9996,13 +9995,13 @@ msgstr ""
 "Ta modul podpira tri najpogostejše oblike čekov in bo deloval takoj po "
 "namestitvi s povezanimi čeki iz checkdepot.net.\n"
 "\n"
-"Oglejte si vse preglede na: https://www.checkdepot.net/checks/laser/"
-"Odoo.htm\n"
+"Oglejte si vse preglede na: https://www.checkdepot.net/checks/laser/Odoo."
+"htm\n"
 "\n"
 "Izbirate lahko med:\n"
 "\n"
-"- Preverite na vrhu:  Quicken / QuickBooks standard (https://"
-"www.checkdepot.net/checks/checkorder/laser_topcheck.htm)\n"
+"- Preverite na vrhu:  Quicken / QuickBooks standard (https://www.checkdepot."
+"net/checks/checkorder/laser_topcheck.htm)\n"
 "- Preverite na sredini: Peachtree standard (https://www.checkdepot.net/"
 "checks/checkorder/laser_middlecheck.htm)\n"
 "- Preverite spodaj: ADP standard (https://www.checkdepot.net/checks/"
@@ -10420,8 +10419,8 @@ msgid ""
 "It allows the export and signature of the signing of Facturae files.\n"
 "The current version of Facturae supported is the 3.2.2\n"
 "\n"
-"for more informations, see https://www.facturae.gob.es/face/Paginas/"
-"FACE.aspx\n"
+"for more informations, see https://www.facturae.gob.es/face/Paginas/FACE."
+"aspx\n"
 msgstr ""
 "\n"
 "Ta modul ustvari datoteko Faturae, potrebno za pošiljanje informacij o "
@@ -10536,8 +10535,8 @@ msgstr ""
 "Odoo vas bo obvestil, če katera od teh zahtev ni izpolnjena.\n"
 "\n"
 "Za registracijo plačila za odprte račune lahko uporabite namensko\n"
-"možnost »SEPA direktna obremenitev« z izbiro bančnega računa v razdelku »"
-"Registracija«\n"
+"možnost »SEPA direktna obremenitev« z izbiro bančnega računa v razdelku "
+"»Registracija«\n"
 "Čarovnik za plačilo. Če ni na voljo veljavnega pooblastila, se prikaže "
 "sporočilo o napaki.\n"
 "za generiranje plačila za izbrani račun.\n"
@@ -12032,11 +12031,11 @@ msgstr "%(integral_amount)s %(currency_unit)s"
 #. odoo-python
 #: code:addons/base/models/res_currency.py:0
 msgid ""
-"%(integral_amount)s %(currency_unit)s and %(fractional_amount)s %"
-"(currency_subunit)s"
+"%(integral_amount)s %(currency_unit)s and %(fractional_amount)s "
+"%(currency_subunit)s"
 msgstr ""
-"%(integral_amount)s %(currency_unit)s in%(fractional_amount)s %"
-"(currency_subunit)s"
+"%(integral_amount)s %(currency_unit)s in%(fractional_amount)s "
+"%(currency_subunit)s"
 
 #. module: base
 #. odoo-python
@@ -12057,8 +12056,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"%(xmlid)s is of type %(xmlid_model)s, expected a subclass of "
-"ir.actions.actions"
+"%(xmlid)s is of type %(xmlid_model)s, expected a subclass of ir.actions."
+"actions"
 msgstr ""
 "%(xmlid)s je tipa %(xmlid_model)s, pričakovan podrazred ir.actions.actions"
 
@@ -12093,8 +12092,9 @@ msgstr "&amp; Zapri"
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Property value for field '%%"
-"(field)s'. Each property need at least 'name', 'type' and 'string' attribute."
+"'%(value)s' does not seem to be a valid Property value for field '%"
+"%(field)s'. Each property need at least 'name', 'type' and 'string' "
+"attribute."
 msgstr ""
 "'%(value)s' Zdi se, da vrednost lastnosti za polje ni veljavna '%%(field)s'. "
 "Vsaka nepremičnina potrebuje vsaj 'ime', 'tip' in 'niz' atribut."
@@ -12103,21 +12103,21 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Selection value for '%"
-"(label_property)s' (subfield of '%%(field)s' field)."
+"'%(value)s' does not seem to be a valid Selection value for "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 msgstr ""
-"'%(value)s' Zdi se, da ni veljavna vrednost izbire za '%(label_property)s' "
-"(subfield of '%%(field)s' field)."
+"'%(value)s' Zdi se, da ni veljavna vrednost izbire za "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Tag value for '%(label_property)s' "
-"(subfield of '%%(field)s' field)."
+"'%(value)s' does not seem to be a valid Tag value for "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 msgstr ""
-"'%(value)s' Zdi se, da ni veljavna vrednost oznake za '%(label_property)s' "
-"(subfield of '%%(field)s' field)."
+"'%(value)s' Zdi se, da ni veljavna vrednost oznake za "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 
 #. module: base
 #. odoo-python
@@ -12233,8 +12233,8 @@ msgstr "- %(description)s (%(model)s)"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"- Only a root company can be set on “%(record)s”. Currently set to “%"
-"(company)s”"
+"- Only a root company can be set on “%(record)s”. Currently set to "
+"“%(company)s”"
 msgstr ""
 
 #. module: base
@@ -12302,8 +12302,8 @@ msgstr "- velikost ="
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"- “%(record)s” belongs to company “%(company)s” while “%(field)s” (%"
-"(fname)s: %(values)s) belongs to another company."
+"- “%(record)s” belongs to company “%(company)s” while "
+"“%(field)s” (%(fname)s: %(values)s) belongs to another company."
 msgstr ""
 
 #. module: base
@@ -12498,8 +12498,8 @@ msgid ""
 "<code>time</code>, <code>datetime</code>, <code>dateutil</code>, "
 "<code>timezone</code>: useful Python libraries"
 msgstr ""
-"<code>time</code>, <code>datetime</code>, <code>dateutil</code>, <code>"
-"timezone</code>: uporabne Python knjižnice"
+"<code>time</code>, <code>datetime</code>, <code>dateutil</code>, "
+"<code>timezone</code>: uporabne Python knjižnice"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_partner_form
@@ -12569,7 +12569,8 @@ msgstr ""
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
 msgid "<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
-msgstr "<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
+msgstr ""
+"<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
@@ -12756,16 +12757,16 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base.sequence_view
 msgid ""
 "<span colspan=\"2\">Day of the Year: %(doy)s</span>\n"
-"                                <span colspan=\"2\">Week of the Year: %"
-"(woy)s</span>\n"
-"                                <span colspan=\"2\">Day of the Week "
-"(0:Monday): %(weekday)s</span>"
+"                                <span colspan=\"2\">Week of the Year: "
+"%(woy)s</span>\n"
+"                                <span colspan=\"2\">Day of the Week (0:"
+"Monday): %(weekday)s</span>"
 msgstr ""
 "<span colspan=\"2\">Dan v letu: %(doy)s</span>\n"
 "                                <span colspan=\"2\">Teden v letu: %(woy)s</"
 "span>\n"
-"                                <span colspan=\"2\">Dan v tednu "
-"(0:Ponedeljek): %(weekday)s</span>"
+"                                <span colspan=\"2\">Dan v tednu (0:"
+"Ponedeljek): %(weekday)s</span>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.sequence_view
@@ -12788,8 +12789,8 @@ msgid ""
 "<span colspan=\"2\">ISO 8601 Week Year with Century: %(isoyear)s</span>\n"
 "                                <span colspan=\"2\">ISO 8601 Week Year "
 "without Century: %(isoy)s</span>\n"
-"                                <span colspan=\"2\">ISO 8601 Week Number: %"
-"(isoweek)s</span>"
+"                                <span colspan=\"2\">ISO 8601 Week Number: "
+"%(isoweek)s</span>"
 msgstr ""
 
 #. module: base
@@ -14648,8 +14649,8 @@ msgstr ""
 "Zaščita povezave s STARTTLS je na voljo za strežnike LDAP, ki imajo tako\n"
 "podporo, da v konfiguraciji LDAP omogočajo možnost TLS.\n"
 "\n"
-"Za dodatne možnosti konfiguriranja nastavitev LDAP glejte datoteko "
-"ldap.conf.\n"
+"Za dodatne možnosti konfiguriranja nastavitev LDAP glejte datoteko ldap."
+"conf.\n"
 "manpage: manpage:`ldap.conf(5)`.\n"
 "\n"
 "Varnostni vidiki:\n"
@@ -15352,7 +15353,8 @@ msgstr "Omogoča uporabo usklajevanja s tiskanjem čekov računa."
 #: model:ir.module.module,summary:base.module_website_delivery_sendcloud
 #: model:ir.module.module,summary:base.module_website_sale_fedex
 msgid "Allows website customers to choose delivery pick-up points"
-msgstr "Omogoča strankam spletnega mesta, da izberejo mesta dostave in prevzema"
+msgstr ""
+"Omogoča strankam spletnega mesta, da izberejo mesta dostave in prevzema"
 
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_sale_amazon
@@ -20073,8 +20075,8 @@ msgstr ""
 "    for record in self:\n"
 "        record['size'] = len(record.name)\n"
 "\n"
-"Na voljo so moduli čas(time), datum in čas(datetime), datum uresničitve"
-"(dateutil)."
+"Na voljo so moduli čas(time), datum in čas(datetime), datum "
+"uresničitve(dateutil)."
 
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_web_cohort
@@ -20226,8 +20228,8 @@ msgid ""
 "Comma-separated list of allowed view modes, such as 'form', 'list', "
 "'calendar', etc. (Default: list,form)"
 msgstr ""
-"Seznam dovoljenih načinov prikaza, ločenih z vejicami, kot so »obrazec«, »"
-"seznam«, »koledar« itd. (Privzeto: list,form)"
+"Seznam dovoljenih načinov prikaza, ločenih z vejicami, kot so »obrazec«, "
+"»seznam«, »koledar« itd. (Privzeto: list,form)"
 
 #. module: base
 #: model:ir.model.fields.selection,name:base.selection__ir_mail_server__smtp_authentication__cli
@@ -20313,11 +20315,11 @@ msgstr "Podjetje"
 #. odoo-python
 #: code:addons/base/models/res_users.py:0
 msgid ""
-"Company %(company_name)s is not in the allowed companies for user %"
-"(user_name)s (%(company_allowed)s)."
+"Company %(company_name)s is not in the allowed companies for user "
+"%(user_name)s (%(company_allowed)s)."
 msgstr ""
-"Podjetje %(company_name)s ni med dovoljenimi podjetji za uporabnika %"
-"(user_name)s (%(company_allowed)s)."
+"Podjetje %(company_name)s ni med dovoljenimi podjetji za uporabnika "
+"%(user_name)s (%(company_allowed)s)."
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_res_currency_rate__company_currency_id
@@ -20461,7 +20463,8 @@ msgstr "Metoda izračuna ne more biti odvisna od polja 'id'"
 msgid ""
 "Computed field to check if the record should be visible according to the "
 "domain"
-msgstr "Izračunano polje za preverjanje, ali naj bo zapis viden glede na domeno"
+msgstr ""
+"Izračunano polje za preverjanje, ali naj bo zapis viden glede na domeno"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_model_form
@@ -20482,8 +20485,8 @@ msgid ""
 "<strong>Compute</strong>."
 msgstr ""
 "Izračunana polja so definirana s polji\n"
-"                                    <strong>Odvisnosti</strong> in <strong>"
-"Izračunaj</strong>."
+"                                    <strong>Odvisnosti</strong> in "
+"<strong>Izračunaj</strong>."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.res_session_view_kanban
@@ -21997,8 +22000,8 @@ msgid ""
 "Date unit used for the rounding. The value must be smaller than 'hour' if "
 "you use the digital formatting."
 msgstr ""
-"Datumska enota, uporabljena za zaokroževanje. Vrednost mora biti manjša od »"
-"ure«, če uporabljate digitalno oblikovanje."
+"Datumska enota, uporabljena za zaokroževanje. Vrednost mora biti manjša od "
+"»ure«, če uporabljate digitalno oblikovanje."
 
 #. module: base
 #. odoo-python
@@ -22705,7 +22708,8 @@ msgstr "Prikaz vrstice v glavi"
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_server_action_form
 msgid "Display an option in the 'More' top-menu in order to run this action."
-msgstr "Prikaži možnost pod 'Več' v zgornjem meniju, če želiš zagnati ta ukrep."
+msgstr ""
+"Prikaži možnost pod 'Več' v zgornjem meniju, če želiš zagnati ta ukrep."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
@@ -22991,8 +22995,8 @@ msgstr "Domena, uporabljena za aktivni ID nadrejenega modela"
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"Domain on non-relational field \"%(name)s\" makes no sense (domain:%"
-"(domain)s)"
+"Domain on non-relational field \"%(name)s\" makes no sense (domain:"
+"%(domain)s)"
 msgstr ""
 "Domena na nerelacijskem polju \"%(name)s\" nima smisla (domena:%(domain)s)"
 
@@ -25651,12 +25655,12 @@ msgstr "Tekst, ki bo v nogi vseh poročil."
 #: model:ir.model.fields,help:base.field_ir_cron__value
 msgid ""
 "For Python expressions, this field may hold a Python expression that can use "
-"the same values as for the code field on the server action,e.g. "
-"`env.user.name` to set the current user's name as the value or `record.id` "
-"to set the ID of the record on which the action is run.\n"
+"the same values as for the code field on the server action,e.g. `env.user."
+"name` to set the current user's name as the value or `record.id` to set the "
+"ID of the record on which the action is run.\n"
 "\n"
-"For Static values, the value will be used directly without evaluation, "
-"e.g.`42` or `My custom name` or the selected record."
+"For Static values, the value will be used directly without evaluation, e.g."
+"`42` or `My custom name` or the selected record."
 msgstr ""
 "Pri izrazih Python lahko to polje vsebuje izraz Python, ki lahko uporablja "
 "enake vrednosti kot polje kode pri dejanju strežnika, npr. `env.user.name` "
@@ -25787,11 +25791,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"Found multiple matches for value \"%(value)s\" in field \"%%(field)s\" (%"
-"(match_count)s matches)"
+"Found multiple matches for value \"%(value)s\" in field \"%"
+"%(field)s\" (%(match_count)s matches)"
 msgstr ""
-"Najdenih več zadetkov za vrednost \"%(value)s\" v polju \"%%(polje)ih\" (%"
-"(match_count)s matches)"
+"Najdenih več zadetkov za vrednost \"%(value)s\" v polju \"%"
+"%(polje)ih\" (%(match_count)s matches)"
 
 #. module: base
 #: model:res.currency,currency_unit_label:base.BIF
@@ -28313,7 +28317,8 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,description:base.module_sale_loyalty
 msgid "Integrate discount and loyalty programs mechanisms in sales orders."
-msgstr "V prodajna naročila vključite mehanizme popustov in programov zvestobe."
+msgstr ""
+"V prodajna naročila vključite mehanizme popustov in programov zvestobe."
 
 #. module: base
 #: model:ir.module.module,description:base.module_resource_mail
@@ -28450,7 +28455,8 @@ msgstr "Integracija Odoo PoS z italijanskim fiskalnim tiskalnikom"
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_sale_purchase_stock_inter_company_rules
 msgid "Inter Company Module for Sale/Purchase Orders (with Inventory link)"
-msgstr "Medpodjetniški modul za prodajna/nakupna naročila (s povezavo do zalog)"
+msgstr ""
+"Medpodjetniški modul za prodajna/nakupna naročila (s povezavo do zalog)"
 
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_account_inter_company_rules
@@ -28646,11 +28652,11 @@ msgstr "Neveljavno polje %(model)s.%(field)s"
 #. odoo-python
 #: code:addons/base/models/assetsbundle.py:0
 msgid ""
-"Invalid inherit mode. Module \"%(module)s\" and template name \"%"
-"(template_name)s\""
+"Invalid inherit mode. Module \"%(module)s\" and template name "
+"\"%(template_name)s\""
 msgstr ""
-"Neveljaven način dedovanja. Modul \"%(module)s\" in ime predloge \"%"
-"(template_name)s\""
+"Neveljaven način dedovanja. Modul \"%(module)s\" in ime predloge "
+"\"%(template_name)s\""
 
 #. module: base
 #: model:ir.model.constraint,message:base.constraint_ir_ui_view_inheritance_mode
@@ -28753,8 +28759,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_default.py:0
 msgid ""
-"Invalid value in Default Value field. Expected type '%(field_type)s' for '%"
-"(model_name)s.%(field_name)s'."
+"Invalid value in Default Value field. Expected type '%(field_type)s' for "
+"'%(model_name)s.%(field_name)s'."
 msgstr ""
 
 #. module: base
@@ -32668,13 +32674,13 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"No matching record found for %(field_type)s '%(value)s' in field '%%"
-"(field)s' and the following error was encountered when we attempted to "
+"No matching record found for %(field_type)s '%(value)s' in field '%"
+"%(field)s' and the following error was encountered when we attempted to "
 "create one: %(error_message)s"
 msgstr ""
 "Ni ujemajočega se zapisa za %(field_type)s '%(value)s' v polju '%%(field)s' "
-"in sledeča napaka se je zgodila ob poskusu ustvarjanja enega: %"
-"(error_message)s"
+"in sledeča napaka se je zgodila ob poskusu ustvarjanja enega: "
+"%(error_message)s"
 
 #. module: base
 #: model_terms:ir.actions.act_window,help:base.open_module_tree
@@ -32718,11 +32724,11 @@ msgstr "Ni mogoče posodobiti"
 #. odoo-python
 #: code:addons/base/models/ir_model.py:0
 msgid ""
-"Non-relational field name \"%(field_name)s\" in related field \"%"
-"(related_field)s\""
+"Non-relational field name \"%(field_name)s\" in related field "
+"\"%(related_field)s\""
 msgstr ""
-"Ime nerelacijskega polja \"%(field_name)s\" na sorodnem področju \"%"
-"(related_field)s\""
+"Ime nerelacijskega polja \"%(field_name)s\" na sorodnem področju "
+"\"%(related_field)s\""
 
 #. module: base
 #. odoo-python
@@ -33111,8 +33117,8 @@ msgid ""
 "Lead Automation and Marketing Campaigns\n"
 "---------------------------------------\n"
 "\n"
-"Drive performance by automating tasks with Odoo <a href=\"https://"
-"www.odoo.com/app/crm\">CRM</a>.\n"
+"Drive performance by automating tasks with Odoo <a href=\"https://www.odoo."
+"com/app/crm\">CRM</a>.\n"
 "\n"
 "Use our marketing campaigns to automate lead acquisition, follow ups and\n"
 "promotions. Define automation rules (e.g. ask a salesperson to call, send "
@@ -33198,8 +33204,8 @@ msgid ""
 "Streamline Your Recruitment Process\n"
 "-----------------------------------\n"
 "\n"
-"Index resumes, track applicants, search profiles with <a href=\"https://"
-"www.odoo.com/app/employees\">Odoo HR</a>.\n"
+"Index resumes, track applicants, search profiles with <a href=\"https://www."
+"odoo.com/app/employees\">Odoo HR</a>.\n"
 "\n"
 "Post job offers and keep track of each application received. Follow "
 "applicants\n"
@@ -34262,8 +34268,8 @@ msgid ""
 "(<xpath/>) are applied, and the result is used as if it were this view's\n"
 "actual arch.\n"
 msgstr ""
-"Uporabi se le, če ta pogled deduje od drugega (inherit_id ni odznačen/ničen)"
-".\n"
+"Uporabi se le, če ta pogled deduje od drugega (inherit_id ni odznačen/"
+"ničen).\n"
 "\n"
 "* če je razširitev (privzeto), se ob zahtevi po tem pogledu poišče "
 "najbližji\n"
@@ -39367,7 +39373,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid "Searchpanel item with select multi cannot have a domain."
-msgstr "Element iskalne plošče z možnostjo »select multi« ne more imeti domene."
+msgstr ""
+"Element iskalne plošče z možnostjo »select multi« ne more imeti domene."
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_res_company__secondary_color
@@ -40275,8 +40282,8 @@ msgstr "Preskoči te stike"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"Skipping a company check for model %(model_name)s. Its fields %"
-"(field_names)s are set as company-dependent, but the model doesn't have a "
+"Skipping a company check for model %(model_name)s. Its fields "
+"%(field_names)s are set as company-dependent, but the model doesn't have a "
 "`company_id` or `company_ids` field!"
 msgstr ""
 
@@ -41139,7 +41146,8 @@ msgstr "Shranjevanje prilog v klepetu v oblaku"
 #. module: base
 #: model:ir.module.module,summary:base.module_documents_l10n_be_hr_payroll
 msgid "Store employee 281.10 and 281.45 forms in the Document app"
-msgstr "Obrazca 281.10 in 281.45 za zaposlene v trgovini v aplikaciji Dokumenti"
+msgstr ""
+"Obrazca 281.10 in 281.45 za zaposlene v trgovini v aplikaciji Dokumenti"
 
 #. module: base
 #: model:ir.module.module,summary:base.module_documents_hr_payroll
@@ -42167,8 +42175,8 @@ msgid ""
 "The \"editable\" attribute of list views must be \"top\" or \"bottom\", "
 "received %(value)s"
 msgstr ""
-"Atribut »editable« za poglede seznama mora biti »top« ali »bottom«, prejet %"
-"(value)s"
+"Atribut »editable« za poglede seznama mora biti »top« ali »bottom«, prejet "
+"%(value)s"
 
 #. module: base
 #. odoo-python
@@ -42413,8 +42421,8 @@ msgid ""
 "The field '%(field)s' cannot be removed because the field '%(other_field)s' "
 "depends on it."
 msgstr ""
-"Polja '%(field)s' ni mogoče odstraniti, ker je od njega odvisno polje '%"
-"(other_field)s'."
+"Polja '%(field)s' ni mogoče odstraniti, ker je od njega odvisno polje "
+"'%(other_field)s'."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_model_form
@@ -42460,8 +42468,8 @@ msgid ""
 "<code>name, size</code>. You can also refer to\n"
 "                                                fields accessible through "
 "other relational fields, for instance\n"
-"                                                <code>partner_id.company_id.name</"
-"code>."
+"                                                <code>partner_id.company_id."
+"name</code>."
 msgstr ""
 "Polje <strong>Odvisnosti</strong> vsebuje seznam polj na katera\n"
 "                                                so odvisna trenutna polja. "
@@ -42470,8 +42478,8 @@ msgstr ""
 "size</code> (ime, velikost).\n"
 "                                                Do polj se lahko nanašaš "
 "tudi preko ostalih relacijskih polj, npr.\n"
-"                                                <code>"
-"partner_id.company_id.name</code>."
+"                                                <code>partner_id.company_id."
+"name</code>."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_model_fields_form
@@ -42594,8 +42602,8 @@ msgid ""
 "The m2o field %s is required but declares its ondelete policy as being 'set "
 "null'. Only 'restrict' and 'cascade' make sense."
 msgstr ""
-"Polje m2o %s je obvezno, vendar svojo politiko brisanja deklarira kot »"
-"nastavljeno na nič«. Smiselna sta samo »omejitev« in »kaskadiraj«."
+"Polje m2o %s je obvezno, vendar svojo politiko brisanja deklarira kot "
+"»nastavljeno na nič«. Smiselna sta samo »omejitev« in »kaskadiraj«."
 
 #. module: base
 #: model:ir.model.fields,help:base.field_ir_filters__action_id
@@ -42741,8 +42749,8 @@ msgid ""
 "[('color','=','red')]"
 msgstr ""
 "The optional domain to restrict possible values for relationship fields, "
-"specified as a Python expression defining a list of triplets. For example: ["
-"('color','=','red')]"
+"specified as a Python expression defining a list of triplets. For example: "
+"[('color','=','red')]"
 
 #. module: base
 #. odoo-python
@@ -42853,8 +42861,8 @@ msgid ""
 "part before the '.' in the external id. Because the prefix refers to an "
 "existing module, the record would be deleted when the module is upgraded. "
 "Use either no prefix and no dot or a prefix that isn't an existing module. "
-"For example, __import__, resulting in the external id __import__.%"
-"(record_id)s."
+"For example, __import__, resulting in the external id __import__."
+"%(record_id)s."
 msgstr ""
 
 #. module: base
@@ -42878,8 +42886,8 @@ msgstr "Sorodna priloga ne obstaja."
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"The root node of a %(view_type)s view should be a <%(view_type)s>, not a <%"
-"(tag)s>"
+"The root node of a %(view_type)s view should be a <%(view_type)s>, not a "
+"<%(tag)s>"
 msgstr ""
 "Pogled  %(view_type)s korenskega vozlišča bi moral biti <%(view_type)s> in "
 "ne <%(tag)s>"
@@ -43107,8 +43115,8 @@ msgid ""
 "to (soft) reset a broken view."
 msgstr ""
 "To polje bo shranilo trenutni `arch_db`, preden bo nanj pisalo.\n"
-"                                                                         "
-"Uporabno za (mehko) ponastavitev pokvarjenega pogleda."
+"                                                                         Uporabno "
+"za (mehko) ponastavitev pokvarjenega pogleda."
 
 #. module: base
 #. odoo-python
@@ -43599,8 +43607,8 @@ msgid ""
 "installed."
 msgstr ""
 "Ta modul vsebuje teste, povezane z moduli spletnega mesta.\n"
-"Omogoča testiranje poslovne kode spletnega mesta, ko je nameščen drug modul "
-"\n"
+"Omogoča testiranje poslovne kode spletnega mesta, ko je nameščen drug "
+"modul \n"
 "spletnega mesta."
 
 #. module: base
@@ -43807,8 +43815,9 @@ msgstr ""
 "odvisni od polja%(field)ski ni dostopno. To lahko odpravite tako, da "
 "spremenite uporabniške skupine in tako zagotovite, da imajo vsi uporabniki, "
 "ki imajo dostop do teh elementov, tudi dostop do polja, običajno prek "
-"skupinskih implikacij. Lahko pa prilagodite atribute “%(groups)s”ali“%"
-"(invisible)s” za ta polja, da zagotovite, da so vedno na voljo skupaj.r."
+"skupinskih implikacij. Lahko pa prilagodite atribute "
+"“%(groups)s”ali“%(invisible)s” za ta polja, da zagotovite, da so vedno na "
+"voljo skupaj.r."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_base_module_uninstall
@@ -43992,8 +44001,8 @@ msgid ""
 "remaining=task_remaining_count)</code>"
 msgstr ""
 "Za obveščanje o napredku klica CRON in ponovni sprožitev klica, če so še "
-"preostale naloge, uporabite <code>env['ir.cron']._notify_progress"
-"(done=task_done_count, remaining=task_remaining_count)</code>"
+"preostale naloge, uporabite <code>env['ir.cron']."
+"_notify_progress(done=task_done_count, remaining=task_remaining_count)</code>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_server_action_form
@@ -44060,7 +44069,8 @@ msgstr "Prevelika slika (zgoraj %sMpx), zmanjšajte velikost slike."
 #. odoo-python
 #: code:addons/base/models/res_users.py:0
 msgid "Too many login failures, please wait a bit before trying again."
-msgstr "Preveč napak pri prijavi, prosimo, počakaj malo, preden poskusiš znova."
+msgstr ""
+"Preveč napak pri prijavi, prosimo, počakaj malo, preden poskusiš znova."
 
 #. module: base
 #: model:ir.module.category,name:base.module_category_hidden_tools
@@ -44221,16 +44231,16 @@ msgstr ""
 #. odoo-python
 #: code:addons/translate.py:0
 msgid ""
-"Translations %(translations)s for field %(field)s has invalid language '%"
-"(language)s'"
+"Translations %(translations)s for field %(field)s has invalid language "
+"'%(language)s'"
 msgstr ""
 
 #. module: base
 #. odoo-python
 #: code:addons/translate.py:0
 msgid ""
-"Translations %(translations)s for field %(field)s has technical language %"
-"(technical_language)s but not corresponding language '%(language)s'"
+"Translations %(translations)s for field %(field)s has technical language "
+"%(technical_language)s but not corresponding language '%(language)s'"
 msgstr ""
 
 #. module: base
@@ -44402,8 +44412,8 @@ msgstr ""
 "- 'Ustvari dejavnost': ustvari dejavnost (Razprava)\n"
 "- 'Pošlji e-pošto': objavi sporočilo, opombo ali pošlji e-pošto (Razprava)\n"
 "- 'Pošlji SMS': pošiljanje SMS-ov, beleženje v dokumentih (SMS) - 'Dodaj/"
-"odstrani sledilce': dodajanje ali odstranjevanje sledilcev zapisu (Razprava)"
-"\n"
+"odstrani sledilce': dodajanje ali odstranjevanje sledilcev zapisu "
+"(Razprava)\n"
 "- 'Ustvari zapis': ustvari nov zapis z novimi vrednostmi\n"
 "- 'Izvedi kodo': blok kode Python, ki bo izveden\n"
 "- »Pošlji obvestilo o spletnem kavlju«: pošlji zahtevo POST zunanjemu "
@@ -44659,8 +44669,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"Unable to delete %(record)s because it is used as the default value of %"
-"(field)s"
+"Unable to delete %(record)s because it is used as the default value of "
+"%(field)s"
 msgstr ""
 
 #. module: base
@@ -46391,8 +46401,8 @@ msgid ""
 msgstr ""
 "Pri tiskanju dokumentov in izvozu/uvozu podatkov se časovne vrednosti "
 "izračunajo glede na ta časovni pas.\n"
-"Če časovni pas ni nastavljen, se uporablja UTC (koordinirani univerzalni čas)"
-".\n"
+"Če časovni pas ni nastavljen, se uporablja UTC (koordinirani univerzalni "
+"čas).\n"
 "Anywhere else, time values are computed according to the time offset of your "
 "web client."
 
@@ -46449,7 +46459,8 @@ msgstr "Ali je ta model abstrakten"
 msgid ""
 "Whether values for this field can be translated (enables the translation "
 "mechanism for that field)"
-msgstr "Ali je to polje prevedljivo (omogoči prevajalni mehanizem  za to polje)"
+msgstr ""
+"Ali je to polje prevedljivo (omogoči prevajalni mehanizem  za to polje)"
 
 #. module: base
 #: model:ir.model.fields,help:base.field_ir_model_fields__company_dependent
@@ -46682,11 +46693,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You are trying to install incompatible modules in category \"%(category)s\":%"
-"(module_list)s"
+"You are trying to install incompatible modules in category \"%(category)s\":"
+"%(module_list)s"
 msgstr ""
-"Poskušate namestiti nezdružljive module v kategoriji \"%(category)s\":%"
-"(module_list)s"
+"Poskušate namestiti nezdružljive module v kategoriji \"%(category)s\":"
+"%(module_list)s"
 
 #. module: base
 #. odoo-python
@@ -46852,8 +46863,8 @@ msgstr "Uporabnika, s katerim si trenutno prijavljen, ni mogoče deaktivirati."
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"You cannot delete %(to_delete_record)s, as it is used by %"
-"(on_restrict_record)s"
+"You cannot delete %(to_delete_record)s, as it is used by "
+"%(on_restrict_record)s"
 msgstr ""
 
 #. module: base
@@ -46911,8 +46922,8 @@ msgid ""
 "You cannot delete the admin user because it is utilized in various places "
 "(such as security configurations,...). Instead, archive it."
 msgstr ""
-"Uporabnika admin ne morete izbrisati, ker se uporablja na različnih mestih ( "
-"kot je upravljanje varnostne konfiguracije,..).Namesto tega ga arhivirajte."
+"Uporabnika admin ne morete izbrisati, ker se uporablja na različnih mestih "
+"( kot je upravljanje varnostne konfiguracije,..).Namesto tega ga arhivirajte."
 
 #. module: base
 #. odoo-python
@@ -46970,8 +46981,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"You do not have enough rights to access the field \"%(field)s\" on %"
-"(document_kind)s (%(document_model)s). Please contact your system "
+"You do not have enough rights to access the field \"%(field)s\" on "
+"%(document_kind)s (%(document_model)s). Please contact your system "
 "administrator.\n"
 "\n"
 "Operation: %(operation)s"
@@ -47010,24 +47021,24 @@ msgstr "Ta dokument morate posodobiti, da bo odražal vaše T&amp;C."
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You try to install module \"%(module)s\" that depends on module \"%"
-"(dependency)s\".\n"
+"You try to install module \"%(module)s\" that depends on module "
+"\"%(dependency)s\".\n"
 "But the latter module is not available in your system."
 msgstr ""
-"Poskušate namestiti modul \"%(module)s\" ki je odvisen od modula \"%"
-"(dependency)s\".\n"
+"Poskušate namestiti modul \"%(module)s\" ki je odvisen od modula "
+"\"%(dependency)s\".\n"
 "Vendar slednji modul ni na voljo v vašem sistemu."
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You try to upgrade the module %(module)s that depends on the module: %"
-"(dependency)s.\n"
+"You try to upgrade the module %(module)s that depends on the module: "
+"%(dependency)s.\n"
 "But this module is not available in your system."
 msgstr ""
-"Poskušaš nadgraditi modul '%(module)s', ki je odvisen od modula '%"
-"(dependency)s'.\n"
+"Poskušaš nadgraditi modul '%(module)s', ki je odvisen od modula "
+"'%(dependency)s'.\n"
 "Toda slednji modul ni na voljo v tvojem sistemu."
 
 #. module: base

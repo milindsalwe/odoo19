@@ -124,7 +124,8 @@ msgstr "Testmodus aktivieren"
 #. module: pos_dpopay
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_chain_id
 msgid "Enter the Chain-ID header value(e.g., DPO-DTM-Testing)"
-msgstr "Geben Sie den Wert für den Chain-ID-Header ein (z. B. DPO-DTM-Testing)."
+msgstr ""
+"Geben Sie den Wert für den Chain-ID-Header ein (z. B. DPO-DTM-Testing)."
 
 #. module: pos_dpopay
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_mid

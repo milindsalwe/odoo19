@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-20 04:34+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Croatian <https://translate.odoo.com/projects/odoo-master/"
@@ -6197,22 +6197,22 @@ msgstr "Nevažeća formula donje točke infleksije"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"Nevažeći broj argumenata za funkciju %(functionName)s. Očekivano maksimalno %"
-"(maxArgPossible)s, ali je umjesto toga dobiveno %(nbrArgSupplied)s."
+"Nevažeći broj argumenata za funkciju %(functionName)s. Očekivano maksimalno "
+"%(maxArgPossible)s, ali je umjesto toga dobiveno %(nbrArgSupplied)s."
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"Nevažeći broj argumenata za funkciju %(functionName)s. Očekivano minimalno %"
-"(minArgRequired)s, ali je umjesto toga dobiveno %(nbrArgSupplied)s."
+"Nevažeći broj argumenata za funkciju %(functionName)s. Očekivano minimalno "
+"%(minArgRequired)s, ali je umjesto toga dobiveno %(nbrArgSupplied)s."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -6220,12 +6220,12 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
 "Nevažeći broj argumenata za funkciju %(functionName)s. Ponovljivi argumenti "
-"moraju se dostavljati u grupama od %(nbrArgRepeating)s, s do %"
-"(nbrArgOptional)s opcionalnih. Dobiveno %(nbrValueRemaining)s previše."
+"moraju se dostavljati u grupama od %(nbrArgRepeating)s, s do "
+"%(nbrArgOptional)s opcionalnih. Dobiveno %(nbrValueRemaining)s previše."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -8868,6 +8868,12 @@ msgstr "Vrati trenutnu vrijednost filtra proračunske tablice."
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "Return unique columns"
@@ -10834,12 +10840,12 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "Format rezultata koji razlikuje velika/mala slova, u navodnicima. Primjeri: "
-"\"0.00\" zaokruženo na 2 decimalna mjesta, \"hh:mm:ss\" za "
-"sat:minute:sekunde."
+"\"0.00\" zaokruženo na 2 decimalna mjesta, \"hh:mm:ss\" za sat:minute:"
+"sekunde."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -11606,8 +11612,8 @@ msgstr "Prva vrijednost."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 "First_period (%(first)s) mora biti manji ili jednak last_period (%(last)s)."
 
@@ -11954,8 +11960,8 @@ msgid ""
 "The last_period (%(last)s) must be smaller or equal to the number_of_periods "
 "(%(nPeriods)s)."
 msgstr ""
-"Last_period (%(last)s) mora biti manji ili jednak number_of_periods (%"
-"(nPeriods)s)."
+"Last_period (%(last)s) mora biti manji ili jednak number_of_periods "
+"(%(nPeriods)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12024,8 +12030,8 @@ msgstr "Matrica nije invertibilna."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
 "Dospijeće (%(maturity)s) mora biti strogo veće od namire (%(settlement)s)."
 
@@ -12954,11 +12960,11 @@ msgstr "Cijena kotacije zadana korištenjem frakcijskih decimalnih konvencija."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
-"Purchase_date (%(purchaseDate)s) mora biti prije first_period_end (%"
-"(firstPeriodEnd)s)."
+"Purchase_date (%(purchaseDate)s) mora biti prije first_period_end "
+"(%(firstPeriodEnd)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13550,8 +13556,8 @@ msgid ""
 "The settlement date (%(settlement)s) must be greater or equal to the issue "
 "date (%(issue)s)."
 msgstr ""
-"Datum namire (%(settlement)s) mora biti veći ili jednak datumu izdavanja (%"
-"(issue)s)."
+"Datum namire (%(settlement)s) mora biti veći ili jednak datumu izdavanja "
+"(%(issue)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13561,8 +13567,8 @@ msgid ""
 "The settlement date (%(settlement)s) must be strictly greater than the issue "
 "date (%(issue)s)."
 msgstr ""
-"Datum namire (%(settlement)s) mora biti strogo veći od datuma izdavanja (%"
-"(issue)s)."
+"Datum namire (%(settlement)s) mora biti strogo veći od datuma izdavanja "
+"(%(issue)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13659,8 +13665,8 @@ msgstr "Start_date (%s) mora biti pozitivan ili null."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 "Start_period (%(start)s) mora biti manji ili jednak end_period (%(end)s)."
 
@@ -15973,11 +15979,11 @@ msgstr "Broj tjedna u godini."
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 #, fuzzy
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
-"Vrijednost tjedna mora biti niz u formatu %(example)s, ali je primljeno %"
-"(received_value)s."
+"Vrijednost tjedna mora biti niz u formatu %(example)s, ali je primljeno "
+"%(received_value)s."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -16871,30 +16877,3 @@ msgstr "sutra"
 #, fuzzy
 msgid "yesterday"
 msgstr "jučer"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s podudaranja u %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s podudaranja u rasponu %(range)s lista %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s podudaranja u svim listovima"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "Promijeni boju"
-
-#~ msgid "Filters"
-#~ msgstr "Filteri"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "Prvi dan mjeseca koji prethodi datumu."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "Zadnji dan mjeseca nakon datuma."

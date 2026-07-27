@@ -609,6 +609,3 @@ msgstr "např. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "stav"
-
-#~ msgid "Check Availability"
-#~ msgstr "Kontrola dostupnosti"

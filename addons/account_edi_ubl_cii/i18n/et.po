@@ -106,8 +106,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
 msgid ""
-"At least one of the following fields %(field_list)s is required on %"
-"(record)s."
+"At least one of the following fields %(field_list)s is required on "
+"%(record)s."
 msgstr ""
 "Vähemalt üks järgmistest väljadest %(field_list)s on nõutud %(record)s."
 
@@ -1993,16 +1993,3 @@ msgstr "fx"
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
 msgid "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
 msgstr "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
-
-#~ msgid "Peppol Endpoint"
-#~ msgstr "Peppol Endpoint"
-
-#~ msgid ""
-#~ "Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
-#~ "known as 'Endpoint ID'."
-#~ msgstr ""
-#~ "Unikaalne identifikaator, mida kasutavad BIS Billing 3.0 ja selle "
-#~ "tuletised, tuntud ka kui 'Endpoint ID'."
-
-#~ msgid "EN 16931"
-#~ msgstr "EN 16931"

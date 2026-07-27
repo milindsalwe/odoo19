@@ -36,8 +36,8 @@ msgstr ""
 "<span class=\"o_stat_text text-success\" invisible=\"account_move_state != "
 "'posted'\" title=\"Service's Bill\">ใบเรียกเก็บเงินการบริการ</span>\n"
 "                            <span class=\"o_stat_text text-warning\" "
-"invisible=\"account_move_state == 'posted'\" title=\"Service's Bill\">ใบเรียกเ"
-"ก็บเงินการบริการ</span>"
+"invisible=\"account_move_state == 'posted'\" title=\"Service's "
+"Bill\">ใบเรียกเก็บเงินการบริการ</span>"
 
 #. module: account_fleet
 #: model_terms:ir.ui.view,arch_db:account_fleet.fleet_vehicle_log_services_view_form
@@ -190,8 +190,7 @@ msgstr "ใบเรียกเก็บเงินของผู้ขาย
 msgid ""
 "You cannot delete log services records because one or more of them were bill "
 "created."
-msgstr ""
-"คุณไม่สามารถลบบันทึกบริการบันทึกได้เนื่องจากมีการสร้างใบเรียกเก็บเงินอย่างน้อยหนึ่งรายการ"
+msgstr "คุณไม่สามารถลบบันทึกบริการบันทึกได้เนื่องจากมีการสร้างใบเรียกเก็บเงินอย่างน้อยหนึ่งรายการ"
 
 #. module: account_fleet
 #. odoo-python

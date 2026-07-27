@@ -35,8 +35,8 @@ msgid ""
 msgstr ""
 "<span class=\"o_stat_text\" invisible=\"not use_leads\">Clients potencials</"
 "span>\n"
-"                        <span class=\"o_stat_text\" invisible=\"use_leads\">"
-"Oportunitats</span>"
+"                        <span class=\"o_stat_text\" "
+"invisible=\"use_leads\">Oportunitats</span>"
 
 #. module: mass_mailing_crm
 #: model:ir.model,website_form_label:mass_mailing_crm.model_crm_lead

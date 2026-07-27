@@ -171,33 +171,3 @@ msgstr ""
 #: model:ir.model.fields,field_description:website_payment.field_payment_provider__website_id
 msgid "Website"
 msgstr "Veb sayt"
-
-#~ msgid "Add"
-#~ msgstr "Əlavə et"
-
-#~ msgid "Amount"
-#~ msgstr "Məbləğ"
-
-#~ msgid "Country"
-#~ msgstr "Ölkə"
-
-#~ msgid "Dear"
-#~ msgstr "Hörmətli"
-
-#~ msgid "Email"
-#~ msgstr "Elektron poçt"
-
-#~ msgid "Name"
-#~ msgstr "Ad"
-
-#~ msgid "None"
-#~ msgstr "Heçbiri"
-
-#~ msgid "Payment Transaction"
-#~ msgstr "Ödəniş əməliyyatı"
-
-#~ msgid "Recipient Email"
-#~ msgstr "Alıcının email ünvanı"
-
-#~ msgid "Step"
-#~ msgstr "Addım"

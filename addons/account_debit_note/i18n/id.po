@@ -311,9 +311,3 @@ msgid ""
 msgstr ""
 "Anda tidak dapat membuat nota debit untuk faktur yang sudah di-link ke nota "
 "debit."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Nota debit dibuat dari: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

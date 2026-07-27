@@ -2725,12 +2725,3 @@ msgstr ""
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "Description"
-#~ msgstr "Περιγραφή"
-
-#~ msgid "Tooltip"
-#~ msgstr "Επεξήγηση"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "Μετατροπή της εικόνας (κάντε διπλό κλικ για επαναφορά)"

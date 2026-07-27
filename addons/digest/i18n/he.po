@@ -585,8 +585,8 @@ msgid ""
 "We have noticed you did not connect these last few days. We have "
 "automatically switched your preference to %(new_perioridicy_str)s Digests."
 msgstr ""
-"שמנו לב שלא התחברת כמה ימים. שינינו אוטומטית את הגדרת התקציב לתקציר %"
-"(new_perioridicy_str)s."
+"שמנו לב שלא התחברת כמה ימים. שינינו אוטומטית את הגדרת התקציב לתקציר "
+"%(new_perioridicy_str)s."
 
 #. module: digest
 #: model:ir.model.fields.selection,name:digest.selection__digest_digest__periodicity__weekly
@@ -644,10 +644,3 @@ msgstr "רבעוני"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "שבועי"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "הקישו \"@\" כדי להודיע למישהו בהודעה או \"#\" כדי לקשר לערוץ. נסו להודיע "
-#~ "ל @OdooBot כדי לבדוק את התכונה."

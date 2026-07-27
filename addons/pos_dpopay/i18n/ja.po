@@ -24,7 +24,8 @@ msgstr ""
 msgid ""
 "Bearer token used for authenticating requests. Automatically refreshed when "
 "expired."
-msgstr "申請認証に使用されるベアラートークン。有効期限切れ時に自動的に更新されます。"
+msgstr ""
+"申請認証に使用されるベアラートークン。有効期限切れ時に自動的に更新されます。"
 
 #. module: pos_dpopay
 #: model:ir.model.fields.selection,name:pos_dpopay.selection__pos_payment_method__dpopay_payment_mode__card
@@ -126,8 +127,8 @@ msgstr "チェーンIDヘッダーの値を入力してください（例：DPO-
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_mid
 msgid "Enter the Merchant ID assigned by DPO Pay (e.g., 123456789012)."
 msgstr ""
-"DPO Payから割り当てられたマーチャントIDを入力してください（例：123456789012）"
-"。"
+"DPO Payから割り当てられたマーチャントIDを入力してください（例："
+"123456789012）。"
 
 #. module: pos_dpopay
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_tid
@@ -207,8 +208,8 @@ msgid ""
 "Please ensure the device is online and confirm that the Merchant ID (MID) "
 "and Terminal ID (TID) are correct. %s"
 msgstr ""
-"デバイスがオンライン状態であることを確認し、マーチャントID（MID）と端末ID（"
-"TID）が正しいことをご確認ください。%s"
+"デバイスがオンライン状態であることを確認し、マーチャントID（MID）と端末ID"
+"（TID）が正しいことをご確認ください。%s"
 
 #. module: pos_dpopay
 #: model:ir.model,name:pos_dpopay.model_pos_payment

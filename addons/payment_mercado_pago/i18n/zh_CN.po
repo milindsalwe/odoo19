@@ -461,6 +461,3 @@ msgid ""
 "Your payment has been credited. In your summary you will see the charge as a "
 "statement descriptor."
 msgstr "您的付款已到账。在您的摘要中，您将看到该费用作为结单描述。"
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "解除 Mercado Pago 账户绑定"

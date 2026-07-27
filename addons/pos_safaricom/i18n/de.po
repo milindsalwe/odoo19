@@ -365,6 +365,3 @@ msgstr "Transaktion mit Lipa auf M-PESA"
 #: model:ir.model.fields,help:pos_safaricom.field_pos_payment_method__safaricom_test_mode
 msgid "Use sandbox environment"
 msgstr "Sandbox-Umgebung verwenden"
-
-#~ msgid "Failed to register URLs"
-#~ msgstr "Fehler beim Registrieren von URLs"

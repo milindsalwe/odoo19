@@ -468,6 +468,3 @@ msgid ""
 "statement descriptor."
 msgstr ""
 "결제 금액이 입금되었습니다. 요약에 청구 금액이 명세서 설명자로 표시됩니다."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Mercado Pago 계정 연결 해제"

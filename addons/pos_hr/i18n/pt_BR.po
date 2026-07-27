@@ -416,6 +416,3 @@ msgid ""
 msgstr ""
 "Não é possível excluir um funcionário que pode estar sendo usado em uma "
 "sessão de PDV ativa. Encerre as sessões primeiro: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Caixa registradora fechada"

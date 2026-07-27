@@ -147,7 +147,8 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/utm/static/src/js/utm_campaign_kanban_examples.js:0
 msgid "Collect ideas, design creative content and publish it once reviewed."
-msgstr "Zbirajte ideje, oblikujte kreativno vsebino in jo po pregledu objavite."
+msgstr ""
+"Zbirajte ideje, oblikujte kreativno vsebino in jo po pregledu objavite."
 
 #. module: utm
 #: model:ir.model.fields,field_description:utm.field_utm_campaign__color

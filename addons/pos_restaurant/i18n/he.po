@@ -1653,24 +1653,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "אפשר חלוקה של החשבון"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "מאפשר פיצול חשבונות בקופה"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "פצל סה\"כ או שורות הזמנה"
-
-#~ msgid "Options"
-#~ msgstr "אפשרויות"
-
-#~ msgid "Message"
-#~ msgstr "הודעה"
-
-#~ msgid "Note"
-#~ msgstr "הערה"
-
-#~ msgid "Split"
-#~ msgstr "פצל"

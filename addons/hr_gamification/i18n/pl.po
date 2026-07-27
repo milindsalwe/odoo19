@@ -291,10 +291,3 @@ msgstr "Nie możesz przyznać odznaki sobie."
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr "na"
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "Nie ma odznak dla tego pracownika.<br/>\n"
-#~ "                                Pora przyznać mu tę pierwszą."

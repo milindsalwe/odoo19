@@ -36,7 +36,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 02:10+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Hebrew <https://translate.odoo.com/projects/odoo-master/mrp/"
@@ -79,8 +79,9 @@ msgstr " <br/><br/> הרכיבים יילקחו מ- <b>%s</b>."
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 " <br/><br/>המוצרים שיוצרו יועברו אל<b>%(destination)s</b> , <br/>כפי שצוין "
 "ב- <b>%(operation)s</b>ההעברה."
@@ -300,38 +301,45 @@ msgid ":  hours"
 msgstr ": שעות"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2603,14 +2611,6 @@ msgid "Followers (Partners)"
 msgstr "עוקבים (לקוחות/ספקים)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "פונט מדהים למשל עבור משימות fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3656,6 +3656,14 @@ msgstr "תוכנית אב לייצור"
 #: model_terms:ir.ui.view,arch_db:mrp.view_mrp_production_filter
 msgid "Material Availability"
 msgstr "זמינות חומר"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -7121,11 +7129,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
-"עליך לספק מספר אצווה/מספר סידורי עבור המוצרים ולצרוך אותם:%"
-"(missing_products)s"
+"עליך לספק מספר אצווה/מספר סידורי עבור המוצרים ולצרוך אותם:"
+"%(missing_products)s"
 
 #. module: mrp
 #: model:ir.actions.act_window,name:mrp.action_mrp_production_backorder
@@ -7253,142 +7261,3 @@ msgstr "משך זמן בפועל"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "פצל"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "דוח הקצאה להזמנות ייצור"
-
-#~ msgid "Create backorder"
-#~ msgstr "יצירת הזמנה חוזרת"
-
-#~ msgid "No Backorder"
-#~ msgstr "ללא הזמנה חוזרת"
-
-#~ msgid "Produce All"
-#~ msgstr "בצע ייצור"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "הגדר כמויות ואשר"
-
-#~ msgid "Show Produce"
-#~ msgstr "הצג ייצור"
-
-#~ msgid "Show Produce All"
-#~ msgstr "הצג בצע ייצור"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "דו\"ח קבלת מלאי"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr "שדה טכני לבדוק אם ניתן להציג את כפתור \"ייצר הכל\"."
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr "שדה טכני לבדיקה אם ניתן להציג את כפתור הייצור."
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr "הצג והקצה כמויות ייצור להזמנות לקוח או להזמנות ייצור אחרות."
-
-#~ msgid "Check availability"
-#~ msgstr "בדוק זמינות"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "צור תלות בין פעולות שישפיעו על התכנון ועל הסטטוס של הוראות העבודה בפקודת "
-#~ "הייצור. אם הגדרה זו מוחלת אך לא החלת תלות בין פעולות, המערכת תניח שכל "
-#~ "הפעולות יכולות להתחיל במקביל"
-
-#~ msgid "MO Cancelled"
-#~ msgstr "הוראת ייצור מבוטלת"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "הוראת ייצור מאושרת"
-
-#~ msgid "MO Done"
-#~ msgstr "הוראת ייצור הסתיימה"
-
-#~ msgid "MO Progress"
-#~ msgstr "התקדמות הוראת ייצור"
-
-#~ msgid "MO To Close"
-#~ msgstr "הוראת ייצור לסגירה"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "תלות בין פעולות"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "קבע את הסדר של הוראות עבודה בעצי מוצר. הפעל הגדרה זו בכל עץ מוצר תחת חלון "
-#~ "\"שונות\""
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "מספר המוצרים שכבר טופלו בהוראת עבודה זו"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "זמן שנותר"
-
-#~ msgid "Total To Consume"
-#~ msgstr "סה\"כ לשימוש"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "פרק: %s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "השתמש בתלות בין משימות"
-
-#~ msgid "Website Messages"
-#~ msgstr "הודעות מאתר האינטרנט"
-
-#~ msgid "Website communication history"
-#~ msgstr "היסטורית התקשרויות מאתר האינטרנט"
-
-#~ msgid "days"
-#~ msgstr "ימים"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "המיקום הסופי לפי הרכש"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        העלה קבצים למוצר שלך\n"
-#~ "                    </p><p>\n"
-#~ "                        השתמש בתכונה זו כדי לאחסן קבצים, כגון שרטוטים או "
-#~ "מפרטים.\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "כמות קבצים מצורפים"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "קבצים מצורפים למוצר."
-
-#~ msgid "Hidden"
-#~ msgstr "נסתר"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "השאר מוסתר אם המסמך נגיש רק בטופס המוצר.\n"
-#~ "בחר עץ מוצר כדי להציג מסמך זה כתוספת מוצר כאשר מוצר זה נמצא בעץ מוצר."
-
-#~ msgid "Product Attachments"
-#~ msgstr "קבצים מצורפים למוצר"
-
-#~ msgid "Product Document"
-#~ msgstr "מסמך מוצר"

@@ -624,10 +624,3 @@ msgstr ""
 #: model:payment.method,name:payment_adyen.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr "Maksun käsittelyssä tapahtui virhe. Yritä uudelleen."
-
-#~ msgid "Received data with missing payment state."
-#~ msgstr "Vastaanotetut tiedot, joista puuttuu maksutila."

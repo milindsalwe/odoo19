@@ -97,8 +97,8 @@ msgid ""
 "The Sales Order %(order)s linked to the Project %(project)s must be "
 "validated before validating the stock picking."
 msgstr ""
-"Stok toplamasını doğrulamadan önce %(project)s Proje Yönetimine bağlı %"
-"(order)s Satış Siparişi doğrulanmalıdır."
+"Stok toplamasını doğrulamadan önce %(project)s Proje Yönetimine bağlı "
+"%(order)s Satış Siparişi doğrulanmalıdır."
 
 #. module: sale_project_stock
 #: model:ir.model,name:sale_project_stock.model_stock_picking

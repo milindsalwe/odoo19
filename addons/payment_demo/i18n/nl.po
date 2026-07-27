@@ -305,22 +305,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Je hebt de volgende demobetalingsstatus geselecteerd: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Bepaal bedrag handmatig"
-
-#, fuzzy
-#~ msgid ""
-#~ "Capture the amount from Odoo, when the delivery is completed. Use this if "
-#~ "you want to charge your customers cards only when you are sure you can "
-#~ "ship the goods to them."
-#~ msgstr ""
-#~ "Verwerk de betaling vanuit Odoo zodra de levering is voltooid. Gebruik "
-#~ "dit als je de kaart van je klant pas wilt belasten wanneer je zeker weet "
-#~ "dat je de goederen kunt verzenden."
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Demoproviders mogen nooit ingeschakeld zijn."
-
-#~ msgid "Test Mode"
-#~ msgstr "Testmodus"

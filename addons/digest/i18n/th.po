@@ -576,8 +576,8 @@ msgid ""
 "We have noticed you did not connect these last few days. We have "
 "automatically switched your preference to %(new_perioridicy_str)s Digests."
 msgstr ""
-"เราพบว่าคุณไม่ได้เชื่อมต่อเมื่อไม่กี่วันที่ผ่านมานี้ เราได้เปลี่ยนการตั้งค่าของคุณเป็น %"
-"(new_perioridicy_str)s Digests โดยอัตโนมัติ"
+"เราพบว่าคุณไม่ได้เชื่อมต่อเมื่อไม่กี่วันที่ผ่านมานี้ เราได้เปลี่ยนการตั้งค่าของคุณเป็น "
+"%(new_perioridicy_str)s Digests โดยอัตโนมัติ"
 
 #. module: digest
 #: model:ir.model.fields.selection,name:digest.selection__digest_digest__periodicity__weekly
@@ -637,10 +637,3 @@ msgstr "รายไตรมาส"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "ทุกสัปดาห์"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "พิมพ์ \"@\" เพื่อแจ้งเตือนบุคคลอื่นในข้อความ หรือ \"#\" เพื่อลิงก์ไปยังช่อง ลองแจ้ง "
-#~ "@OdooBot เพื่อทดสอบฟีเจอร์นี้"

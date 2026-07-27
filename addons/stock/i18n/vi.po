@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-19 04:52+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-master/"
@@ -227,8 +227,8 @@ msgid ""
 "%(operations)s have default source or destination locations within warehouse "
 "%(warehouse)s, therefore you cannot archive it."
 msgstr ""
-"%(operations)s có vị trí nguồn hoặc đích mặc định trong nhà kho %"
-"(warehouse)s, do đó bạn không thể lưu trữ nó."
+"%(operations)s có vị trí nguồn hoặc đích mặc định trong nhà kho "
+"%(warehouse)s, do đó bạn không thể lưu trữ nó."
 
 #. module: stock
 #. odoo-python
@@ -565,13 +565,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -606,7 +606,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1491,8 +1491,8 @@ msgid ""
 "been used for this product, the change of unit of measure can not be done.If "
 "you want to change it, please archive the product and create a new one."
 msgstr ""
-"Vì sản phẩm này đã sử dụng các đơn vị tính (VD: %(problem_uom)s) khác %"
-"(uom)s nên không thể thay đổi đơn vị tính. Nếu bạn muốn thay đổi, vui lòng "
+"Vì sản phẩm này đã sử dụng các đơn vị tính (VD: %(problem_uom)s) khác "
+"%(uom)s nên không thể thay đổi đơn vị tính. Nếu bạn muốn thay đổi, vui lòng "
 "lưu trữ sản phẩm và tạo sản phẩm mới."
 
 #. module: stock
@@ -1874,8 +1874,8 @@ msgstr "Không thể tìm thấy tuyến chung %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1998,8 +1998,8 @@ msgstr "Chỉ cho phép thay đổi sản phẩm ở trạng thái 'Nháp'."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "(Các) ký tự được sử dụng để phân tách dữ liệu chứa trong mã vạch tổng hợp "
 "(tức là mã vạch chứa nhiều mã vạch khác)"
@@ -3615,12 +3615,6 @@ msgstr "Người theo dõi"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Người theo dõi (Đối tác)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font biểu tượng, ví dụ: fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5469,6 +5463,12 @@ msgid "Mark as To Do"
 msgstr ""
 
 #. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse_orderpoint_tree_editable
 msgid "Max"
@@ -5935,8 +5935,8 @@ msgid ""
 "No rule has been found to replenish \"%(product)s\" in \"%(location)s\".\n"
 "Verify the routes configuration on the product."
 msgstr ""
-"Không tìm thấy quy tắc nào để bổ sung \"%(product)s\" trong \"%"
-"(location)s\".\n"
+"Không tìm thấy quy tắc nào để bổ sung \"%(product)s\" trong "
+"\"%(location)s\".\n"
 "Hãy xác định cấu hình tuyến cung ứng của sản phẩm."
 
 #. module: stock
@@ -8219,11 +8219,11 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
-"Quy tắc %(rule)s thuộc về %(rule_company)s trong khi tuyến này thuộc về %"
-"(route_company)s."
+"Quy tắc %(rule)s thuộc về %(rule_company)s trong khi tuyến này thuộc về "
+"%(route_company)s."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
@@ -8563,11 +8563,11 @@ msgstr "Số sê-ri"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"Số sê-ri (%(serial_number)s) đã tồn tại trong (các) vị trí: %"
-"(location_list)s. Vui lòng sửa số sê-ri được nhập."
+"Số sê-ri (%(serial_number)s) đã tồn tại trong (các) vị trí: "
+"%(location_list)s. Vui lòng sửa số sê-ri được nhập."
 
 #. module: stock
 #. odoo-python
@@ -8595,8 +8595,8 @@ msgstr ""
 "Số sê-ri (%(serial_number)s) không nằm trong %(source_location)s, mà nằm "
 "trong (các) vị trí: %(other_locations)s.\n"
 "\n"
-"Vị trí nguồn của điều chuyển này sẽ được thay đổi thành %"
-"(recommended_location)s"
+"Vị trí nguồn của điều chuyển này sẽ được thay đổi thành "
+"%(recommended_location)s"
 
 #. module: stock
 #. odoo-javascript
@@ -9442,8 +9442,8 @@ msgstr "Số lô/sê-ri (%s) này đã liên kết với một sản phẩm khá
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9451,8 +9451,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"Số sê-ri (%(serial_number)s) đã được sử dụng ở (các) vị trí: %"
-"(location_list)s.\n"
+"Số sê-ri (%(serial_number)s) đã được sử dụng ở (các) vị trí: "
+"%(location_list)s.\n"
 "\n"
 "Đây có phải điều bạn muốn thực hiện không? Ví dụ, điều này có thể xảy ra nếu "
 "xác nhận một hoạt động xuất kho trước khi hoạt động nhập kho tương ứng của "
@@ -10423,11 +10423,11 @@ msgstr "Loại hoạt động ngoại lệ trong bản ghi."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"Số sê-ri không có sẵn. Vui lòng sửa các số sê-ri đã nhập: %"
-"(serial_numbers_to_locations)s"
+"Số sê-ri không có sẵn. Vui lòng sửa các số sê-ri đã nhập: "
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -10934,8 +10934,8 @@ msgstr "Khi hàng tới"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "Khi sản phẩm cần tại <b>%(destination)s</b>, <br> <b>%(operation)s</b> được "
 "tạo từ <b>%(source_location)s</b> để đáp ứng nhu cầu.%(suffix)s"
@@ -10953,8 +10953,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "Khi được đặt thành True, vị trí đích của stock.move sẽ là quy tắc. Nếu "
 "không, thông tin sẽ được lấy từ kiểu lấy hàng."
@@ -11212,8 +11212,8 @@ msgstr "Bạn không thể tắt vị trí %s vì chúng vẫn chứa sản ph�
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "Bạn không thể lưu trữ vị trí %(location)s vì nó đang được dùng trong kho "
 "hàng %(warehouse)s"
@@ -11757,221 +11757,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Lệnh giao hàng (Mã {{ object.name or 'không "
 "có' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Chọn ngày"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Mã vạch vị trí"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mixin danh mục sản phẩm"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Lịch sử số lượng tồn kho"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Tên hiển thị demo"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Hệ thống quản lý giao hàng"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Thời gian giao hàng dự kiến:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Nếu đánh dấu hộp kiểm này, Odoo sẽ tự động hiển thị báo cáo nhập kho (nếu "
-#~ "có các điều chuyển cần phân bổ) khi xác nhận."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Không có %s được chọn hoặc một lệnh giao hàng đã được chọn"
-
-#~ msgid "Print Label"
-#~ msgstr "In mã vạch"
-
-#~ msgid "Reason"
-#~ msgstr "Lý do"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Hiển thị báo cáo nhập kho khi xác nhận"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Báo cáo nhập kho"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Không thể đồng thời sử dụng báo cáo này cho %s đã hoàn tất hoặc chưa hoàn "
-#~ "tất."
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Quản lý vận chuyển: sắp xếp các kiện hàng trong đội xe hoặc đơn vị vận "
-#~ "chuyển."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Sử dụng báo cáo nhập kho"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Không thể đặt trước tất cả sản phẩm. Hãy "
-#~ "bấm nút \"Kiểm tra tình trạng còn hàng\" để đặt trước các sản phẩm."
-
-#~ msgid "Check Availability"
-#~ msgstr "Kiểm tra tình trạng còn hàng"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Nhấp hoặc nhấn enter để thêm mô tả"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Tính toán phí giao hàng và giao bằng DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Tính toán phí giao hàng và giao bằng FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Tính toán phí giao hàng và giao bằng Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Tính toán phí vận chuyển và vận chuyển bằng Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Tính toán phí giao hàng và giao bằng UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Tính toán phí giao hàng và giao bằng USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Tính toán phí giao hàng và giao bằng bpost"
-
-#~ msgid "DHL Connector"
-#~ msgstr "Đơn vị vận chuyển DHL"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "Đơn vị vận chuyển DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Tên phiếu trả hàng mặc định"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Tên và địa chỉ demo"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Đơn vị vận chuyển Easypost"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Đơn vị vận chuyển Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Đơn vị vận chuyển FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Tạo sê-ri/lô"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Nhập lô/sê-ri"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Không có gì để kiểm tra tình trạng còn hàng."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Vui lòng đặt tài liệu này vào trong bưu kiện trả hàng của bạn.<br/>\n"
-#~ "                                Bưu kiện phải được gửi về địa chỉ này:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Đơn vị vận chuyển Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Đơn vị vận chuyển"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Đơn vị vận chuyển Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Đơn vị vận chuyển Starshipit"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Trường kỹ thuật được sử dụng để tính toán xem nút \"Kiểm tra tình trạng "
-#~ "còn hàng\" có được hiển thị hay không."
-
-#~ msgid "UPS Connector"
-#~ msgstr "Đơn vị vận chuyển UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "Đơn vị vận chuyển USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "Thông báo trên trang web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Lịch sử trao đổi qua trang web"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Đơn vị vận chuyển bpost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Số lô/sê-ri demo"
-
-#~ msgid "Demo Product"
-#~ msgstr "Sản phẩm demo"
-
-#~ msgid "Final Location"
-#~ msgstr "Vị trí cuối cùng"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Hoạt động này đưa sản phẩm đến vị trí trung gian. Nhưng hoạt động này là "
-#~ "một phần của chuỗi hoạt động hướng tới vị trí cuối cùng."
-
-#~ msgid "On hand:"
-#~ msgstr "Hiện có:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Số lượng thực tế"

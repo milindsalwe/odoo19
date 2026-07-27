@@ -640,10 +640,3 @@ msgstr ""
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "साप्ताहिक"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "किसी मैसेज में किसी को नोटिफ़ाई करने के लिए \"@\" टाइप करें या किसी चैनल से लिंक करने "
-#~ "के लिए \"#\" टाइप करें. सुविधा की जांच करने के लिए @OdooBot को नोटिफ़ाई करें।"

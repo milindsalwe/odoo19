@@ -751,8 +751,8 @@ msgstr "Punkt zamawiania"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "W ciągu ostatnich x dni; liczba produktów otrzymanych na czas podzielona "
 "przez liczbę zamówionych produktów.x jest albo parametrem systemowym "
@@ -1103,9 +1103,9 @@ msgid ""
 "location (%(location)s) of reordering rule (%(reordering_rule)s) for product "
 "%(product)s. Change the operation type or cancel the request for quotation."
 msgstr ""
-"Magazyn typu operacji (%(operation_type)s) jest niezgodny z lokalizacją (%"
-"(location)s) reguły zmiany kolejności (%(reordering_rule)s) dla produktu %"
-"(product)s. Zmień typ operacji lub anuluj zapytanie ofertowe."
+"Magazyn typu operacji (%(operation_type)s) jest niezgodny z lokalizacją "
+"(%(location)s) reguły zmiany kolejności (%(reordering_rule)s) dla produktu "
+"%(product)s. Zmień typ operacji lub anuluj zapytanie ofertowe."
 
 #. module: purchase_stock
 #. odoo-python
@@ -1356,15 +1356,3 @@ msgstr "jednostki"
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>Incoterm:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "Lokalizacja Incoterm"
-
-#~ msgid "Location from procurement"
-#~ msgstr "Lokalizacja z zaopatrzenia"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "Wycena zapasów"

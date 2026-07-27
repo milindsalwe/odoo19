@@ -317,6 +317,3 @@ msgstr "bila dicentang tipe skill menjadi tipe sertifikasi"
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "tak terbatas"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr "Nilai ini mencerminkan kecocokkan ketrampilan dan derajat"

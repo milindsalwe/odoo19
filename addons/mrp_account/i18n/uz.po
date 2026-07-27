@@ -701,19 +701,3 @@ msgstr "Ish markazi unumdorligi qaydnomasi"
 #, fuzzy
 msgid "[WC] %s"
 msgstr "[IM] %s"
-
-#, fuzzy
-#~ msgid "Acme Corp."
-#~ msgstr "Acme Corp."
-
-#, fuzzy
-#~ msgid "Laptop"
-#~ msgstr "Noutbuk"
-
-#, fuzzy
-#~ msgid "REF123"
-#~ msgstr "REF123"
-
-#, fuzzy
-#~ msgid "Units"
-#~ msgstr "Birliklar"

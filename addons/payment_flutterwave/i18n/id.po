@@ -175,10 +175,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:payment_flutterwave.payment_provider_form
 msgid "Webhook Secret"
 msgstr "Webhook Secret"
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (status %s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "Terjadi error pada pemrosesan pembayaran Anda (status %s). Silakan coba "
-#~ "lagi."

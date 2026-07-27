@@ -620,12 +620,3 @@ msgstr ""
 #: model:payment.method,name:payment_adyen.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr ""
-#~ "S'ha produït un error durant el processament del seu pagament. Si us "
-#~ "plau, intenti'l de nou."
-
-#~ msgid "Received data with missing payment state."
-#~ msgstr "Dades rebudes amb estat de pagament absent."

@@ -95,7 +95,8 @@ msgstr ""
 msgid ""
 "The Sales Order %(order)s linked to the Project %(project)s must be "
 "validated before validating the stock picking."
-msgstr "驗證庫存提取之前，必須先驗證連結至專案 %(project)s 的銷售單 %(order)s。"
+msgstr ""
+"驗證庫存提取之前，必須先驗證連結至專案 %(project)s 的銷售單 %(order)s。"
 
 #. module: sale_project_stock
 #: model:ir.model,name:sale_project_stock.model_stock_picking

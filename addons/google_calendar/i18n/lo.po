@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.4a1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-21 17:48+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Lao <https://translate.odoo.com/projects/odoo-master/"
@@ -57,7 +57,7 @@ msgstr "(ບໍ່ມີຫົວຂໍ້)"
 #. module: google_calendar
 #: model_terms:ir.ui.view,arch_db:google_calendar.res_config_settings_view_form
 msgid ""
-"<i class=\"fa fa-info-circle fa-sm me-1\"/>\n"
+"<i class=\"oi oi-filled oi-sm me-1\" data-icon=\"info\"/>\n"
 "                                When checked, Google Calendar will not "
 "automatically add a video call link to events without a location."
 msgstr ""
@@ -484,43 +484,3 @@ msgstr "ເວລາທີ່ບໍ່ໄດ້ກຳນົດ"
 msgid ""
 "you don't seem to have permission to modify this event on Google Calendar"
 msgstr "ເບິ່ງຄືວ່າທ່ານບໍ່ມີສິດໃນການແກ້ໄຂເຫດການນີ້ໃນ Google Calendar"
-
-#, fuzzy
-#~ msgid "Confirm"
-#~ msgstr "ຢືນຢັນ"
-
-#, fuzzy
-#~ msgid "Delete from Odoo"
-#~ msgstr "ລຶບຈາກ Odoo"
-
-#, fuzzy
-#~ msgid "Delete from both"
-#~ msgstr "ລຶບອອກຈາກທັງສອງບ່ອນ"
-
-#, fuzzy
-#~ msgid "Delete from the current Google Calendar account"
-#~ msgstr "ລຶບອອກຈາກບັນຊີ Google Calendar ປະຈຸບັນ"
-
-#, fuzzy
-#~ msgid "Leave them untouched"
-#~ msgstr "ປະໄວ້ຄືເກົ່າ (ບໍ່ແຕະຕ້ອງ)"
-
-#, fuzzy
-#~ msgid "Next Synchronization"
-#~ msgstr "ການຊິ້ງຂໍ້ມູນຄັ້ງຕໍ່ໄປ"
-
-#, fuzzy
-#~ msgid "Reset Google Calendar Account"
-#~ msgstr "ລ້າງການຕັ້ງຄ່າບັນຊີ Google Calendar"
-
-#, fuzzy
-#~ msgid "Synchronize all existing events"
-#~ msgstr "ຊິ້ງຂໍ້ມູນກິດຈະກຳທີ່ມີຢູ່ທັງໝົດ"
-
-#, fuzzy
-#~ msgid "Synchronize only new events"
-#~ msgstr "ຊິ້ງຂໍ້ມູນສະເພາະກິດຈະກຳໃໝ່"
-
-#, fuzzy
-#~ msgid "User's Existing Events"
-#~ msgstr "ກິດຈະກຳທີ່ມີຢູ່ຂອງຜູ້ໃຊ້"

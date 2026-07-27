@@ -303,12 +303,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "لقد قمت بتحديد حالة الدفع التجريبية التالية: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "تحصيل المبلغ يدوياً"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "يجب ألا يتم تمكين مزودي الدفع التجريبيين أبداً."
-
-#~ msgid "Test Mode"
-#~ msgstr "وضع الاختبار"

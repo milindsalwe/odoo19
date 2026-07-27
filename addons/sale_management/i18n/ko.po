@@ -639,8 +639,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -650,8 +650,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -674,26 +674,3 @@ msgstr "일"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "예: 표준 컨설팅 패키지"
-
-#~ msgid "Online Payment"
-#~ msgstr "온라인 결제"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "선결제 백분율"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr "자동으로 주문서를 확정하려면 온라인 결제를 고객에게 요청하세요."
-
-#~ msgid "Config Settings"
-#~ msgstr "환경 설정"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "기본 품목으로 표준화된 제안을 생성합니다."
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr "회계용 판매 주문 내역에 필수 상품 및 단위가 없습니다."
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "청구서 발행 전표"

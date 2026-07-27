@@ -47,11 +47,11 @@ msgstr "<span class=\"o_stat_text\">Margen bruto</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
-"Debe existir un plan de 'Proyecto' y su id debe aparecer como "
-"`analytic.project_plan` en las variables del sistema"
+"Debe existir un plan de 'Proyecto' y su id debe aparecer como `analytic."
+"project_plan` en las variables del sistema"
 
 #. module: analytic
 #. odoo-javascript

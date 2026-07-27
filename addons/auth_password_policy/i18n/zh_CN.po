@@ -102,8 +102,8 @@ msgid ""
 "Your password must contain at least %(minimal_length)d characters and only "
 "has %(current_count)d."
 msgstr ""
-"您的密码必须至少包含%(minimal_length)d个字符，且只有 %(current_count)d个字符"
-"。"
+"您的密码必须至少包含%(minimal_length)d个字符，且只有 %(current_count)d个字"
+"符。"
 
 #. module: auth_password_policy
 #. odoo-javascript

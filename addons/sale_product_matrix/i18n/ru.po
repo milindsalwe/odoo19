@@ -117,24 +117,3 @@ msgid ""
 msgstr ""
 "Вы не можете изменить количество товара, представленного в нескольких "
 "строках продажи."
-
-#~ msgid "Add product mode"
-#~ msgstr "Режим добавления продукта"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Конфигуратор: выберите значения атрибутов, чтобы добавить соответствующий "
-#~ "вариант продукта в заказ.\n"
-#~ "Сетка: добавление сразу нескольких вариантов из сетки значений атрибутов"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Заказ Матрица Ввода"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Конфигуратор продуктов"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Выбор варианта продажи"

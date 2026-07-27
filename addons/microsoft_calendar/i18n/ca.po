@@ -202,8 +202,8 @@ msgstr ""
 "els assistents han de tenir una adreça de correu electrònic. No obstant "
 "això, alguns esdeveniments no respecten aquesta condició. Mentre els "
 "esdeveniments siguin incorrectes, els calendaris no se sincronitzaran.\n"
-"Actualitzar els esdeveniments/assistents o arxivar aquests esdeveniments %"
-"(details)s:\n"
+"Actualitzar els esdeveniments/assistents o arxivar aquests esdeveniments "
+"%(details)s:\n"
 "%(invalid_events)s"
 
 #. module: microsoft_calendar
@@ -460,36 +460,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Contrasenya client"
-
-#~ msgid "Confirm"
-#~ msgstr "Confirmar"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Suprimeix de Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Suprimeix de les dues"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Suprimeix del compte actual de Microsoft Calendar"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Deixa'ls sense tocar"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Següent sincronització"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Reinicia el compte de calendari de l'Outlook"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Sincronitza tots els esdeveniments existents"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Sincronitza només els esdeveniments nous"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Esdeveniments existents de l'usuari"

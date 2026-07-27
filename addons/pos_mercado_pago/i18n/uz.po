@@ -116,15 +116,15 @@ msgid ""
 "Mercado Pago customer production user token: https://www.mercadopago.com.mx/"
 "developers/en/reference"
 msgstr ""
-"Mercado Pago mijozi ishlab chiqarish foydalanuvchisi tokeni: https://"
-"www.mercadopago.com.mx/developers/en/reference"
+"Mercado Pago mijozi ishlab chiqarish foydalanuvchisi tokeni: https://www."
+"mercadopago.com.mx/developers/en/reference"
 
 #. module: pos_mercado_pago
 #: model:ir.model.fields,help:pos_mercado_pago.field_pos_payment_method__mp_webhook_secret_key
 #, fuzzy
 msgid ""
-"Mercado Pago production secret key from integration application: https://"
-"www.mercadopago.com.mx/developers/panel/app"
+"Mercado Pago production secret key from integration application: https://www."
+"mercadopago.com.mx/developers/panel/app"
 msgstr ""
 "Integratsiya ilovasidan olingan Mercado Pago ishlab chiqarish maxfiy kaliti: "
 "https://www.mercadopago.com.mx/developers/panel/app"
@@ -262,11 +262,3 @@ msgstr ""
 #, fuzzy
 msgid "c2f3662..."
 msgstr "c2f3662..."
-
-#, fuzzy
-#~ msgid "Payment has to be canceled on terminal"
-#~ msgstr "To‘lov terminaldagi bekor qilinishi kerak"
-
-#, fuzzy
-#~ msgid "Payment not found (canceled/finished on terminal)"
-#~ msgstr "To‘lov topilmadi (terminaldagi bekor qilindi/yakunlandi)"

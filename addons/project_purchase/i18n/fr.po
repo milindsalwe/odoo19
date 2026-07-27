@@ -71,13 +71,3 @@ msgstr "Bons de commande fournisseur"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Sable"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Aucun bon de commande n'a été trouvé. Créons-en un."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Une fois que vous avez commandé vos produits auprès de votre fournisseur, "
-#~ "confirmez votre demande de prix afin d'en faire un bon de commande."

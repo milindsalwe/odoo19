@@ -88,8 +88,7 @@ msgstr "ລະຫັດ"
 msgid ""
 "Some Google attachments are in use, please migrate cloud storages before "
 "disable the provider"
-msgstr ""
-"ມີບາງສິ່ງຄັດຕິດ Google ທີ່ກຳລັງໃຊ້ງານຢູ່, ກະລຸນາຍ້າຍຂໍ້ມູນການຈັດເກັບຄລາວກ່ອນຈະປິດຕົວຜູ້ບໍລິການ"
+msgstr "ມີບາງສິ່ງຄັດຕິດ Google ທີ່ກຳລັງໃຊ້ງານຢູ່, ກະລຸນາຍ້າຍຂໍ້ມູນການຈັດເກັບຄລາວກ່ອນຈະປິດຕົວຜູ້ບໍລິການ"
 
 #. module: cloud_storage_google
 #. odoo-python

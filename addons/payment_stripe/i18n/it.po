@@ -494,20 +494,3 @@ msgstr ""
 #: model:payment.method,name:payment_stripe.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#~ msgid "Connect Stripe"
-#~ msgstr "Connect Stripe"
-
-#~ msgid ""
-#~ "You cannot set the provider state to Enabled until your onboarding to "
-#~ "Stripe is completed."
-#~ msgstr ""
-#~ "Non è possibile impostare lo stato del fornitore su Disabilitato fino a "
-#~ "quando la configurazione iniziale su Stripe non sarà completata."
-
-#~ msgid ""
-#~ "You cannot set the provider to Test Mode while it is linked with your "
-#~ "Stripe account."
-#~ msgstr ""
-#~ "Non è possibile configurare il fornitore in modalità di prova mentre è "
-#~ "collegato all'account Stripe."

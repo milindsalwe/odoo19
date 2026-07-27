@@ -1194,13 +1194,3 @@ msgstr "stock_move_id"
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "units"
 msgstr "单位"
-
-#~ msgid ""
-#~ "Value of the product (automatically computed in AVCO).\n"
-#~ "        Used to value the product when the purchase cost is not known "
-#~ "(e.g. inventory adjustment).\n"
-#~ "        Used to compute margins on sale orders."
-#~ msgstr ""
-#~ "产品价值（在AVCO中自动计算）。\n"
-#~ "        用于在采购成本未知情况下对产品进行估价（例如库存调整）。\n"
-#~ "        用于计算销售订单的利润。"

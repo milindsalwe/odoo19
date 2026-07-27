@@ -99,7 +99,8 @@ msgstr "愛社心を周りに見せましょう =)"
 msgid ""
 "The matrix of product variants of this order will be displayed here, if "
 "there are any."
-msgstr "このオーダのプロダクトバリアントのマトリックスがあれば、ここに表示されます。"
+msgstr ""
+"このオーダのプロダクトバリアントのマトリックスがあれば、ここに表示されます。"
 
 #. module: product_matrix
 #: model_terms:ir.ui.view,arch_db:product_matrix.extra_price

@@ -2346,8 +2346,8 @@ msgstr ""
 #: code:addons/l10n_in_ewaybill/models/l10n_in_ewaybill.py:0
 msgid ""
 "Somehow this E-waybill has been %s in the government portal before. You can "
-"verify by checking the details into the government (https://"
-"ewaybillgst.gov.in/Others/EBPrintnew.aspx)"
+"verify by checking the details into the government (https://ewaybillgst.gov."
+"in/Others/EBPrintnew.aspx)"
 msgstr ""
 
 #. module: l10n_in_ewaybill
@@ -3281,9 +3281,3 @@ msgstr ""
 msgid ""
 "total quantity is exceeding from multi vehicle movement initiation quantity"
 msgstr ""
-
-#~ msgid "Website Messages"
-#~ msgstr "वेबसाइट मैसेज"
-
-#~ msgid "Website communication history"
-#~ msgstr "वेबसाइट कम्यूनिकेशन हिस्ट्री"

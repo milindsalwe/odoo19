@@ -603,8 +603,8 @@ msgid ""
 "You don't have an IAP account registered for this service.<br>Please go to "
 "<a href=%s target=\"new\">iap.odoo.com</a> to claim your free credits."
 msgstr ""
-"คุณไม่มีบัญชี IAP ที่ลงทะเบียนสำหรับบริการนี้ <br>โปรดไปที่ <a href=%s "
-"target=\"new\">iap.odoo.com</a> เพื่อรับเครดิตฟรีของคุณ"
+"คุณไม่มีบัญชี IAP ที่ลงทะเบียนสำหรับบริการนี้ <br>โปรดไปที่ <a href=%s target=\"new\">iap."
+"odoo.com</a> เพื่อรับเครดิตฟรีของคุณ"
 
 #. module: snailmail
 #. odoo-python

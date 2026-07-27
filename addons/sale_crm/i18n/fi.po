@@ -86,7 +86,8 @@ msgstr "Älä liitä asiakkaaseen"
 #. odoo-python
 #: code:addons/sale_crm/models/crm_lead.py:0
 msgid "Expected revenue has been updated based on the linked Sales Orders."
-msgstr "Odotetut tulot on päivitetty linkitettyjen myyntitilausten perusteella."
+msgstr ""
+"Odotetut tulot on päivitetty linkitettyjen myyntitilausten perusteella."
 
 #. module: sale_crm
 #: model_terms:ir.ui.view,arch_db:sale_crm.crm_quotation_partner_view_form

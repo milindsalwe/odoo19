@@ -69,8 +69,8 @@ msgstr "Maksettava summa Kassajärjestelmässä"
 #: model:ir.model.fields,help:pos_sale.field_sale_order__amount_unpaid
 msgid "Amount left to pay in POS to avoid double payment or double invoicing."
 msgstr ""
-"Maksettavana oleva summa Kassajärjestelmässä kaksinkertaisen maksun tai "
-"-laskutuksen välttämiseksi."
+"Maksettavana oleva summa Kassajärjestelmässä kaksinkertaisen maksun tai -"
+"laskutuksen välttämiseksi."
 
 #. module: pos_sale
 #. odoo-javascript

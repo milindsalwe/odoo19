@@ -82,8 +82,8 @@ msgstr ""
 "        !! Asignar prioridad alta a la tarea\n"
 "        !!! Asignar prioridad urgente a la tarea\n"
 "\n"
-"         Asegúrate de utilizar el formato y el orden correcto, por ejemplo: ¡"
-"Mejorar la pantalla de configuración 5 h #función #v16 @Mitchell!"
+"         Asegúrate de utilizar el formato y el orden correcto, por ejemplo: "
+"¡Mejorar la pantalla de configuración 5 h #función #v16 @Mitchell!"
 
 #. module: project_hr_skills
 #: model:ir.model,name:project_hr_skills.model_res_users

@@ -51,7 +51,8 @@ msgstr "Penyimpanan Cloud tidak diaktifkan"
 #. odoo-python
 #: code:addons/cloud_storage/controllers/attachment.py:0
 msgid "Cloud storage configuration has been changed. Please refresh the page."
-msgstr "Konfigurasi penyimpanan Cloud telah diubah. Silakan muat ulang halaman."
+msgstr ""
+"Konfigurasi penyimpanan Cloud telah diubah. Silakan muat ulang halaman."
 
 #. module: cloud_storage
 #. odoo-javascript
@@ -160,7 +161,7 @@ msgid ""
 "to\n"
 "        the cloud storage."
 msgstr ""
-"webclient dapat mengunggah file yang lebih besar dari ukuran file minimum"
-"        (di bytes) sebagai lampiran url ke server dan lalu mengunggah file "
-"ke\n"
+"webclient dapat mengunggah file yang lebih besar dari ukuran file "
+"minimum        (di bytes) sebagai lampiran url ke server dan lalu mengunggah "
+"file ke\n"
 "        cloud storage."

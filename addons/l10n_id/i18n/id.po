@@ -195,8 +195,8 @@ msgstr "Jumlahnya harus ditentukan agar kode QR terbuat."
 #. odoo-python
 #: code:addons/l10n_id/models/account_move.py:0
 msgid ""
-"This invoice was paid by %(customer)s using QRIS with the payment method %"
-"(method)s."
+"This invoice was paid by %(customer)s using QRIS with the payment method "
+"%(method)s."
 msgstr ""
 "Faktur ini dibayar oleh %(customer)s menggunakan QRIS dengan metode "
 "pembayaran %(method)s."

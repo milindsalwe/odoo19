@@ -34,7 +34,8 @@ msgstr "Não é possível gerar um código QR SEPA com a moeda %s."
 #. odoo-python
 #: code:addons/account_qr_code_sepa/models/res_bank.py:0
 msgid "Can't generate a SEPA QR code if the account type isn't IBAN."
-msgstr "Não é possível gerar um código QR SEPA se o tipo da conta não for IBAN."
+msgstr ""
+"Não é possível gerar um código QR SEPA se o tipo da conta não for IBAN."
 
 #. module: account_qr_code_sepa
 #. odoo-python

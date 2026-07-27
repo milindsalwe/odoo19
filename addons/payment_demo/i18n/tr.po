@@ -308,12 +308,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Aşağıdaki demo ödeme durumunu seçtiniz: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Tutarı Manuel Yakala"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Demo sağlayıcılar asla etkinleştirilmemelidir."
-
-#~ msgid "Test Mode"
-#~ msgstr "Test Modu"

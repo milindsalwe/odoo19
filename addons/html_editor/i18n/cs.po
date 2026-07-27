@@ -2732,37 +2732,3 @@ msgstr "zpráva zpracování websocketu"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "Nebyly nalezeny žádné piktogramy."
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "Zkuste hledat pomocí jiných klíčových slov."
-
-#~ msgid "Insert your signature"
-#~ msgstr "Vložte svůj podpis"
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "Zadaná adresa URL je neplatná"
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "'Alt tag' specifikuje alternativní text pro obrázek, pokud jej nelze "
-#~ "zobrazit (pomalé připojení, chybějící obrázek, čtečka obrazovky ...)."
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr "Při najetí kurzorem na obrázek se zobrazí \"Popisek\"."
-
-#~ msgid "Description"
-#~ msgstr "Popis"
-
-#~ msgid "Edit media description"
-#~ msgstr "Upravit popis médií"
-
-#~ msgid "Tooltip"
-#~ msgstr "Kontextová nápověda"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "Transformovat obrázek (dvakrát klikněte pro reset transformace)"

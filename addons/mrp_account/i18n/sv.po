@@ -615,15 +615,3 @@ msgstr "Workcenter Produktivitetslogg"
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr "[WC] %s"
-
-#~ msgid "Acme Corp."
-#~ msgstr "Acme Corp."
-
-#~ msgid "Laptop"
-#~ msgstr "Bärbar dator"
-
-#~ msgid "REF123"
-#~ msgstr "REF123"
-
-#~ msgid "Units"
-#~ msgstr "Enheter"

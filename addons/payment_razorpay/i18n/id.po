@@ -359,8 +359,8 @@ msgid ""
 "You can not pay amounts greater than %(currency_symbol)s %(max_amount)s with "
 "this payment method"
 msgstr ""
-"Anda tidak dapat membayar jumlah lebih besar dari %(currency_symbol)s %"
-"(max_amount)s dengan metode pembayaran ini"
+"Anda tidak dapat membayar jumlah lebih besar dari %(currency_symbol)s "
+"%(max_amount)s dengan metode pembayaran ini"
 
 #. module: payment_razorpay
 #. odoo-python
@@ -378,7 +378,3 @@ msgstr ""
 "Pembayaran terakhir Anda %s akan diproses sebentar lagi. Silakan tunggu "
 "sampai dengan 24 jam sebelum mencoba lagi, atau gunakan metode pembayaran "
 "lain."
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr "Terjadi error pada pemrosesan pembayaran Anda. Silakan coba lagi."

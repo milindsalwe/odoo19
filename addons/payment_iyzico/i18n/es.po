@@ -34,11 +34,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/payment_iyzico/models/payment_transaction.py:0
 msgid ""
-"An error occurred during processing of your payment (code %(code)s: %"
-"(explanation)s). Please try again."
+"An error occurred during processing of your payment (code %(code)s: "
+"%(explanation)s). Please try again."
 msgstr ""
-"Se ha producido un error al procesar tu pago (código %(code)s: %"
-"(explanation)s). Inténtalo de nuevo."
+"Se ha producido un error al procesar tu pago (código %(code)s: "
+"%(explanation)s). Inténtalo de nuevo."
 
 #. module: payment_iyzico
 #: model:payment.method,name:payment_iyzico.payment_method_bank_transfer

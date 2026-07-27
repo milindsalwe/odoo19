@@ -115,6 +115,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple purchase "
 "lines."
 msgstr "Množství produktu přítomného ve více řádcích nákupu nemůžete změnit."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Hodnoty atributů produktu, které nevytvářejí varianty"

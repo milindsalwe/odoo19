@@ -441,27 +441,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Ügyfél titok"
-
-#~ msgid "Confirm"
-#~ msgstr "Megerősítés"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Törlés az Odoo-ból"
-
-#~ msgid "Delete from both"
-#~ msgstr "Törlés mindkettőből"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Hagyja őket érintetlenül"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Következő szinkronizáció"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Minden létező esemény szinkronizálása"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Csak az új események szinkronizálása"

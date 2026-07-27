@@ -92,17 +92,3 @@ msgstr "Складське переміщення "
 #, fuzzy
 msgid "Stock Rule"
 msgstr "Складське правило"
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Специфікації матеріалів дозволяють визначити перелік необхідної сировини "
-#~ "для виготовлення готового продукту — через виробниче замовлення або "
-#~ "комплект продуктів."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Специфікацію матеріалів не знайдено. Давайте створимо її."

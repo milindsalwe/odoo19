@@ -307,11 +307,3 @@ msgstr ""
 #: model:payment.method,name:payment_paymob.payment_method_valu
 msgid "ValU"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%(msg)s). Please "
-#~ "try again."
-#~ msgstr ""
-#~ "Der opstod en fejl under behandlingen af din betaling (%(msg)s). Prøv "
-#~ "venligst igen."

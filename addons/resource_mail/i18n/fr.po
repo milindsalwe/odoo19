@@ -59,6 +59,3 @@ msgstr "Ressource"
 #: code:addons/resource_mail/static/src/views/fields/many2many_avatar_resource/many2many_avatar_resource_field.js:0
 msgid "Search resources..."
 msgstr "Rechercher des ressources..."
-
-#~ msgid "Color"
-#~ msgstr "Couleur"

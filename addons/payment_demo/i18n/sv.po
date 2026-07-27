@@ -314,12 +314,3 @@ msgstr "XXXX XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Du valde följande betalningsstatus för demo: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Fånga upp belopp manuellt"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Demoleverantörer ska aldrig aktiveras."
-
-#~ msgid "Test Mode"
-#~ msgstr "Testläge"

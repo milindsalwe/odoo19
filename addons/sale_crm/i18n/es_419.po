@@ -43,7 +43,8 @@ msgstr "Crear una oportunidad"
 #. module: sale_crm
 #: model:ir.model,name:sale_crm.model_crm_quotation_partner
 msgid "Create new or use existing Customer on new Quotation"
-msgstr "Cree un nuevo cliente o utilice uno existente para una nueva cotización"
+msgstr ""
+"Cree un nuevo cliente o utilice uno existente para una nueva cotización"
 
 #. module: sale_crm
 #: model_terms:ir.ui.view,arch_db:sale_crm.crm_case_form_view_oppor

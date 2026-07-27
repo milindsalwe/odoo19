@@ -472,36 +472,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Clientgeheim"
-
-#~ msgid "Confirm"
-#~ msgstr "Bevestigen"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Verwijderen van Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Verwijderen van beide"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Verwijderen uit het huidige Microsoft Agenda-account."
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Laat onaangeraakt"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Volgende synchronisatie"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Reset Outlook Agenda-account"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Synchroniseer alle bestaande afspraken."
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Synchroniseer alleen nieuwe afspraken."
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Bestaande afspraken van de gebruiker."

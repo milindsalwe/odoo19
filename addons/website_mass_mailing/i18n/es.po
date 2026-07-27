@@ -501,31 +501,3 @@ msgid ""
 "promotional, email, subscription, subscribe, mailing-list, news, grid, "
 "image, picture"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Curated Industry "
-#~ "Insights"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Análisis del "
-#~ "sector cuidosamente seleccionado"
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Expert Tips &amp; "
-#~ "How-Tos"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Consejos de "
-#~ "experto y guía práctica"
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guides &amp; "
-#~ "Resources"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Guías y recursos"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check-circle-o\" role=\"img\"/> Thanks for registering!"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check-circle-o\" role=\"img\"/> ¡Gracias por suscribirse!"

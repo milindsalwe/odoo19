@@ -37,7 +37,8 @@ msgstr "(Макс"
 #. odoo-python
 #: code:addons/sale_loyalty_delivery/models/loyalty_program.py:0
 msgid "Automatic promotion: free shipping on orders higher than $50"
-msgstr "Автоматическая акция: бесплатная доставка при заказе на сумму более $50"
+msgstr ""
+"Автоматическая акция: бесплатная доставка при заказе на сумму более $50"
 
 #. module: sale_loyalty_delivery
 #: model:ir.model.fields,field_description:sale_loyalty_delivery.field_loyalty_program__display_name

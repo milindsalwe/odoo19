@@ -300,7 +300,8 @@ msgstr ""
 #. module: website_sale_stock
 #: model:ir.model.fields,help:website_sale_stock.field_stock_picking__website_id
 msgid "Website where this order has been placed, for eCommerce orders."
-msgstr "الموقع الإلكتروني الذي تم فيه إنشاء هذا الطلب لطلبات المتجر الإلكتروني."
+msgstr ""
+"الموقع الإلكتروني الذي تم فيه إنشاء هذا الطلب لطلبات المتجر الإلكتروني."
 
 #. module: website_sale_stock
 #. odoo-python

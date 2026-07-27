@@ -140,7 +140,8 @@ msgstr "Căutarea este temporar indisponibilă"
 #. odoo-javascript
 #: code:addons/web_unsplash/static/src/media_dialog/image_selector_patch.js:0
 msgid "Setup Unsplash to access royalty free photos."
-msgstr "Configurați Unsplash pentru a accesa fotografii fără drepturi de autor."
+msgstr ""
+"Configurați Unsplash pentru a accesa fotografii fără drepturi de autor."
 
 #. module: web_unsplash
 #. odoo-javascript

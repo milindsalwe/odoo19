@@ -48,8 +48,8 @@ msgstr " [Kirjattu %s]"
 #: code:addons/stock_account/models/stock_lot.py:0
 msgid "%(lot)s price update from %(old_price)s to %(new_price)s by %(user)s"
 msgstr ""
-"%(user)s päivitti %(lot)s hinnan vanhasta %(old_price)s uuteen hintaan %"
-"(new_price)s"
+"%(user)s päivitti %(lot)s hinnan vanhasta %(old_price)s uuteen hintaan "
+"%(new_price)s"
 
 #. module: stock_account
 #. odoo-python
@@ -1229,14 +1229,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "units"
 msgstr "yksiköt"
-
-#~ msgid ""
-#~ "Value of the product (automatically computed in AVCO).\n"
-#~ "        Used to value the product when the purchase cost is not known "
-#~ "(e.g. inventory adjustment).\n"
-#~ "        Used to compute margins on sale orders."
-#~ msgstr ""
-#~ "Tuotteen arvo (lasketaan automaattisesti AVCO:ssa).\n"
-#~ "        Käytetään tuotteen arvon määrittämiseen silloin, kun "
-#~ "ostokustannuksia ei tiedetä (esim. varastokorjaus).\n"
-#~ "        Käytetään myyntitilausten katteiden laskemiseen."

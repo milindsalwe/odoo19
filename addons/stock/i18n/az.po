@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 00:15+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Azerbaijani <https://translate.odoo.com/projects/odoo-master/"
@@ -505,13 +505,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -546,7 +546,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1760,8 +1760,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1873,8 +1873,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 
 #. module: stock
@@ -3403,12 +3403,6 @@ msgstr "İzləyicilər"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "İzləyicilər (Tərəfdaşlar)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Gözəl şriftli ikon, məsələn fa-tapşırıqlar"
 
 #. module: stock
 #. odoo-javascript
@@ -5177,6 +5171,12 @@ msgstr "Mart"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -7849,8 +7849,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 
 #. module: stock
@@ -8183,8 +8183,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 
 #. module: stock
@@ -9016,8 +9016,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9887,8 +9887,8 @@ msgstr "Qeyddəki istisna fəaliyyət növü."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 
 #. module: stock
@@ -10386,8 +10386,8 @@ msgstr ""
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 
 #. module: stock
@@ -10401,8 +10401,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 
 #. module: stock
@@ -10620,8 +10620,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 
 #. module: stock
@@ -11113,94 +11113,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
-
-#~ msgid "Reason"
-#~ msgstr "Səbəb"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Bütün məhsulları rezerv etmək mümkün "
-#~ "olmadı. Məhsulları rezerv etmək üçün \"Mövcudluğu Yoxla\" düyməsini basın."
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Təsvir əlavə etmək üçün enter'ə kliklə və yaxud bas"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Çatdırılma xərclərini hesabla və DHL ilə göndər"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Göndərmə xərclərini hesablayın və Easypost ilə göndərin"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Çatdırılma xərclərini hesabla və FedEx ilə göndər"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Göndərmə xərclərini hesablayın və Sendcloud ilə göndərin"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Göndərmə xərclərini hesablayın və Shiprocket ilə göndərin"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Göndərmə xərclərini hesablayın və Starshipit ilə göndərin"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Çatdırılma xərclərini hesabla və UPS ilə göndər"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Çatdırılma xərclərini hesabla və USPS ilə göndər"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Çatdırılma xərclərini hesabla və bpost ilə göndər"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express Bağlayıcı"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Standart Qaytarma Adı"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo Ünvan və Ad"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost Connector"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx birləşdiricisi"
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Zəhmət olmasa bu sənədi qaytarılma bağlamasının içinə qoyun.<br/>\n"
-#~ "                                Bağlamanız bu ünvana göndərilməlidir:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud Konnektoru"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket birləşdiricisi"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit birləşdiricisi"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS Konnektoru"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS birləşdiricisi"
-
-#~ msgid "Website Messages"
-#~ msgstr "Veb sayt Mesajları"
-
-#~ msgid "Website communication history"
-#~ msgstr "Veb saytın kommunikasiya tarixçəsi"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost birləşdiricisi"
-
-#~ msgid "On hand:"
-#~ msgstr "Mövcud:"

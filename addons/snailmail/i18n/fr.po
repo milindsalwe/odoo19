@@ -42,8 +42,8 @@ msgstr "Ajouter une page de couverture"
 msgid ""
 "An error occurred when sending a letter with Snailmail on “%(record_name)s”"
 msgstr ""
-"Une erreur est survenue lors de l'envoi d'une lettre via Snailmail à “%"
-"(record_name)s”"
+"Une erreur est survenue lors de l'envoi d'une lettre via Snailmail à "
+"“%(record_name)s”"
 
 #. module: snailmail
 #. odoo-javascript

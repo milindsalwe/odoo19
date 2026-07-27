@@ -161,9 +161,9 @@ msgstr ""
 #. module: pos_pine_labs
 #: model:ir.model.fields,help:pos_pine_labs.field_pos_payment__pine_labs_plutus_transaction_ref
 msgid ""
-"Required during the refund order process: "
-"https://developer.pinelabs.com/in/instore/cloud-integration#Example-JSON-"
-"request-for-Void-ICB-on-UPI-transaction"
+"Required during the refund order process: https://developer.pinelabs.com/in/"
+"instore/cloud-integration#Example-JSON-request-for-Void-ICB-on-UPI-"
+"transaction"
 msgstr ""
 
 #. module: pos_pine_labs

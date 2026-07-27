@@ -86,15 +86,3 @@ msgstr "Xarid buyurtmalari"
 #, fuzzy
 msgid "Sand"
 msgstr "Qum"
-
-#, fuzzy
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Xarid buyurtmasi topilmadi. Keling, yangisini yaratamiz."
-
-#, fuzzy
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Yetkazib beruvchingizdan mahsulotlarni buyurtma qilganingizdan so‘ng, "
-#~ "narx so‘rovingizni tasdiqlang va u xarid buyurtmasiga aylanadi."

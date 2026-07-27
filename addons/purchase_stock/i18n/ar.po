@@ -712,12 +712,12 @@ msgstr "نقطة الطلب"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "خلال الأيام x الماضية؛ عدد المنتجات المستلمة في الوقت المحدد مقسوماً على عدد "
-"المنتجات التي تم طلبها، يكون x إما معيار النظام "
-"purchase_stock.on_time_delivery_days أو 365 الافتراضي"
+"المنتجات التي تم طلبها، يكون x إما معيار النظام purchase_stock."
+"on_time_delivery_days أو 365 الافتراضي"
 
 #. module: purchase_stock
 #: model:ir.model.fields,field_description:purchase_stock.field_product_product__purchase_order_line_ids
@@ -1064,9 +1064,9 @@ msgid ""
 "location (%(location)s) of reordering rule (%(reordering_rule)s) for product "
 "%(product)s. Change the operation type or cancel the request for quotation."
 msgstr ""
-"المستودع الخاص بنوع العملية (%(operation_type)s) غير متوافق مع الموقع (%"
-"(location)s) الخاص بقاعدة إعادة الطلب (%(reordering_rule)s) للمنتج %"
-"(product)s. قم بتغيير نوع العملية أو إلغاء طلب عرض السعر."
+"المستودع الخاص بنوع العملية (%(operation_type)s) غير متوافق مع الموقع "
+"(%(location)s) الخاص بقاعدة إعادة الطلب (%(reordering_rule)s) للمنتج "
+"%(product)s. قم بتغيير نوع العملية أو إلغاء طلب عرض السعر."
 
 #. module: purchase_stock
 #. odoo-python
@@ -1314,15 +1314,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>شرط التجارة الدولي:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "موقع شروط التجارة الدولية"
-
-#~ msgid "Location from procurement"
-#~ msgstr "الموقع من الشراء"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "تقييم المخزون"

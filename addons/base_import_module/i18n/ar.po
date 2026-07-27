@@ -38,8 +38,8 @@ msgstr ""
 "\n"
 "قد تحتاج إلى إصدار أودو للمؤسسات لتثبيت تطبيق البيانات. يُرجى زيارة https://"
 "www.odoo.com/pricing-plan للمزيد من المعلومات.\n"
-"إذا كنت بحاجة إلى سمات لموقعك الإلكتروني، يمكنك تنزيلها من https://github.com/"
-"odoo/design-themes.\n"
+"إذا كنت بحاجة إلى سمات لموقعك الإلكتروني، يمكنك تنزيلها من https://github."
+"com/odoo/design-themes.\n"
 
 #. module: base_import_module
 #: model_terms:ir.ui.view,arch_db:base_import_module.module_form_apps_inherit
@@ -213,8 +213,8 @@ msgid ""
 "Load demo data to test the industry's features with sample records. Do not "
 "load them if this is your production database."
 msgstr ""
-"قم بتحميل البيانات التجريبية لاختبار خصائص قطاع العمل باستخدام سجلات تجريبية. "
-"لا تقم بتحميلها إذا كانت هذه قاعدة بيانات الإنتاج الخاصة بك."
+"قم بتحميل البيانات التجريبية لاختبار خصائص قطاع العمل باستخدام سجلات "
+"تجريبية. لا تقم بتحميلها إذا كانت هذه قاعدة بيانات الإنتاج الخاصة بك."
 
 #. module: base_import_module
 #: model:ir.model,name:base_import_module.model_ir_module_module
@@ -270,8 +270,8 @@ msgstr ""
 #: model:ir.model.fields,help:base_import_module.field_ir_module_module__total_lines_of_code
 msgid ""
 "Number of lines of code that may be billed under an Enterprise subscription. "
-"For exact pricing details, please contact your account manager or visit "
-"odoo.com/pricing."
+"For exact pricing details, please contact your account manager or visit odoo."
+"com/pricing."
 msgstr ""
 
 #. module: base_import_module
@@ -323,8 +323,8 @@ msgid ""
 "The installation of the data module would fail as the following dependencies "
 "can't be found in the addons-path:\n"
 msgstr ""
-"قد تفشل عملية تثبيت تطبيق البيانات حيث لا يمكن العثور على التبعيات التالية في "
-"مسار الوظائف الإضافية:\n"
+"قد تفشل عملية تثبيت تطبيق البيانات حيث لا يمكن العثور على التبعيات التالية "
+"في مسار الوظائف الإضافية:\n"
 
 #. module: base_import_module
 #. odoo-python

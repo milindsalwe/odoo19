@@ -38,7 +38,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/barcodes/models/barcode_rule.py:0
 msgid " '*' is not a valid Regex Barcode Pattern. Did you mean '.*'?"
-msgstr " '*' geçerli bir Regex Barkod Kalıbı değildir. '.*' mi demek istediniz?"
+msgstr ""
+" '*' geçerli bir Regex Barkod Kalıbı değildir. '.*' mi demek istediniz?"
 
 #. module: barcodes
 #: model_terms:ir.ui.view,arch_db:barcodes.view_barcode_nomenclature_form

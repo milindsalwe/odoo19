@@ -616,8 +616,8 @@ msgid ""
 "<a href=%s target=\"new\">iap.odoo.com</a> to claim your free credits."
 msgstr ""
 "Sie haben noch kein IAP-Konto für diesen Dienst registriert. <br> Bitte "
-"beantragen Sie Ihr kostenloses Guthaben auf <a href=%s "
-"target=\"new\">iap.odoo.com</a>."
+"beantragen Sie Ihr kostenloses Guthaben auf <a href=%s target=\"new\">iap."
+"odoo.com</a>."
 
 #. module: snailmail
 #. odoo-python

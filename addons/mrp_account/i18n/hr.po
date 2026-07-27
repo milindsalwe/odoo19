@@ -632,9 +632,3 @@ msgstr "Log produktivnosti radnog centra"
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr "[RC] %s"
-
-#~ msgid "Laptop"
-#~ msgstr "Laptop"
-
-#~ msgid "Units"
-#~ msgstr "Jedinice"

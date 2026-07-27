@@ -153,8 +153,8 @@ msgid ""
 "Could not retrieve the transaction details. (error code: %(error_code)s; "
 "error_details: %(error_message)s)"
 msgstr ""
-"Não foi possível recuperar os detalhes da transação. (código de erro: %"
-"(error_code)s; error_details: %(error_message)s)"
+"Não foi possível recuperar os detalhes da transação. (código de erro: "
+"%(error_code)s; error_details: %(error_message)s)"
 
 #. module: payment_authorize
 #: model:payment.method,name:payment_authorize.payment_method_diners
@@ -273,8 +273,8 @@ msgstr "Regenerar seu Webhook"
 msgid ""
 "Received data with status code \"%(status)s\" and error code \"%(error)s\"."
 msgstr ""
-"Dados recebidos com código de status \"%(status)s\" e código de erro \"%"
-"(error)s\""
+"Dados recebidos com código de status \"%(status)s\" e código de erro "
+"\"%(error)s\""
 
 #. module: payment_authorize
 #. odoo-python
@@ -356,10 +356,3 @@ msgstr "AA"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr "Seu webhook do Authorize.Net foi configurado com sucesso!"
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Como receber pagamentos com Authorize.Net"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr ""
-#~ "Esta ação não pode ser executada enquanto o provedor está desativado."

@@ -1655,30 +1655,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Tillad opdeling af regning"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Aktiverer deling af regning i POS."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "POS-Iface-deling af regning"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Del samlede beløb eller ordrelinjer"
-
-#~ msgid "Options"
-#~ msgstr "Valgmuligheder"
-
-#~ msgid "Sides"
-#~ msgstr "Tilbehør"
-
-#~ msgid "Message"
-#~ msgstr "Besked"
-
-#~ msgid "Note"
-#~ msgstr "Notat"
-
-#~ msgid "Split"
-#~ msgstr "Del"

@@ -616,9 +616,3 @@ msgstr "näiteks PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "staatus"
-
-#~ msgid "Check Availability"
-#~ msgstr "Kontrolli saadavust"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Kas on salvestatud?"

@@ -35,7 +35,8 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_card
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_columns
 msgid "<font style=\"color: rgb(99,99,99);\">Details will appear here</font>"
-msgstr "<font style=\"color: rgb(99,99,99);\">I dettagli appariranno qui</font>"
+msgstr ""
+"<font style=\"color: rgb(99,99,99);\">I dettagli appariranno qui</font>"
 
 #. module: website_mass_mailing_event
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_aside

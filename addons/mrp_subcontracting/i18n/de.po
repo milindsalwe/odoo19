@@ -625,9 +625,3 @@ msgstr "z. B. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "Status"
-
-#~ msgid "Check Availability"
-#~ msgstr "Verfügbarkeit prüfen"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Wurde erfasst?"

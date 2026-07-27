@@ -384,12 +384,3 @@ msgstr ""
 #: model:payment.method,name:payment_asiapay.payment_method_enets
 msgid "eNETS"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (success code %"
-#~ "(success_code)s; primary response code %(response_code)s). Please try "
-#~ "again."
-#~ msgstr ""
-#~ "Une erreur est survenue lors du traitement de votre paiement (code de "
-#~ "réussite %(success_code)s ; code de réponse primaire %(response_code)s). "
-#~ "Veuillez réessayer."

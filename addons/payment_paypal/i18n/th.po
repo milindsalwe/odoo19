@@ -187,6 +187,3 @@ msgstr ""
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "คุณต้องมีการเชื่อมต่อ HTTPS เพื่อสร้างเว็บฮุก"
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "วิธีกำหนดค่าบัญชี Paypal ของคุณ?"

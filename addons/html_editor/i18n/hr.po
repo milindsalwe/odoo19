@@ -2729,15 +2729,3 @@ msgstr "upravljanje porukama websocketa"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "Nema pronađenih piktograma."
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "Pokušajte pretraživati s drugom ključnom riječi."
-
-#~ msgid "Remove Format"
-#~ msgstr "Ukloni format"
-
-#~ msgid "Description"
-#~ msgstr "Opis"

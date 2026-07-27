@@ -52,11 +52,11 @@ msgstr "<span class=\"o_stat_text\">Marge brute</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
-"Un plan 'projet' doit exister et son ID doit être défini sur "
-"`analytic.project_plan` dans les variables du système"
+"Un plan 'projet' doit exister et son ID doit être défini sur `analytic."
+"project_plan` dans les variables du système"
 
 #. module: analytic
 #. odoo-javascript
@@ -718,7 +718,8 @@ msgstr "Nombre de messages avec des erreurs d'envoi"
 #. odoo-python
 #: code:addons/analytic/models/analytic_mixin.py:0
 msgid "One or more lines require a 100% analytic distribution."
-msgstr "Une ou plusieurs lignes nécessitent une répartition analytique à 100 %."
+msgstr ""
+"Une ou plusieurs lignes nécessitent une répartition analytique à 100 %."
 
 #. module: analytic
 #: model:account.analytic.account,name:analytic.analytic_internal

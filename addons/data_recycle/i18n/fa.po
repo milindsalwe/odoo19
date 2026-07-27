@@ -335,8 +335,7 @@ msgstr "فرکانس اعلان باید بیشتر از 0 باشد"
 #. odoo-python
 #: code:addons/data_recycle/models/data_recycle_model.py:0
 msgid "This model doesn't manage archived records. Only deletion is possible."
-msgstr ""
-"این مدل رکوردهای بایگانی شده را مدیریت نمی‌کند. تنها حذف امکان‌پذیر است."
+msgstr "این مدل رکوردهای بایگانی شده را مدیریت نمی‌کند. تنها حذف امکان‌پذیر است."
 
 #. module: data_recycle
 #: model:ir.model.fields,field_description:data_recycle.field_data_recycle_model__time_field_id
@@ -389,9 +388,3 @@ msgstr "اینجا"
 #: model_terms:ir.ui.view,arch_db:data_recycle.notification
 msgid "records to clean with the '"
 msgstr "سوابق برای پاکسازی با '"
-
-#~ msgid "Discard"
-#~ msgstr "رها کردن"
-
-#~ msgid "Discarded"
-#~ msgstr "کالای دور ریخته‌شده"

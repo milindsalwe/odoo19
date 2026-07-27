@@ -34,8 +34,8 @@ msgid ""
 "'%s' is not a valid period. Supported formats are \"21/12/2022\", "
 "\"Q1/2022\", \"12/2022\", and \"2022\"."
 msgstr ""
-"'%s' ບໍ່ແມ່ນໄລຍະເວລາທີ່ຖືກຕ້ອງ. ຮູບແບບທີ່ຮອງຮັບແມ່ນ \"21/12/2022\", \"Q1/2022\", \"12/"
-"2022\", ແລະ \"2022\"."
+"'%s' ບໍ່ແມ່ນໄລຍະເວລາທີ່ຖືກຕ້ອງ. ຮູບແບບທີ່ຮອງຮັບແມ່ນ \"21/12/2022\", \"Q1/2022\", "
+"\"12/2022\", ແລະ \"2022\"."
 
 #. module: spreadsheet_account
 #: model:ir.model,name:spreadsheet_account.model_account_account
@@ -376,8 +376,7 @@ msgstr "ຄຳນຳໜ້າຂອງບັນຊີ."
 msgid ""
 "The prefix of the accounts. If none provided, all receivable and payable "
 "accounts will be used."
-msgstr ""
-"ຄຳນຳໜ້າຂອງບັນຊີ. ຖ້າບໍ່ໄດ້ລະບຸ, ບັນຊີລູກໜີ້ ແລະ ເຈົ້າໜີ້ທັງໝົດຈະຖືກນຳໃຊ້."
+msgstr "ຄຳນຳໜ້າຂອງບັນຊີ. ຖ້າບໍ່ໄດ້ລະບຸ, ບັນຊີລູກໜີ້ ແລະ ເຈົ້າໜີ້ທັງໝົດຈະຖືກນຳໃຊ້."
 
 #. module: spreadsheet_account
 #. odoo-javascript

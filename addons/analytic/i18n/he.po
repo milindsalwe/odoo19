@@ -61,11 +61,11 @@ msgstr "<span class=\"o_stat_text\">רווח גולמי</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
-"תוכנית 'פרויקט' צריכה להתקיים והמזהה שלה צריך להיות מוגדר כ-"
-"'analytic.project_plan' במשתני המערכת"
+"תוכנית 'פרויקט' צריכה להתקיים והמזהה שלה צריך להיות מוגדר כ-'analytic."
+"project_plan' במשתני המערכת"
 
 #. module: analytic
 #. odoo-javascript

@@ -625,9 +625,3 @@ msgstr "de exemplu PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "stare"
-
-#~ msgid "Check Availability"
-#~ msgstr "Verifică disponibilitatea"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "A fost înregistrat?"

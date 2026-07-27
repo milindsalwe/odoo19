@@ -299,8 +299,3 @@ msgstr ""
 #: model:payment.method,name:payment_paymob.payment_method_valu
 msgid "ValU"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%(msg)s). Please "
-#~ "try again."
-#~ msgstr "在处理您的付款时发生错误 (%(msg)s)。请重试。"

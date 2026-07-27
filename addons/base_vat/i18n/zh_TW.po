@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:37+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-21 23:43+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -56,6 +56,12 @@ msgid ""
 "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
 msgstr ""
 "12345678 或 UA12345678（EDRPOU），1234567890（RNOPP）或 123456789012（IPN）"
+
+#. module: base_vat
+#. odoo-python
+#: code:addons/base_vat/models/res_partner.py:0
+msgid "123456789 (TIN) or 12345678901234 (PINFL)"
+msgstr ""
 
 #. module: base_vat
 #. odoo-python
@@ -211,8 +217,8 @@ msgstr "執行 Vies 驗證"
 #. odoo-python
 #: code:addons/base_vat/models/res_partner.py:0
 msgid ""
-"The %(vat_label)s number [%(wrong_vat)s] does not seem to be valid. %"
-"(expected_note)s"
+"The %(vat_label)s number [%(wrong_vat)s] does not seem to be valid. "
+"%(expected_note)s"
 msgstr "%(vat_label)s 的號碼 [%(wrong_vat)s] 似乎無效。%(expected_note)s"
 
 #. module: base_vat
@@ -222,8 +228,8 @@ msgid ""
 "The %(vat_label)s number [%(wrong_vat)s] for %(record_label)s does not seem "
 "to be valid. %(expected_note)s"
 msgstr ""
-"以下記錄的 %(vat_label)s 號碼 [%(wrong_vat)s] 似乎無效。記錄：%"
-"(record_label)s。%(expected_note)s"
+"以下記錄的 %(vat_label)s 號碼 [%(wrong_vat)s] 似乎無效。記錄："
+"%(record_label)s。%(expected_note)s"
 
 #. module: base_vat
 #. odoo-python
@@ -271,12 +277,6 @@ msgstr "使用歐洲 VIES 服務驗證統一編號"
 #. module: base_vat
 #. odoo-python
 #: code:addons/base_vat/models/res_partner.py:0
-msgid "XXXXXXXXX [9 digits]"
-msgstr "XXXXXXXXX [9 位數字]"
-
-#. module: base_vat
-#. odoo-python
-#: code:addons/base_vat/models/res_partner.py:0
 msgid "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
 msgstr "XXXXXXXXX [9 位數] 並應尊重 Luhn 演算法的核對和"
 
@@ -291,6 +291,3 @@ msgstr ""
 #: code:addons/base_vat/models/res_partner.py:0
 msgid "partner%s"
 msgstr ""
-
-#~ msgid "partner [%s]"
-#~ msgstr "合作夥伴 [%s]"

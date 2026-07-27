@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-18 16:44+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/mail/"
@@ -320,10 +320,10 @@ msgstr ""
 #: code:addons/mail/models/discuss/discuss_channel.py:0
 msgid ""
 "%(new_line)s%(new_line)s%(bold_start)s@username%(bold_end)s to mention "
-"someone%(new_line)s%(bold_start)s@role%(bold_end)s to notify multiple people%"
-"(new_line)s%(bold_start)s/command%(bold_end)s to run a command%(new_line)s%"
-"(bold_start)s::shortcut%(bold_end)s to insert a canned response%(new_line)s%"
-"(bold_start)s:emoji:%(bold_end)s to insert an emoji"
+"someone%(new_line)s%(bold_start)s@role%(bold_end)s to notify multiple "
+"people%(new_line)s%(bold_start)s/command%(bold_end)s to run a "
+"command%(new_line)s%(bold_start)s::shortcut%(bold_end)s to insert a canned "
+"response%(new_line)s%(bold_start)s:emoji:%(bold_end)s to insert an emoji"
 msgstr ""
 
 #. module: mail
@@ -406,8 +406,8 @@ msgstr "%(user1)s, %(user2)s va boshqalar yozmoqda..."
 #: code:addons/mail/models/discuss/discuss_channel.py:0
 #, fuzzy
 msgid ""
-"%(user_name)s has invited you to the %(strong_start)s%(channel_name)s%"
-"(strong_end)s channel."
+"%(user_name)s has invited you to the "
+"%(strong_start)s%(channel_name)s%(strong_end)s channel."
 msgstr ""
 "%(user_name)s sizni %(strong_start)s%(channel_name)s%(strong_end)s kanaliga "
 "taklif qildi."
@@ -708,93 +708,91 @@ msgstr "<br/><br/> Ulanish haqida ba'zi ma'lumotlar:<br/>"
 #: model_terms:ir.ui.view,arch_db:mail.view_users_form_mail
 #: model_terms:ir.ui.view,arch_db:mail.view_users_form_simple_modif_mail
 msgid ""
-"<i class=\"fa fa-arrow-right mx-2\" invisible=\"not out_of_office_from\" "
-"title=\"to\"/>"
+"<i class=\"oi mx-2\" data-icon=\"arrow_forward\" invisible=\"not "
+"out_of_office_from\" title=\"to\"/>"
 msgstr ""
 
 #. module: mail
 #: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
 #: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
-msgid "<i class=\"fa fa-calendar\" title=\"Due date\"/>"
+msgid ""
+"<i class=\"oi oi-filled mb-2\" data-icon=\"group\" role=\"img\" "
+"title=\"Role\" aria-label=\"Role\"/>"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
+msgid ""
+"<i class=\"oi oi-filled mb-2\" data-icon=\"person\" title=\"Assigned to\"/>"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
+msgid ""
+"<i class=\"oi oi-filled pt-1\" data-icon=\"sticky_note_2\" title=\"Note\"/>"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"calendar_today\" title=\"Due date\"/>"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
+msgid ""
+"<i class=\"oi oi-filled\" data-icon=\"group\" role=\"img\" title=\"Role\" "
+"aria-label=\"Role\" style=\"font-size: 12px;\"/>"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_plan_view_kanban
+msgid ""
+"<i class=\"oi oi-fw me-2\" data-icon=\"settings_applications\" role=\"img\" "
+"aria-label=\"Steps count\" title=\"Steps count\"/>"
 msgstr ""
 
 #. module: mail
 #: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_kanban_open_target
-#, fuzzy
-msgid "<i class=\"fa fa-check\"/> Done"
-msgstr "<i class=\"fa fa-check\"/> Bajarildi"
+msgid "<i class=\"oi\" data-icon=\"check\"/> Done"
+msgstr ""
 
 #. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_plan_view_kanban
-#, fuzzy
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
 msgid ""
-"<i class=\"fa fa-cogs fa-fw me-2\" role=\"img\" aria-label=\"Steps count\" "
-"title=\"Steps count\"/>"
+"<i class=\"oi\" data-icon=\"hourglass_disabled\" role=\"img\" title=\"To "
+"Assign\" aria-label=\"To Assign\" style=\"font-size: 12px;\"/>"
 msgstr ""
-"<i class=\"fa fa-cogs fa-fw me-2\" role=\"img\" aria-label=\"Qadamlar soni\" "
-"title=\"Qadamlar soni\"/>"
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
+msgid "<i class=\"oi\" data-icon=\"label\" title=\"Summary\"/>"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_form
+#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_kanban
+msgid "<i class=\"oi\" data-icon=\"login\" role=\"img\"/> Join"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_form
+#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_kanban
+msgid "<i class=\"oi\" data-icon=\"logout\" role=\"img\"/> Leave"
+msgstr ""
+
+#. module: mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
+msgid "<i class=\"oi\" data-icon=\"oi_odoo\" title=\"Link to\"/>"
+msgstr ""
 
 #. module: mail
 #: model_terms:ir.ui.view,arch_db:mail.view_document_file_kanban
-#, fuzzy
-msgid "<i class=\"fa fa-globe\" aria-label=\"Document url\"/>"
-msgstr "<i class=\"fa fa-globe\" aria-label=\"Hujjat URL manzili\"/>"
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
-msgid ""
-"<i class=\"fa fa-hourglass-end\" role=\"img\" title=\"To Assign\" aria-"
-"label=\"To Assign\" style=\"font-size: 12px;\"/>"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_form
-#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_kanban
-msgid "<i class=\"fa fa-sign-in\" role=\"img\"/> Join"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_form
-#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_kanban
-msgid "<i class=\"fa fa-sign-out\" role=\"img\"/> Leave"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
-msgid "<i class=\"fa fa-sticky-note pt-1\" title=\"Note\"/>"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
-msgid "<i class=\"fa fa-tag\" title=\"Summary\"/>"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
-msgid "<i class=\"fa fa-user mb-2\" title=\"Assigned to\"/>"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_form_popup
-msgid ""
-"<i class=\"fa fa-users mb-2\" role=\"img\" title=\"Role\" aria-"
-"label=\"Role\"/>"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
-msgid ""
-"<i class=\"fa fa-users\" role=\"img\" title=\"Role\" aria-label=\"Role\" "
-"style=\"font-size: 12px;\"/>"
-msgstr ""
-
-#. module: mail
-#: model_terms:ir.ui.view,arch_db:mail.mail_activity_schedule_view_form
-msgid "<i class=\"oi oi-odoo\" title=\"Link to\"/>"
+msgid "<i class=\"oi\" data-icon=\"public\" aria-label=\"Document url\"/>"
 msgstr ""
 
 #. module: mail
@@ -1852,9 +1850,9 @@ msgstr "Taxallus"
 #: code:addons/mail/models/mail_alias.py:0
 #, fuzzy
 msgid ""
-"Alias %(matching_name)s (%(current_id)s) is already linked with %"
-"(alias_model_name)s (%(matching_id)s) and used by the %(parent_name)s %"
-"(parent_model_name)s."
+"Alias %(matching_name)s (%(current_id)s) is already linked with "
+"%(alias_model_name)s (%(matching_id)s) and used by the %(parent_name)s "
+"%(parent_model_name)s."
 msgstr ""
 "%(matching_name)s (%(current_id)s) taxallusi allaqachon %(alias_model_name)s "
 "(%(matching_id)s) bilan bog‘langan va %(parent_name)s %(parent_model_name)s "
@@ -1865,8 +1863,8 @@ msgstr ""
 #: code:addons/mail/models/mail_alias.py:0
 #, fuzzy
 msgid ""
-"Alias %(matching_name)s (%(current_id)s) is already linked with %"
-"(alias_model_name)s (%(matching_id)s)."
+"Alias %(matching_name)s (%(current_id)s) is already linked with "
+"%(alias_model_name)s (%(matching_id)s)."
 msgstr ""
 "%(matching_name)s (%(current_id)s) taxallusi allaqachon %(alias_model_name)s "
 "(%(matching_id)s) bilan bog‘langan."
@@ -2159,8 +2157,8 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/mail/static/src/discuss/core/common/channel_member_actions.js:0
 msgid ""
-"Are you sure you want to remove %(member_name)s from the members of '%"
-"(channel_name)s'?"
+"Are you sure you want to remove %(member_name)s from the members of "
+"'%(channel_name)s'?"
 msgstr ""
 
 #. module: mail
@@ -2765,11 +2763,11 @@ msgstr "Qaytish elektron pochtalari noyob bo‘lishi kerak"
 #: code:addons/mail/models/mail_alias_domain.py:0
 #, fuzzy
 msgid ""
-"Bounce/Catchall '%(matching_alias_name)s' is already used by %"
-"(document_name)s. Choose another alias or change it on the other document."
+"Bounce/Catchall '%(matching_alias_name)s' is already used by "
+"%(document_name)s. Choose another alias or change it on the other document."
 msgstr ""
-"'%(matching_alias_name)s' qaytish/umumiy taxallusi allaqachon %"
-"(document_name)s tomonidan ishlatilmoqda. Boshqa taxallus tanlang yoki uni "
+"'%(matching_alias_name)s' qaytish/umumiy taxallusi allaqachon "
+"%(document_name)s tomonidan ishlatilmoqda. Boshqa taxallus tanlang yoki uni "
 "boshqa hujjatda o‘zgartiring."
 
 #. module: mail
@@ -3082,8 +3080,8 @@ msgstr "Tayyor javob"
 #, fuzzy
 msgid ""
 "Canned response that will automatically be substituted with longer content "
-"in your messages. Type '::' followed by the name of your shortcut "
-"(e.g. ::hello) to use in your messages."
+"in your messages. Type '::' followed by the name of your shortcut (e.g. ::"
+"hello) to use in your messages."
 msgstr ""
 "Xabarlaringizdagi uzunroq mazmun bilan avtomatik ravishda almashtiriluvchi "
 "tayyor javob. Xabarlaringizda foydalanish uchun '::' belgisini va undan "
@@ -3101,8 +3099,8 @@ msgstr "Tayyor javoblar"
 #, fuzzy
 msgid "Cannot change authorized group of sub-channel: %(channels)s."
 msgstr ""
-"Quyi kanallarning ruxsat etilgan guruhini o‘zgartirib bo‘lmaydi: %"
-"(channels)s."
+"Quyi kanallarning ruxsat etilgan guruhini o‘zgartirib bo‘lmaydi: "
+"%(channels)s."
 
 #. module: mail
 #. odoo-python
@@ -4650,8 +4648,8 @@ msgstr ""
 "Chiquvchi server filtrlariga mos kelmaganda standart qiymat. Mahalliy qism "
 "bo‘lishi mumkin, masalan 'bildirishnomalar' yoki barcha chiquvchi xatlarni "
 "bekor qilish uchun to‘liq elektron pochta manzili, masalan "
-"'notifications@example.com'. 'bildirishnomalar' yoki to‘liq email manzili "
-"e.g."
+"'notifications@example.com'. 'bildirishnomalar' yoki to‘liq email manzili e."
+"g."
 
 #. module: mail
 #: model:ir.model.fields,help:mail.field_mail_template__use_default_to
@@ -6239,19 +6237,6 @@ msgid "Following"
 msgstr "Kuzatilmoqda"
 
 #. module: mail
-#: model:ir.model.fields,help:mail.field_ir_actions_server__activity_type_icon
-#: model:ir.model.fields,help:mail.field_ir_cron__activity_type_icon
-#: model:ir.model.fields,help:mail.field_mail_activity__icon
-#: model:ir.model.fields,help:mail.field_mail_activity_mixin__activity_type_icon
-#: model:ir.model.fields,help:mail.field_mail_activity_plan_template__icon
-#: model:ir.model.fields,help:mail.field_mail_activity_type__icon
-#: model:ir.model.fields,help:mail.field_res_partner__activity_type_icon
-#: model:ir.model.fields,help:mail.field_res_users__activity_type_icon
-#, fuzzy
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font Awesome belgisi, masalan, fa-tasks"
-
-#. module: mail
 #. odoo-python
 #: code:addons/mail/models/discuss/discuss_channel.py:0
 #, fuzzy
@@ -6303,12 +6288,12 @@ msgstr "8 soatga"
 #, fuzzy
 msgid ""
 "For Python expressions, this field may hold a Python expression that can use "
-"the same values as for the code field on the server action,e.g. "
-"`env.user.name` to set the current user's name as the value or `record.id` "
-"to set the ID of the record on which the action is run.\n"
+"the same values as for the code field on the server action,e.g. `env.user."
+"name` to set the current user's name as the value or `record.id` to set the "
+"ID of the record on which the action is run.\n"
 "\n"
-"For Static values, the value will be used directly without evaluation, "
-"e.g.`42` or `My custom name` or the selected record."
+"For Static values, the value will be used directly without evaluation, e.g."
+"`42` or `My custom name` or the selected record."
 msgstr ""
 "Python ifodalari uchun bu maydon server harakatidagi kod maydoni kabi bir "
 "xil qiymatlardan foydalanishi mumkin bo‘lgan Python ifodasini o‘z ichiga "
@@ -8765,8 +8750,8 @@ msgstr "Pochta qutisi mavjud emas - %s"
 #: code:addons/mail/models/mail_thread.py:0
 #, fuzzy
 msgid ""
-"Mailing or posting with a source should not be called with an empty %"
-"(source_type)s"
+"Mailing or posting with a source should not be called with an empty "
+"%(source_type)s"
 msgstr ""
 "Bo‘sh %(source_type)s bilan manba orqali xat yuborish yoki post qilish "
 "chaqirilmasligi kerak"
@@ -8876,6 +8861,18 @@ msgstr ""
 #. odoo-python
 #: code:addons/mail/models/mail_render_mixin.py:0
 msgid "Mass Mailing Template: '%(name)s' (ID: %(record_id)s)"
+msgstr ""
+
+#. module: mail
+#: model:ir.model.fields,help:mail.field_ir_actions_server__activity_type_icon
+#: model:ir.model.fields,help:mail.field_ir_cron__activity_type_icon
+#: model:ir.model.fields,help:mail.field_mail_activity__icon
+#: model:ir.model.fields,help:mail.field_mail_activity_mixin__activity_type_icon
+#: model:ir.model.fields,help:mail.field_mail_activity_plan_template__icon
+#: model:ir.model.fields,help:mail.field_mail_activity_type__icon
+#: model:ir.model.fields,help:mail.field_res_partner__activity_type_icon
+#: model:ir.model.fields,help:mail.field_res_users__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: mail
@@ -9841,8 +9838,8 @@ msgstr "Javob olinmadi. Server ma'lumotlarini tekshiring.  %s"
 #. odoo-python
 #: code:addons/mail/models/mail_activity_plan_template.py:0
 msgid ""
-"No responsible or role specified for %(activity_type_name)s: %"
-"(activity_summary)s.%(error_detail)s"
+"No responsible or role specified for %(activity_type_name)s: "
+"%(activity_summary)s.%(error_detail)s"
 msgstr ""
 
 #. module: mail
@@ -10077,8 +10074,8 @@ msgstr ""
 #: code:addons/mail/models/mail_thread.py:0
 #, fuzzy
 msgid ""
-"Notification should receive attachments records as a list of IDs (received %"
-"(aids)s)"
+"Notification should receive attachments records as a list of IDs (received "
+"%(aids)s)"
 msgstr ""
 "Bildirishnoma biriktirma yozuvlarini ID ro‘yxati sifatida qabul qilishi "
 "kerak (qabul qilingan %(aids)s)"
@@ -10088,8 +10085,8 @@ msgstr ""
 #: code:addons/mail/models/mail_thread.py:0
 #, fuzzy
 msgid ""
-"Notification should receive partners given as a list of IDs (received %"
-"(pids)s)"
+"Notification should receive partners given as a list of IDs (received "
+"%(pids)s)"
 msgstr ""
 "Bildirishnoma hamkorlarni ID ro‘yxati sifatida qabul qilishi kerak (qabul "
 "qilingan %(pids)s)"
@@ -10490,8 +10487,8 @@ msgstr "Faqat izoh turidagi xabarlarning mazmunini yangilash mumkin"
 #: code:addons/mail/models/discuss/discuss_channel.py:0
 #, fuzzy
 msgid ""
-"Only messages type comment can have their content updated on model "
-"'discuss.channel'"
+"Only messages type comment can have their content updated on model 'discuss."
+"channel'"
 msgstr ""
 "'discuss.channel' modelida faqat izoh turidagi xabarlarning mazmunini "
 "yangilash mumkin"
@@ -10524,8 +10521,8 @@ msgid ""
 "\n"
 "Correct it and try again."
 msgstr ""
-"Voy! Quyidagi qiymatdagi muammo tufayli andozangizni saqlay olmadik: %"
-"(template_txt)s. Uni tuzating va qayta urinib ko‘ring."
+"Voy! Quyidagi qiymatdagi muammo tufayli andozangizni saqlay olmadik: "
+"%(template_txt)s. Uni tuzating va qayta urinib ko‘ring."
 
 #. module: mail
 #. odoo-javascript
@@ -10675,8 +10672,8 @@ msgid ""
 msgstr ""
 "Email yuborishda tanlanadigan ixtiyoriy tarjima tili (ISO kodi). Agar "
 "belgilanmasa, asosiy hamkorning tili ishlatiladi. Bu odatda tegishli tilni "
-"ta'minlaydigan to‘ldiruvchi ifoda bo‘lishi kerak, masalan "
-"{{ object.partner_id.lang }}."
+"ta'minlaydigan to‘ldiruvchi ifoda bo‘lishi kerak, masalan {{ object."
+"partner_id.lang }}."
 
 #. module: mail
 #. odoo-javascript
@@ -11533,8 +11530,8 @@ msgstr ""
 #: code:addons/mail/models/mail_thread.py:0
 #, fuzzy
 msgid ""
-"Posting a message should receive partners as a list of IDs (received %"
-"(pids)s)"
+"Posting a message should receive partners as a list of IDs (received "
+"%(pids)s)"
 msgstr ""
 "Xabar joylashda hamkorlar ID'lar ro‘yxati sifatida qabul qilinishi kerak "
 "(qabul qilingan %(pids)s)"
@@ -11581,9 +11578,10 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/mail/static/src/core/common/composer.js:0
 msgid ""
-"Press %(open_samp)sESC%(close_samp)s %(open_em)sto %(open_cancel)scancel%"
-"(close_cancel)s%(close_em)s, %(open_samp)s%(save_keyboard_shortcut)s%"
-"(close_samp)s %(open_em)sto %(open_save)ssave%(close_save)s%(close_em)s"
+"Press %(open_samp)sESC%(close_samp)s %(open_em)sto "
+"%(open_cancel)scancel%(close_cancel)s%(close_em)s, "
+"%(open_samp)s%(save_keyboard_shortcut)s%(close_samp)s %(open_em)sto "
+"%(open_save)ssave%(close_save)s%(close_em)s"
 msgstr ""
 
 #. module: mail
@@ -14066,8 +14064,8 @@ msgstr "Xabarning noyob identifikatori"
 #: code:addons/mail/models/mail_render_mixin.py:0
 #, fuzzy
 msgid ""
-"Template rendering should only be called with a list of IDs. Received “%"
-"(res_ids)s” instead."
+"Template rendering should only be called with a list of IDs. Received "
+"“%(res_ids)s” instead."
 msgstr ""
 "Shablon renderingi faqat ID raqamlari ro‘yxati bilan chaqirilishi kerak. "
 "Buning o‘rniga \"%(res_ids)s\" qabul qilindi."
@@ -14152,8 +14150,8 @@ msgid ""
 "and the command palette. Consequently, it cannot be archived or deleted."
 msgstr ""
 "Push-to-Talk xususiyatidan faqat tab fokusi ichida foydalanish mumkin. Bu "
-"varaqdan tashqarida Push-to-Talk funksiyasini yoqish uchun bizning %"
-"(anchor_start)skengaytmamizni%(anchor_end)s yuklab olishni tavsiya qilamiz."
+"varaqdan tashqarida Push-to-Talk funksiyasini yoqish uchun bizning "
+"%(anchor_start)skengaytmamizni%(anchor_end)s yuklab olishni tavsiya qilamiz."
 
 #. module: mail
 #. odoo-python
@@ -14176,8 +14174,8 @@ msgstr ""
 #: code:addons/mail/models/mail_activity_plan_template.py:0
 msgid ""
 "The activity type \"%(activity_type_name)s\" is not compatible with the plan "
-"\"%(plan_name)s\" because it is limited to the model \"%"
-"(activity_type_model)s\"."
+"\"%(plan_name)s\" because it is limited to the model "
+"\"%(activity_type_model)s\"."
 msgstr ""
 
 #. module: mail
@@ -14284,8 +14282,8 @@ msgstr "Quyidagi xabar manzil tomonidan qabul qilinmadi"
 #: code:addons/mail/models/mail_alias.py:0
 #, fuzzy
 msgid ""
-"The message below could not be accepted by the address %"
-"(alias_display_name)s.\n"
+"The message below could not be accepted by the address "
+"%(alias_display_name)s.\n"
 "                 Only %(contact_description)s are allowed to contact it.<br /"
 "><br />\n"
 "                 Please make sure you are using the correct address or "
@@ -14293,16 +14291,16 @@ msgid ""
 msgstr ""
 "Quyidagi xabar %(alias_display_name)s manzili tomonidan qabul qilinmadi. "
 "Faqat %(contact_description)s unga murojaat qilishi mumkin.<br /><br /"
-">Iltimos, to‘g‘ri manzildan foydalanayotganingizni tekshiring yoki %"
-"(default_email)s orqali bizga murojaat qiling."
+">Iltimos, to‘g‘ri manzildan foydalanayotganingizni tekshiring yoki "
+"%(default_email)s orqali bizga murojaat qiling."
 
 #. module: mail
 #. odoo-python
 #: code:addons/mail/models/mail_alias.py:0
 #, fuzzy
 msgid ""
-"The message below could not be accepted by the address %"
-"(alias_display_name)s.\n"
+"The message below could not be accepted by the address "
+"%(alias_display_name)s.\n"
 "Please try again later or contact %(company_name)s instead."
 msgstr ""
 "Quyidagi xabar %(alias_display_name)s manzili tomonidan qabul qilinmadi. "
@@ -14317,8 +14315,8 @@ msgid ""
 "The message scheduled on %(model)s(%(id)s) with the following content could "
 "not be sent:%(original_message)s"
 msgstr ""
-"%(model)s(%(id)s)da rejalashtirilgan quyidagi mazmundagi xabar yuborilmadi: %"
-"(original_message)s"
+"%(model)s(%(id)s)da rejalashtirilgan quyidagi mazmundagi xabar yuborilmadi: "
+"%(original_message)s"
 
 #. module: mail
 #: model:ir.model.fields,help:mail.field_discuss_channel__from_message_id
@@ -14412,15 +14410,15 @@ msgid ""
 "Records: %(records)s, User: %(user)s"
 msgstr ""
 "Xavfsizlik cheklovlari tufayli so‘ralgan amalni bajarish imkonsiz. Iltimos, "
-"tizim ma'muriga murojaat qiling.  (Hujjat turi: %(type)s, Amal: %"
-"(operation)s) Yozuvlar: %(records)s, Foydalanuvchi: %(user)s"
+"tizim ma'muriga murojaat qiling.  (Hujjat turi: %(type)s, Amal: "
+"%(operation)s) Yozuvlar: %(records)s, Foydalanuvchi: %(user)s"
 
 #. module: mail
 #. odoo-python
 #: code:addons/mail/models/discuss/discuss_channel_member.py:0
 msgid ""
-"The role '%(role_name)s' is not supported for the channel type '%"
-"(channel_type)s'."
+"The role '%(role_name)s' is not supported for the channel type "
+"'%(channel_type)s'."
 msgstr ""
 
 #. module: mail
@@ -15696,8 +15694,8 @@ msgstr "Outlook serveridan foydalanish"
 #: model_terms:ir.actions.act_window,help:mail.mail_canned_response_action
 #, fuzzy
 msgid ""
-"Use canned responses to quickly insert prewritten messages with "
-"<i>::shortcut</i>. You can edit the text before sending."
+"Use canned responses to quickly insert prewritten messages with <i>::"
+"shortcut</i>. You can edit the text before sending."
 msgstr ""
 "<i>::shortcut</i> yordamida oldindan yozilgan xabarlarni tezda kiritish "
 "uchun tayyor javoblardan foydalaning. Yuborishdan oldin matnni "
@@ -16299,26 +16297,26 @@ msgstr "Ogohlantirish"
 #: code:addons/mail/models/mail_alias.py:0
 #, fuzzy
 msgid ""
-"We could not create alias %(alias_name)s because domain %"
-"(alias_domain_name)s belongs to company %(alias_company_names)s while the "
+"We could not create alias %(alias_name)s because domain "
+"%(alias_domain_name)s belongs to company %(alias_company_names)s while the "
 "owner document belongs to company %(company_name)s."
 msgstr ""
 "%(alias_name)s taxallusini yarata olmadik, chunki %(alias_domain_name)s "
-"domeni %(alias_company_names)s kompaniyasiga tegishli, egalik hujjati esa %"
-"(company_name)s kompaniyasiga tegishli."
+"domeni %(alias_company_names)s kompaniyasiga tegishli, egalik hujjati esa "
+"%(company_name)s kompaniyasiga tegishli."
 
 #. module: mail
 #. odoo-python
 #: code:addons/mail/models/mail_alias.py:0
 #, fuzzy
 msgid ""
-"We could not create alias %(alias_name)s because domain %"
-"(alias_domain_name)s belongs to company %(alias_company_names)s while the "
+"We could not create alias %(alias_name)s because domain "
+"%(alias_domain_name)s belongs to company %(alias_company_names)s while the "
 "target document belongs to company %(company_name)s."
 msgstr ""
 "%(alias_name)s taxallusini yarata olmadik, chunki %(alias_domain_name)s "
-"domeni %(alias_company_names)s kompaniyasiga tegishli, maqsadli hujjat esa %"
-"(company_name)s kompaniyasiga tegishli."
+"domeni %(alias_company_names)s kompaniyasiga tegishli, maqsadli hujjat esa "
+"%(company_name)s kompaniyasiga tegishli."
 
 #. module: mail
 #. odoo-python
@@ -17776,281 +17774,3 @@ msgstr "\"%(channel_name)s\" kanalidagi \"%(member_name)s\""
 #: code:addons/mail/models/mail_canned_response.py:0
 msgid "🔒 Private"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Search for a GIF"
-#~ msgstr "GIF qidirish"
-
-#, fuzzy
-#~ msgid ""
-#~ "<p>Channels make it easy to organize information across different topics "
-#~ "and groups.</p> <p>Try to <b>create your first channel</b> (e.g. sales, "
-#~ "marketing, product XYZ, after work party, etc).</p>"
-#~ msgstr ""
-#~ "<p>Kanallar turli mavzular va guruhlar bo‘yicha ma'lumotlarni samarali "
-#~ "tashkil etishga yordam beradi.</p> <p><b>Birinchi kanalingizni "
-#~ "yaratishga</b> harakat qiling (masalan, sotuvlar, marketing, XYZ "
-#~ "mahsuloti, ishdan keyingi ziyofat va hokazo).</p>"
-
-#, fuzzy
-#~ msgid "<p>Create a channel here.</p>"
-#~ msgstr "<p>Bu yerda kanal yarating.</p>"
-
-#, fuzzy
-#~ msgid "<p>Create a public or private channel.</p>"
-#~ msgstr "<p>Ommaviy yoki shaxsiy kanal yarating.</p>"
-
-#, fuzzy
-#~ msgid ""
-#~ "Add a Tenor GIF API key to enable GIFs support. https://"
-#~ "developers.google.com/tenor/guides/quickstart#setup"
-#~ msgstr ""
-#~ "GIF qo‘llab-quvvatlashni yoqish uchun Tenor GIF API kalitini kiriting. "
-#~ "https://developers.google.com/tenor/guides/quickstart#setup"
-
-#, fuzzy
-#~ msgid "Add or join a channel"
-#~ msgstr "Kanal qo‘shish yoki unga qo‘shilish"
-
-#, fuzzy
-#~ msgid "Come here often? Install the app for quick and easy access!"
-#~ msgstr ""
-#~ "Bu yerga tez-tez kelib turasizmi? Tez va oson kirish uchun ilovani "
-#~ "o‘rnating!"
-
-#, fuzzy
-#~ msgid "Deleted document"
-#~ msgstr "O‘chirilgan hujjat"
-
-#, fuzzy
-#~ msgid "Exit Fullscreen"
-#~ msgstr "To‘liq ekrandan chiqish"
-
-#, fuzzy
-#~ msgid "History"
-#~ msgstr "Tarix"
-
-#, fuzzy
-#~ msgid "Install"
-#~ msgstr "O‘rnatish"
-
-#, fuzzy
-#~ msgid "Install Odoo"
-#~ msgstr "Odoo‘ni o‘rnatish"
-
-#, fuzzy
-#~ msgid "No history messages"
-#~ msgstr "Tarix xabarlari yo‘q"
-
-#, fuzzy
-#~ msgid "Quick search"
-#~ msgstr "Tezkor qidiruv"
-
-#, fuzzy
-#~ msgid "Quick search…"
-#~ msgstr "Tezkor qidiruv..."
-
-#, fuzzy
-#~ msgid "Start a conversation"
-#~ msgstr "Suhbatni boshlash"
-
-#, fuzzy
-#~ msgid "Tenor API key"
-#~ msgstr "Tenor API kaliti"
-
-#, fuzzy
-#~ msgid "Thread has unread messages"
-#~ msgstr "Mavzuda o‘qilmagan xabarlar bor"
-
-#, fuzzy
-#~ msgid "View or join channels"
-#~ msgstr "Kanallarni ko‘rish yoki ularga qo‘shilish"
-
-#, fuzzy
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "Faoliyatni quyidagi qo‘shimcha ta'sirlar bilan ishga tushirish mumkin: Bu "
-#~ "yerdagi qadriyatlar mamlakat formati asosida validatsiyalanadi."
-
-#, fuzzy
-#~ msgid "Default user"
-#~ msgstr "Standart foydalanuvchi"
-
-#, fuzzy
-#~ msgid "Insert a Canned response"
-#~ msgstr "Tayyor javob kiritish"
-
-#, fuzzy
-#~ msgid "Linked to"
-#~ msgstr "Bog‘langan"
-
-#, fuzzy
-#~ msgid "Unassigned"
-#~ msgstr "Tayinlanmagan"
-
-#, fuzzy
-#~ msgid "Uploaded"
-#~ msgstr "Yuklandi"
-
-#, fuzzy
-#~ msgid ""
-#~ "When selecting \"Default user\" assignment, you must specify a "
-#~ "responsible."
-#~ msgstr ""
-#~ "\"Standart foydalanuvchi\" vazifasini tanlashda mas'ul shaxsni "
-#~ "ko‘rsatishingiz shart."
-
-#, fuzzy
-#~ msgid "%(name)s <%(email)s>"
-#~ msgstr "%(name)s <%(email)s>"
-
-#, fuzzy
-#~ msgid ""
-#~ "<p><b>Write a message</b> to the members of the channel here.</p> <p>You "
-#~ "can notify someone with <i>'@'</i> or link another channel with <i>'#'</"
-#~ "i>. Start your message with <i>'/'</i> to get the list of possible "
-#~ "commands.</p>"
-#~ msgstr ""
-#~ "<p><b>Kanal a'zolariga</b> bu yerda xabar yozing.</p> <p><i>'@'</i> "
-#~ "belgisi orqali biror kishini eslatib o‘tishingiz yoki <i>'#'</i> belgisi "
-#~ "yordamida boshqa kanalni bog‘lashingiz mumkin. Mavjud buyruqlar "
-#~ "ro‘yxatini ko‘rish uchun xabarni <i>'/'</i> belgisi bilan boshlang.</p>"
-
-#, fuzzy
-#~ msgid "Activity Settings"
-#~ msgstr "Faoliyat sozlamalari"
-
-#, fuzzy
-#~ msgid "Activity type"
-#~ msgstr "Faoliyat turi"
-
-#, fuzzy
-#~ msgid "Comma-separated ids of recipient partners"
-#~ msgstr ""
-#~ "Qabul qiluvchi hamkorlarning vergul bilan ajratilgan identifikatorlari"
-
-#, fuzzy
-#~ msgid ""
-#~ "Comma-separated ids of recipient partners (placeholders may be used here)"
-#~ msgstr ""
-#~ "Qabul qiluvchi hamkorlarning vergul bilan ajratilgan identifikatorlari "
-#~ "(bu yerda o‘rin to‘ldiruvchilar ishlatilishi mumkin)"
-
-#, fuzzy
-#~ msgid "Copy Link"
-#~ msgstr "Havoladan nusxa olish"
-
-#, fuzzy
-#~ msgid "Created"
-#~ msgstr "Yaratildi"
-
-#, fuzzy
-#~ msgid "Default deadline for the activities..."
-#~ msgstr "Faoliyatlar uchun standart muddat..."
-
-#, fuzzy
-#~ msgid "Feedback:"
-#~ msgstr "Fikr-mulohaza:"
-
-#, fuzzy
-#~ msgid "Hide sidebar"
-#~ msgstr "Yon panelni yashirish"
-
-#, fuzzy
-#~ msgid "Join call"
-#~ msgstr "Qo‘ng‘iroqqa qo‘shilish"
-
-#, fuzzy
-#~ msgid "Next Activity"
-#~ msgstr "Keyingi faoliyat"
-
-#, fuzzy
-#~ msgid "No one else is here."
-#~ msgstr "Bu yerda boshqa hech kim yo‘q."
-
-#, fuzzy
-#~ msgid "Notify everyone"
-#~ msgstr "Hammani xabardor qilish"
-
-#, fuzzy
-#~ msgid "Ongoing call"
-#~ msgstr "Davom etayotgan qo‘ng‘iroq"
-
-#, fuzzy
-#~ msgid "Original note:"
-#~ msgstr "Asl eslatma:"
-
-#, fuzzy
-#~ msgid "Search for a channel..."
-#~ msgstr "Kanal qidirish..."
-
-#, fuzzy
-#~ msgid "Show sidebar"
-#~ msgstr "Yon panelni ko‘rsatish"
-
-#, fuzzy
-#~ msgid "Stop camera"
-#~ msgstr "Kamerani o‘chirish"
-
-#, fuzzy
-#~ msgid "Upload Avatar"
-#~ msgstr "Avatar yuklash"
-
-#, fuzzy
-#~ msgid ""
-#~ "You cannot delete those groups, as the Whole Company group is required by "
-#~ "other modules."
-#~ msgstr ""
-#~ "Butun kompaniya guruhi boshqa modullar uchun zarur bo‘lgani sababli, bu "
-#~ "guruhlarni o‘chira olmaysiz."
-
-#, fuzzy
-#~ msgid "You have been invited to #%s"
-#~ msgstr "#%s ga taklif qilindingiz"
-
-#, fuzzy
-#~ msgid "Edit Subscription of %(name)s"
-#~ msgstr "%(name)s obunasini tahrirlash"
-
-#, fuzzy
-#~ msgid "Edit subscription"
-#~ msgstr "Obunani tahrirlash"
-
-#, fuzzy
-#~ msgid "The duration of voice messages is limited to 1 minute."
-#~ msgstr "Ovozli xabarlarning davomiyligi 1 daqiqa bilan cheklangan."
-
-#, fuzzy
-#~ msgid "The subscription preferences were successfully applied."
-#~ msgstr "Obuna sozlamalari muvaffaqiyatli qo‘llanildi."
-
-#, fuzzy
-#~ msgid "Blur video background"
-#~ msgstr "Video orqa fonini xiralashtirish"
-
-#, fuzzy
-#~ msgid "Log RTC events"
-#~ msgstr "RTC hodisalarini qayd etish"
-
-#, fuzzy
-#~ msgid "Search Sub Channels"
-#~ msgstr "Quyi kanallarni qidirish"
-
-#, fuzzy
-#~ msgid "Search in progress"
-#~ msgstr "Qidiruv davom etmoqda"
-
-#, fuzzy
-#~ msgid "Show video participants only"
-#~ msgstr "Faqat video ishtirokchilarini ko‘rsatish"
-
-#, fuzzy
-#~ msgid "The conversation is empty."
-#~ msgstr "Joriy foydalanuvchi shablonni tahrirlashi mumkin."
-
-#, fuzzy
-#~ msgid "Search button"
-#~ msgstr "Qidirish tugmasi"

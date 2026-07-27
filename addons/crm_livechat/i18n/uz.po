@@ -70,11 +70,11 @@ msgstr "Yangi lid yaratish (/lead lid sarlavhasi)"
 #: code:addons/crm_livechat/models/discuss_channel.py:0
 #, fuzzy
 msgid ""
-"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead title%"
-"(i_end)s%(pre_end)s"
+"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead "
+"title%(i_end)s%(pre_end)s"
 msgstr ""
-"Yangi lid yaratish: %(pre_start)s%(lead_command)s %(i_start)slid sarlavhasi%"
-"(i_end)s%(pre_end)s"
+"Yangi lid yaratish: %(pre_start)s%(lead_command)s %(i_start)slid "
+"sarlavhasi%(i_end)s%(pre_end)s"
 
 #. module: crm_livechat
 #: model:ir.model,website_form_label:crm_livechat.model_crm_lead
@@ -202,7 +202,8 @@ msgstr "Rahmat, tez orada sizga javob beramiz!"
 #: model:ir.model.fields,help:crm_livechat.field_discuss_channel__lead_ids
 #, fuzzy
 msgid "The channel becomes accessible to sales users when leads are set."
-msgstr "Lidlar o‘rnatilganda kanal savdo foydalanuvchilari uchun ochiq bo‘ladi."
+msgstr ""
+"Lidlar o‘rnatilganda kanal savdo foydalanuvchilari uchun ochiq bo‘ladi."
 
 #. module: crm_livechat
 #: model:ir.model.fields,help:crm_livechat.field_chatbot_script_step__crm_team_id

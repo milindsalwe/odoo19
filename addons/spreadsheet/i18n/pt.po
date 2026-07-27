@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-21 02:03+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Portuguese <https://translate.odoo.com/projects/odoo-master/"
@@ -5985,20 +5985,20 @@ msgstr "Fórmula de ponto de inflexão inferior inválida"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "Número inválido de argumentos para a função %(functionName)s. Esperava-se a "
-"função %(maxArgPossible)s no máximo, mas, em vez disso, obteve %"
-"(nbrArgSupplied)s."
+"função %(maxArgPossible)s no máximo, mas, em vez disso, obteve "
+"%(nbrArgSupplied)s."
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "Número inválido de argumentos para a função %(functionName)s. Esperava-se um "
 "mínimo de %(minArgRequired)s, mas, em vez disso, obteve %(nbrArgSupplied)s."
@@ -6009,12 +6009,12 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
 "Número inválido de argumentos para a função %(functionName)s. Argumentos "
-"repetíveis devem ser fornecidos em grupos de %(nbrArgRepeating)s, com até %"
-"(nbrArgOptional)s opcionais. Há %(nbrValueRemaining)s demais."
+"repetíveis devem ser fornecidos em grupos de %(nbrArgRepeating)s, com até "
+"%(nbrArgOptional)s opcionais. Há %(nbrValueRemaining)s demais."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -8557,6 +8557,12 @@ msgstr "Retorna o valor atual de um filtro de planilha."
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Return unique columns"
 msgstr ""
@@ -10441,12 +10447,12 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "O formato sensível a maiúsculas e minúsculas do resultado, entre aspas. "
-"Exemplos: \"0.00\" arredondado para 2 casas decimais,\"hh:mm:ss\" para "
-"hora:minutos:segundos."
+"Exemplos: \"0.00\" arredondado para 2 casas decimais,\"hh:mm:ss\" para hora:"
+"minutos:segundos."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -11214,8 +11220,8 @@ msgstr "O primeiro valor."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 "O first_period (%(first)s) deve ser menor ou igual ao last_period (%(last)s)."
 
@@ -11559,8 +11565,8 @@ msgid ""
 "The last_period (%(last)s) must be smaller or equal to the number_of_periods "
 "(%(nPeriods)s)."
 msgstr ""
-"O last_period (%(last)s) deve ser menor ou igual ao number_of_periods (%"
-"(nPeriods)s)."
+"O last_period (%(last)s) deve ser menor ou igual ao number_of_periods "
+"(%(nPeriods)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -11628,8 +11634,8 @@ msgstr "A matriz não é invertível."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
 "O vencimento (%(maturity)s) deve ser estritamente maior do que a liquidação "
 "(%(settlement)s)."
@@ -12551,11 +12557,11 @@ msgstr "A cotação de preço fornecida usando convenções decimais fracionári
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
-"A purchase_date (%(purchaseDate)s) deve ser anterior ao first_period_end (%"
-"(firstPeriodEnd)s)."
+"A purchase_date (%(purchaseDate)s) deve ser anterior ao first_period_end "
+"(%(firstPeriodEnd)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13251,8 +13257,8 @@ msgstr "O start_date (%s) deve ser positivo ou nulo."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 "O start_period (%(start)s) deve ser menor ou igual ao end_period (%(end)s)."
 
@@ -15509,11 +15515,11 @@ msgstr "Número da semana do ano."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
-"O valor da semana deve ser uma string no formato %(example)s, mas recebeu %"
-"(received_value)s."
+"O valor da semana deve ser uma string no formato %(example)s, mas recebeu "
+"%(received_value)s."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -16367,34 +16373,3 @@ msgstr "amanhã"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "ontem"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s correspondências em %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr ""
-#~ "%(matches)s correspondências no intervalo %(range)s de %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s correspondências em todas as planilhas"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "Alterar cor"
-
-#~ msgid "Filters"
-#~ msgstr "Filtros"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "Primeiro dia do mês anterior à data."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "Último dia do mês seguinte a uma data."
-
-#~ msgid "Show Filters"
-#~ msgstr "Mostrar filtros"

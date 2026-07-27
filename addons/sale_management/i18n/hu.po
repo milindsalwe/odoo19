@@ -650,8 +650,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -661,8 +661,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -685,29 +685,3 @@ msgstr "nap"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "pl.: sztenderd tanácsadói csomag"
-
-#~ msgid "Online Payment"
-#~ msgstr "Online fizetés"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Előrefizetés százalék"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr ""
-#~ "Online fizetés kérése a vevőtől a rendelés automatikus megerősítéséhez."
-
-#~ msgid "Config Settings"
-#~ msgstr "Beállítások"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "Egységes ajánlatadás alapértelmezett termékekkel"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr ""
-#~ "Hiányzik a kötelező termék és mértékegység a könyvelendő értékesítési "
-#~ "ajánlat soron."
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Számlázási napló"

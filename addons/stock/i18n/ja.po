@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 08:24+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Japanese <https://translate.odoo.com/projects/odoo-master/"
@@ -251,8 +251,8 @@ msgid ""
 "%(warehouse)s can only provide %(free_qty)s %(uom)s, while the quantity to "
 "order is %(qty_to_order)s %(uom)s."
 msgstr ""
-"%(warehouse)s は %(free_qty)s %(uom)sのみ提供できます。オーダするべき数量は %"
-"(qty_to_order)s %(uom)sです。"
+"%(warehouse)s は %(free_qty)s %(uom)sのみ提供できます。オーダするべき数量は "
+"%(qty_to_order)s %(uom)sです。"
 
 #. module: stock
 #. odoo-python
@@ -344,8 +344,8 @@ msgstr "'梱包 - %s' % (object.name)"
 msgid ""
 "'Picking Operations - %s - %s' % (object.partner_id.name or '', object.name)"
 msgstr ""
-"'ピッキングオペレーション - %s - %s' % (object.partner_id.name or '', "
-"object.name)"
+"'ピッキングオペレーション - %s - %s' % (object.partner_id.name or '', object."
+"name)"
 
 #. module: stock
 #. odoo-python
@@ -544,8 +544,8 @@ msgid ""
 "<br>The products will be moved towards <b>%(destination)s</b>, <br/> as "
 "specified from <b>%(operation)s</b> destination."
 msgstr ""
-"プロダクトは、次のように移動されます。 <b>%(destination)s</b>、 <br/> <b>%"
-"(operation)s</b>移動先から定義された通り。"
+"プロダクトは、次のように移動されます。 <b>%(destination)s</b>、 <br/> "
+"<b>%(operation)s</b>移動先から定義された通り。"
 
 #. module: stock
 #: model:mail.template,body_html:stock.mail_template_data_delivery_confirmation
@@ -561,13 +561,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -610,13 +610,13 @@ msgstr ""
 "        <t t-else=\"\">\n"
 "          ご注文の商品を出荷いたしましたのでお知らせいたします。\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            追跡番号は以下のとおりです。\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -649,7 +649,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1912,8 +1912,8 @@ msgstr "一般的なルート%sが見つかりません。"
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 "別のロケーションにある梱包を含むコンテナ(%(old_location)s )を別のロケーション"
 "(%(new_location)s )に移動できません。"
@@ -2037,8 +2037,8 @@ msgstr "製品の変更は、'ドラフト'ステータスでのみ許可され�
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "集約バーコード(すなわち、複数のバーコードエンコーディングを含むバーコード)に"
 "含まれるデータを分離するために使用される文字。"
@@ -3642,12 +3642,6 @@ msgstr "フォロワー"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "フォロワー (取引先)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font awesomeのアイコン 例. fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5486,6 +5480,12 @@ msgstr "3月"
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
 msgstr "To Doとする"
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
@@ -8220,8 +8220,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "規則 %(rule)sは%(rule_company)s に属しますがルートは %(route_company)sに属し"
 "ています。"
@@ -8560,8 +8560,8 @@ msgstr "シリアルナンバー"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 "シリアル番号 (%(serial_number)s) はロケーション%(location_list)sにすでに存在"
 "します。エンコードされたシリアル番号を修正して下さい。"
@@ -8575,8 +8575,8 @@ msgid ""
 "\n"
 "Please correct this to prevent inconsistent data."
 msgstr ""
-"シリアル番号 (%(serial_number)s) は%(source_location)sに存在しませんが、%"
-"(other_locations)sに存在します。\n"
+"シリアル番号 (%(serial_number)s) は%(source_location)sに存在しません"
+"が、%(other_locations)sに存在します。\n"
 "\n"
 "データの不整合を防ぐため、修正して下さい。"
 
@@ -8589,8 +8589,8 @@ msgid ""
 "\n"
 "Source location for this move will be changed to %(recommended_location)s"
 msgstr ""
-"シリアル番号 (%(serial_number)s) は%(source_location)sに存在しませんが、%"
-"(other_locations)sに存在します。\n"
+"シリアル番号 (%(serial_number)s) は%(source_location)sに存在しません"
+"が、%(other_locations)sに存在します。\n"
 "\n"
 "この移動の移動元ロケーションは%(recommended_location)sに変更されます。"
 
@@ -9438,8 +9438,8 @@ msgstr "ロット/シリアル番号 (%s) は他のプロダクトにリンク�
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9447,8 +9447,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"シリアル番号(%(serial_number)s)はすでに以下の場所で使用されています:%"
-"(location_list)s\n"
+"シリアル番号(%(serial_number)s)はすでに以下の場所で使用されています:"
+"%(location_list)s\n"
 "\n"
 "これは予測していたことですか？例えば、配送処理が、対応する入荷処理が検証され"
 "る前に検証された場合、これが発生する可能性があります。この場合、全てのステッ"
@@ -10395,11 +10395,11 @@ msgstr "レコード上の例外の活動タイプ。"
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"使用できないシリアル番号。シリアル番号を修正して下さい:%"
-"(serial_numbers_to_locations)s"
+"使用できないシリアル番号。シリアル番号を修正して下さい:"
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -10907,8 +10907,8 @@ msgstr "製品受入"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "<b>%(destination)s</b>でプロダクトが必要な場合、 <br> <b>%(operation)s</b> 用"
 "ニーズを満たすために <b>%(source_location)s</b>から作成されます。%(suffix)s"
@@ -10926,8 +10926,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "TRUEに設定すると、stock.moveの移動先が規則になります。そうでない場合は、ピッ"
 "キングタイプから取得します。"
@@ -11181,8 +11181,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "倉庫%(location)sで使用されているため、場所%(warehouse)sをアーカイブすることは"
 "できません。"
@@ -11712,256 +11712,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} 出荷オーダ (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "日付を選択"
-
-#~ msgid "Location Barcode"
-#~ msgstr "ロケーションバーコード"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "プロダクトカテゴリMixin"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "在庫数量履歴"
-
-#~ msgid "Andrwep"
-#~ msgstr "アントワープ"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "デモ表示名"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "発送管理システム"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "配送予定"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "このチェックボックスにチェックを入れると、Odooは検証時に自動的に受付レポー"
-#~ "トを表示します(割り当てる移動がある場合)"
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%sが選択されていないか、または出荷オーダが選択されています。"
-
-#~ msgid "Print Label"
-#~ msgstr "ラベル印刷"
-
-#~ msgid "Reason"
-#~ msgstr "理由"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "検証時に入荷レポートを表示"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "在庫入荷レポート"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "このレポートは同時に完了および未完了%s用に使用することはできません。"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr "運送管理: 車両や配送業者で梱包を管理します。"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "入荷レポートを使用"
-
-#~ msgid "View and allocate received quantities"
-#~ msgstr "入荷数量を参照して割当"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>1すべての商品を引当できませんでし"
-#~ "た。 '在庫を確認' ボタンをクリックして、プロダクトの引当を試みてください。"
-
-#~ msgid "Check Availability"
-#~ msgstr "在庫を確認"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "クリックまたはエンターキーを押して説明を追加します。"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "DHLで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "DHLで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Easypostで配送費用計算し出荷"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Envia.comで送料を計算し、発送する"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "FedExで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "FedExで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Sendcloudで配送費用計算し出荷"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "配送コストを計算し、Shiprocketで配送します。"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "送料を計算し、Starshipitで発送します。"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "UPSで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "UPSで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "USPSで配送費用を計算し発送します"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "USPSで配送費用を計算し発送します<br/>\n"
-#~ "                                    <strong>(ホーム&gt;アプリからインス"
-#~ "トールしてください)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "bpostで配送費用を計算し発送します"
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHLコネクタ"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Expressコネクター"
-
-#~ msgid "Default Return Name"
-#~ msgstr "デフォルト返品名"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "デモ住所および名前"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypostコネクター"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com コネクタ"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedExコネクター"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "シリアル/ロットを生成する"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "シリアル/ロットをインポートする"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "在庫状況をチェックするものはありません。"
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "このドキュメントを返送小包の中に入れてください。<br/>\n"
-#~ "　　　　　　　　小包は以下の住所にお送り下さい："
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloudコネクター"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "配送コネクター"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocketコネクタ"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipitコネクタ"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "\"在庫を確認\"  ボタンを表示するかどうかを計算するために使用される技術"
-#~ "フィールド。"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPSコネクター"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPSコネクター"
-
-#~ msgid "Website Messages"
-#~ msgstr "ウェブサイトメッセージ"
-
-#~ msgid "Website communication history"
-#~ msgstr "ウェブサイト通信履歴"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpostコネクター"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "デモロット/シリアル番号"
-
-#~ msgid "Demo Product"
-#~ msgstr "デモプロダクト"
-
-#~ msgid "Final Location"
-#~ msgstr "最終ロケーション"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "この処理は、中間ロケーションにプロダクトを運びます。しかし、この処理は、移"
-#~ "動先ロケーションをターゲットとした処理の連鎖の一部です。"
-
-#~ msgid "On hand:"
-#~ msgstr "手持在庫:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "実際数量"

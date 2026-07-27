@@ -752,12 +752,3 @@ msgstr "choraklik"
 #, fuzzy
 msgid "weekly"
 msgstr "haftalik"
-
-#, fuzzy
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Xabarda kimnidir belgilash uchun \"@\" yoki kanalga havola qilish uchun "
-#~ "\"#\" belgisini kiriting. Ushbu funksiyani sinab ko‘rish uchun "
-#~ "@OdooBot'ni belgilashga harakat qiling."

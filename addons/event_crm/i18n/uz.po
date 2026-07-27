@@ -600,8 +600,8 @@ msgid ""
 "The ID of the last processed event.registration, used to know where to "
 "resume."
 msgstr ""
-"Qayerdan davom etishni bilish uchun ishlatilgan oxirgi qayta ishlangan "
-"event.registration ID."
+"Qayerdan davom etishni bilish uchun ishlatilgan oxirgi qayta ishlangan event."
+"registration ID."
 
 #. module: event_crm
 #: model_terms:ir.actions.act_window,help:event_crm.event_lead_rule_action

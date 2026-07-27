@@ -86,14 +86,3 @@ msgstr "حركة المخزون"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "قاعدة المخزون"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "تتيح لك فواتير المواد تحديد قائمة المواد الخام المطلوبة لاستخدامها لتصنيع "
-#~ "المنتج النهائي؛ عن طريق أمر تصنيع أو مجموعة من منتجات."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "لم يتم العثور على قائمة مواد. فلنقم بإنشاء واحدة."

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:11+0000\n"
 "PO-Revision-Date: 2026-06-22 01:12+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -32,14 +32,14 @@ msgstr ""
 
 #. module: website_sale_collect
 #: model_terms:ir.ui.view,arch_db:website_sale_collect.unavailable_products_warning
-msgid "<i class=\"fa fa-fw fa-heart\"/> In wishlist"
+msgid "<i class=\"oi oi-fw oi-filled\" data-icon=\"favorite\"/> In wishlist"
 msgstr ""
 
 #. module: website_sale_collect
 #: model_terms:ir.ui.view,arch_db:website_sale_collect.unavailable_products_warning
 msgid ""
-"<i class=\"fa fa-fw fa-heart-o\" role=\"presentation\" aria-label=\"Add to "
-"wishlist\"/>\n"
+"<i class=\"oi oi-fw\" data-icon=\"favorite\" role=\"presentation\" aria-"
+"label=\"Add to wishlist\"/>\n"
 "                                    Wishlist"
 msgstr ""
 
@@ -352,15 +352,3 @@ msgstr ""
 #: code:addons/website_sale_collect/static/src/js/location_selector/location/location.xml:0
 msgid "in stock"
 msgstr ""
-
-#~ msgid "%(available_qty)s/%(line_qty)s available at this location"
-#~ msgstr "此位置可用數量：%(available_qty)s / %(line_qty)s"
-
-#~ msgid "Sorry, we are unable to ship your order."
-#~ msgstr "抱歉，您的訂單我們無法運送"
-
-#~ msgid "Your payment has been processed."
-#~ msgstr "你的付款已處理。"
-
-#~ msgid "no in-store delivery methods available"
-#~ msgstr "沒有店內取貨方式可用"

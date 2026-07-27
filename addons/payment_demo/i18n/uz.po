@@ -356,15 +356,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #, fuzzy
 msgid "You selected the following demo payment status: %s"
 msgstr "Siz quyidagi namoyish to‘lov holatini tanladingiz: %s"
-
-#, fuzzy
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Summani qo‘lda olish"
-
-#, fuzzy
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Namoyish provayderlari hech qachon yoqilmasligi kerak."
-
-#, fuzzy
-#~ msgid "Test Mode"
-#~ msgstr "Sinov rejimi"

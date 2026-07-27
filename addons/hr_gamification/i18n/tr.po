@@ -291,10 +291,3 @@ msgstr "Kendinize bir rozet gönderemezsiniz."
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr ":"
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "Bu çalışan için bir rozet bulunmadı.<br/>\n"
-#~ "                                İlkine izin verme zamanı."

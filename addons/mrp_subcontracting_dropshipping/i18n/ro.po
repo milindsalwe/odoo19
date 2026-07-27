@@ -74,7 +74,8 @@ msgstr "Regulă inventar minim"
 #. odoo-python
 #: code:addons/mrp_subcontracting_dropshipping/models/purchase.py:0
 msgid "Please note this purchase order is for subcontracting purposes."
-msgstr "Vă rugăm să rețineți că această comandă este destinată subcontractării."
+msgstr ""
+"Vă rugăm să rețineți că această comandă este destinată subcontractării."
 
 #. module: mrp_subcontracting_dropshipping
 #: model:ir.model,name:mrp_subcontracting_dropshipping.model_stock_replenish_mixin

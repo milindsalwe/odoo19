@@ -128,7 +128,8 @@ msgstr "Tryb testowy Pine Labs"
 #. odoo-javascript
 #: code:addons/pos_pine_labs/static/src/app/utils/payment/payment_pine_labs.js:0
 msgid "Pine Labs get payment status request failed"
-msgstr "Pine Labs otrzymało komunikat o niepowodzeniu żądania statusu płatności"
+msgstr ""
+"Pine Labs otrzymało komunikat o niepowodzeniu żądania statusu płatności"
 
 #. module: pos_pine_labs
 #. odoo-javascript

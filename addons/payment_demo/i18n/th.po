@@ -304,12 +304,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "คุณเลือกสถานะการชำระเงินสาธิตต่อไปนี้: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "การตัดยอดเงินด้วยตนเอง"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "ไม่ควรเปิดใช้งานผู้ให้บริการ Demo"
-
-#~ msgid "Test Mode"
-#~ msgstr "ทดสอบโหมด"

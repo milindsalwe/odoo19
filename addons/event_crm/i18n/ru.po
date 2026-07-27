@@ -245,7 +245,8 @@ msgstr "Применить это правило ко всем текущим и
 #. module: event_crm
 #: model:ir.model.fields,help:event_crm.field_event_lead_rule__event_registration_filter
 msgid "Filter the attendees that will or not generate leads."
-msgstr "Отфильтруйте посетителей, которые будут или не будут генерировать лиды."
+msgstr ""
+"Отфильтруйте посетителей, которые будут или не будут генерировать лиды."
 
 #. module: event_crm
 #: model:ir.model.fields,help:event_crm.field_event_lead_rule__event_type_ids

@@ -609,9 +609,3 @@ msgstr "例如：PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "状态"
-
-#~ msgid "Check Availability"
-#~ msgstr "检查可用量"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "已记录？"

@@ -375,7 +375,3 @@ msgid ""
 msgstr ""
 "最後のお支払い%s は間もなく処理されます。24時間以内に再度お試しいただくか、別"
 "のお支払い方法をご利用ください。"
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr "支払処理中にエラーが発生しました。再度試して下さい。"

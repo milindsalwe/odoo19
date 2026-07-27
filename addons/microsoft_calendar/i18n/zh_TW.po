@@ -454,36 +454,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "客戶秘鑰"
-
-#~ msgid "Confirm"
-#~ msgstr "確認"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "從 Odoo 紀錄刪除"
-
-#~ msgid "Delete from both"
-#~ msgstr "從兩者紀錄刪除"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "從微軟日曆帳戶中刪除。"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "保持原始資訊"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "下一次同步"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "重置 Outlook 日曆帳戶"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "同步所有現有事件"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "僅同步新事件"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "用戶的現有事件"

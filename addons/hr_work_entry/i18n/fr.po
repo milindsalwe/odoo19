@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-20 00:18+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: French <https://translate.odoo.com/projects/odoo-master/"
@@ -31,8 +31,8 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 
@@ -1077,11 +1077,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr "Accueil familial"
@@ -1625,6 +1620,11 @@ msgstr "Congé de mariage"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3628,85 +3628,3 @@ msgstr "par ex. WORK100, LEAVE210, OUT, ..."
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "YSO"
-#~ msgstr "YSO"
-
-#~ msgid "Youth / Senior Time Off"
-#~ msgstr "Congé jeunes / seniors"
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Rachat de congés"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "Autre congé payé"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Heures supplémentaires : jours fériés"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "Heures supplémentaires : standard"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Heures supplémentaires : samedi et jours fériés"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Heures supplémentaires : dimanche et jours fériés"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Congés non utilisés en fin de contrat"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Congé de naissance"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "Heures à taux double"
-
-#~ msgid "Overtime Hours (Paid at 150%)"
-#~ msgstr "Heures supplémentaires (rémunérées à 150 %)"
-
-#~ msgid "Prophylactic Time Off"
-#~ msgstr "Congé prophylactique"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Heures supplémentaires rétroactives"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Heures régulières rétroactives"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Petit chômage"
-
-#~ msgid "VY1"
-#~ msgstr "VY1"
-
-#~ msgid "VY2"
-#~ msgstr "VY2"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the first year following the vacation year"
-#~ msgstr ""
-#~ "Congé qu’un travailleur n’a pas pu prendre en raison de certaines "
-#~ "suspensions et qui est pris durant la première année suivant l’année de "
-#~ "vacances"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the second year following the vacation year"
-#~ msgstr ""
-#~ "Congé qu’un travailleur n’a pas pu prendre en raison de certaines "
-#~ "suspensions et qui est pris durant la deuxième année suivant l’année de "
-#~ "vacances"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Type de prestation"
-
-#~ msgid "Configuration"
-#~ msgstr "Configuration"
-
-#~ msgid "Week Days Overtime"
-#~ msgstr "Heures supplémentaires en semaine"
-
-#~ msgid "Working Schedules"
-#~ msgstr "Horaires de travail"

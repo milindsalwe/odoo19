@@ -406,6 +406,3 @@ msgid ""
 msgstr ""
 "Te ei saa kustutada töötajat, keda võib olla kasutatakse aktiivses "
 "kassaseansis, sulge esmalt seanss: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Suletud register"

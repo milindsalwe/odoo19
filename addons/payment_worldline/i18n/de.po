@@ -192,8 +192,8 @@ msgstr "Daten mit fehlendem Zahlungsstatus erhalten."
 #. odoo-python
 #: code:addons/payment_worldline/models/payment_transaction.py:0
 msgid ""
-"Received invalid transaction status %(status)s with error code %"
-"(error_code)s."
+"Received invalid transaction status %(status)s with error code "
+"%(error_code)s."
 msgstr ""
 "Ungültigen Transaktionsstatus %(status)s mit Fehlercode %(error_code)s "
 "erhalten"

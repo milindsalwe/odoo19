@@ -153,8 +153,8 @@ msgid ""
 "Indicates whether this model has a relational field linking to ir.attachment "
 "model"
 msgstr ""
-"Indica si este modelo tiene un campo relacional que vincula con el modelo "
-"ir.attachment"
+"Indica si este modelo tiene un campo relacional que vincula con el modelo ir."
+"attachment"
 
 #. module: cloud_storage_migration
 #: model:ir.model.fields,field_description:cloud_storage_migration.field_cloud_storage_migration_report__all_max_size

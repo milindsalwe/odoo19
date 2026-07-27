@@ -61,8 +61,8 @@ msgstr "새로운 영업제안 생성(/영업제안 영업제안명)"
 #. odoo-python
 #: code:addons/crm_livechat/models/discuss_channel.py:0
 msgid ""
-"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead title%"
-"(i_end)s%(pre_end)s"
+"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead "
+"title%(i_end)s%(pre_end)s"
 msgstr ""
 
 #. module: crm_livechat
@@ -178,8 +178,8 @@ msgid ""
 "Used in combination with 'create_lead' step type in order to automatically "
 "assign the created lead/opportunity to the defined team"
 msgstr ""
-"설정한 팀에 생성된 영업제안/영업기회를 자동 배정하기 위해  'create_lead' "
-"단계 유형과 조합하여 사용합니다."
+"설정한 팀에 생성된 영업제안/영업기회를 자동 배정하기 위해  'create_lead' 단"
+"계 유형과 조합하여 사용합니다."
 
 #. module: crm_livechat
 #: model:ir.model,name:crm_livechat.model_res_users
@@ -196,7 +196,8 @@ msgstr "이메일 주소를 남겨주시면 확인 후 바로 연락드리겠습
 #. odoo-python
 #: code:addons/crm_livechat/models/crm_lead.py:0
 msgid "You cannot create leads linked to channels you don't have access to."
-msgstr "채널에 액세스 권한이 없는 경우에는 영업제안을 연결하여 생성할 수 없습니다."
+msgstr ""
+"채널에 액세스 권한이 없는 경우에는 영업제안을 연결하여 생성할 수 없습니다."
 
 #. module: crm_livechat
 #. odoo-python

@@ -36,8 +36,8 @@ msgstr " [ %sに会計処理済]"
 #: code:addons/stock_account/models/stock_lot.py:0
 msgid "%(lot)s price update from %(old_price)s to %(new_price)s by %(user)s"
 msgstr ""
-"%(lot)s の価格が%(old_price)s から %(new_price)s に変更されました。変更者： %"
-"(user)s"
+"%(lot)s の価格が%(old_price)s から %(new_price)s に変更されました。変更者： "
+"%(user)s"
 
 #. module: stock_account
 #. odoo-python
@@ -1225,14 +1225,3 @@ msgstr "stock_move_id"
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "units"
 msgstr "単位"
-
-#~ msgid ""
-#~ "Value of the product (automatically computed in AVCO).\n"
-#~ "        Used to value the product when the purchase cost is not known "
-#~ "(e.g. inventory adjustment).\n"
-#~ "        Used to compute margins on sale orders."
-#~ msgstr ""
-#~ "プロダクトの価値（AVCO で自動的に計算される）。\n"
-#~ "　仕入原価が不明な場合（在庫調整など）に、プロダクトの価値を算出するために"
-#~ "使用されます。\n"
-#~ "　販売オーダのマージンを計算するために使用されます。"

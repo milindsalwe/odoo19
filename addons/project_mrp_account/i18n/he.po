@@ -25,11 +25,11 @@ msgstr ""
 #: code:addons/project_mrp_account/models/stock_move.py:0
 #, fuzzy
 msgid ""
-"'%(missing_plan_names)s' analytic plan(s) required on the project '%"
-"(project_name)s' linked to the manufacturing order."
+"'%(missing_plan_names)s' analytic plan(s) required on the project "
+"'%(project_name)s' linked to the manufacturing order."
 msgstr ""
-"'%(missing_plan_names)s' יש להגדיר לפחות תוכנית אנליטית אחת בפרויקט '%"
-"(project_name)sלהוראת יצור"
+"'%(missing_plan_names)s' יש להגדיר לפחות תוכנית אנליטית אחת בפרויקט "
+"'%(project_name)sלהוראת יצור"
 
 #. module: project_mrp_account
 #. odoo-python

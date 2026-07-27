@@ -25,7 +25,8 @@ msgstr ""
 msgid ""
 "<small>Switch to the \"else\" condition of this block to view or edit the "
 "table.</small>"
-msgstr "<small>표를 보거나 편집하려면 이 블록의 \"기타\" 조건으로 전환합니다.</small>"
+msgstr ""
+"<small>표를 보거나 편집하려면 이 블록의 \"기타\" 조건으로 전환합니다.</small>"
 
 #. module: product_matrix
 #: model_terms:ir.ui.view,arch_db:product_matrix.matrix

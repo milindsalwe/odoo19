@@ -326,8 +326,10 @@ msgstr ""
 #: model_terms:survey.survey,description:survey_crm.lead_qualification_survey
 msgid ""
 "Welcome, <br><br>\n"
-"                You're receiving this survey because you're likely to become one of our partners.<br>\n"
-"                Once submitted, one of our managers will follow up on the integration process based on your answers."
+"                You're receiving this survey because you're likely to become "
+"one of our partners.<br>\n"
+"                Once submitted, one of our managers will follow up on the "
+"integration process based on your answers."
 msgstr ""
 
 #. module: survey_crm

@@ -417,6 +417,3 @@ msgid ""
 msgstr ""
 "Impossibile eliminare un dipendente che può essere usato in una sessione POS "
 "attiva, chiudere prima le sessioni: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Cassa chiusa"

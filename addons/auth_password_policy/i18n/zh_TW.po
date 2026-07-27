@@ -98,7 +98,8 @@ msgstr "弱"
 msgid ""
 "Your password must contain at least %(minimal_length)d characters and only "
 "has %(current_count)d."
-msgstr "密碼須最少有 %(minimal_length)d 個字元，但現時只有 %(current_count)d 個字元。"
+msgstr ""
+"密碼須最少有 %(minimal_length)d 個字元，但現時只有 %(current_count)d 個字元。"
 
 #. module: auth_password_policy
 #. odoo-javascript

@@ -136,8 +136,8 @@ msgid ""
 "least one published payment provider supporting the currency of that POS "
 "config."
 msgstr ""
-"셀프 주문 결제 시 온라인 결제 수단을 사용하려면 해당 POS 설정 통화를 "
-"지원하는 결제대행업체가 하나 이상 있어야 합니다."
+"셀프 주문 결제 시 온라인 결제 수단을 사용하려면 해당 POS 설정 통화를 지원하"
+"는 결제대행업체가 하나 이상 있어야 합니다."
 
 #. module: pos_online_payment_self_order
 #: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_order__use_self_order_online_payment

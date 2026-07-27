@@ -720,8 +720,8 @@ msgstr "נקודת הזמנה"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "לאורך ה־X ימים , מחושב היחס בין כמות המוצרים שהתקבלה במועד לבין כמות המוצרים "
 "שהוזמנה.הערך X מוגדר בפרמטר המערכת purchase_stock.on_time_delivery_days, ואם "
@@ -1313,15 +1313,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>מונחי סחר בינלאומיים:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "מיקום סחר בינלאומיים"
-
-#~ msgid "Location from procurement"
-#~ msgstr "מיקום מתוך תהליך הרכש"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "הערכת שווי מלאי"

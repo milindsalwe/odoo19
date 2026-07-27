@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-19 04:10+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish <https://translate.odoo.com/projects/odoo-master/mrp/"
@@ -65,8 +65,9 @@ msgstr " <br/><br/> Los componentes se tomarán de <b>%s</b>."
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 " <br/><br/>Los productos facturados se moverán a <b>%(destination)s</b>, <br/"
 "> como se especificó en el destino <b>%(operation)s</b>."
@@ -287,38 +288,45 @@ msgid ":  hours"
 msgstr ":  horas"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -1020,10 +1028,10 @@ msgid ""
 "been used for this product, the change of unit of measure can not be done.If "
 "you want to change it, please archive the product and create a new one."
 msgstr ""
-"Como ya se han utilizado otras unidades de medida (por ejemplo, %"
-"(problem_uom)s) distintas de %(uom)s para este producto, no se puede cambiar "
-"la unidad de medida. Si desea cambiarla, archive el producto y cree uno "
-"nuevo."
+"Como ya se han utilizado otras unidades de medida (por ejemplo, "
+"%(problem_uom)s) distintas de %(uom)s para este producto, no se puede "
+"cambiar la unidad de medida. Si desea cambiarla, archive el producto y cree "
+"uno nuevo."
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.report_mrporder
@@ -2686,14 +2694,6 @@ msgid "Followers (Partners)"
 msgstr "Seguidores (Contactos)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Icono de Font Awesome p. ej. fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3776,6 +3776,14 @@ msgstr "Plan maestro de producción"
 #: model_terms:ir.ui.view,arch_db:mrp.view_mrp_production_filter
 msgid "Material Availability"
 msgstr "Disponibilidad de material"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -7357,8 +7365,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
 "Debe proporcionar el número de lote o serie para los productos y "
 "“consumirlos”: %(missing_products)s"
@@ -7493,165 +7501,3 @@ msgstr "duración real"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "divididas"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "Informe de asignación para órdenes de fabricación"
-
-#~ msgid "Create backorder"
-#~ msgstr "Crear entrega parcial"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "Informe de recepción de MRP"
-
-#~ msgid "No Backorder"
-#~ msgstr "Sin entrega parcial"
-
-#, fuzzy
-#~ msgid "Operation Category"
-#~ msgstr "Categoría de operación"
-
-#~ msgid "Produce All"
-#~ msgstr "Producir todo"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "Establecer cantidades y validar"
-
-#~ msgid "Show Produce"
-#~ msgstr "Mostrar \"Producir\""
-
-#~ msgid "Show Produce All"
-#~ msgstr "Mostrar \"Producir todo\""
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Informe de recepción de stock"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "Campo técnico para comprobar si se puede mostrar el botón mostrar el "
-#~ "botón \"Producir todo\""
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr ""
-#~ "Campo técnico para comprobar si se puede mostrar el botón \"Producir\""
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "Utilizar el informe de recepción con las órdenes de fabricación"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr ""
-#~ "Vea y asigne cantidades de producción a los pedidos de clientes o otras "
-#~ "órdenes de fabricación"
-
-#~ msgid "Check availability"
-#~ msgstr "Comprobar disponibilidad"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "Cree dependencias de nivel de operación que influyan tanto en la "
-#~ "planificación como en el estado de las órdenes de trabajo tras la "
-#~ "confirmación de la orden de fabricación. Si esta función se encuentra "
-#~ "seleccionada, y no se especifica nada, Odoo asumirá que todas las "
-#~ "operaciones se pueden iniciar simultáneamente."
-
-#~ msgid "MO Cancelled"
-#~ msgstr "Orden de fabricación cancelada"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "Orden de fabricación confirmada"
-
-#~ msgid "MO Done"
-#~ msgstr "Orden de fabricación hecha"
-
-#~ msgid "MO Progress"
-#~ msgstr "Orden de fabricación en proceso"
-
-#~ msgid "MO To Close"
-#~ msgstr "Orden de fabricación a cerrar"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "Dependencias de operaciones"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "Establezca el orden en el que se deben procesar las órdenes de trabajo. "
-#~ "Active la característica en la pestaña de Varios de cada LdM"
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "El número de productos ya usados en esta orden de trabajo"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "Tiempo restante"
-
-#~ msgid "Total To Consume"
-#~ msgstr "Total a consumir"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "Desmontar: %s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "Utilizar dependencias de operaciones"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mensajes del sitio web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Historial de comunicación del sitio web"
-
-#~ msgid "days"
-#~ msgstr "días"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "Ubicación final del abastecimiento"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Suba archivos a su producto\n"
-#~ "                    </p><p>\n"
-#~ "                        Use esta función para guardar cualquier archivo, "
-#~ "como diagramas o especificaciones.\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "Número de archivos adjuntos"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "Archivos adjuntos al producto."
-
-#~ msgid "Hidden"
-#~ msgstr "Oculto"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "Déjelo oculto si el documento sólo es accesible en el formulario de "
-#~ "producto.\n"
-#~ "Seleccione la lista de materiales para visualizar este documento como un "
-#~ "archivo adjunto al producto cuando este producto se encuentre en una "
-#~ "lista de materiales."
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP: visible en"
-
-#~ msgid "Product Attachments"
-#~ msgstr "Archivos adjuntos del producto"
-
-#~ msgid "Product Document"
-#~ msgstr "Documento del producto"

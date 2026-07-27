@@ -166,27 +166,3 @@ msgstr ""
 #: model:ir.model.fields,field_description:website_payment.field_payment_provider__website_id
 msgid "Website"
 msgstr "ماڵپەڕ"
-
-#~ msgid "Add"
-#~ msgstr "زیادکردن"
-
-#~ msgid "Amount"
-#~ msgstr "بڕ"
-
-#~ msgid "Country"
-#~ msgstr "وڵات"
-
-#~ msgid "Dear"
-#~ msgstr "بەڕێز"
-
-#~ msgid "Email"
-#~ msgstr "ئیمەیڵ"
-
-#~ msgid "Name"
-#~ msgstr "ناو"
-
-#~ msgid "None"
-#~ msgstr "هیچکامیان"
-
-#~ msgid "Payment Transaction"
-#~ msgstr "مامەڵەی پارەدان"

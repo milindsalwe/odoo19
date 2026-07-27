@@ -76,7 +76,8 @@ msgstr "Demanar consell als clients"
 #. odoo-javascript
 #: code:addons/pos_adyen/static/src/app/utils/payment/payment_adyen.js:0
 msgid "Authentication failed. Please check your Adyen credentials."
-msgstr "Ha fallat l'autenticació. Comproveu les vostres credencials de l'Adyen."
+msgstr ""
+"Ha fallat l'autenticació. Comproveu les vostres credencials de l'Adyen."
 
 #. module: pos_adyen
 #. odoo-javascript
@@ -199,8 +200,8 @@ msgstr ""
 msgid ""
 "Terminal %(terminal)s is already used on payment method %(payment_method)s."
 msgstr ""
-"Terminal %(terminal)s ja s'utilitza en el mètode de pagament %"
-"(payment_method)s."
+"Terminal %(terminal)s ja s'utilitza en el mètode de pagament "
+"%(payment_method)s."
 
 #. module: pos_adyen
 #: model:ir.model.fields,help:pos_adyen.field_pos_payment_method__adyen_merchant_account

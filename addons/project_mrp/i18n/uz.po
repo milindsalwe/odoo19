@@ -98,18 +98,3 @@ msgstr "Zaxiralarni ko‘chirish"
 #, fuzzy
 msgid "Stock Rule"
 msgstr "Zaxira qoidasi"
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Material ro‘yxatlari tayyor mahsulotni ishlab chiqarish uchun zarur "
-#~ "bo‘lgan xomashyolar ro‘yxatini belgilash imkonini beradi; bu ishlab "
-#~ "chiqarish buyurtmasi yoki mahsulotlar to‘plami orqali amalga oshiriladi."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr ""
-#~ "Hech qanday material ro‘yxati topilmadi. Keling, yangi ro‘yxat yaratamiz."

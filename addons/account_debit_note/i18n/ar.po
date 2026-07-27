@@ -310,9 +310,3 @@ msgid ""
 "You can't make a debit note for an invoice that is already linked to a debit "
 "note."
 msgstr "لا يمكنك إنشاء إشعار مدين لفاتورة قد تم ربطها بإشعار مدين بالفعل."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "تم إنشاء إشعار الخصم هذا من: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

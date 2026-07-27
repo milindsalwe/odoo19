@@ -52,7 +52,8 @@ msgstr "Styklistelinje"
 #. odoo-python
 #: code:addons/purchase_mrp/models/mrp_bom.py:0
 msgid "Components cost share have to be positive or equals to zero."
-msgstr "Komponenternes omkostningsandel skal være større end eller lig med nul."
+msgstr ""
+"Komponenternes omkostningsandel skal være større end eller lig med nul."
 
 #. module: purchase_mrp
 #: model:ir.model.fields,field_description:purchase_mrp.field_mrp_bom_line__cost_share
@@ -151,4 +152,5 @@ msgstr ""
 #. odoo-python
 #: code:addons/purchase_mrp/models/mrp_bom.py:0
 msgid "The total cost share for a BoM's component have to be 100"
-msgstr "Den samlede omkostningsandel for styklistekomponenterne skal være 100 %"
+msgstr ""
+"Den samlede omkostningsandel for styklistekomponenterne skal være 100 %"

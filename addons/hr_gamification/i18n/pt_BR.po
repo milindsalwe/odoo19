@@ -283,10 +283,3 @@ msgstr "Você não pode enviar uma medalha para si mesmo."
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr "em"
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "Não há crachás para esse funcionário.<br/>\n"
-#~ "                                Que tal permitir a criação do primeiro?"

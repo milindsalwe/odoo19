@@ -166,33 +166,3 @@ msgstr ""
 #: model:ir.model.fields,field_description:website_payment.field_payment_provider__website_id
 msgid "Website"
 msgstr "ဝဘ်ဆိုဒ်"
-
-#~ msgid "Add"
-#~ msgstr "ထည့်"
-
-#~ msgid "Amount"
-#~ msgstr "ပမာဏ"
-
-#~ msgid "Country"
-#~ msgstr "နိုင်ငံ"
-
-#~ msgid "Email"
-#~ msgstr "အီးမေးလ်"
-
-#~ msgid "Maximum"
-#~ msgstr "အများဆုံး"
-
-#~ msgid "Minimum"
-#~ msgstr "အနဲဆုံး"
-
-#~ msgid "Name"
-#~ msgstr "အမည်"
-
-#~ msgid "None"
-#~ msgstr "(None)မသတ်မှတ်"
-
-#~ msgid "Payment Details"
-#~ msgstr "ပေးချေမှူ အသေးစိတ်များ"
-
-#~ msgid "Payment Transaction"
-#~ msgstr "ပေးချေမှူ မှတ်တမ်း"

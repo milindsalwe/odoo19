@@ -533,23 +533,3 @@ msgstr ""
 #: model:payment.method,name:payment_stripe.payment_method_ideal_brand
 msgid "iDEAL"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Connect Stripe"
-#~ msgstr "Stripe'ni ulash"
-
-#, fuzzy
-#~ msgid ""
-#~ "You cannot set the provider state to Enabled until your onboarding to "
-#~ "Stripe is completed."
-#~ msgstr ""
-#~ "Stripe'ga ro‘yxatdan o‘tish jarayoni tugamaguncha provayder holatini "
-#~ "\"Yoqilgan\" qilib o‘rnatib bo‘lmaydi."
-
-#, fuzzy
-#~ msgid ""
-#~ "You cannot set the provider to Test Mode while it is linked with your "
-#~ "Stripe account."
-#~ msgstr ""
-#~ "Provayder Stripe hisobingizga bog‘langan holda uni Sinov rejimiga "
-#~ "o‘rnatib bo‘lmaydi."

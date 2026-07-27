@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-21 12:24+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -28,8 +28,8 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 
@@ -1068,11 +1068,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr "Perawatan anak asuh"
@@ -1616,6 +1611,11 @@ msgstr "Cuti Menikah"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3616,77 +3616,3 @@ msgstr ""
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "YSO"
-#~ msgstr "YSO"
-
-#~ msgid "Youth / Senior Time Off"
-#~ msgstr "Cuti Anak / Lansia"
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Uang Cuti Tahunan"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "Cuti Berbayar Lainnya"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Lembur: Hari Libur Nasional"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "Lembur: Reguler"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Lembur: Sabtu & Hari Libur Nasional"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Lembur: Minggu & Hari Libur Nasional"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Cuti yang Tidak Digunakan pada Pemutusan Kerja"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Hari Merah Singkat (Kelahiran)"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "Jam Kerja Dobel"
-
-#~ msgid "Overtime Hours (Paid at 150%)"
-#~ msgstr "Jam-Jam Lembur (Dibayar 150%)"
-
-#~ msgid "Prophylactic Time Off"
-#~ msgstr "Prophylactic Time Off"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Jam-Jam Lembur Retrospektif"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Gaji Jam-Jam Reguler Retrospektif"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Pengangguran Kecil (Libur Sejenak)"
-
-#~ msgid "VY1"
-#~ msgstr "VY1"
-
-#~ msgid "VY2"
-#~ msgstr "VY2"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the first year following the vacation year"
-#~ msgstr ""
-#~ "Liburan yang pekerja tidak dapat ambil oleh karena penangguhan dan karena "
-#~ "itu diambil pada tahun pertama mengikuti tahun liburan"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the second year following the vacation year"
-#~ msgstr ""
-#~ "Liburan yang pekerja tidak dapat ambil oleh karena penangguhan dan karena "
-#~ "itu diambil pada tahun kedua mengikuti tahun liburan"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Tipe Entri Kerja"
-
-#~ msgid "Week Days Overtime"
-#~ msgstr "Lembur Hari Kerja"

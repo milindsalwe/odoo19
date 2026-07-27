@@ -311,9 +311,3 @@ msgid ""
 msgstr ""
 "Je kunt geen debetfactuur aanmaken voor een factuur die al gekoppeld is aan "
 "een debetfactuur."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Deze debetfactuur is gemaakt op basis van: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

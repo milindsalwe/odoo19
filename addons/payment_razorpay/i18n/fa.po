@@ -367,7 +367,3 @@ msgid ""
 "Your last payment %s will soon be processed. Please wait up to 24 hours "
 "before trying again, or use another payment method."
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr "یک خطا در پردازش پرداخت شما رخ داده است. لطفاً دوباره تلاش کنید."

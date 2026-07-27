@@ -462,36 +462,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "고객 비밀키"
-
-#~ msgid "Confirm"
-#~ msgstr "승인"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Odoo에서 삭제"
-
-#~ msgid "Delete from both"
-#~ msgstr "양 쪽에서 삭제"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "현재 Microsoft 캘린더 계정에서 삭제"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "변경하지 않고 나가기"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "다음 동기화"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Outlook 캘린더 계정 초기화"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "기존 행사 전체 동기화"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "새로운 행사만 동기화"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "사용자의 기존 행사"

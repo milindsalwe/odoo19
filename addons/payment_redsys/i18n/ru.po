@@ -177,11 +177,3 @@ msgstr "Неизвестный код состояния: %s"
 #: model:payment.method,name:payment_redsys.payment_method_visa
 msgid "VISA"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%s). Please try "
-#~ "again."
-#~ msgstr ""
-#~ "Произошла ошибка при обработке вашего платежа (%s). Пожалуйста, "
-#~ "попробуйте снова."

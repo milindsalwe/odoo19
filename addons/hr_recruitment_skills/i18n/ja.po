@@ -317,6 +317,3 @@ msgstr "チェックすると、このスキルタイプは認定タイプとし
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "無期限"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr "このスコアはスキルと学位の一致度を反映しています"

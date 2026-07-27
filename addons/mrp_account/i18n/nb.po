@@ -603,6 +603,3 @@ msgstr "Arbeidsstasjonens produktivitetslogg"
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr ""
-
-#~ msgid "Units"
-#~ msgstr "Stk"

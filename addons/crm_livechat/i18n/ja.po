@@ -61,11 +61,11 @@ msgstr "新規リードを作成(/lead lead title)"
 #. odoo-python
 #: code:addons/crm_livechat/models/discuss_channel.py:0
 msgid ""
-"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead title%"
-"(i_end)s%(pre_end)s"
+"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead "
+"title%(i_end)s%(pre_end)s"
 msgstr ""
-"新規リードを作成: %(pre_start)s%(lead_command)s %(i_start)sリードタイトル%"
-"(i_end)s%(pre_end)s"
+"新規リードを作成: %(pre_start)s%(lead_command)s %(i_start)sリードタイト"
+"ル%(i_end)s%(pre_end)s"
 
 #. module: crm_livechat
 #: model:ir.model,website_form_label:crm_livechat.model_crm_lead
@@ -172,7 +172,8 @@ msgstr "ありがとうございます！お早めにお返事させていただ
 #. module: crm_livechat
 #: model:ir.model.fields,help:crm_livechat.field_discuss_channel__lead_ids
 msgid "The channel becomes accessible to sales users when leads are set."
-msgstr "リードが設定されると、販売ユーザがチャンネルにアクセスできるようになります。"
+msgstr ""
+"リードが設定されると、販売ユーザがチャンネルにアクセスできるようになります。"
 
 #. module: crm_livechat
 #: model:ir.model.fields,help:crm_livechat.field_chatbot_script_step__crm_team_id
@@ -180,8 +181,8 @@ msgid ""
 "Used in combination with 'create_lead' step type in order to automatically "
 "assign the created lead/opportunity to the defined team"
 msgstr ""
-"作成されたリード/案件を定義されたチームに自動的に割り当てるために"
-"、'create_lead' ステップタイプと組み合わせて使用されます。"
+"作成されたリード/案件を定義されたチームに自動的に割り当てるため"
+"に、'create_lead' ステップタイプと組み合わせて使用されます。"
 
 #. module: crm_livechat
 #: model:ir.model,name:crm_livechat.model_res_users
@@ -193,21 +194,23 @@ msgstr "ユーザ"
 msgid ""
 "Would you mind leaving your email address so that we can reach you back?"
 msgstr ""
-"折り返しご連絡させていただきますので、メールアドレスを教えていただけますでし"
-"ょうか？"
+"折り返しご連絡させていただきますので、メールアドレスを教えていただけますで"
+"しょうか？"
 
 #. module: crm_livechat
 #. odoo-python
 #: code:addons/crm_livechat/models/crm_lead.py:0
 msgid "You cannot create leads linked to channels you don't have access to."
-msgstr "アクセス権のないチャネルにリンクされたリードを作成することはできません。"
+msgstr ""
+"アクセス権のないチャネルにリンクされたリードを作成することはできません。"
 
 #. module: crm_livechat
 #. odoo-python
 #: code:addons/crm_livechat/models/crm_lead.py:0
 msgid ""
 "You cannot update a lead and link it to a channel you don't have access to."
-msgstr "アクセス権のないチャンネルにリードを更新してリンクすることはできません。"
+msgstr ""
+"アクセス権のないチャンネルにリードを更新してリンクすることはできません。"
 
 #. module: crm_livechat
 #. odoo-python

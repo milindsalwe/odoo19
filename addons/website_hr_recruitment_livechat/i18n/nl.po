@@ -106,7 +106,8 @@ msgstr ""
 #. module: website_hr_recruitment_livechat
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_services_consultant_position
 msgid "We have a consultant position in stock, it should fit your needs!"
-msgstr "We hebben een vacature voor een consultant, die zou goed bij je passen!"
+msgstr ""
+"We hebben een vacature voor een consultant, die zou goed bij je passen!"
 
 #. module: website_hr_recruitment_livechat
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_rd_dev_position

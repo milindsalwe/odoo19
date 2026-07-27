@@ -246,8 +246,8 @@ msgid ""
 msgstr ""
 "Mustrid võivad samuti määrata, kuidas numbrilisi väärtusi, nagu kaal või "
 "hind,\n"
-"                                triipkoodi kodeeritakse. Need on kujul <code>"
-"{NNN}</code>, kus N-id määratlevad\n"
+"                                triipkoodi kodeeritakse. Need on kujul "
+"<code>{NNN}</code>, kus N-id määratlevad\n"
 "                               kuhu numbrikoode kirjutatakse. Liikuva komaga "
 "arvud  on samutit toetatud\n"
 "                               määratledes kohad koma jaoks D-dega, näiteks "
@@ -298,7 +298,8 @@ msgstr "Triipkood, mis vastab mustrile"
 #: code:addons/barcodes/models/barcode_rule.py:0
 msgid ""
 "The barcode pattern %(pattern)s does not lead to a valid regular expression."
-msgstr "Triipkoodi muster %(pattern)s ei too kaasa kehtivat Regex koodimustrit."
+msgstr ""
+"Triipkoodi muster %(pattern)s ei too kaasa kehtivat Regex koodimustrit."
 
 #. module: barcodes
 #: model:ir.model.fields,help:barcodes.field_barcode_nomenclature__rule_ids

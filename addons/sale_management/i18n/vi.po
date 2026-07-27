@@ -642,14 +642,14 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
 "Mẫu của bạn thuộc về công ty %(template_company)s nhưng chứa các sản phẩm từ "
-"công ty (%(product_company)s) mà không thể truy cập được từ %"
-"(template_company)s.\n"
+"công ty (%(product_company)s) mà không thể truy cập được từ "
+"%(template_company)s.\n"
 "Vui lòng thay đổi công ty của mẫu hoặc xóa các sản phẩm từ các công ty khác."
 
 #. module: sale_management
@@ -657,14 +657,14 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
 "Mẫu của bạn thuộc về công ty %(template_company)s nhưng chứa các sản phẩm từ "
-"các công ty khác (%(product_company)s) mà không thể truy cập được từ %"
-"(template_company)s.\n"
+"các công ty khác (%(product_company)s) mà không thể truy cập được từ "
+"%(template_company)s.\n"
 "Vui lòng thay đổi công ty của mẫu hoặc xóa các sản phẩm từ các công ty khác."
 
 #. module: sale_management
@@ -685,29 +685,3 @@ msgstr "ngày"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "ví dụ: Gói tư vấn tiêu chuẩn"
-
-#~ msgid "Online Payment"
-#~ msgstr "Thanh toán online"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Tỷ lệ thanh toán trước"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr ""
-#~ "Yêu cầu thanh toán online từ khách hàng để xác nhận đơn hàng tự động."
-
-#~ msgid "Config Settings"
-#~ msgstr "Cài đặt cấu hình"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "Tạo báo giá tiêu chuẩn với các sản phẩm mặc định"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr ""
-#~ "Thiếu sản phẩm và đơn vị tính bắt buộc cho dòng báo giá bán hàng có thể "
-#~ "ghi sổ."
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Sổ nhật ký hoá đơn"

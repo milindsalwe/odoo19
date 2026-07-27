@@ -455,7 +455,8 @@ msgid ""
 "You can't edit the following journal entry %s because an electronic document "
 "has already been sent. Please use the 'Request EDI Cancellation' button "
 "instead."
-msgstr "无法编辑以下日记账分录%s，因为已发送电子文件。请改为使用“申请取消EDI”按钮。"
+msgstr ""
+"无法编辑以下日记账分录%s，因为已发送电子文件。请改为使用“申请取消EDI”按钮。"
 
 #. module: account_edi
 #. odoo-python

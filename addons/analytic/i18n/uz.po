@@ -57,8 +57,8 @@ msgstr "<span class=\"o_stat_text\">Yalpi foyda</span>"
 #: code:addons/analytic/models/analytic_plan.py:0
 #, fuzzy
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
 "'Loyiha' rejasi mavjud bo‘lishi va uning identifikatori tizim parametrlarida "
 "'analytic.project_plan' sifatida belgilanishi kerak"

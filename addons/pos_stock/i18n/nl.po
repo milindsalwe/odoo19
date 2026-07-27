@@ -671,8 +671,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/pos_stock/models/stock_picking.py:0
 msgid ""
-"You cannot archive '%(picking_type)s' as it is used by POS configuration '%"
-"(config)s'."
+"You cannot archive '%(picking_type)s' as it is used by POS configuration "
+"'%(config)s'."
 msgstr ""
 "Je kunt '%(picking_type)s' niet archiveren omdat het wordt gebruikt door een "
 "kassaconfiguratie '%(config)s'."
@@ -701,9 +701,3 @@ msgstr "voorspeld"
 #: code:addons/pos_stock/static/src/app/components/popups/product_info_popup/product_info_popup.xml:0
 msgid "on hand"
 msgstr ""
-
-#~ msgid "On hand:"
-#~ msgstr "Aanwezige voorraad:"
-
-#~ msgid "Select Date:"
-#~ msgstr "Datum selecteren:"

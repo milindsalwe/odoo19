@@ -308,7 +308,8 @@ msgstr ""
 #. module: website_sale_stock
 #: model:ir.model.fields,help:website_sale_stock.field_stock_picking__website_id
 msgid "Website where this order has been placed, for eCommerce orders."
-msgstr "Witryna na której to zamówienie zostało złożone, dla zamówień eCommerce"
+msgstr ""
+"Witryna na której to zamówienie zostało złożone, dla zamówień eCommerce"
 
 #. module: website_sale_stock
 #. odoo-python

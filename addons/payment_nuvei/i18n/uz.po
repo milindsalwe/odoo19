@@ -262,11 +262,3 @@ msgstr ""
 #: model:payment.method,name:payment_nuvei.payment_method_webpay
 msgid "WebPay"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%(reason)s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "To‘lovingizni qayta ishlash jarayonida xatolik yuz berdi (%(reason)s). "
-#~ "Iltimos, qaytadan urinib ko‘ring."

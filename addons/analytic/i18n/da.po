@@ -51,8 +51,8 @@ msgstr "<span class=\"o_stat_text\">Bruttoavance</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
 "En projektplan skal være oprettet, og dens ID skal være angivet som "
 "'analytic.project_plan' i systemvariablerne"
@@ -884,8 +884,8 @@ msgid ""
 "(e.g. create new customer invoice or Sales order if we select this partner, "
 "it will automatically take this as an analytic account)"
 msgstr ""
-"Vælg en partnerkategori, der skal anvende det omkostningsfordeling (Når du "
-"f.eks. opretter en kundefaktura eller salgsordre og vælger denne partner fra "
+"Vælg en partnerkategori, der skal anvende det omkostningsfordeling (Når du f."
+"eks. opretter en kundefaktura eller salgsordre og vælger denne partner fra "
 "denne kategori, vil det pågældende omkostningssted automatisk blive anvendt)"
 
 #. module: analytic

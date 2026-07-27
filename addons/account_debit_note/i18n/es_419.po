@@ -312,9 +312,3 @@ msgid ""
 msgstr ""
 "No puede crear una nota de débito para una factura que ya está vinculada a "
 "otra nota."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Esta nota de débito se creó desde: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

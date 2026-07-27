@@ -645,14 +645,14 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
 "Seu modelo pertence à empresa %(template_company)s, mas contém produtos da "
-"empresa (%(product_company)s) que não são acessíveis para %"
-"(template_company)s.\n"
+"empresa (%(product_company)s) que não são acessíveis para "
+"%(template_company)s.\n"
 "Altere a empresa do seu modelo ou remova os produtos de outras empresas."
 
 #. module: sale_management
@@ -660,14 +660,14 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
 "Seu modelo pertence à empresa %(template_company)s, mas contém produtos de "
-"outras empresas (%(product_company)s) que não são acessíveis para %"
-"(template_company)s.\n"
+"outras empresas (%(product_company)s) que não são acessíveis para "
+"%(template_company)s.\n"
 "Altere a empresa do seu modelo ou remova os produtos de outras empresas."
 
 #. module: sale_management
@@ -691,30 +691,3 @@ msgstr "dias"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "ex.: Pacote de consultoria padrão"
-
-#~ msgid "Online Payment"
-#~ msgstr "Pagamento online"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Porcentagem do pagamento adiantado"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr ""
-#~ "Solicitar um pagamento online ao cliente para confirmar pedidos "
-#~ "automaticamente."
-
-#~ msgid "Config Settings"
-#~ msgstr "Configurações"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "Crie ofertas padronizadas com produtos padrões"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr ""
-#~ "Falta o produto obrigatório e a UM na linha de cotação de venda "
-#~ "contabilizável."
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Diário de faturas"

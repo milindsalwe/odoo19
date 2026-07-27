@@ -488,6 +488,3 @@ msgstr "id"
 #: code:addons/pos_sale/static/src/app/components/orderline/orderline.xml:0
 msgid "x"
 msgstr "x"
-
-#~ msgid "Quotation / Order"
-#~ msgstr "Cotação/Pedido"

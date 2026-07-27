@@ -30,8 +30,8 @@ msgstr ""
 #: code:addons/barcodes/models/barcode_rule.py:0
 msgid " '*' is not a valid Regex Barcode Pattern. Did you mean '.*'?"
 msgstr ""
-" '*' n'est pas un modèle de code-barres Regex valide. Vouliez-vous dire '.*' "
-"?"
+" '*' n'est pas un modèle de code-barres Regex valide. Vouliez-vous dire '."
+"*' ?"
 
 #. module: barcodes
 #: model_terms:ir.ui.view,arch_db:barcodes.view_barcode_nomenclature_form
@@ -250,8 +250,8 @@ msgstr ""
 "indiqués par <code>{NNN}</code> où les N\n"
 "                                définissent où les chiffres du nombre sont "
 "encodés. Les nombres flottants sont également pris en charge avec les\n"
-"                                décimales indiquées avec les D, comme <code>"
-"{NNNDD}</code>. Dans ces cas,\n"
+"                                décimales indiquées avec les D, comme "
+"<code>{NNNDD}</code>. Dans ces cas,\n"
 "                                le champ du code-barres sur les "
 "enregistrements associés <i>doit</i> afficher ces chiffres comme\n"
 "                                des zéros."

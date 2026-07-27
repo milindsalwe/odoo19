@@ -287,10 +287,3 @@ msgstr "Vous ne pouvez pas vous envoyer un badge à vous-même."
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr "le"
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "Cet employé n’a encore aucun badge.<br/>\n"
-#~ "                                Commencez à en attribuer."

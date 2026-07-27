@@ -129,8 +129,7 @@ msgstr "บังคับเริ่มต้น"
 #. module: base_import_module
 #: model:ir.model.fields,help:base_import_module.field_base_import_module__force
 msgid "Force init mode even if installed. (will update `noupdate='1'` records)"
-msgstr ""
-"บังคับโหมดเริ่มต้นแม้ว่าจะติดตั้งแล้วก็ตาม (จะอัปเดตบันทึก `noupdate='1'')"
+msgstr "บังคับโหมดเริ่มต้นแม้ว่าจะติดตั้งแล้วก็ตาม (จะอัปเดตบันทึก `noupdate='1'')"
 
 #. module: base_import_module
 #: model:ir.model,name:base_import_module.model_ir_http
@@ -211,8 +210,8 @@ msgid ""
 "Load demo data to test the industry's features with sample records. Do not "
 "load them if this is your production database."
 msgstr ""
-"โหลดข้อมูลสาธิตเพื่อทดสอบฟีเจอร์ของอุตสาหกรรมด้วยบันทึกตัวอย่าง ไม่ต้องโหลดหากนี่คือฐานข้อมูลที่ใช้ง"
-"านจริงของคุณ"
+"โหลดข้อมูลสาธิตเพื่อทดสอบฟีเจอร์ของอุตสาหกรรมด้วยบันทึกตัวอย่าง "
+"ไม่ต้องโหลดหากนี่คือฐานข้อมูลที่ใช้งานจริงของคุณ"
 
 #. module: base_import_module
 #: model:ir.model,name:base_import_module.model_ir_module_module
@@ -267,8 +266,8 @@ msgstr ""
 #: model:ir.model.fields,help:base_import_module.field_ir_module_module__total_lines_of_code
 msgid ""
 "Number of lines of code that may be billed under an Enterprise subscription. "
-"For exact pricing details, please contact your account manager or visit "
-"odoo.com/pricing."
+"For exact pricing details, please contact your account manager or visit odoo."
+"com/pricing."
 msgstr ""
 
 #. module: base_import_module
@@ -319,16 +318,14 @@ msgstr ""
 msgid ""
 "The installation of the data module would fail as the following dependencies "
 "can't be found in the addons-path:\n"
-msgstr ""
-"การติดตั้งโมดูลข้อมูลจะล้มเหลว เนื่องจากไม่พบการขึ้นต่อกันต่อไปนี้ในเส้นทาง addons:\n"
+msgstr "การติดตั้งโมดูลข้อมูลจะล้มเหลว เนื่องจากไม่พบการขึ้นต่อกันต่อไปนี้ในเส้นทาง addons:\n"
 
 #. module: base_import_module
 #. odoo-python
 #: code:addons/base_import_module/models/ir_module.py:0
 msgid ""
 "The list of industry applications cannot be fetched. Please try again later"
-msgstr ""
-"ไม่สามารถดึงรายการแอปพลิเคชันอุตสาหกรรมได้ กรุณาลองใหม่อีกครั้งในภายหลัง"
+msgstr "ไม่สามารถดึงรายการแอปพลิเคชันอุตสาหกรรมได้ กรุณาลองใหม่อีกครั้งในภายหลัง"
 
 #. module: base_import_module
 #. odoo-python

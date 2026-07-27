@@ -139,9 +139,9 @@ msgid ""
 "least one published payment provider supporting the currency of that POS "
 "config."
 msgstr ""
-"حتى تستخدم طريقة الدفع عبر الإنترنت عند الطلب الذاتي في تهيئة نقطة البيع، يجب "
-"أن يكون هناك مزود دفع واحد منشور على الأقل يدعم العملة الموجودة في تهيئة نقطة "
-"البيع."
+"حتى تستخدم طريقة الدفع عبر الإنترنت عند الطلب الذاتي في تهيئة نقطة البيع، "
+"يجب أن يكون هناك مزود دفع واحد منشور على الأقل يدعم العملة الموجودة في تهيئة "
+"نقطة البيع."
 
 #. module: pos_online_payment_self_order
 #: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_order__use_self_order_online_payment
