@@ -36,7 +36,7 @@ function generateEmailBackgroundJSON(
 ) {
     return JSON.stringify({
         filterData,
-        mimetype: mimetype.toLowerCase(),
+        mimetype: mimetype?.toLowerCase(),
         renderedDimensions,
         src,
         targetDimensions,
@@ -48,7 +48,7 @@ function generateEmailBackgroundJSON(
 
 function generateEmailImgJSON(src, mimetype, renderedDimensions) {
     return JSON.stringify({
-        mimetype: mimetype.toLowerCase(),
+        mimetype: mimetype?.toLowerCase(),
         renderedDimensions,
         src,
         type: "img",

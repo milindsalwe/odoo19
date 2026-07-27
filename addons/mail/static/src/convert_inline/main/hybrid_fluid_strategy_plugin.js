@@ -171,7 +171,7 @@ export class HybridFluidStrategyPlugin extends Plugin {
             const styleInfo = layout.getRef().styleInfo;
             const widthInfo = styleInfo.get("width");
             if (!widthInfo) {
-                return;
+                return layout;
             }
             const { value } = widthInfo;
             const parsed = parseCssValue(value);
