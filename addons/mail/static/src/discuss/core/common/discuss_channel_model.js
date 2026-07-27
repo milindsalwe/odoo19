@@ -500,6 +500,12 @@ export class DiscussChannel extends Record {
     get showImStatus() {
         return this.channel_type === "chat" && this.correspondent;
     }
+    get correspondentPartner() {
+        if (!this.correspondent) {
+            return undefined;
+        }
+        return this.correspondent.partner_id;
+    }
     /**
      * @param {Object} [param0={}]
      * @param {boolean} [param0.ignoreTyping=false] Whether the "is typing" should be ignored.
