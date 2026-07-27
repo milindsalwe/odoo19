@@ -238,7 +238,7 @@ export class EmailImageFormatPlugin extends Plugin {
 
     drawGradient(ctx, targetPosition, targetDimensions, renderedDimensions, gradientData) {
         let angle, centerX, centerY;
-        if (gradientData.angle) {
+        if (gradientData.angle !== undefined) {
             angle = (gradientData.angle * Math.PI) / 180 - Math.PI / 2;
         }
         if (gradientData.position) {
