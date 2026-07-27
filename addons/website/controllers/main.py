@@ -9,6 +9,7 @@ import re
 import urllib.parse
 import zipfile
 from hashlib import md5, sha256
+from collections import defaultdict
 from io import BytesIO
 from itertools import islice
 from textwrap import shorten
@@ -52,7 +53,7 @@ logger = logging.getLogger(__name__)
 # Completely arbitrary limits
 MAX_IMAGE_WIDTH, MAX_IMAGE_HEIGHT = IMAGE_LIMITS = (1024, 768)
 LOC_PER_SITEMAP = 45000
-SITEMAP_CACHE_TIME = datetime.timedelta(hours=12)
+SITEMAP_CACHE_TIME = datetime.timedelta(seconds=5)  # for testing in dev mode
 MAX_FONT_FILE_SIZE = 10 * 1024 * 1024
 SUPPORTED_FONT_EXTENSIONS = ['ttf', 'woff', 'woff2', 'otf']
 FORCE_SHOW_FIELDS = ['name', 'search_item_metadata', 'tags']
@@ -387,41 +388,48 @@ class Website(Home):
             sitemaps = Attachment.search(dom)
             sitemaps.unlink()
 
-            pages = 0
             locs = self.env.website.with_user(self.env.website.user_id)._enumerate_pages(ignore_custom_homepage=True)
-            while True:
-                values = {
-                    'locs': islice(locs, 0, LOC_PER_SITEMAP),
-                    'url_root': url_root[:-1],
-                }
-                urls = self.env.website._render_template('website.sitemap_locs', values)
-                if urls.strip():
+            # _enumerate_pages tags each URL with a 'group' (its sitemap section,
+            # e.g. 'products', 'blog', or 'pages'). Build one sub-sitemap per group.
+            groups = defaultdict(list)
+            for loc in locs:
+                groups[loc.get('group') or 'pages'].append(loc)
+
+            index_entries = []
+            for group, group_locs in groups.items():
+                glocs = iter(group_locs)
+                chunk_no = 0
+                while chunk_locs := list(islice(glocs, LOC_PER_SITEMAP)):
+                    urls = self.env.website._render_template('website.sitemap_locs', {
+                        'locs': chunk_locs,
+                        'url_root': url_root[:-1],
+                    })
                     content = self.env.website._render_template('website.sitemap_xml', {'content': urls})
-                    pages += 1
-                    last_sitemap = create_sitemap('%s-%d.xml' % (sitemap_base_url, pages), content)
-                else:
-                    break
+                    chunk_no += 1
+                    suffix = f'{group}-{chunk_no}'
+                    create_sitemap(f'{sitemap_base_url}-{suffix}.xml', content)
+                    # Give this sub-sitemap a <lastmod> in the index only when every URL
+                    # in it is dated; a single undated URL -> omit it, so a change there
+                    # is never hidden behind a stale index date (the crawler re-fetches).
+                    dates = [d.date() if isinstance(d := loc.get('lastmod'), datetime.datetime) else d
+                             for loc in chunk_locs]
+                    chunk_lastmod = max(dates) if all(dates) else None
+                    # TODO: Move current_website_id in template directly
+                    index_entries.append({
+                        'id': f'{self.env.website.id}-{hashed_url_root}-{suffix}',
+                        'lastmod': chunk_lastmod,
+                    })
 
-            if not pages:
+            if not index_entries:
                 return request.not_found()
-            elif pages == 1:
-                # rename the -id-page.xml => -id.xml
-                last_sitemap.write({
-                    'url': "%s.xml" % sitemap_base_url,
-                    'name': "%s.xml" % sitemap_base_url,
-                })
-            else:
-                # TODO: in master/saas-15, move current_website_id in template directly
-                pages_with_website = ["%d-%s-%d" % (self.env.website.id, hashed_url_root, p) for p in range(1, pages + 1)]
 
-                # Sitemaps must be split in several smaller files with a sitemap index
-                content = self.env.website._render_template('website.sitemap_index_xml', {
-                    'pages': pages_with_website,
-                    # URLs inside the sitemap index have to be on the same
-                    # domain as the sitemap index itself
-                    'url_root': url_root,
-                })
-                create_sitemap('%s.xml' % sitemap_base_url, content)
+            content = self.env.website._render_template('website.sitemap_index_xml', {
+                'sitemaps': index_entries,
+                # URLs inside the sitemap index have to be on the same
+                # domain as the sitemap index itself
+                'url_root': url_root,
+            })
+            create_sitemap(f'{sitemap_base_url}.xml', content)
 
         return request.make_response(content, [('Content-Type', mimetype)])
 
