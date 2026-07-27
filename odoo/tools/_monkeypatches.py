@@ -18,7 +18,7 @@ _logger = logging.getLogger(__name__)
 
 try:
     import num2words
-    from .num2words_patch import Num2Word_AR_Fixed
+    from .num2words_patch import Num2Word_AR_Fixed, patch_spanish_cardinal
 except ImportError:
     _logger.warning("num2words is not available, Arabic number to words conversion will not work")
     num2words = None
@@ -108,6 +108,9 @@ if num2words:
     if 'cz' in num2words.CONVERTER_CLASSES and not 'cs' in num2words.CONVERTER_CLASSES:
         # There is a mistake in the Czech language code in versions < 0.5.14. Map it to the correct code here.
         num2words.CONVERTER_CLASSES['cs'] = num2words.CONVERTER_CLASSES['cz']
+    for _es_lang, _es_converter in list(num2words.CONVERTER_CLASSES.items()):
+        if _es_lang == 'es' or _es_lang.startswith('es_'):
+            num2words.CONVERTER_CLASSES[_es_lang] = patch_spanish_cardinal(type(_es_converter))()
 
 _soap_clients = {}
 
