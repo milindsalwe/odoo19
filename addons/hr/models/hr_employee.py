@@ -2097,6 +2097,7 @@ class HrEmployee(models.Model):
                 self.company_id,
                 self.resource_id,
             ))
+            
         return unusual_days
 
     def formatted_employee_attendance_intervals(self, start, stop):
