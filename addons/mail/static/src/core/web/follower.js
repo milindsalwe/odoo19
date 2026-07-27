@@ -40,6 +40,6 @@ export class Follower extends Component {
     async onClickRemove() {
         const thread = this.props.follower.thread;
         await this.props.follower.remove();
-        this.props.onFollowerChanged?.(thread);
+        this.props.onFollowerChanged?.(thread, { removed: true });
     }
 }

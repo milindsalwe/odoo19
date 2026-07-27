@@ -1,17 +1,22 @@
-import { Component, props, signal, types } from "@odoo/owl";
+import { Component, computed, onPatched, onWillUnmount, props, signal, types } from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";
 import { useService } from "@web/core/utils/hooks";
-import { useVisible } from "@mail/utils/common/hooks";
 import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 import { DropdownState } from "@web/core/dropdown/dropdown_hooks";
 import { Follower } from "@mail/core/web/follower";
 import { FollowerSubtypeDialog } from "@mail/core/web/follower_subtype_dialog";
+import { useOnBottomScrolled } from "@mail/utils/common/hooks";
+
+let nextId = 0;
 
 export class FollowerList extends Component {
     static template = "mail.FollowerList";
     static components = { DropdownItem, Follower };
 
-    loadMoreRef = signal.ref();
+    isLoadingMoreFollowers = false;
+    rootRef = signal.ref();
+    scrollContainerRef = computed(() => this.rootRef()?.closest(".o-mail-Followers-dropdown"));
+    scrollTop = null;
 
     setup() {
         super.setup();
@@ -23,11 +28,49 @@ export class FollowerList extends Component {
             onFollowerChanged: types.function([]).optional(),
             thread: types.instanceOf(this.store["mail.thread"].Class),
         });
-        useVisible(this.loadMoreRef, (isVisible) => {
-            if (isVisible) {
-                this.props.thread.loadMoreFollowers();
-            }
+        this.followerListView = this.store.FollowerListView.insert({
+            id: ++nextId,
+            thread: this.props.thread,
         });
+        void this.followerListView.loadFollowers();
+        useOnBottomScrolled(this.scrollContainerRef, () => this.onLoadMoreFollowers());
+        onWillUnmount(() => this.followerListView.delete());
+        onPatched(() => {
+            if (this.scrollTop === null) {
+                return;
+            }
+            const scrollTop = this.scrollTop;
+            this.scrollTop = null;
+            queueMicrotask(() => {
+                const scrollContainer = this.scrollContainerRef();
+                if (scrollContainer) {
+                    scrollContainer.scrollTop = scrollTop;
+                }
+            });
+        });
+    }
+
+    async onLoadMoreFollowers() {
+        if (this.followerListView.isFullyLoaded || this.isLoadingMoreFollowers) {
+            return;
+        }
+        this.isLoadingMoreFollowers = true;
+        this.scrollTop = this.scrollContainerRef()?.scrollTop ?? null;
+        try {
+            await this.followerListView.loadFollowers();
+        } finally {
+            this.isLoadingMoreFollowers = false;
+        }
+    }
+
+    onFollowerChanged(thread, { removed = false } = {}) {
+        if (removed) {
+            this.followerListView.followersCount = Math.max(
+                this.followerListView.followers.length,
+                this.followerListView.followersCount - 1
+            );
+        }
+        this.props.onFollowerChanged?.(thread);
     }
 
     onClickAddFollowers() {
