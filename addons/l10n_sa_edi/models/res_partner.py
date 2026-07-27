@@ -1,5 +1,6 @@
 from odoo import fields, models, api
 
+
 COMPANY_SCHEMES = {'CRN', 'MOM', 'MLS', '700', 'SAG', 'OTH'}
 
 
