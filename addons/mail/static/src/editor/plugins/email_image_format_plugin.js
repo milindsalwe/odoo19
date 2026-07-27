@@ -62,9 +62,29 @@ export class EmailImageFormatPlugin extends Plugin {
                 measureEl: undefined,
             });
         };
+        const ensureBase64Handling = (el) => {
+            const src = getImageSrc(el)?.trimStart();
+            if (
+                src &&
+                src.split("base64,")[1] &&
+                !el.matches(".o_b64_image_to_save,.o_modified_image_to_save")
+            ) {
+                if (el.dataset.originalId) {
+                    el.classList.add("o_modified_image_to_save");
+                } else {
+                    el.classList.add("o_b64_image_to_save");
+                }
+            }
+        };
         this.forEachSvg(generateNodeId, this.editable);
-        this.forEachImg(generateNodeId, this.editable);
-        this.forEachBackgroundImg(generateNodeId, this.editable);
+        this.forEachImg((img) => {
+            generateNodeId(img);
+            ensureBase64Handling(img);
+        }, this.editable);
+        this.forEachBackgroundImg((el) => {
+            generateNodeId(el);
+            ensureBase64Handling(el);
+        }, this.editable);
     }
 
     cleanupImageIdentity(editable) {
@@ -89,7 +109,6 @@ export class EmailImageFormatPlugin extends Plugin {
      * converted to a mail-supported equivalent (PNG).
      */
     async sanitizeImages(editable) {
-        // TODO EGGMAIL: search for each base64 image which does not have editor classes (safeguard)
         this.forEachSvg((svg) => this.sanitizeSvg(svg), editable);
         this.setupReferenceClone(editable);
         this.savePendingImagesPromise = Promise.all(
