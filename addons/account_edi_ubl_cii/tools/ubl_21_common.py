@@ -299,6 +299,8 @@ Item = {
     'cac:SellersItemIdentification': ItemIdentification,
     'cac:StandardItemIdentification': ItemIdentification,
     'cac:CommodityClassification': {
+        'cbc:NatureCode': {},
+        'cbc:CommodityCode': {},
         'cbc:ItemClassificationCode': {},
     },
     'cac:ClassifiedTaxCategory': TaxCategory,
@@ -317,4 +319,5 @@ Price = {
 
 ItemPriceExtension = {
     'cbc:Amount': {},
+    'cac:TaxTotal': TaxTotal,
 }
