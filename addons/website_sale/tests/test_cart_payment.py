@@ -76,7 +76,7 @@ class WebsiteSaleCartPayment(PaymentHttpCommon, WebsiteSaleCommon):
         self.cart.user_id = False
         self._update_transaction(self.tx, state="pending")
         with patch.object(self.env.registry["sale.order"], "_send_order_notification_mail") as mock:
-            self._run_post_processing(self.tx)
+            self._run_post_processing()
             self.assertEqual(mock.call_count, 1, "One payment confirmation mail should be sent")
             self.assertEqual(
                 self.cart.user_id,
