@@ -1,6 +1,9 @@
 # -*- coding: utf-8 -*-
 # Part of Odoo. See LICENSE file for full copyright and licensing details.
 
+from freezegun import freeze_time
+
+from odoo import Command
 from odoo.tests import Form
 from odoo.addons.mail.tests.common import mail_new_test_user
 from odoo.addons.stock.tests.test_report import TestReportsCommon
@@ -198,6 +201,43 @@ class TestPurchaseStockReports(TestReportsCommon):
 
         docs = self.get_report_forecast(product_template_ids=self.product_template.ids)[1]
         self.assertEqual(docs['draft_purchase_qty'], 150)
+
+    def test_purchase_report_effective_days_to_arrival(self):
+        """Test that 'Effective Days To Arrival' reports each order line's own
+        lead time, so two products of the same order received on different days
+        show different values instead of a single order-wide value.
+        """
+        product_b = self.env['product.product'].create({
+            'name': 'Product B',
+            'is_storable': True,
+        })
+        with freeze_time('2026-01-01'):
+            po = self.env['purchase.order'].create({
+                'partner_id': self.partner.id,
+                'order_line': [
+                    Command.create({'product_id': self.product.id, 'product_qty': 1}),
+                    Command.create({'product_id': product_b.id, 'product_qty': 1}),
+                ],
+            })
+            po.button_confirm()
+        receipt = po.picking_ids
+
+        # Receive Product A 7 days after the order, Product B 10 days after.
+        with freeze_time('2026-01-08'):
+            receipt.move_ids.filtered(lambda m: m.product_id == self.product).quantity = 1
+            receipt.move_ids.filtered(lambda m: m.product_id == product_b).quantity = 0
+            Form.from_action(self.env, receipt.button_validate()).save().process()
+        with freeze_time('2026-01-11'):
+            backorder = receipt.backorder_ids
+            backorder.move_ids.quantity = 1
+            backorder.button_validate()
+
+        self.env.flush_all()
+        report = self.env['purchase.report'].search([('order_id', '=', po.id)], order='days_to_arrival')
+        self.assertRecordValues(report, [
+            {'product_id': self.product.id, 'days_to_arrival': 7},
+            {'product_id': product_b.id, 'days_to_arrival': 10},
+        ])
 
     def test_vendor_delay_report_with_uom(self):
         """
