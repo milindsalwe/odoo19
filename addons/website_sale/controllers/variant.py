@@ -11,10 +11,22 @@ class WebsiteSaleVariantController(Controller):
         methods=["POST"],
         website=True,
         readonly=True,
+        ai_allowed_route=True,
     )
     def get_combination_info_website(
         self, product_template_id, product_id, combination, add_qty, uom_id=None, **_kwargs
     ):
+        """Resolve which product.product variant matches a chosen combination of attribute
+        values for a product that has variants, and return its id, price and other display
+        info.
+
+        :param int product_template_id: The product.template with variants.
+        :param int product_id: The currently selected product.product variant, or 0 if none
+            selected.
+        :param list[int] combination: The chosen option for each attribute, as
+            `product.template.attribute.value` ids.
+        :param float add_qty: The quantity intended to be added, for display purposes (e.g. 1).
+        """
         request.update_context(website_sale_product_page=True)
         product_template_id = product_template_id and int(product_template_id)
         product_id = product_id and int(product_id)
