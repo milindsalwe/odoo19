@@ -27,8 +27,16 @@ VariantMixin._onChangeCombinationStock = async function (ev, parent, combination
         return;
     }
 
+<<<<<<< c6c7c17586a5943402a2e07bdc12e79958b40841
     if (!parent.matches('.js_main_product') || !combination.product_id) {
         // if we're not on product page or the product is dynamic
+||||||| f0c6310efd2a3860b059659dfada7df5554940d5
+    if (!$parent.is('.js_main_product') || !combination.product_id) {
+        // if we're not on product page or the product is dynamic
+=======
+    if (!$parent.is('.js_main_product')) {
+        // if we're not on product page
+>>>>>>> 9c97000b14da1a07b469497c9b4f569dedd954da
         return;
     }
 
