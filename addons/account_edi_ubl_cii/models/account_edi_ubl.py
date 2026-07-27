@@ -44,7 +44,7 @@ class AccountEdiUBL(models.AbstractModel):
             return False
 
         tax = tax_data['tax']
-        return tax.ubl_cii_type == 'allowance_charge' and tax.include_base_amount
+        return tax.ubl_cii_type in ('allowance', 'charge') and tax.include_base_amount
 
     def _ubl_is_reverse_charge_tax(self, tax_data):
         """ Indicate if the 'tax_data' passed as parameter is an intracommunity reverse charge purchase tax.
@@ -276,7 +276,7 @@ class AccountEdiUBL(models.AbstractModel):
                 return
 
             tax = tax_data['tax']
-            return tax.ubl_cii_type == 'allowance_charge' and not tax.include_base_amount
+            return tax.ubl_cii_type in ('allowance', 'charge') and not tax.include_base_amount
 
         new_base_lines = AccountTax._dispatch_taxes_into_new_base_lines(base_lines, company, exclude_function)
 
@@ -653,7 +653,7 @@ class AccountEdiUBL(models.AbstractModel):
         }))
 
     def _ubl_add_line_allowance_charge_nodes(self, vals, in_foreign_currency=True):
-        """Fetch Allowance/Charge node from taxes having `ubl_cii_type` == `allowance_charge`"""
+        """Fetch Allowance/Charge node from taxes having `ubl_cii_type` as `allowance/charge`"""
         allowance_charges_nodes = []
         base_line = vals['line_vals']['base_line']
         currency = base_line['currency_id'] if in_foreign_currency else vals['company_currency']
@@ -665,7 +665,7 @@ class AccountEdiUBL(models.AbstractModel):
                 'tax': tax_data['tax'],
                 'tax_amount': tax_data[f'tax_amount{suffix}'],
                 'base_amount': tax_data[f'base_amount{suffix}'],
-                'is_charge': tax_data['tax'].ubl_cii_is_charge,
+                'is_charge': tax_data['tax'].ubl_cii_type == 'charge',
             }))
 
         vals['line_node']['cac:AllowanceCharge'] = allowance_charges_nodes
@@ -2790,15 +2790,15 @@ class AccountEdiUBL(models.AbstractModel):
             # the tax amount would be negative for charges and positive for allowances
             # see - `test_invoice_with_fixed_tax_on_negative_line` for reference
             line_sign = ((qty < 0) ^ (price_unit < 0)) == 0 and 1 or -1
-            charge_sign = 1 if allowance_charge['charge_indicator'] == 'true' else -1
+            is_charge = allowance_charge['charge_indicator'] == 'true'
+            charge_sign = 1 if is_charge else -1
             amount = (
                 allowance_charge['multiplier_factor_numeric']
                 if allowance_charge.get('multiplier_factor_numeric')
                 else (allowance_charge['amount'] / abs(qty))
             )
             allowance_charge['attempt_tax_values'] = tax_values = {
-                'ubl_cii_type': 'allowance_charge',
-                'ubl_cii_is_charge': allowance_charge['charge_indicator'] == 'true',
+                'ubl_cii_type': 'charge' if is_charge else 'allowance',
                 'reason_code': allowance_charge.get('reason_code'),
                 'reason': allowance_charge.get('reason'),
                 'amount_type': 'percent' if allowance_charge.get('multiplier_factor_numeric') else 'fixed',
@@ -3057,13 +3057,11 @@ class AccountEdiUBL(models.AbstractModel):
             tax_domain = []
             if ubl_cii_type := tax_values.get('ubl_cii_type'):
                 base_condition.append(('ubl_cii_type', '=', ubl_cii_type))
-            if ubl_cii_type == 'allowance_charge':
-                ubl_cii_is_charge = tax_values.get('ubl_cii_is_charge')
-                base_condition.append(('ubl_cii_is_charge', '=', ubl_cii_is_charge))
+            if ubl_cii_type in ('allowance', 'charge'):
                 # Allowance/Charge taxes would always have include_base_amount to True
                 base_condition.append(('include_base_amount', '=', True))
                 reason_code = tax_values.get('reason_code')
-                reason_code_field = f'ubl_cii_{"charge" if ubl_cii_is_charge else "allowance"}_reason_code'
+                reason_code_field = f'ubl_cii_{ubl_cii_type}_reason_code'
                 reason_code_condition = (reason_code_field, '=', reason_code)
                 reason = tax_values.get('reason')
                 reason_condition = ('ubl_cii_allowance_charge_reason', '=', reason)

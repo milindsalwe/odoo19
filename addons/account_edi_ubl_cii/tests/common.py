@@ -130,11 +130,10 @@ class TestUblCiiCommon(AccountTestInvoicingCommon):
             'name': name,
             'amount_type': amount_type,
             'amount': amount,
-            'ubl_cii_type': 'allowance_charge',
+            'ubl_cii_type': 'charge' if is_charge else 'allowance',
             'ubl_cii_charge_reason_code': reason_code if is_charge else False,
             'ubl_cii_allowance_reason_code': reason_code if not is_charge else False,
             'ubl_cii_allowance_charge_reason': reason,
-            'ubl_cii_is_charge': is_charge,
             'include_base_amount': not is_emptying,
             **kwargs,
         })

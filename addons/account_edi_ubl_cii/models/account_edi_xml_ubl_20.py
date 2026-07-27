@@ -538,7 +538,7 @@ class AccountEdiXmlUBL20(models.AbstractModel):
     def _add_document_monetary_total_vals(self, vals):
         # Compute the monetary totals for the document
         def allowance_charge_total_grouping_function(base_line, tax_data):
-            if tax_data and tax_data['tax'].ubl_cii_type == 'allowance_charge':
+            if tax_data and tax_data['tax'].ubl_cii_type in ('allowance', 'charge'):
                 return vals['total_grouping_function'](base_line, tax_data)
 
         for currency_suffix in ['', '_currency']:
@@ -891,7 +891,7 @@ class AccountEdiXmlUBL20(models.AbstractModel):
         base_line = vals['base_line']
 
         def allowance_charge_total_grouping_function(base_line, tax_data):
-            if tax_data and tax_data['tax'].ubl_cii_type == 'allowance_charge':
+            if tax_data and tax_data['tax'].ubl_cii_type in ('allowance', 'charge'):
                 return vals['total_grouping_function'](base_line, tax_data)
 
         aggregated_tax_details = self.env['account.tax']._aggregate_base_line_tax_details(base_line, allowance_charge_total_grouping_function)
@@ -1036,7 +1036,7 @@ class AccountEdiXmlUBL20(models.AbstractModel):
             tax = tax_data['tax']
             tax_amount = tax_data[f'tax_amount{currency_suffix}']
             base_amount = tax_data[f'base_amount{currency_suffix}']
-            is_charge = tax.ubl_cii_is_charge
+            is_charge = tax.ubl_cii_type == 'charge'
             allowance_charge_nodes.append({
                 'cbc:ChargeIndicator': {'_text': 'true' if is_charge else 'false'},
                 'cbc:AllowanceChargeReasonCode': {

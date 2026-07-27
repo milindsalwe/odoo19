@@ -350,8 +350,7 @@ class TestOrderEdiUbl(TestAccountEdiUblCii, SaleCommon):
             'amount_type': 'percent',
             'amount': 10.0,
             'type_tax_use': 'purchase',
-            'ubl_cii_type': 'allowance_charge',
-            'ubl_cii_is_charge': True,
+            'ubl_cii_type': 'charge',
             'ubl_cii_charge_reason_code': 'AA',
             'include_base_amount': True,
         })
@@ -378,8 +377,7 @@ class TestOrderEdiUbl(TestAccountEdiUblCii, SaleCommon):
             'amount_type': 'percent',
             'amount': 10.0,
             'type_tax_use': 'sale',
-            'ubl_cii_type': 'allowance_charge',
-            'ubl_cii_is_charge': True,
+            'ubl_cii_type': 'charge',
             'ubl_cii_charge_reason_code': 'AA',
             'include_base_amount': True,
         })

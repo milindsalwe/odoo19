@@ -1209,8 +1209,7 @@ class AccountEdiCommon(models.AbstractModel):
         type_str = 'charge' if is_charge else 'allowance'
         base_domain = Domain([
             *self.env['account.journal']._check_company_domain(company_id),
-            ('ubl_cii_type', '=', 'allowance_charge'),
-            ('ubl_cii_is_charge', '=', is_charge),
+            ('ubl_cii_type', 'in', ('allowance', 'charge')),
             ('amount', '=', amount * line_sign * charge_sign),
             ('amount_type', '=', 'percent' if allowance_charge_tax_vals.get('percent') else 'fixed'),
             ('include_base_amount', '=', True),
@@ -1261,7 +1260,7 @@ class AccountEdiCommon(models.AbstractModel):
                 ('amount_type', '=', 'percent'),
                 ('type_tax_use', '=', tax_type),
                 ('amount', '=', amount),
-                ('ubl_cii_type', '=', 'tax'),  # to avoid matching allowance_charge taxes when looking for line taxes
+                ('ubl_cii_type', '=', 'tax'),  # to avoid matching allowance/charge taxes when looking for line taxes
             ]
             tax = self.env['account.tax']
             if hasattr(record, '_get_specific_tax'):

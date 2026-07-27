@@ -132,7 +132,7 @@ class AccountEdiXmlCii(models.AbstractModel):
         # Remove AllowanceCharge taxes
         allowance_charge_keys = [
             k for k in tax_details['tax_details']
-            if k.get('ubl_cii_type') == 'allowance_charge'
+            if k.get('ubl_cii_type') in ('allowance', 'charge')
         ]
 
         for key in allowance_charge_keys:
@@ -165,7 +165,7 @@ class AccountEdiXmlCii(models.AbstractModel):
             # Remove allowance charge taxes from tax_details_per_record, as this will be used to fill <ram:ApplicableTradeTax>
             allowance_charge_keys = [
                 key for key in tax_details_per_record
-                if key.get('ubl_cii_type') == 'allowance_charge'
+                if key.get('ubl_cii_type') in ('allowance', 'charge')
             ]
             for key in allowance_charge_keys:
                 tax_details_per_record.pop(key)
@@ -204,10 +204,10 @@ class AccountEdiXmlCii(models.AbstractModel):
                 'amount_type': tax.amount_type,
                 'ubl_cii_type': tax.ubl_cii_type,
                 'allowance_charge_vals': {
-                    'charge_indicator': 'true' if tax.ubl_cii_is_charge else 'false',
-                    'allowance_charge_reason_code': tax.ubl_cii_charge_reason_code if tax.ubl_cii_is_charge else tax.ubl_cii_allowance_reason_code,
+                    'charge_indicator': 'true' if tax.ubl_cii_type == 'charge' else 'false',
+                    'allowance_charge_reason_code': tax.ubl_cii_charge_reason_code if tax.ubl_cii_type == 'charge' else tax.ubl_cii_allowance_reason_code,
                     'allowance_charge_reason': tax.ubl_cii_allowance_charge_reason,
-                } if tax.ubl_cii_type == 'allowance_charge' else None,
+                } if tax.ubl_cii_type in ('allowance', 'charge') else None,
             }
             return grouping_key
 

@@ -1,4 +1,5 @@
 from odoo import api, fields, models
+from odoo.exceptions import ValidationError
 
 ALLOWANCE_REASON_CODES = [
     ('41', "41 - Bonus for works ahead of schedule"),
@@ -210,9 +211,11 @@ class AccountTax(models.Model):
     ubl_cii_type = fields.Selection(
         selection=[
             ('tax', "Tax"),
-            ('allowance_charge', "Charges or Allowance"),
+            ('allowance', "Allowance"),
+            ('charge', "Charge")
         ],
         default='tax',
+        inverse='_inverse_ubl_cii_type',
         required=True,
     )
     ubl_cii_tax_category_code = fields.Selection(
@@ -336,16 +339,42 @@ class AccountTax(models.Model):
         selection=CHARGE_REASON_CODES,
     )
     ubl_cii_allowance_charge_reason = fields.Char()
-    ubl_cii_is_charge = fields.Boolean(
-        string="Is a Charge",
-        help="Indicates whether this tax represents a charge or an allowance for electronic invoicing purposes.",
-        default="True",
-    )
+
+    @api.constrains('ubl_cii_type', 'ubl_cii_allowance_reason_code', 'ubl_cii_charge_reason_code')
+    def _check_allowance_charge_reason_code(self):
+        for tax in self:
+            if tax.ubl_cii_type == 'allowance' and not tax.ubl_cii_allowance_reason_code:
+                raise ValidationError(
+                    self.env._("An Allowance Reason must be set when the Type is 'Allowance'.")
+                )
+            elif tax.ubl_cii_type == 'charge' and not tax.ubl_cii_charge_reason_code:
+                raise ValidationError(
+                    self.env._("A Charge Reason must be set when the Type is 'Charge'.")
+                )
 
     @api.depends('ubl_cii_tax_category_code')
     def _compute_ubl_cii_requires_exemption_reason(self):
         for tax in self:
             tax.ubl_cii_requires_exemption_reason = tax.ubl_cii_tax_category_code in ['AE', 'E', 'G', 'O', 'K']
+
+    def _inverse_ubl_cii_type(self):
+        for tax in self:
+            if tax.ubl_cii_type == 'tax':
+                tax.ubl_cii_allowance_reason_code = False
+                tax.ubl_cii_charge_reason_code = False
+                tax.ubl_cii_allowance_charge_reason = False
+            elif tax.ubl_cii_type == 'allowance':
+                tax.ubl_cii_tax_category_code = False
+                tax.ubl_cii_tax_exemption_reason = False
+                tax.ubl_cii_tax_exemption_reason_code = False
+                tax.ubl_cii_charge_reason_code = False
+                tax.ubl_cii_allowance_charge_reason = False
+            else:
+                tax.ubl_cii_tax_category_code = False
+                tax.ubl_cii_tax_exemption_reason = False
+                tax.ubl_cii_tax_exemption_reason_code = False
+                tax.ubl_cii_allowance_reason_code = False
+                tax.ubl_cii_allowance_charge_reason = False
 
     @api.onchange('ubl_cii_requires_exemption_reason')
     def _onchange_ubl_cii_tax_category_code(self):
