@@ -25,7 +25,7 @@
                 data-available-offline=""
             />
         </div>
-        <div t-custom-ref="tabContent" class="o-mail-MessagingMenu-tabContent d-flex flex-column overflow-auto o-scrollbar-thin flex-grow-1">
+        <div t-ref="this.tabContentRef" class="o-mail-MessagingMenu-tabContent d-flex flex-column overflow-auto o-scrollbar-thin flex-grow-1">
             <t name="messagingMenuExtraItems"/>
             <MessagingMenuItem
                 t-foreach="this.messages()" t-as="message" t-key="message.localId"
