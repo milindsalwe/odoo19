@@ -483,6 +483,3 @@ msgid ""
 msgstr ""
 "Seu pagamento foi creditado. No resumo, você verá a cobrança na descrição do "
 "extrato."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Desconecte sua conta do Mercado Pago"

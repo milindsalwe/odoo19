@@ -142,7 +142,8 @@ msgstr "退款金額不可超過原本付款的金額。"
 msgid ""
 "Refunds can only be made on the same day before 23:00 HKT. Use the QFPay "
 "portal to perform this refund"
-msgstr "退款只限當天 23:00（香港時間）之前辦理。請使用 QFPay 平台辦理此項退款。"
+msgstr ""
+"退款只限當天 23:00（香港時間）之前辦理。請使用 QFPay 平台辦理此項退款。"
 
 #. module: pos_qfpay
 #. odoo-python

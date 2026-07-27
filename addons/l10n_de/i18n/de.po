@@ -120,11 +120,11 @@ msgstr "St.-Nr."
 #. module: l10n_de
 #: model:ir.model.fields,help:l10n_de.field_res_company__l10n_de_stnr
 msgid ""
-"Tax number. Scheme: ??FF0BBBUUUUP, e.g.: 2893081508152 https://"
-"de.wikipedia.org/wiki/Steuernummer"
+"Tax number. Scheme: ??FF0BBBUUUUP, e.g.: 2893081508152 https://de.wikipedia."
+"org/wiki/Steuernummer"
 msgstr ""
-"Steuernummer. Scheme: ??FF0BBBUUUUP, e.g.: 2893081508152 https://"
-"de.wikipedia.org/wiki/Steuernummer"
+"Steuernummer. Scheme: ??FF0BBBUUUUP, e.g.: 2893081508152 https://de."
+"wikipedia.org/wiki/Steuernummer"
 
 #. module: l10n_de
 #: model:ir.model.fields,field_description:l10n_de.field_res_company__l10n_de_widnr

@@ -188,6 +188,3 @@ msgstr "網絡鈎子識別碼"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "必須使用 HTTPS 連線，才可產生網絡鈎子。"
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "如何設定您的Paypal帳戶？"

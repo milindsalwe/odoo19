@@ -130,7 +130,8 @@ msgstr "Elemento original de venta"
 msgid ""
 "Please define the vendor from whom you would like to purchase this service "
 "automatically."
-msgstr "Defina el proveedor al que desea comprar este servicio automáticamente."
+msgstr ""
+"Defina el proveedor al que desea comprar este servicio automáticamente."
 
 #. module: sale_purchase
 #: model:ir.model,name:sale_purchase.model_product_template

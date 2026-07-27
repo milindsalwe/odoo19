@@ -86,17 +86,3 @@ msgstr "Lagerflytt"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Lagerregel"
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Materialförteckningar låter dig definiera en lista över det råmaterial "
-#~ "som krävs för att tillverka en produkt; genom en produktionsorder eller "
-#~ "en uppsättning produkter."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Inga materialförteckningar hittades. Låt oss skapa en ny!"

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 20:25+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -60,13 +60,16 @@ msgstr "24 小時統計 - %(mailing_type)s \"%(mailing_name)s\""
 msgid ""
 "<br/>\n"
 "                    <span class=\"text-muted\">\n"
-"                        <i class=\"fa fa-mobile fa-lg\"/> Contacts\n"
+"                        <i class=\"oi oi-filled\" data-icon=\"phone\"/> "
+"Contacts\n"
 "                    </span>"
 msgstr ""
 
 #. module: mass_mailing_sms
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_kanban
-msgid "<i class=\"fa fa-phone text-primary me-2\" title=\"Phone\"/>"
+msgid ""
+"<i class=\"oi oi-filled text-primary me-2\" data-icon=\"phone\" "
+"title=\"Phone\"/>"
 msgstr ""
 
 #. module: mass_mailing_sms
@@ -1107,36 +1110,3 @@ msgstr "已成功移除從"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_tree
 msgid "📵 Blacklisted"
 msgstr ""
-
-#~ msgid ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Message have been cancelled and will not be sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != 'sms'\"> 個簡"
-#~ "訊已被取消，不會發送。</span>"
-
-#~ msgid ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Messages could not be delivered.</span>"
-#~ msgstr ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != 'sms'\">SMS 文"
-#~ "字訊息無法發送。</span>"
-
-#~ msgid ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">SMS Text "
-#~ "Messages have been sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">已發送 SMS 短"
-#~ "訊。</span>"
-
-#~ msgid "Mailing List Contacts"
-#~ msgstr "郵寄清單聯絡人"
-
-#~ msgid "Open Recipient"
-#~ msgstr "開放收件人"
-
-#~ msgid "Website Messages"
-#~ msgstr "網站資訊"
-
-#~ msgid "Website communication history"
-#~ msgstr "網站溝通記錄"

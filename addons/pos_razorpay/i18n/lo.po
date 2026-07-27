@@ -119,8 +119,8 @@ msgid ""
 "Payment has been queued. You may choose to wait for the payment to initiate "
 "on terminal or proceed to cancel this transaction"
 msgstr ""
-"ການຊຳລະເງິນຖືກຈັດເຂົ້າຄິວແລ້ວ. ທ່ານສາມາດເລືອກລໍຖ້າໃຫ້ການຊຳລະເງິນເລີ່ມຕົ້ນຢູ່ເຄື່ອງຮູດບັດ ຫຼື ດຳເນີນການຍົ"
-"ກເລີກທຸລະກຳນີ້"
+"ການຊຳລະເງິນຖືກຈັດເຂົ້າຄິວແລ້ວ. ທ່ານສາມາດເລືອກລໍຖ້າໃຫ້ການຊຳລະເງິນເລີ່ມຕົ້ນຢູ່ເຄື່ອງຮູດບັດ ຫຼື "
+"ດຳເນີນການຍົກເລີກທຸລະກຳນີ້"
 
 #. module: pos_razorpay
 #: model:ir.model,name:pos_razorpay.model_pos_payment
@@ -170,8 +170,7 @@ msgstr "ຂໍ້ຜິດພາດຈາກ Razorpay"
 msgid ""
 "Razorpay POS payment cancel request expected errorCode not found in the "
 "response"
-msgstr ""
-"ຄຳຂໍຍົກເລີກການຊຳລະເງິນ Razorpay POS ຄາດວ່າຈະມີ errorCode ແຕ່ບໍ່ພົບໃນການຕອບກັບ"
+msgstr "ຄຳຂໍຍົກເລີກການຊຳລະເງິນ Razorpay POS ຄາດວ່າຈະມີ errorCode ແຕ່ບໍ່ພົບໃນການຕອບກັບ"
 
 #. module: pos_razorpay
 #. odoo-python
@@ -188,8 +187,7 @@ msgstr "ຄຳຂໍການຊຳລະເງິນ Razorpay POS ຄາດວ�
 msgid ""
 "Razorpay POS payment status request expected errorCode not found in the "
 "response"
-msgstr ""
-"ຄຳຂໍສະຖານະການຊຳລະເງິນ Razorpay POS ຄາດວ່າຈະມີ errorCode ແຕ່ບໍ່ພົບໃນການຕອບກັບ"
+msgstr "ຄຳຂໍສະຖານະການຊຳລະເງິນ Razorpay POS ຄາດວ່າຈະມີ errorCode ແຕ່ບໍ່ພົບໃນການຕອບກັບ"
 
 #. module: pos_razorpay
 #. odoo-python
@@ -293,8 +291,8 @@ msgstr "UPI"
 #: model:ir.model.fields,help:pos_razorpay.field_pos_payment_method__razorpay_api_key
 #, fuzzy
 msgid ""
-"Used when connecting to Razorpay: "
-"https://razorpay.com/docs/payments/dashboard/account-settings/api-keys/"
+"Used when connecting to Razorpay: https://razorpay.com/docs/payments/"
+"dashboard/account-settings/api-keys/"
 msgstr ""
 "ໃຊ້ໃນເວລາເຊື່ອມຕໍ່ຫາ Razorpay: https://razorpay.com/docs/payments/dashboard/"
 "account-settings/api-keys/"

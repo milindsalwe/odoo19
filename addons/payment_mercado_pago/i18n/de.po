@@ -488,6 +488,3 @@ msgid ""
 msgstr ""
 "Ihre Zahlung wurde gutgeschrieben. In Ihrer Zusammenfassung sehen Sie die "
 "Abbuchung als Auszugsbeschreibung."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Mercado-Pago-Konto trennen"

@@ -207,8 +207,8 @@ msgstr ""
 "OdooとOutlookカレンダを正しく同期させるためには、参加者全員がメールアドレスを"
 "持っている必要があります。しかし、一部のイベントはこの条件を満たしていませ"
 "ん。イベントが正しくない限り、カレンダは同期されません。\n"
-"イベント/出席者を更新するか、これらのイベントをアーカイブして下さい%"
-"(details)s: \n"
+"イベント/出席者を更新するか、これらのイベントをアーカイブして下さ"
+"い%(details)s: \n"
 "%(invalid_events)s"
 
 #. module: microsoft_calendar
@@ -465,36 +465,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Client Secret"
-
-#~ msgid "Confirm"
-#~ msgstr "確定"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Odooから削除"
-
-#~ msgid "Delete from both"
-#~ msgstr "両方から削除"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "現在のMicrosoft カレンダーアカウントから削除します"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "未編集のままにする"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "次の同期"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Outlookカレンダアカウントを再設定"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "すべてのイベントを同期する"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "新しいイベントのみを同期する"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "ユーザーの既存のイベント"

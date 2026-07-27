@@ -408,6 +408,3 @@ msgstr "a cada hora trabalhada."
 #: model_terms:ir.ui.view,arch_db:hr_holidays_attendance.hr_attendance_overtime_rule_view_form
 msgid "with a rate of"
 msgstr "com uma taxa de"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Tipo de registro de trabalho"

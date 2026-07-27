@@ -74,13 +74,3 @@ msgstr "Заказы на покупку"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Песок"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Не найден ни один заказ на закупку. Давайте создадим первый!"
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "После того как вы заказали товары у поставщика, подтвердите запрос цен "
-#~ "(RFQ), и он станет заказом на покупку."

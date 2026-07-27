@@ -220,8 +220,8 @@ msgid ""
 "\t- A second one to catch the value."
 msgstr ""
 "Pola peraturan \"%s\" tidak valid, membutuhkan dua kelompok:\n"
-"\t- Yang pertama adalah Pengidentifikasi Aplikasi (biasanya 2 sampai 4 angka)"
-";\n"
+"\t- Yang pertama adalah Pengidentifikasi Aplikasi (biasanya 2 sampai 4 "
+"angka);\n"
 "\t- Yang kedua untuk catch the value."
 
 #. module: barcodes_gs1_nomenclature

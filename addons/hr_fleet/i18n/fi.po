@@ -49,7 +49,8 @@ msgstr "Liitteet"
 #. odoo-python
 #: code:addons/hr_fleet/models/hr_employee.py:0
 msgid "Cannot remove address from employees with linked cars."
-msgstr "Osoitetta ei voi poistaa työntekijöiltä, joilla on linkitettyjä autoja."
+msgstr ""
+"Osoitetta ei voi poistaa työntekijöiltä, joilla on linkitettyjä autoja."
 
 #. module: hr_fleet
 #: model:ir.model.fields,field_description:hr_fleet.field_hr_employee__employee_cars_count
@@ -190,8 +191,8 @@ msgstr "Ajoneuvoja koskevat palvelut"
 #. odoo-python
 #: code:addons/hr_fleet/models/hr_employee_departure.py:0
 msgid ""
-"The future driver has been removed due to the end of collaboration with %"
-"(employee)s"
+"The future driver has been removed due to the end of collaboration with "
+"%(employee)s"
 msgstr ""
 
 #. module: hr_fleet

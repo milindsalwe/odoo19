@@ -417,10 +417,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:payment_xendit.inline_form
 msgid "john.smith@example.com"
 msgstr "john.smith@example.com"
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%s). Please try "
-#~ "again."
-#~ msgstr ""
-#~ "Er is een fout opgetreden tijdens de verwerking van je betaling (%s). "
-#~ "Probeer het opnieuw."

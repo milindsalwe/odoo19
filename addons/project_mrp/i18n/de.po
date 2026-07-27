@@ -83,15 +83,3 @@ msgstr "Lagerbuchung"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Bestandsregel"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Stücklisten ermöglichen es Ihnen, die Liste der benötigten Rohstoffe zu "
-#~ "definieren, die zur Herstellung eines fertigen Produkts über einen "
-#~ "Fertigungsauftrag oder ein Paket von Produkten verwendet werden."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Es wurde keine Stückliste gefunden. Erstellen Sie eine!"

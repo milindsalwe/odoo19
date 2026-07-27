@@ -69,7 +69,8 @@ msgstr "Arquivado"
 #. module: utm
 #: model_terms:ir.actions.act_window,help:utm.action_view_utm_tag
 msgid "Assign tags to your campaigns to organize, filter and track them."
-msgstr "Atribua marcadores às campanhas para organizar, filtrar e monitorá-las."
+msgstr ""
+"Atribua marcadores às campanhas para organizar, filtrar e monitorá-las."
 
 #. module: utm
 #. odoo-javascript

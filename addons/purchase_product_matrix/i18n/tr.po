@@ -118,6 +118,3 @@ msgid ""
 msgstr ""
 "Birden fazla satın alma satırında bulunan bir ürünün miktarını "
 "değiştiremezsiniz."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Varyant oluşturmayan ürün nitelik değerleri"

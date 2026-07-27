@@ -115,4 +115,5 @@ msgstr "Einige Informationen konnten nicht importiert werden:"
 #: model:ir.model.constraint,message:sale_edi_ubl.constraint_customer_product_reference_product_partner_unique
 msgid ""
 "The customer reference with the same product and partner already exists!"
-msgstr "Die Kundenreferenz mit demselben Produkt und Partner existiert bereits!"
+msgstr ""
+"Die Kundenreferenz mit demselben Produkt und Partner existiert bereits!"

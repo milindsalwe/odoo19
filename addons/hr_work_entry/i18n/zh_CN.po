@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-20 05:24+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
@@ -31,8 +31,8 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 
@@ -1061,11 +1061,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr ""
@@ -1598,6 +1593,11 @@ msgstr "婚假"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3578,70 +3578,3 @@ msgstr ""
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "YSO"
-#~ msgstr "YSO"
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "在职期间休假折算现金"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "其他带薪休假"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "加班：公共假期"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "加班：常规"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "加班：周六和公共假期"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "加班：周日和公共假期"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "终止雇用时未用假期"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "短暂休假（分娩）"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "双倍薪金工时"
-
-#~ msgid "Prophylactic Time Off"
-#~ msgstr "预防性休假"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "追溯加班工时"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "追溯正常工资工时"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "短暂失业（短暂休假）"
-
-#~ msgid "VY1"
-#~ msgstr "VY1"
-
-#~ msgid "VY2"
-#~ msgstr "VY2"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the first year following the vacation year"
-#~ msgstr "因各类中止情形未能休完、于休假年度后第一年内补休的假期"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the second year following the vacation year"
-#~ msgstr "因各类中止情形未能休完、于休假年度后第二年内补休的假期"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "工作条目类型"
-
-#~ msgid "Configuration"
-#~ msgstr "配置"
-
-#~ msgid "Working Schedules"
-#~ msgstr "工作安排"

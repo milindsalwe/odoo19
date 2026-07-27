@@ -312,8 +312,8 @@ msgid ""
 "The transaction is not in a status to be refunded. (status: %(status)s, "
 "details: %(message)s)"
 msgstr ""
-"Tranzacția nu este într-un status care să permită rambursarea. (status: %"
-"(status)s, detalii: %(message)s)"
+"Tranzacția nu este într-un status care să permită rambursarea. (status: "
+"%(status)s, detalii: %(message)s)"
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_token__authorize_profile
@@ -350,10 +350,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Cum să fii plătit cu Authorize.Net"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr ""
-#~ "Această acțiune nu poate fi efectuată cât timp furnizorul este dezactivat."

@@ -616,9 +616,3 @@ msgstr "npr. PO0032"
 #, fuzzy
 msgid "state"
 msgstr "state"
-
-#~ msgid "Check Availability"
-#~ msgstr "Provjeri dostupnost"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Je ubilježeno?"

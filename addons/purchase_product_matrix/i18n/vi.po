@@ -116,6 +116,3 @@ msgid ""
 msgstr ""
 "Bạn không thể thay đổi số lượng của một sản phẩm hiển thị trong nhiều dòng "
 "bán hàng."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Giá trị thuộc tính sản phẩm không tạo ra các biến thể"

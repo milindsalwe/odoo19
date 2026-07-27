@@ -499,23 +499,3 @@ msgid ""
 "promotional, email, subscription, subscribe, mailing-list, news, grid, "
 "image, picture"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Curated Industry "
-#~ "Insights"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/> رؤى مختارة عن هذا "
-#~ "القطاع "
-
-#, fuzzy
-#~ msgid ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  Expert Tips &amp; "
-#~ "How-Tos"
-#~ msgstr ""
-#~ "<i class=\"fa fa-check text-o-color-1\" role=\"img\"/>  نصائح الخبراء "
-#~ "وكيفية الاستخدام"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-check-circle-o\" role=\"img\"/> Thanks for registering!"
-#~ msgstr "<i class=\"fa fa-check-circle-o\" role=\"img\"/> شكراً على التسجيل!"

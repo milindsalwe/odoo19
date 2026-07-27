@@ -71,13 +71,3 @@ msgstr "購買オーダ"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "砂"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "購買オーダが見つかりません。作成しましょう。"
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "仕入先にプロダクトを発注したら、見積依頼を確定して下さい。購買オーダに変換"
-#~ "されます。"

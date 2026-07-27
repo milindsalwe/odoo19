@@ -91,16 +91,3 @@ msgstr "ການເຄື່ອນຍ້າຍສະຕັອກ"
 #, fuzzy
 msgid "Stock Rule"
 msgstr "ກົດລະບຽບສາງ"
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "ລາຍການວັດສະດຸ ຊ່ວຍໃຫ້ທ່ານສາມາດກຳນົດລາຍການວັດຖຸດິບທີ່ຈຳເປັນ "
-#~ "ເພື່ອໃຊ້ເຂົ້າໃນການຜະລິດສິນຄ້າສຳເລັດຮູບ; ຜ່ານໃບສັ່ງຜະລິດ ຫຼື ຊຸດສິນຄ້າ."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "ບໍ່ພົບລາຍການວັດສະດຸ. ມາສ້າງໃໝ່ນຳກັນ."

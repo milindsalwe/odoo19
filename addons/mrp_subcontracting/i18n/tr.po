@@ -634,9 +634,3 @@ msgstr "örn. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "durum"
-
-#~ msgid "Check Availability"
-#~ msgstr "Uygunluk Kontrolü"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Kaydedildi mi?"

@@ -108,8 +108,8 @@ msgstr ""
 #. module: pos_mercado_pago
 #: model:ir.model.fields,help:pos_mercado_pago.field_pos_payment_method__mp_webhook_secret_key
 msgid ""
-"Mercado Pago production secret key from integration application: https://"
-"www.mercadopago.com.mx/developers/panel/app"
+"Mercado Pago production secret key from integration application: https://www."
+"mercadopago.com.mx/developers/panel/app"
 msgstr ""
 "통합 앱 Mercado Pago 프로덕션 비밀 키: https://www.mercadopago.com.mx/"
 "developers/panel/app"
@@ -232,9 +232,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:pos_mercado_pago.pos_payment_method_view_form_inherit_pos_mercado_pago
 msgid "c2f3662..."
 msgstr "c2f3662..."
-
-#~ msgid "Payment has to be canceled on terminal"
-#~ msgstr "단말기에서 결제를 취소해야 합니다."
-
-#~ msgid "Payment not found (canceled/finished on terminal)"
-#~ msgstr "결제를 찾을 수 없습니다. (단말기에서 취소/완료됨)"

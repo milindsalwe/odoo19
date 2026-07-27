@@ -361,8 +361,8 @@ msgid ""
 "You can not pay amounts greater than %(currency_symbol)s %(max_amount)s with "
 "this payment method"
 msgstr ""
-"Je kunt geen bedragen betalen die hoger zijn dan %(currency_symbol)s %"
-"(max_amount)s met deze betaalmethode"
+"Je kunt geen bedragen betalen die hoger zijn dan %(currency_symbol)s "
+"%(max_amount)s met deze betaalmethode"
 
 #. module: payment_razorpay
 #. odoo-python
@@ -379,9 +379,3 @@ msgid ""
 msgstr ""
 "Je laatste betaling %s wordt binnenkort verwerkt. Wacht tot 24 uur voordat "
 "je het opnieuw probeert of gebruik een andere betaalmethode."
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr ""
-#~ "Er is een fout opgetreden tijdens de verwerking van je betaling. Probeer "
-#~ "het opnieuw."

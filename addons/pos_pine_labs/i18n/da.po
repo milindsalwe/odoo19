@@ -33,7 +33,8 @@ msgstr "Et forhandler-ID, som Pine Labs har udstedt direkte til forhandleren."
 #. module: pos_pine_labs
 #: model:ir.model.fields,help:pos_pine_labs.field_pos_payment_method__pine_labs_security_token
 msgid "A security token issued directly to the merchant by Pine Labs."
-msgstr "Et sikkerhedstoken, som Pine Labs har udstedt direkte til forhandleren."
+msgstr ""
+"Et sikkerhedstoken, som Pine Labs har udstedt direkte til forhandleren."
 
 #. module: pos_pine_labs
 #: model:ir.model.fields,help:pos_pine_labs.field_pos_payment_method__pine_labs_store

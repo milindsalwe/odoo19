@@ -1657,33 +1657,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "계산서 금액을 나누어 결제하는 것을 허용합니다."
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "POS에서 청구서 분할을 활성화합니다."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "POS Iface 계산서 나누기"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "총계 또는 주문 명세 분할"
-
-#~ msgid "Options"
-#~ msgstr "옵션"
-
-#~ msgid "Sides"
-#~ msgstr "사이드"
-
-#~ msgid " and $1"
-#~ msgstr " 및 $1"
-
-#~ msgid "Message"
-#~ msgstr "메시지"
-
-#~ msgid "Note"
-#~ msgstr "노트"
-
-#~ msgid "Split"
-#~ msgstr "분할"

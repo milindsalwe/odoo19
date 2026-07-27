@@ -30,8 +30,8 @@ msgstr ""
 msgid ""
 "%(equipments_count)s equipments have been unassigned from %(employee_name)s"
 msgstr ""
-"L'assegnazione di %(equipments_count)s attrezzature è stata annullata per %"
-"(employee_name)s"
+"L'assegnazione di %(equipments_count)s attrezzature è stata annullata per "
+"%(employee_name)s"
 
 #. module: hr_maintenance
 #. odoo-python

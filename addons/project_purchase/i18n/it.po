@@ -71,13 +71,3 @@ msgstr "Ordini di acquisto"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Sabbia"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Nessun ordine di acquisto trovato. Creiamone uno."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Una volta ordinati i prodotti dal fornitore, conferma la richiesta di "
-#~ "preventivo che si trasformerà in un ordine di acquisto."

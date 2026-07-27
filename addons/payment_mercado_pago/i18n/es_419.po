@@ -478,6 +478,3 @@ msgid ""
 msgstr ""
 "Se realizó el cargo a su tarjeta. En su resumen verá el cargo como una "
 "descripción."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Desconectar tu cuenta de Mercado Pago"

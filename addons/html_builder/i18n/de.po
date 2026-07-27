@@ -286,11 +286,11 @@ msgstr "Alt-Tag"
 #. odoo-javascript
 #: code:addons/html_builder/static/src/core/anchor/anchor_plugin.js:0
 msgid ""
-"Anchor copied to clipboard%(br)s%(open_span)sLink: %(anchor_link)s%"
-"(close_span)s"
+"Anchor copied to clipboard%(br)s%(open_span)sLink: "
+"%(anchor_link)s%(close_span)s"
 msgstr ""
-"Anker in die Zwischenablage kopiert%(br)s%(open_span)sLink: %(anchor_link)s%"
-"(close_span)s"
+"Anker in die Zwischenablage kopiert%(br)s%(open_span)sLink: "
+"%(anchor_link)s%(close_span)s"
 
 #. module: html_builder
 #. odoo-javascript
@@ -3729,6 +3729,3 @@ msgstr ""
 #: code:addons/html_builder/static/src/snippets/snippet_viewer.xml:0
 msgid "or the arrow keys. Select with"
 msgstr ""
-
-#~ msgid "www.example.com"
-#~ msgstr "www.beispiel.com"

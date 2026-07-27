@@ -82,15 +82,3 @@ msgstr "Laoliikumine"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Laoreegel"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Retseptid võimaldavad määrata, milliseid tooraineid on vaja "
-#~ "valmistoodangu valmistamiseks, kas tootmistellimuse või tootekomplekti "
-#~ "kaudu."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Ühtegi retsepti ei leitud. Loome ühe."

@@ -373,8 +373,8 @@ msgstr "檢查格式出現問題，請在會計設定中選擇另一個格式，
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0
 msgid ""
-"The check number you entered (%(num)s) exceeds the maximum allowed value of %"
-"(max)d. Please enter a smaller number."
+"The check number you entered (%(num)s) exceeds the maximum allowed value of "
+"%(max)d. Please enter a smaller number."
 msgstr ""
 
 #. module: account_check_printing
@@ -411,7 +411,8 @@ msgstr ""
 msgid ""
 "This option allows you to print check details (stub) on multiple pages if "
 "they don't fit on a single page."
-msgstr "此選項允許您在多個頁面上列印支票詳細資訊 (存根) (如果它們不適合單個頁面)."
+msgstr ""
+"此選項允許您在多個頁面上列印支票詳細資訊 (存根) (如果它們不適合單個頁面)."
 
 #. module: account_check_printing
 #: model:ir.model.fields,help:account_check_printing.field_res_company__account_check_printing_date_label
@@ -445,7 +446,8 @@ msgstr "作廢支票"
 msgid ""
 "You have to choose a check layout. For this, go in Invoicing/Accounting "
 "Settings, search for 'Checks layout' and set one."
-msgstr "您必須選擇一個支票格式. 進入應收付憑單/會計設定，搜索“支票格式”來進行設定."
+msgstr ""
+"您必須選擇一個支票格式. 進入應收付憑單/會計設定，搜索“支票格式”來進行設定."
 
 #. module: account_check_printing
 #. odoo-python

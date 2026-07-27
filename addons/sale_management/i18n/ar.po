@@ -638,8 +638,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -649,8 +649,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -673,26 +673,3 @@ msgstr "أيام"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "مثال: الباقة الاستشارية القياسية"
-
-#~ msgid "Online Payment"
-#~ msgstr "الدفع عبر الإنترنت"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "نسبة الدفع"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr "طلب دفع العميل إلكترونياً لتأكيد الطلبات تلقائياً."
-
-#~ msgid "Config Settings"
-#~ msgstr "تهيئة الإعدادات"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "إنشاء عروض قياسية بالمنتجات الافتراضية"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr "المنتج ووحدة القياس فارغين في بند أمر بيع سيتم إنشاء فاتورة له."
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "دفتر يومية الفوترة"

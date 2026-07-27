@@ -1672,33 +1672,3 @@ msgstr "items"
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr "Geselecteerde product(en)"
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Sta rekening splitsen toe"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Sta splitsen van rekeningen toe in de kassa."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Kassa Iface Rekening splitsen"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Splits de totale rekening of enkele orderregels"
-
-#~ msgid "Options"
-#~ msgstr "Opties"
-
-#~ msgid "Sides"
-#~ msgstr "Bijgerecht"
-
-#~ msgid " and $1"
-#~ msgstr " en € 1"
-
-#~ msgid "Message"
-#~ msgstr "Bericht"
-
-#~ msgid "Note"
-#~ msgstr "Notitie"
-
-#~ msgid "Split"
-#~ msgstr "Splitsen"

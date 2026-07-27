@@ -33,7 +33,8 @@ msgstr "American-Express-Karte"
 #. odoo-javascript
 #: code:addons/pos_qfpay/static/src/app/payment_qfpay.js:0
 msgid "Credit card payments refund must be for the full amount."
-msgstr "Für Kreditkartenzahlungen muss der volle Betrag zurückerstattet werden."
+msgstr ""
+"Für Kreditkartenzahlungen muss der volle Betrag zurückerstattet werden."
 
 #. module: pos_qfpay
 #: model:ir.model.fields,field_description:pos_qfpay.field_pos_payment_method__display_name

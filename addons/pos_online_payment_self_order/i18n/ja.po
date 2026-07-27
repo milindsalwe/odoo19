@@ -136,8 +136,8 @@ msgid ""
 "least one published payment provider supporting the currency of that POS "
 "config."
 msgstr ""
-"POSコンフィグでセルフオーダに使用されるオンライン決済方法には、そのPOS"
-"コンフィグの通貨をサポートする公開決済プロバイダーが少なくとも 1 つ必要です。"
+"POSコンフィグでセルフオーダに使用されるオンライン決済方法には、そのPOSコン"
+"フィグの通貨をサポートする公開決済プロバイダーが少なくとも 1 つ必要です。"
 
 #. module: pos_online_payment_self_order
 #: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_order__use_self_order_online_payment

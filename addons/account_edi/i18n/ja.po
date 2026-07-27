@@ -104,7 +104,8 @@ msgstr "キャンセル済"
 msgid ""
 "Cannot deactivate (%s) on this journal because not all documents are "
 "synchronized"
-msgstr "すべての文書が同期化されていないため、この仕訳帳を無効化（%s）できません。"
+msgstr ""
+"すべての文書が同期化されていないため、この仕訳帳を無効化（%s）できません。"
 
 #. module: account_edi
 #: model:ir.model.fields,field_description:account_edi.field_account_edi_format__code

@@ -307,8 +307,7 @@ msgstr "ที่อยู่อีเมลนี้ไม่ถูกต้อ
 msgid ""
 "This operation is irreversible. Do you wish to proceed to the record "
 "deletion?"
-msgstr ""
-"การดำเนินการนี้ไม่สามารถย้อนกลับได้ คุณต้องการดำเนินการลบบันทึกต่อหรือไม่?"
+msgstr "การดำเนินการนี้ไม่สามารถย้อนกลับได้ คุณต้องการดำเนินการลบบันทึกต่อหรือไม่?"
 
 #. module: privacy_lookup
 #. odoo-python

@@ -74,7 +74,8 @@ msgstr "開始日"
 #: model_terms:ir.ui.view,arch_db:account_update_tax_tags.view_account_update_tax_tags_wizard_form
 msgid ""
 "The date you chose is violating the tax lock date, do this at your own risk."
-msgstr "選択した日付は税ロックの日付に違反しています。ご自身の責任で行って下さい。"
+msgstr ""
+"選択した日付は税ロックの日付に違反しています。ご自身の責任で行って下さい。"
 
 #. module: account_update_tax_tags
 #: model_terms:ir.ui.view,arch_db:account_update_tax_tags.view_account_update_tax_tags_wizard_form
@@ -115,8 +116,8 @@ msgid ""
 msgstr ""
 "既存の仕訳で税タグを更新することは <b>不可逆な</b> アクションであり\n"
 "                    レポートに影響を与えます。<br/>\n"
-"                    先にデータベースをバックアップすることを強くお勧めします"
-"。<br/>\n"
+"                    先にデータベースをバックアップすることを強くお勧めしま"
+"す。<br/>\n"
 "                    この更新により、選択した日付から始まる会計履歴の税タグが"
 "変更され、\n"
 "                    現在の税の設定に一致するようになります。<br/>"

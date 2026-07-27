@@ -308,6 +308,3 @@ msgid ""
 "You can't make a debit note for an invoice that is already linked to a debit "
 "note."
 msgstr "Deebetarvet ei saa teha arvele, mis on juba seotud deebetarvega."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "See deebetarve loodi: %s"

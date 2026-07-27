@@ -96,8 +96,8 @@ msgid ""
 "Specify the number of months the certification is valid after being awarded. "
 "Enter 0 for certifications that never expire."
 msgstr ""
-"인증서 발급 후 유효 기간(개월)을 지정합니다. 만료 기간이 없는 인증서는 0을 "
-"입력합니다."
+"인증서 발급 후 유효 기간(개월)을 지정합니다. 만료 기간이 없는 인증서는 0을 입"
+"력합니다."
 
 #. module: hr_skills_survey
 #: model:ir.model,name:hr_skills_survey.model_survey_survey

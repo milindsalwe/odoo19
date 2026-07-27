@@ -648,10 +648,3 @@ msgstr "ربع سنوي"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "أسبوعياً"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "اكتب \"@\" لتنبيه شخص في رسالة، أو \"#\" لربط أحدهم بقناة. جرب تنبيه "
-#~ "@OdooBot لاختبار هذه الخاصية."

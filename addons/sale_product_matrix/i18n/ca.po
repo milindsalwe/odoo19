@@ -114,25 +114,3 @@ msgid ""
 msgstr ""
 "No es pot canviar la quantitat d'un producte present en múltiples línies de "
 "venda."
-
-#~ msgid "Add product mode"
-#~ msgstr "Afegeix el mode producte"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Configurador: trieu els valors d'atribut per a afegir la variant de "
-#~ "producte coincident a l'ordre.\n"
-#~ "Quadrícula: afegeix diverses variants alhora des de la graella de valors "
-#~ "d'atribut"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Graella d'entrada de comandes"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Configurador de productes"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Vendes Variant Selecció"

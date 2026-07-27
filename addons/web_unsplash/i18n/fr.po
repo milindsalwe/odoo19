@@ -114,7 +114,8 @@ msgstr "Photos (via Unsplash)"
 #. odoo-javascript
 #: code:addons/web_unsplash/static/src/media_dialog/image_selector_patch.js:0
 msgid "Please check your Unsplash access key and application ID."
-msgstr "Veuillez vérifier votre clé d'accès et votre ID d'application Unsplash."
+msgstr ""
+"Veuillez vérifier votre clé d'accès et votre ID d'application Unsplash."
 
 #. module: web_unsplash
 #. odoo-javascript

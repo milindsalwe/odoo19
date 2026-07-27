@@ -210,8 +210,8 @@ msgstr ""
 "participanții trebuie să aibă o adresă de email. Totuși, unele evenimente nu "
 "respectă această condiție. Atât timp cât evenimentele sunt incorecte, "
 "calendarele nu vor fi sincronizate.\n"
-"Actualizați evenimentele/participanții sau arhivați aceste evenimente %"
-"(details)s:\n"
+"Actualizați evenimentele/participanții sau arhivați aceste evenimente "
+"%(details)s:\n"
 "%(invalid_events)s"
 
 #. module: microsoft_calendar
@@ -473,36 +473,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Secret Client"
-
-#~ msgid "Confirm"
-#~ msgstr "Confirmă"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Șterge din Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Șterge din amândouă"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Ștergeți din contul curent Microsoft Calendar"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Lăsați-le neatinse"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Sincronizarea urmatoare"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Resetați contul Outlook Calendar"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Sincronizați toate evenimentele existente"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Sincronizați numai evenimente noi"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Evenimente existente ale utilizatorului"

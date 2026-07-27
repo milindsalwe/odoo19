@@ -71,11 +71,3 @@ msgstr "采购订单"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "沙粒"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "未找到采购订单。我们来创建一个。"
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr "向供应商下单后，确认报价申请，系统就会自动将其转为采购订单。"

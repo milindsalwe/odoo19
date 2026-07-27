@@ -38,7 +38,8 @@ msgstr ""
 msgid ""
 "A discount product is needed to use the Global Discount feature. Go to Point "
 "of Sale > Configuration > Settings to set it."
-msgstr "要使用全局折扣功能，需要有一個折扣產品。進入銷售點 > 配置 > 設置來設置它。"
+msgstr ""
+"要使用全局折扣功能，需要有一個折扣產品。進入銷售點 > 配置 > 設置來設置它。"
 
 #. module: pos_discount
 #: model:ir.model.fields,help:pos_discount.field_pos_config__iface_discount

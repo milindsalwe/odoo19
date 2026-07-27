@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-21 12:56+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -5312,8 +5312,8 @@ msgid ""
 "Index for CHOOSE is invalid. Valid values are between 1 and %(choices)s "
 "inclusive."
 msgstr ""
-"Index untuk CHOOSE tidak valid. Value-value valid inklusif antara 1 dan %"
-"(choices)s."
+"Index untuk CHOOSE tidak valid. Value-value valid inklusif antara 1 dan "
+"%(choices)s."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -5567,8 +5567,8 @@ msgstr "Formula lower inflection point tidak valid"
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "Jumlah argument tidak valid untuk fungsi %(functionName)s. Diharapkan "
 "maksimum %(maxArgPossible)s, tapi mendapatkan %(nbrArgSupplied)s."
@@ -5577,8 +5577,8 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "Jumlah argument tidak valid untuk fungsi %(functionName)s. Diharapkan "
 "minimum %(minArgRequired)s, tapi mendapatkan %(nbrArgSupplied)s."
@@ -5588,8 +5588,8 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
 "Jumlah argument tidak valid untuk fungsi %(functionName)s. Argument yang "
 "diulangi harus disuplai dalam kelompok %(nbrArgRepeating)s, sampai dengan "
@@ -7964,6 +7964,12 @@ msgstr "Kembalikkan value saat ini ke filter spreadsheet."
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Return unique columns"
 msgstr "Mengembalikan kolom-kolom unik"
@@ -9726,8 +9732,8 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "Format sensitif huruf besar dari hasil, ditutup dalam tanda kutip. Contoh: "
 "\"0.00\" dibulatkan ke 2 tempat desimal, \"jj:mm:dd\" untuk jam:menit:detik."
@@ -10408,8 +10414,8 @@ msgstr "Value pertama."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 "first_period (%(first)s) harus lebih kecil dari atau sama dengan last_period "
 "(%(last)s)."
@@ -10783,8 +10789,8 @@ msgstr "The matrix is not invertible."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
 "Maturity (%(maturity)s) harus lebih besar dari settlement (%(settlement)s)."
 
@@ -11609,11 +11615,11 @@ msgstr "Penawaran harga diberikan menggunakan konvensi desimal pecahan."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
-"purchase_date (%(purchaseDate)s) harus sebelum first_period_end (%"
-"(firstPeriodEnd)s)."
+"purchase_date (%(purchaseDate)s) harus sebelum first_period_end "
+"(%(firstPeriodEnd)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12031,8 +12037,8 @@ msgstr "Peraturan tidak valid untuk alasan yang tidak diketahui."
 msgid ""
 "The salvage (%(salvage)s) must be smaller or equal than the cost (%(cost)s)."
 msgstr ""
-"Salvage (%(salvage)s) harus lebih kecil dari atau sama dengan biaya (%"
-"(cost)s)."
+"Salvage (%(salvage)s) harus lebih kecil dari atau sama dengan biaya "
+"(%(cost)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12240,8 +12246,8 @@ msgstr "start_date (%s) harus positif atau null."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 "start_period (%(start)s) harus lebih kecil dari atau sama dengan end_period "
 "(%(end)s)."
@@ -14277,11 +14283,11 @@ msgstr "Nomor minggu dari tahun."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
-"Value minggu harus string dalam format %(example)s, tapi alih-alih menerima %"
-"(received_value)s."
+"Value minggu harus string dalam format %(example)s, tapi alih-alih menerima "
+"%(received_value)s."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -15081,30 +15087,3 @@ msgstr "besok"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "kemarin"
-
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s cocok di %(sheetName)s"
-
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s cocok di range %(range)s dari %(sheetName)s"
-
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s cocok di semua sheet"
-
-#~ msgid "At least one measure and/or dimension is not correct."
-#~ msgstr "Setidaknya satu ukuran dan/atau dimensi tidak tepat."
-
-#~ msgid "Change color"
-#~ msgstr "Ubah warna"
-
-#~ msgid "Filters"
-#~ msgstr "Penyaring"
-
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "Hari pertama bulan sebelum tanggal."
-
-#~ msgid "Last day of the month following a date."
-#~ msgstr "Tanggal terakhir bulan mengikuti tanggal."
-
-#~ msgid "Show Filters"
-#~ msgstr "Tunjukkan Filter"

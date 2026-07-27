@@ -310,9 +310,3 @@ msgid ""
 msgstr ""
 "Bạn không thể tạo giấy báo nợ cho hóa đơn đã được liên kết với một giấy báo "
 "nợ."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Giấy báo nợ này được tạo từ: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

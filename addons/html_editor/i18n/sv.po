@@ -2205,8 +2205,8 @@ msgid ""
 "The document was already saved from someone with a different history for "
 "model \"%(model)s\", field \"%(field)s\" with id \"%(id)d\"."
 msgstr ""
-"Dokumentet har redan sparats från någon med en annan historik för modell \"%"
-"(model)s\", fält \"%(field)s\" med id \"%(id)d\"."
+"Dokumentet har redan sparats från någon med en annan historik för modell "
+"\"%(model)s\", fält \"%(field)s\" med id \"%(id)d\"."
 
 #. module: html_editor
 #. odoo-javascript
@@ -2735,39 +2735,3 @@ msgstr "websocket meddelandehantering"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "Inga piktogram hittades."
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "Försök att söka med andra nyckelord."
-
-#~ msgid "Insert your signature"
-#~ msgstr "Infoga din signatur"
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "Den angivna webbadressen är ogiltig"
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "'Alt tag' anger en alternativ text för en bild, om bilden inte kan visas "
-#~ "(långsam anslutning, saknad bild, skärmläsare ...)."
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr ""
-#~ "'Title tag' visas som ett verktygstips när du för muspekaren över bilden."
-
-#~ msgid "Description"
-#~ msgstr "Beskrivning"
-
-#~ msgid "Edit media description"
-#~ msgstr "Redigera mediabeskrivning"
-
-#~ msgid "Tooltip"
-#~ msgstr "Tips"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr ""
-#~ "Förvandla bilden (klicka två gånger för att återställa förvandlingen)"

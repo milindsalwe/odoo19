@@ -413,11 +413,3 @@ msgstr "Xizmatlarimni ko‘rish"
 #, fuzzy
 msgid "View your IAP Services and recharge your credits"
 msgstr "IAP xizmatlaringizni ko‘ring va kreditlaringizni to‘ldiring"
-
-#, fuzzy
-#~ msgid ""
-#~ "The request to the service timed out. Please contact the author of the "
-#~ "app. The URL it tried to contact was %s"
-#~ msgstr ""
-#~ "Xizmatga so‘rov vaqti tugadi. Iltimos, ilova muallifi bilan bog‘laning. U "
-#~ "bog‘lanishga uringan URL manzil: %s"

@@ -105,8 +105,8 @@ msgstr "Puuttuva proxy-arvo."
 #. odoo-python
 #: code:addons/account_qr_code_emv/models/res_bank.py:0
 msgid ""
-"No EMV QR Code is available for the country of the account %"
-"(account_number)s."
+"No EMV QR Code is available for the country of the account "
+"%(account_number)s."
 msgstr "Ei EMV QR-koodia saatavilla tilin %(account_number)s maassa."
 
 #. module: account_qr_code_emv

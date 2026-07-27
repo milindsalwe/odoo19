@@ -88,15 +88,3 @@ msgstr "Движение запасов"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Правило запаса"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Спецификации материалов позволяют определить список необходимого сырья "
-#~ "для производства готовой продукции – через производственный заказ или "
-#~ "упаковку товаров."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Не найдена ни одна спецификация. Давайте создадим первую!"

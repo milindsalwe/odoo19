@@ -731,8 +731,8 @@ msgstr "補充ルール"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "過去x日間の、時間通りに届いたプロダクト数をオーダ済プロダクト数で割ったもの。"
 "xはシステムパラメータpurchase_stock.on_time_delivery_days またはデフォルトの"
@@ -1083,10 +1083,10 @@ msgid ""
 "location (%(location)s) of reordering rule (%(reordering_rule)s) for product "
 "%(product)s. Change the operation type or cancel the request for quotation."
 msgstr ""
-"オペレーションタイプ (%(operation_type)s) の倉庫とロケーション (%"
-"(location)s) :再オーダルール(%(reordering_rule)s)、プロダクト%(product)s用、"
-"が一致しません。オペレーションタイプを変更するか、見積依頼をキャンセルして下"
-"さい。"
+"オペレーションタイプ (%(operation_type)s) の倉庫とロケーション "
+"(%(location)s) :再オーダルール(%(reordering_rule)s)、プロダクト%(product)s"
+"用、が一致しません。オペレーションタイプを変更するか、見積依頼をキャンセルし"
+"て下さい。"
 
 #. module: purchase_stock
 #. odoo-python
@@ -1333,15 +1333,3 @@ msgstr "単位"
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr "x"
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>貿易条件:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "インコタームズロケーション"
-
-#~ msgid "Location from procurement"
-#~ msgstr "調達からのロケーション"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "在庫評価"

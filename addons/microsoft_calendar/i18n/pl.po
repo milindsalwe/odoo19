@@ -212,8 +212,8 @@ msgstr ""
 "poprawnie, wszyscy uczestnicy muszą posiadać adres e-mail. Jednak niektóre "
 "wydarzenia nie respektują tego warunku. Tak długo jak wydarzenia są "
 "nieprawidłowe, kalendarze nie będą synchronizowane.\n"
-"Zaktualizuj wydarzenia/uczestników lub zarchiwizuj te wydarzenia %"
-"(details)s:\n"
+"Zaktualizuj wydarzenia/uczestników lub zarchiwizuj te wydarzenia "
+"%(details)s:\n"
 "%(invalid_events)s"
 
 #. module: microsoft_calendar
@@ -476,36 +476,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Klucz klienta"
-
-#~ msgid "Confirm"
-#~ msgstr "Potwierdź"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Usunięte z Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Usunięte z obu"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Usuń z bieżącego konta Kalendarza Microsoft"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Zostaw je nietknięte"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Następna synchronizacja"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Zresetuj konto Kalendarza Outlook"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Zsynchronizuj wszystkie istniejące wydarzenia"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Zsynchronizuj tylko nowe wydarzenia"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Istniejące wydarzenia użytkownika"

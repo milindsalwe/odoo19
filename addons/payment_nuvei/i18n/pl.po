@@ -184,8 +184,8 @@ msgstr "Otrzymano dane z brakującym statusem płatnosci."
 #, fuzzy
 msgid "Received invalid transaction status %(status)s and reason '%(reason)s'."
 msgstr ""
-"Otrzymano nieprawidłowy status transakcji %(status)s oraz powód \"%"
-"(reason)s\"."
+"Otrzymano nieprawidłowy status transakcji %(status)s oraz powód "
+"\"%(reason)s\"."
 
 #. module: payment_nuvei
 #: model:payment.method,name:payment_nuvei.payment_method_redpagos
@@ -251,11 +251,3 @@ msgstr ""
 #: model:payment.method,name:payment_nuvei.payment_method_webpay
 msgid "WebPay"
 msgstr ""
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment (%(reason)s). "
-#~ "Please try again."
-#~ msgstr ""
-#~ "Wystąpił błąd podczas przetwarzania płatności (%(reason)s). Proszę "
-#~ "spróbować ponownie."

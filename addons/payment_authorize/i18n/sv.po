@@ -351,9 +351,3 @@ msgstr "ÅÅ"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Så här får du betalt med Authorize.Net"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr "Denna åtgärd kan inte utföras när leverantören är inaktiverad."

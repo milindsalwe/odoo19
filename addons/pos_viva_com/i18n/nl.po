@@ -92,8 +92,8 @@ msgstr ""
 #: code:addons/pos_viva_com/models/pos_payment_method.py:0
 msgid "It is essential to provide API key for the use of Viva.com"
 msgstr ""
-"Het is essentieel om een API-sleutel op te geven voor het gebruik van "
-"Viva.com"
+"Het is essentieel om een API-sleutel op te geven voor het gebruik van Viva."
+"com"
 
 #. module: pos_viva_com
 #: model:ir.model.fields,help:pos_viva_com.field_pos_payment_method__viva_com_api_key

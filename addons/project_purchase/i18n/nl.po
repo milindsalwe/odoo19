@@ -71,13 +71,3 @@ msgstr "Inkooporders"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Zand"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Geen inkooporder gevonden. Laten we er één maken!"
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Nadat je je producten bij je leverancier heeft besteld, bevestig je je "
-#~ "inkoopofferte en wordt het een inkooporder."

@@ -112,23 +112,3 @@ msgstr ""
 msgid ""
 "You cannot change the quantity of a product present in multiple sale lines."
 msgstr "คุณไม่สามารถเปลี่ยนแปลงจำนวนของสินค้าที่แสดงอยู่ในบรรทัดการขายหลายรายการ"
-
-#~ msgid "Add product mode"
-#~ msgstr "เพิ่มโหมดสินค้า"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "ตัวกำหนดค่า: เลือกค่าคุณลักษณะเพื่อเพิ่มตัวเลือกสินค้าที่ตรงกันให้กับคำสั่งซื้อ\n"
-#~ "ตาราง: เพิ่มตัวแปรหลายรายการพร้อมกันจากตารางของค่าคุณลักษณะ"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "ตารางรายการคำสั่ง"
-
-#~ msgid "Product Configurator"
-#~ msgstr "การกำหนดค่าสินค้า"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "การเลือกรูปแบบการขาย"

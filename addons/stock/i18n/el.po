@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 07:26+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Greek <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -533,13 +533,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -574,7 +574,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1835,8 +1835,8 @@ msgstr "Δε βρέθηκε καμία γενική διαδρομή %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1962,8 +1962,8 @@ msgstr "Η αλλαγή προϊόντος επιτρέπεται μόνο ότ�
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Χαρακτήρας(-ες) που χρησιμοποιείται(-ούνται) για τον διαχωρισμό δεδομένων "
 "μέσα σε ένα σύνθετο barcode (δηλ. ένα barcode που περιέχει πολλαπλές "
@@ -3569,12 +3569,6 @@ msgstr "Ακόλουθοι"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Ακόλουθοι (Συνεργάτες)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Γραμματοσειρά awesome π.χ. fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5433,6 +5427,12 @@ msgid "Mark as To Do"
 msgstr ""
 
 #. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse_orderpoint_tree_editable
 msgid "Max"
@@ -5900,8 +5900,8 @@ msgid ""
 "No rule has been found to replenish \"%(product)s\" in \"%(location)s\".\n"
 "Verify the routes configuration on the product."
 msgstr ""
-"Δεν βρέθηκε κανόνας αναπλήρωσης για το \"%(product)s\"στην τοποθεσία \"%"
-"(location)s\".\n"
+"Δεν βρέθηκε κανόνας αναπλήρωσης για το \"%(product)s\"στην τοποθεσία "
+"\"%(location)s\".\n"
 "Ελέγξτε τη ρύθμιση των δρομολογίων στο προϊόν."
 
 #. module: stock
@@ -8200,8 +8200,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "Κανόνας %(rule)s που ανήκει στην %(rule_company)s ενώ η διαδρομή ανήκει στην "
 "%(route_company)s."
@@ -8549,8 +8549,8 @@ msgstr "Σειριακοί Αριθμοί"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 "Ο σειριακός αριθμός (%(serial_number)s) υπάρχει ήδη στη/στις τοποθεσία/"
 "τοποθεσίες: %(location_list)s. Παρακαλώ διορθώστε τον κωδικοποιημένο "
@@ -8565,9 +8565,9 @@ msgid ""
 "\n"
 "Please correct this to prevent inconsistent data."
 msgstr ""
-"Ο σειριακός αριθμός (%(serial_number)s) δεν βρίσκεται στην τοποθεσία %"
-"(source_location)s, αλλά βρίσκεται στην/στις τοποθεσία/τοποθεσίες: %"
-"(other_locations)s.\n"
+"Ο σειριακός αριθμός (%(serial_number)s) δεν βρίσκεται στην τοποθεσία "
+"%(source_location)s, αλλά βρίσκεται στην/στις τοποθεσία/τοποθεσίες: "
+"%(other_locations)s.\n"
 "\n"
 "Παρακαλώ διορθώστε το για να αποφύγετε ασυνεπή δεδομένα."
 
@@ -8580,12 +8580,12 @@ msgid ""
 "\n"
 "Source location for this move will be changed to %(recommended_location)s"
 msgstr ""
-"Ο σειριακός αριθμός (%(serial_number)s) δεν βρίσκεται στην τοποθεσία %"
-"(source_location)s, αλλά βρίσκεται στην/στις τοποθεσία/τοποθεσίες: %"
-"(other_locations)s.\n"
+"Ο σειριακός αριθμός (%(serial_number)s) δεν βρίσκεται στην τοποθεσία "
+"%(source_location)s, αλλά βρίσκεται στην/στις τοποθεσία/τοποθεσίες: "
+"%(other_locations)s.\n"
 "\n"
-"Η αρχική τοποθεσία για αυτή τη μετακίνηση θα αλλάξει σε %"
-"(recommended_location)s"
+"Η αρχική τοποθεσία για αυτή τη μετακίνηση θα αλλάξει σε "
+"%(recommended_location)s"
 
 #. module: stock
 #. odoo-javascript
@@ -9439,8 +9439,8 @@ msgstr "Η Παρτίδα/Σειριακός αριθμός (%s) είναι συ
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -10432,8 +10432,8 @@ msgstr "Τύπος της καταγεγραμμένης δραστηριότη�
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 "Μη διαθέσιμοι Σειριακοί αριθμοί. Παρακαλώ διαρθώστε του κωδικοποιημένους "
 "σειριακούς αριθμούς: %(serial_numbers_to_locations)s"
@@ -10950,11 +10950,11 @@ msgstr "Όταν το προϊόν φτάνει σε"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
-"Όταν τα προϊόντα χρειάζονται σε <b>%(destination)s</b>, <br> <b>%"
-"(operation)s</b> δημιουργούνται από <b>%(source_location)s</b> για να "
+"Όταν τα προϊόντα χρειάζονται σε <b>%(destination)s</b>, <br> "
+"<b>%(operation)s</b> δημιουργούνται από <b>%(source_location)s</b> για να "
 "ικανοποιήσουν την ανάγκη. %(suffix)s"
 
 #. module: stock
@@ -10964,14 +10964,15 @@ msgid ""
 "When products arrive in <b>%(source_location)s</b>, <br> <b>%(operation)s</"
 "b> are created to send them to <b>%(destination)s</b>."
 msgstr ""
-"Όταν τα προϊόντα φτάνουν σε <b>%(source_location)s</b>, <br> <b>%"
-"(operation)s</b> δημιουργούνται για να τα στείλουν σε <b>%(destination)s</b>."
+"Όταν τα προϊόντα φτάνουν σε <b>%(source_location)s</b>, <br> "
+"<b>%(operation)s</b> δημιουργούνται για να τα στείλουν σε "
+"<b>%(destination)s</b>."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "Όταν οριστεί σε Αληθές, η τοποθεσία προορισμού της κίνησης αποθέματος θα "
 "είναι ο κανόνας. Διαφορετικά, λαμβάνεται από τον τύπο παραλαβής."
@@ -11244,8 +11245,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "Δεν μπορείτε να αρχειοθετήσετε την τοποθεσία %(location)sεπειδή "
 "χρησιμοποιείται από την αποθήκη %(warehouse)s"
@@ -11790,249 +11791,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Εντολή Παράδοσης (Ref {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Επιλέξτε την ημερομηνία σας"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Barcode Τοποθεσίας"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Ιστορικό Ποσότητας Αποθέματος"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "ΗΜΕΡΟΜΗΝΙΑ_DEMO"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "ΠΡΟΕΛΕΥΣΗ_ΕΜΦΑΝΙΖΟΜΕΝΟΥ_ΟΝΟΜΑΤΟΣ_DEMO"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "ΟΝΟΜΑ_ΣΥΝΕΡΓΑΤΗ_DEMO"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "ΕΜΦΑΝΙΖΟΜΕΝΟ_ΟΝΟΜΑ_ΠΡΟΪΟΝΤΟΣ_DEMO"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "ΠΟΣΟΤΗΤΑ_DEMO"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "ΠΗΓΗ_ΕΜΦΑΝΙΖΟΜΕΝΟΥ_ΟΝΟΜΑΤΟΣ_DEMO"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "ΜΟΝΑΔΑ ΜΕΤΡΗΣΗΣ_DEMO"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Demo Εμφανιζόμενο Όνομα"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Σύστημα Διαχείρισης Αποστολών"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Αναμενόμενη Παράδοση:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Αν αυτό το πλαίσιο είναι επιλεγμένο, το Odoo θα εμφανίζει αυτόματα την "
-#~ "αναφορά παραλαβής (εφόσον υπάρχουν κινήσεις προς κατανομή) κατά την "
-#~ "επικύρωση."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Δεν %s επιλέχθηκε ή επιλέχθηκε παραγγελία παράδοσης"
-
-#~ msgid "Print Label"
-#~ msgstr "Εκτύπωση Ετικέτας"
-
-#~ msgid "Reason"
-#~ msgstr "Αιτία"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Εμφάνιση Αναφοράς Παραλαβής κατά την Επιβεβαίωση"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Αναφορά Παραλαβής Αποθέματος"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "υτή η αναφορά δεν μπορεί να χρησιμοποιηθεί για ολοκληρωμένα και μη "
-#~ "ολοκληρωμένα %s την ίδια στιγμή"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Διαχείριση μεταφορών: οργανώστε τις συσκευασίες στο στόλο σας ή στους "
-#~ "μεταφορείς σας."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Χρησιμοποιήστε την Αναφορά Παραλαβής"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Δεν ήταν δυνατή η δέσμευση όλων των "
-#~ "προϊόντων. Πατήστε το κουμπί \"Έλεγχος Διαθεσιμότητας\" για να "
-#~ "προσπαθήσετε ξανά."
-
-#~ msgid "Check Availability"
-#~ msgstr "Έλεγχος Διαθεσιμότητας"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Υπολογίστε τα έξοδα αποστολής και αποστολή με DHL"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Υπολογίστε τα έξοδα αποστολής και στείλτε με DHL<br/>\n"
-#~ "                                    <strong>(παρακαλώ μεταβείτε στην "
-#~ "Αρχική&gt;Εφαρμογές για να το εγκαταστήσετε)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω Easypost"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω FedEx"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Υπολογίστε τα έξοδα αποστολής και στείλτε με FedEx<br/>\n"
-#~ "                                    <strong>(παρακαλώ μεταβείτε στην "
-#~ "Αρχική&gt;Εφαρμογές για να το εγκαταστήσετε)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω UPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Υπολογίστε τα έξοδα αποστολής και στείλτε με UPS<br/>\n"
-#~ "                                    <strong>(μεταβείτε στην "
-#~ "Αρχική&gt;Εφαρμογές για να το εγκαταστήσετε)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω USPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Υπολογίστε τα έξοδα αποστολής και στείλτε με USPS<br/>\n"
-#~ "                                    <strong>(παρακαλώ μεταβείτε στην "
-#~ "Αρχική&gt;Εφαρμογές για να το εγκαταστήσετε)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Υπολογισμός εξόδων αποστολής και αποστολή μέσω bpost"
-
-#~ msgid "DHL Connector"
-#~ msgstr "Διασύνδεση DHL"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "Διασύνδεση DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Προεπιλεγμένο Όνομα Επιστροφής"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo Διεύθυνση και Όνομα"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Διασύνδεση Easypost"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Διασύνδεση Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Διασύνδεση FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Δημιουργία Παρτίδων / Σειριακών"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Εισαγωγή Παρίδων / Σειριακών"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Δεν υπάρχει τίποτα για να ελέγξετε τη διαθεσιμότητα."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Παρακαλώ τοποθετήστε αυτό το έγγραφο μέσα στο δέμα επιστροφής σας.<br/>\n"
-#~ "                                Το δέμα σας πρέπει να αποσταλεί στη "
-#~ "διεύθυνση αυτή:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Διασύνδεση Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Διασύνδεση Μεταφορικών"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Διασύνδεση Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Διασύνδεση Starshipit"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Τεχνικό πεδίο που χρησιμοποιείται για τον υπολογισμό του αν θα "
-#~ "εμφανίζεται το κουμπί \"Έλεγχος Διαθεσιμότητας\"."
-
-#~ msgid "UPS Connector"
-#~ msgstr "Διασύνδεση UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "Διασύνδεση USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "Μηνύματα Ιστότοπου"
-
-#~ msgid "Website communication history"
-#~ msgstr "Ιστορικό επικοινωνίας ιστότοπου"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Διασύνδεση bpost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo Lot/Σειρακός Αριθμός"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo Προϊόν"
-
-#~ msgid "Final Location"
-#~ msgstr "Τελική Τοποθεσία"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Η ενέργεια μεταφέρει τα προϊόντα στην ενδιάμεση τοποθεσία. Ωστόσο, αυτή η "
-#~ "ενέργεια αποτελεί μέρος μιας αλυσίδας ενεργειών που στοχεύουν στην τελική "
-#~ "τοποθεσία."
-
-#~ msgid "On hand:"
-#~ msgstr "Σε Απόθεμα:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Πραγματική Ποσότητα"

@@ -116,23 +116,3 @@ msgstr ""
 msgid ""
 "You cannot change the quantity of a product present in multiple sale lines."
 msgstr "لا يمكنك تغيير كمية منتج موجود في عدة بنود بيع."
-
-#~ msgid "Add product mode"
-#~ msgstr "إضافة وضع المنتج"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "المهيئ: اختر قيم الخصائص لإضافة متغير المنتج المطابق إلى الطلب.\n"
-#~ "الشبكة: أضف عدة متغيرات دفعة واحدة من شبكة قيم الخصائص"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "قيد شبكة الطلب"
-
-#~ msgid "Product Configurator"
-#~ msgstr "مهيئ المنتج"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "اختيار متغير المبيعات"

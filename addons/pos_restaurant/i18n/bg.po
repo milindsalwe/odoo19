@@ -1654,18 +1654,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Позволи разделяне на сметката."
-
-#~ msgid "Options"
-#~ msgstr "Настройки"
-
-#~ msgid "Message"
-#~ msgstr "Съобщение"
-
-#~ msgid "Note"
-#~ msgstr "Забележка"
-
-#~ msgid "Split"
-#~ msgstr "Разделете"

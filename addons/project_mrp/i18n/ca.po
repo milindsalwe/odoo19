@@ -85,16 +85,3 @@ msgstr "Moviment d'estoc"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Regla d'estoc"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Les llistes de materials permeten definir la llista de matèries primeres "
-#~ "necessàries per a la fabricació del producte final, a través d'una ordre "
-#~ "de fabricació o un paquet de productes."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "No s'ha trobat cap llista de materials. Creem-ne una."

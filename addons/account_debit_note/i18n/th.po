@@ -306,6 +306,3 @@ msgid ""
 "You can't make a debit note for an invoice that is already linked to a debit "
 "note."
 msgstr "คุณไม่สามารถจัดทำใบเพิ่มหนี้สำหรับใบแจ้งหนี้ที่เชื่อมโยงกับใบเพิ่มหนี้แล้วได้"
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "ใบเพิ่มหนี้นี้ถูกสร้างขึ้นจาก: %s"

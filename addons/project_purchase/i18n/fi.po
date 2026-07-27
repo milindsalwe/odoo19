@@ -71,13 +71,3 @@ msgstr "Ostotilaukset"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Hiekkaa"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Ostotilausta ei löytynyt. Luodaan sellainen."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Kun olet tilannut tuotteet toimittajalta, vahvista tarjouspyyntösi, niin "
-#~ "se muuttuu ostotilaukseksi."

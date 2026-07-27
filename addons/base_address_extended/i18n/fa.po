@@ -43,8 +43,8 @@ msgid ""
 "Check this box to ensure every address created in that country has a 'City' "
 "chosen in the list of the country's cities."
 msgstr ""
-"کادر را علامت بزنید تا اطمینان حاصل کنید که هر آدرسی که در آن کشور ایجاد می‌شود"
-"، دارای یک 'شهر' انتخاب‌شده در لیست شهرهای آن کشور است."
+"کادر را علامت بزنید تا اطمینان حاصل کنید که هر آدرسی که در آن کشور ایجاد "
+"می‌شود، دارای یک 'شهر' انتخاب‌شده در لیست شهرهای آن کشور است."
 
 #. module: base_address_extended
 #: model:ir.actions.act_window,name:base_address_extended.action_res_city_tree

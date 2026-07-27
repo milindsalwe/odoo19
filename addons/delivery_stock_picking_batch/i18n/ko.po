@@ -27,8 +27,8 @@ msgid ""
 "weight if the transfer is added to it.\n"
 "Leave this value as '0' if no weight limit."
 msgstr ""
-"이송 건으로 이 무게가 초과되는 경우에는 자동으로 일괄 작업에 이송 작업이 "
-"추가되지 않습니다.\n"
+"이송 건으로 이 무게가 초과되는 경우에는 자동으로 일괄 작업에 이송 작업이 추가"
+"되지 않습니다.\n"
 "중량 제한이 없는 경우에는 이 값을 '0'으로 둡니다."
 
 #. module: delivery_stock_picking_batch

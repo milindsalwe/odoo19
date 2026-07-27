@@ -111,6 +111,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple purchase "
 "lines."
 msgstr "複数の購買明細にあるプロダクトの数量を変更することはできません。"
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "バリアントを作成しないプロダクト属性値"

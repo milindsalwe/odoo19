@@ -482,6 +482,3 @@ msgid ""
 msgstr ""
 "El pago ha sido abonado. En el resumen verá el cargo como identificador del "
 "extracto."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Desconecta tu cuenta de Mercado Pago"

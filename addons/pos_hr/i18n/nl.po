@@ -417,6 +417,3 @@ msgid ""
 msgstr ""
 "Je kunt geen werknemer verwijderen die gebruikt wordt in een actieve "
 "kassasessie, sluit de sessie(s) eerst af: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Gesloten register"

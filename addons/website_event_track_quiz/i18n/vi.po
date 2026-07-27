@@ -189,7 +189,8 @@ msgstr "Tại đây, bạn có thể rà soát toàn bộ quiz đã liên kết 
 #: model_terms:ir.actions.act_window,help:website_event_track_quiz.event_quiz_action
 msgid ""
 "From here you will be able to overview all quizzes you have linked to Tracks."
-msgstr "Tại đây, bạn có thể xem tổng quát tất cả quiz đã liên kết với Nội dung."
+msgstr ""
+"Tại đây, bạn có thể xem tổng quát tất cả quiz đã liên kết với Nội dung."
 
 #. module: website_event_track_quiz
 #: model_terms:ir.ui.view,arch_db:website_event_track_quiz.event_track_view_form

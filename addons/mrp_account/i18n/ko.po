@@ -606,15 +606,3 @@ msgstr "작업장의 생산성 기록"
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr "[WC] %s"
-
-#~ msgid "Acme Corp."
-#~ msgstr "Acme Corp."
-
-#~ msgid "Laptop"
-#~ msgstr "노트북"
-
-#~ msgid "REF123"
-#~ msgstr "REF123"
-
-#~ msgid "Units"
-#~ msgstr "단위"

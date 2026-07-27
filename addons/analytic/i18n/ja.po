@@ -54,11 +54,11 @@ msgstr "<span class=\"o_stat_text\">粗利益</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
-"'プロジェクト'計画は存在する必要があり、そのIDはシステム変数におい"
-"て`analytic.project_plan` として設定される必要があります。"
+"'プロジェクト'計画は存在する必要があり、そのIDはシステム変数において"
+"`analytic.project_plan` として設定される必要があります。"
 
 #. module: analytic
 #. odoo-javascript
@@ -583,8 +583,8 @@ msgid ""
 "                your margins easily."
 msgstr ""
 "Odooでは、販売オーダ、プロジェクトは分析勘定を使用します。\n"
-"                費用と収益を追跡して、簡単にマージンを分析することができます"
-"。"
+"                費用と収益を追跡して、簡単にマージンを分析することができま"
+"す。"
 
 #. module: analytic
 #: model:account.analytic.plan,name:analytic.analytic_plan_internal
@@ -895,8 +895,8 @@ msgid ""
 "will automatically take this as an analytic account)"
 msgstr ""
 "分析分配の対象となるパートナーを選択します（例：新規顧客請求書や販売オーダを"
-"作成する際に、このパートナーを選択すると、自動的に分析勘定として扱われます）"
-"。"
+"作成する際に、このパートナーを選択すると、自動的に分析勘定として扱われま"
+"す）。"
 
 #. module: analytic
 #: model:ir.model.fields,field_description:analytic.field_account_analytic_distribution_model__sequence
@@ -973,7 +973,8 @@ msgstr "全員に表示"
 msgid ""
 "Whoa there! Making this change would wipe out your current data. Let's avoid "
 "that, shall we?"
-msgstr "この処理を続行すると、現在のデータがすべて削除されます。よろしいですか？"
+msgstr ""
+"この処理を続行すると、現在のデータがすべて削除されます。よろしいですか？"
 
 #. module: analytic
 #. odoo-python

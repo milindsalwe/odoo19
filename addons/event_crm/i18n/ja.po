@@ -260,8 +260,8 @@ msgid ""
 "Filter the attendees to include those of this specific event. If not set, no "
 "event restriction will be applied."
 msgstr ""
-"出席者をこの特定のイベントの出席者に絞り込みます。設定されていない場合、"
-"イベントの制限は適用されません。"
+"出席者をこの特定のイベントの出席者に絞り込みます。設定されていない場合、イベ"
+"ントの制限は適用されません。"
 
 #. module: event_crm
 #: model_terms:ir.ui.view,arch_db:event_crm.event_lead_rule_view_form

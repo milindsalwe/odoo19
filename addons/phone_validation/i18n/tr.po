@@ -118,7 +118,8 @@ msgstr "Karalisteye alınan telefon sabit telefondur"
 #. module: phone_validation
 #: model_terms:ir.actions.act_window,help:phone_validation.phone_blacklist_action
 msgid "Blacklisted phone numbers won't receive SMS Mailings anymore."
-msgstr "Kara listeye alınan telefon numaraları artık SMS Postalarını almayacak."
+msgstr ""
+"Kara listeye alınan telefon numaraları artık SMS Postalarını almayacak."
 
 #. module: phone_validation
 #. odoo-python

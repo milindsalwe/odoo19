@@ -224,7 +224,3 @@ msgstr "Veb-ilgak ID si"
 #, fuzzy
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "Veb-ilgak yaratish uchun HTTPS ulanishi bo‘lishi kerak."
-
-#, fuzzy
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "PayPal hisobingizni qanday sozlash mumkin?"

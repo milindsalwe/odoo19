@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:40+0000\n"
+"POT-Creation-Date: 2026-07-26 19:11+0000\n"
 "PO-Revision-Date: 2026-06-20 06:31+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-master/"
@@ -32,7 +32,9 @@ msgstr ""
 
 #. module: stock_picking_batch
 #: model_terms:ir.ui.view,arch_db:stock_picking_batch.stock_picking_batch_card
-msgid "<i class=\"fa fa-calendar text-primary me-2\" title=\"Calendar\"/>"
+msgid ""
+"<i class=\"oi oi-filled text-primary me-2\" data-icon=\"calendar_today\" "
+"title=\"Calendar\"/>"
 msgstr ""
 
 #. module: stock_picking_batch
@@ -491,11 +493,6 @@ msgid "Followers (Partners)"
 msgstr "Người theo dõi (Đối tác)"
 
 #. module: stock_picking_batch
-#: model:ir.model.fields,help:stock_picking_batch.field_stock_picking_batch__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font biểu tượng, ví dụ: fa-tasks"
-
-#. module: stock_picking_batch
 #: model_terms:ir.ui.view,arch_db:stock_picking_batch.stock_picking_batch_filter
 msgid "Future Activities"
 msgstr "Hoạt động trong tương lai"
@@ -661,6 +658,11 @@ msgstr "Số LOT"
 #: model_terms:ir.ui.view,arch_db:stock_picking_batch.view_move_line_tree
 msgid "Lot/Serial Number"
 msgstr "Số lô/sê-ri"
+
+#. module: stock_picking_batch
+#: model:ir.model.fields,help:stock_picking_batch.field_stock_picking_batch__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: stock_picking_batch
 #: model:ir.model.fields,field_description:stock_picking_batch.field_stock_picking_type__batch_max_lines
@@ -1117,8 +1119,8 @@ msgid ""
 "\n"
 "Incompatibilities: %(incompatible_transfers)s"
 msgstr ""
-"Không thể thêm các lệnh chuyển hàng sau vào lệnh chuyển hàng theo lô %"
-"(batch)s. Vui lòng kiểm tra trạng thái và loại hoạt động của chúng.\n"
+"Không thể thêm các lệnh chuyển hàng sau vào lệnh chuyển hàng theo lô "
+"%(batch)s. Vui lòng kiểm tra trạng thái và loại hoạt động của chúng.\n"
 "\n"
 "Lệnh chuyển hàng không tương thích: %(incompatible_transfers)s"
 
@@ -1337,22 +1339,3 @@ msgstr "shipping_volume"
 #: model:ir.model.fields,field_description:stock_picking_batch.field_stock_picking_batch__estimated_shipping_weight
 msgid "shipping_weight"
 msgstr "shipping_weight"
-
-#~ msgid "Choose Labels Layout"
-#~ msgstr "Chọn bố cục nhãn"
-
-#, fuzzy
-#~ msgid "Operation Category"
-#~ msgstr "Danh mục hoạt động"
-
-#~ msgid "Check Availability"
-#~ msgstr "Kiểm tra tình trạng còn hàng"
-
-#~ msgid "Show Check Availability"
-#~ msgstr "Hiển thị kiểm tra tình trạng còn hàng"
-
-#~ msgid "Website Messages"
-#~ msgstr "Thông báo trên trang web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Lịch sử trao đổi qua trang web"

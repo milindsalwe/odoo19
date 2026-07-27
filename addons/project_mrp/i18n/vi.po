@@ -85,15 +85,3 @@ msgstr "Điều chuyển tồn kho"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Quy tắc tồn kho"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Danh mục vật tư cho phép bạn xác định danh sách các nguyên liệu thô cần "
-#~ "thiết để sản xuất một thành phẩm; thông qua lệnh sản xuất hoặc gói sản "
-#~ "phẩm."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Không tìm thấy danh mục vật tư nào. Hãy tạo mới."

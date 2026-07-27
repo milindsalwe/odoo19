@@ -61,11 +61,11 @@ msgstr "Создайте новую инициативу (/ название и�
 #. odoo-python
 #: code:addons/crm_livechat/models/discuss_channel.py:0
 msgid ""
-"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead title%"
-"(i_end)s%(pre_end)s"
+"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead "
+"title%(i_end)s%(pre_end)s"
 msgstr ""
-"Создать новый лид: %(pre_start)s%(lead_command)s %(i_start)s заголовок лида%"
-"(i_end)s%(pre_end)s"
+"Создать новый лид: %(pre_start)s%(lead_command)s %(i_start)s заголовок "
+"лида%(i_end)s%(pre_end)s"
 
 #. module: crm_livechat
 #: model:ir.model,website_form_label:crm_livechat.model_crm_lead

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-19 03:54+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Russian <https://translate.odoo.com/projects/odoo-master/"
@@ -1241,8 +1241,8 @@ msgstr ""
 #, fuzzy
 msgid "An unexpected error occurred. Submit a support ticket at odoo.com/help."
 msgstr ""
-"Произошла непредвиденная ошибка. Отправьте заявку в службу поддержки на "
-"odoo.com/help."
+"Произошла непредвиденная ошибка. Отправьте заявку в службу поддержки на odoo."
+"com/help."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -6097,22 +6097,23 @@ msgstr "Недопустимая формула нижней точки пере
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"Недопустимое количество аргументов для функции %(functionName)s. Ожидалось %"
-"(maxArgPossible)s максимум, но вместо этого было получено %(nbrArgSupplied)s."
+"Недопустимое количество аргументов для функции %(functionName)s. Ожидалось "
+"%(maxArgPossible)s максимум, но вместо этого было получено "
+"%(nbrArgSupplied)s."
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"Недопустимое количество аргументов для функции %(functionName)s. Ожидалось %"
-"(minArgRequired)s минимум, но вместо этого было получено %(nbrArgSupplied)s."
+"Недопустимое количество аргументов для функции %(functionName)s. Ожидалось "
+"%(minArgRequired)s минимум, но вместо этого было получено %(nbrArgSupplied)s."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -6120,8 +6121,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
 "Недопустимое количество аргументов для функции %(functionName)s. "
 "Повторяющиеся аргументы должны передаваться группами по %(nbrArgRepeating)s, "
@@ -8716,6 +8717,12 @@ msgstr "Возвращает текущее значение фильтра эл
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "Return unique columns"
@@ -10653,8 +10660,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "Формат результата с учетом регистра, заключенный в кавычки. Примеры: «0,00» "
 "– округление до 2 знаков после запятой, «чч:мм:сс» – часы:минуты:секунды."
@@ -11438,8 +11445,8 @@ msgstr "Первое значение."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 "Значение first_period (%(first)s) должно быть меньше или равно значению "
 "last_period (%(last)s)."
@@ -11857,11 +11864,11 @@ msgstr "Матрица не является инвертируемой."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
-"Дата погашения (%(maturity)s) должна быть строго больше даты расчета (%"
-"(settlement)s)."
+"Дата погашения (%(maturity)s) должна быть строго больше даты расчета "
+"(%(settlement)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12651,8 +12658,8 @@ msgstr ""
 #, fuzzy
 msgid "The period (%(period)s) must be less than or equal life (%(life)s)."
 msgstr ""
-"Период (%(period)s) должен быть меньше или равен сроку эксплуатации (%"
-"(life)s)."
+"Период (%(period)s) должен быть меньше или равен сроку эксплуатации "
+"(%(life)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12795,8 +12802,8 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
 "Значение purchase_date (%(purchaseDate)s) должно предшествовать значению "
 "first_period_end (%(firstPeriodEnd)s)."
@@ -13396,8 +13403,8 @@ msgid ""
 "The settlement date (%(settlement)s) must be greater or equal to the issue "
 "date (%(issue)s)."
 msgstr ""
-"Дата расчета (%(settlement)s) должна быть больше или равна дате выпуска (%"
-"(issue)s)."
+"Дата расчета (%(settlement)s) должна быть больше или равна дате выпуска "
+"(%(issue)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13407,8 +13414,8 @@ msgid ""
 "The settlement date (%(settlement)s) must be strictly greater than the issue "
 "date (%(issue)s)."
 msgstr ""
-"Дата расчета (%(settlement)s) должна быть строго больше даты выпуска (%"
-"(issue)s)."
+"Дата расчета (%(settlement)s) должна быть строго больше даты выпуска "
+"(%(issue)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13510,8 +13517,8 @@ msgstr "Дата начала_даты (%s) должна быть положит
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 "Значение start_period (%(start)s) должно быть меньше или равно значению "
 "end_period (%(end)s)."
@@ -15814,8 +15821,8 @@ msgstr "Номер недели в году."
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 #, fuzzy
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
 "Значение недели должно быть строкой в формате %(example)s, но вместо этого "
 "получено %(received_value)s."
@@ -16705,33 +16712,3 @@ msgstr "завтра"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "вчера"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s совпадений в листе «%(sheetName)s»"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s совпадений в диапазоне %(range)s листа «%(sheetName)s»"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s совпадений во всех листах"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "Изменить цвет"
-
-#~ msgid "Filters"
-#~ msgstr "Фильтры"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "Первый день месяца, предшествующего дате."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "Последний день месяца, следующий за датой."
-
-#~ msgid "Show Filters"
-#~ msgstr "Показать фильтры"

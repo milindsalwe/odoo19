@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-21 19:00+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.odoo.com/projects/odoo-master/"
@@ -31,8 +31,8 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 
@@ -1063,11 +1063,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr ""
@@ -1601,6 +1596,11 @@ msgstr "Nghỉ kết hôn"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3577,68 +3577,3 @@ msgstr ""
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "YSO"
-#~ msgstr "YSO"
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Chi trả ngày nghỉ chưa dùng"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "Nghỉ phép có lương khác"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Làm thêm: Ngày lễ"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "Làm thêm: Thông thường"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Làm thêm: Thứ 7 & Ngày lễ"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Làm thêm: Chủ nhật & Ngày lễ"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Ngày nghỉ phép còn dư khi nghỉ việc"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Nghỉ ngắn hạn (sinh con)"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "Giờ làm lương nhân đôi"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Giờ làm thêm được tính bổ sung"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Giờ làm thông thường được tính bổ sung"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Thất nghiệp ngắn hạn (Nghỉ ngắn)"
-
-#~ msgid "VY1"
-#~ msgstr "VY1"
-
-#~ msgid "VY2"
-#~ msgstr "VY2"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the first year following the vacation year"
-#~ msgstr ""
-#~ "Kỳ nghỉ mà người lao động không thể sử dụng do một số đợt tạm dừng và "
-#~ "được hưởng trong năm đầu tiên sau năm nghỉ phép."
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the second year following the vacation year"
-#~ msgstr ""
-#~ "Kỳ nghỉ mà người lao động không thể sử dụng do một số đợt tạm dừng và "
-#~ "được hưởng trong năm thứ hai tiếp theo sau năm nghỉ phép."
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Loại công"
-
-#~ msgid "Configuration"
-#~ msgstr "Cấu hình"

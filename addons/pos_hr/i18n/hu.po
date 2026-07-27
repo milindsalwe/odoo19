@@ -408,6 +408,3 @@ msgid ""
 "You cannot delete an employee that may be used in an active PoS session, "
 "close the session(s) first: \n"
 msgstr ""
-
-#~ msgid "Closed Register"
-#~ msgstr "Lezárt kassza"

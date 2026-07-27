@@ -94,14 +94,16 @@ msgstr "従業員"
 msgid ""
 "Explored wood types, properties, and selection criteria for various "
 "woodworking applications."
-msgstr "さまざまな木工用途に適した木材の種類・特性・選定基準について学びました。"
+msgstr ""
+"さまざまな木工用途に適した木材の種類・特性・選定基準について学びました。"
 
 #. module: hr_skills_slides
 #: model_terms:hr.resume.line,description:hr_skills_slides.employee_vad_resume_line
 msgid ""
 "Gained essential knowledge in tree maintenance, health assessment, and "
 "pruning techniques."
-msgstr "樹木の管理、健康診断、および剪定技術に関する基本的な知識を習得しました。"
+msgstr ""
+"樹木の管理、健康診断、および剪定技術に関する基本的な知識を習得しました。"
 
 #. module: hr_skills_slides
 #: model:ir.model.fields,field_description:hr_skills_slides.field_hr_employee__has_subscribed_courses

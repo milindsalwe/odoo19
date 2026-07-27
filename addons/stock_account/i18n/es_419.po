@@ -33,8 +33,8 @@ msgstr " [Contabilizado en %s]"
 #: code:addons/stock_account/models/stock_lot.py:0
 msgid "%(lot)s price update from %(old_price)s to %(new_price)s by %(user)s"
 msgstr ""
-"Actualización del precio de %(lot)s de %(old_price)s a %(new_price)s por %"
-"(user)s"
+"Actualización del precio de %(lot)s de %(old_price)s a %(new_price)s por "
+"%(user)s"
 
 #. module: stock_account
 #. odoo-python
@@ -1246,14 +1246,3 @@ msgstr "stock_move_id"
 #: model_terms:ir.ui.view,arch_db:stock_account.stock_account_report_invoice_document
 msgid "units"
 msgstr "unidades"
-
-#~ msgid ""
-#~ "Value of the product (automatically computed in AVCO).\n"
-#~ "        Used to value the product when the purchase cost is not known "
-#~ "(e.g. inventory adjustment).\n"
-#~ "        Used to compute margins on sale orders."
-#~ msgstr ""
-#~ "El valor del producto (calculado de forma automática con AVCO).\n"
-#~ "        Se utiliza para valorar el producto cuando se desconoce el costo "
-#~ "de compra (por ejemplo, en un ajuste de inventario).\n"
-#~ "        Se utiliza para calcular los márgenes de las órdenes de venta."

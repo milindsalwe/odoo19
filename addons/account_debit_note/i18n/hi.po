@@ -310,9 +310,3 @@ msgid ""
 msgstr ""
 "आप उस इनवॉइस के लिए नया डेबिट नोट नहीं बना सकते जिसके लिए पहले से एक डेबिट नोट बन "
 "चुका है,"
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "%s से डेबिट नोट बनाया गया"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

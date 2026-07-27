@@ -60,9 +60,9 @@ msgid ""
 "Each time you sell this product through a SO, a RfQ is automatically created "
 "to buy the product. Tip: don't forget to set a vendor on the product."
 msgstr ""
-"チェックを入れると、このプロダクトを販売オーダで販売するたびに、その"
-"プロダクトを購入するための見積依頼が自動的に作成されます。ヒント：プロダクト"
-"に仕入先を設定することを忘れないでください。"
+"チェックを入れると、このプロダクトを販売オーダで販売するたびに、そのプロダク"
+"トを購入するための見積依頼が自動的に作成されます。ヒント：プロダクトに仕入先"
+"を設定することを忘れないでください。"
 
 #. module: sale_purchase
 #: model_terms:ir.ui.view,arch_db:sale_purchase.exception_sale_on_purchase_cancellation

@@ -199,8 +199,8 @@ msgstr ""
 msgid ""
 "Terminal %(terminal)s is already used on payment method %(payment_method)s."
 msgstr ""
-"جهاز الدفع بالبطاقة %(terminal)s مستخدم بالفعل في طريقة دفع %(payment_method)"
-"s."
+"جهاز الدفع بالبطاقة %(terminal)s مستخدم بالفعل في طريقة دفع "
+"%(payment_method)s."
 
 #. module: pos_adyen
 #: model:ir.model.fields,help:pos_adyen.field_pos_payment_method__adyen_merchant_account
@@ -225,5 +225,5 @@ msgstr ""
 #: model:ir.model.fields,help:pos_adyen.field_pos_payment_method__adyen_terminal_identifier
 msgid "[Terminal model]-[Serial number], for example: P400Plus-123456789"
 msgstr ""
-"[نموذج جهاز الدفع بالبطاقة]-[الرقم التسلسلي]، على سبيل المثال: P400Plus-"
-"123456789"
+"[نموذج جهاز الدفع بالبطاقة]-[الرقم التسلسلي]، على سبيل المثال: "
+"P400Plus-123456789"

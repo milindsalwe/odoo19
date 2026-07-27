@@ -51,7 +51,8 @@ msgstr "クラウドストレージが有効化されていません"
 #. odoo-python
 #: code:addons/cloud_storage/controllers/attachment.py:0
 msgid "Cloud storage configuration has been changed. Please refresh the page."
-msgstr "クラウドストレージの設定が変更されました。ページをリフレッシュして下さい。"
+msgstr ""
+"クラウドストレージの設定が変更されました。ページをリフレッシュして下さい。"
 
 #. module: cloud_storage
 #. odoo-javascript
@@ -77,8 +78,8 @@ msgstr "表示名"
 msgid ""
 "Failed to download attachment (%(id)s) from cloud: %(code)s - %(reason)s"
 msgstr ""
-"クラウドからの添付ファイル (%(id)s) のダウンロードに失敗しました:%(code)s -%"
-"(reason)s"
+"クラウドからの添付ファイル (%(id)s) のダウンロードに失敗しました:%(code)s -"
+"%(reason)s"
 
 #. module: cloud_storage
 #: model:ir.model,name:cloud_storage.model_ir_http

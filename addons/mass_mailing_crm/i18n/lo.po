@@ -22,7 +22,8 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:mass_mailing_crm.mailing_mailing_view_form
 msgid ""
 "<span class=\"o_stat_text\" invisible=\"not use_leads\">Leads</span>\n"
-"                        <span class=\"o_stat_text\" invisible=\"use_leads\">Opportunities</span>"
+"                        <span class=\"o_stat_text\" "
+"invisible=\"use_leads\">Opportunities</span>"
 msgstr ""
 
 #. module: mass_mailing_crm
@@ -89,8 +90,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mass_mailing_crm/models/mailing_mailing.py:0
 msgid ""
-"Looking to turn your mailings into leads? Use your sales team's email as the"
-" reply-to address."
+"Looking to turn your mailings into leads? Use your sales team's email as the "
+"reply-to address."
 msgstr ""
 
 #. module: mass_mailing_crm
@@ -108,8 +109,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mass_mailing_crm/models/mailing_mailing.py:0
 msgid ""
-"Note that Odoo cannot track replies if they are sent towards email addresses"
-" to this database."
+"Note that Odoo cannot track replies if they are sent towards email addresses "
+"to this database."
 msgstr ""
 
 #. module: mass_mailing_crm

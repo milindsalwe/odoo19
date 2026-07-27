@@ -260,7 +260,8 @@ msgstr "Стандарт өртөг"
 #. module: product_margin
 #: model:ir.model.fields,help:product_margin.field_product_product__normal_cost
 msgid "Sum of Multiplication of Cost price and quantity of Vendor Bills"
-msgstr "Өртөг үнэ ба нийлүүлэгчийн тооцоон дахь тоо хэмжээний үржвэрийн нийлбэр"
+msgstr ""
+"Өртөг үнэ ба нийлүүлэгчийн тооцоон дахь тоо хэмжээний үржвэрийн нийлбэр"
 
 #. module: product_margin
 #: model:ir.model.fields,help:product_margin.field_product_product__turnover

@@ -65,11 +65,11 @@ msgstr "<span class=\"o_stat_text\">Brüt Marjı</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
-"Bir ‘Proje’ planı mevcut olmalı ve sistem değişkenlerinde kimliği "
-"`analytic.project_plan` olarak ayarlanmalıdır"
+"Bir ‘Proje’ planı mevcut olmalı ve sistem değişkenlerinde kimliği `analytic."
+"project_plan` olarak ayarlanmalıdır"
 
 #. module: analytic
 #. odoo-javascript
@@ -844,8 +844,8 @@ msgstr ""
 "Gelirler müşteri faturalarından otomatik olarak oluşur.\n"
 "                Müşteri faturaları satış siparişlerinden, çalışma "
 "çizelgelerinden \n"
-"                veya gider yansıtmalardan (Örn. Konaklama gideri yansıtması)"
-"\n"
+"                veya gider yansıtmalardan (Örn. Konaklama gideri "
+"yansıtması)\n"
 "                oluşur."
 
 #. module: analytic

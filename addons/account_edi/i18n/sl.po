@@ -472,8 +472,8 @@ msgid ""
 "instead."
 msgstr ""
 "Naslednjega vnosa v dnevnik ne morete urejati\n"
-"%s ker je bil elektronski dokument že poslan. Namesto tega uporabite gumb »"
-"Zahtevaj preklic EDI«."
+"%s ker je bil elektronski dokument že poslan. Namesto tega uporabite gumb "
+"»Zahtevaj preklic EDI«."
 
 #. module: account_edi
 #. odoo-python

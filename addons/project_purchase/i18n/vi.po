@@ -71,13 +71,3 @@ msgstr "Đơn mua hàng"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Cát"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Không tìm thấy đơn mua hàng nào. Hãy tạo mới."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Sau khi bạn đặt sản phẩm từ nhà cung cấp, hãy xác nhận yêu cầu báo giá và "
-#~ "nó sẽ chuyển thành đơn đặt hàng."

@@ -600,6 +600,3 @@ msgstr "npr. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "država"
-
-#~ msgid "Check Availability"
-#~ msgstr "Preveri razpoložljivost"

@@ -115,24 +115,3 @@ msgid ""
 msgstr ""
 "Anda tidak dapat mengganti kuantitas produk yang berada di lebih dari satu "
 "baris sales."
-
-#~ msgid "Add product mode"
-#~ msgstr "Tambahkan ke mode produk"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Konfigurator: pilih value atribut untuk ditambahkan ke varian produk yang "
-#~ "cocok ke order.\n"
-#~ "Grid: tambahkan beberapa varian sekaligus dari grid value atribut"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Entri Order Grid"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Konfigurator Produk"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Pemilihan Varian Sales"

@@ -116,15 +116,3 @@ msgid ""
 msgstr ""
 "Ви не можете змінити кількість товару, присутнього в декількох рядках "
 "продажу."
-
-#~ msgid "Add product mode"
-#~ msgstr "Додати режим товару"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Запис сітки замовлення"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Конфігуратор товару"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Вибір варіанта продажів"

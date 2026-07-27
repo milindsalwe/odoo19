@@ -318,6 +318,3 @@ msgstr "işaretlenirse yetenek türü bir sertifika türü haline gelir"
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "Belirsiz"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr "Bu puan becerileri ve derece eşleşmesini yansıtır"

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 00:16+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Korean <https://translate.odoo.com/projects/odoo-master/mrp/"
@@ -54,8 +54,9 @@ msgstr " <br/><br/>부품을 <b>%s</b>에서 가져옵니다."
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 " <br/><br/> 제조된 제품은 <b>%(destination)s</b>까지 <br/><b>%(operation)s</"
 "b> 에서 지정된 대로 이동합니다."
@@ -275,38 +276,45 @@ msgid ":  hours"
 msgstr ":  시간"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2585,14 +2593,6 @@ msgid "Followers (Partners)"
 msgstr "팔로워 (협력사)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "멋진 아이콘 폰트 예: fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3646,6 +3646,14 @@ msgstr "주 생산 계획"
 #: model_terms:ir.ui.view,arch_db:mrp.view_mrp_production_filter
 msgid "Material Availability"
 msgstr "자재 가용성"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -7131,8 +7139,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
 "제품에 대한 로트/일련 번호를 제공하고 '소비'해야 합니다: %(missing_products)s"
 
@@ -7263,159 +7271,3 @@ msgstr "실제 소요 시간"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "분할"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "제조 주문에 대한 할당 보고서"
-
-#~ msgid "Create backorder"
-#~ msgstr "잔여주문 생성"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "MRP 수취 보고서"
-
-#~ msgid "No Backorder"
-#~ msgstr "잔여주문 없음"
-
-#~ msgid "Operation Category"
-#~ msgstr "작업 카테고리"
-
-#~ msgid "Produce All"
-#~ msgstr "전체 생산"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "수량 설정 & 승인"
-
-#~ msgid "Show Produce"
-#~ msgstr "생산 보기"
-
-#~ msgid "Show Produce All"
-#~ msgstr "전체 생산 보기"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "재고 입고 보고서"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "전체 생산 버튼 표시 가능 여부를 확인하는 데 사용되는 기술 필드입니다."
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr "생산 버튼 표시 가능 여부를 확인하는 데 사용되는 기술 필드입니다."
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "제조 주문과 관련된 수취 보고서 사용"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr "고객 주문 또는 기타 제조 주문에 대한 생산 수량 확인 및 할당"
-
-#~ msgid "Check availability"
-#~ msgstr "적용 여부 확인"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "제조 주문 확인 시 계획 및 작업 지시 상황에 영향을 미치는 작업 수준 종속성"
-#~ "을 생성합니다. 해당 기능을 설정하고 아무런 추가 사항을 지정하지 않은 경우 "
-#~ "Odoo는 모든 작업을 동시에 시작할 수 있다고 가정합니다."
-
-#~ msgid "MO Cancelled"
-#~ msgstr "MO 취소됨"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "MO 확인됨"
-
-#~ msgid "MO Done"
-#~ msgstr "MO 완료"
-
-#~ msgid "MO Planned"
-#~ msgstr "MO 계획"
-
-#~ msgid "MO Progress"
-#~ msgstr "MO 진행"
-
-#~ msgid "MO To Close"
-#~ msgstr "MO 닫기"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "작업 종속성"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "작업지시서를 처리할 순서를 설정합니다. 각 자재명세서의 기타 탭에서 해당 기"
-#~ "능을 활성화할 수 있습니다."
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "해당 작업 지시에 의해 이미 처리된 품목 수"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "남은 시간"
-
-#~ msgid "Total To Consume"
-#~ msgstr "총 소요량"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "해체: %s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "작업 종속성 사용"
-
-#~ msgid "Website Messages"
-#~ msgstr "웹사이트 메시지"
-
-#~ msgid "Website communication history"
-#~ msgstr "웹사이트 대화 이력"
-
-#~ msgid "days"
-#~ msgstr "일"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "최종 조달 위치"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        제품 파일을 업로드합니다\n"
-#~ "                    </p><p>\n"
-#~ "                        이 기능을 사용하면 도면이나 제품 사양과 같은 파일"
-#~ "을 저장할 수 있습니다.\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "첨부 파일 수"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "품목에 첨부된 파일."
-
-#~ msgid "Hidden"
-#~ msgstr "숨김"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "문서가 제품 양식에서만 액세스할 수 있는 경우에는 숨긴 상태로 유지합니다.\n"
-#~ "제품이 자재명세서에 포함된 경우 이 문서를 제품 첨부 파일로 표시하려면 자재"
-#~ "명세서를 선택합니다."
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP : 다음에서 표시"
-
-#~ msgid "Product Attachments"
-#~ msgstr "품목 첨부파일"
-
-#~ msgid "Product Document"
-#~ msgstr "제품 관련 문서"

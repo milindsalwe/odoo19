@@ -21,10 +21,10 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 "
-"? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > "
-"14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % "
-"100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != "
+"11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % "
+"100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
+"(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
 #. module: base
@@ -481,12 +481,12 @@ msgid ""
 "\n"
 "* Digital VAT Book - record design https://www.afip.gob.ar/libro-iva-digital/"
 "documentos/libro-iva-digital-diseno-registros.pdf\n"
-"* CITI - record design (same as the Digital VAT Book): https://"
-"www.afip.gob.ar/comprasyventas/documentos/"
+"* CITI - record design (same as the Digital VAT Book): https://www.afip.gob."
+"ar/comprasyventas/documentos/"
 "RegimendeInformaciondeComprasyVentasDisenosdeRegistros1.xls\n"
 "* CITI - specification (provides more information on how to format the "
-"numbers and the fillings of the numeric / alphanumeric fields): https://"
-"www.afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
+"numbers and the fillings of the numeric / alphanumeric fields): https://www."
+"afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
 "Especificaciones.doc\n"
 "\n"
 msgstr ""
@@ -791,8 +791,8 @@ msgstr ""
 "\n"
 "    Рахунок відобразиться у списку як номер рахунку.\n"
 "\n"
-"    **Платежі ABA** - Встановіть на *“Рахунок для здійснення платежів ABA"
-"”*.\n"
+"    **Платежі ABA** - Встановіть на *“Рахунок для здійснення платежів "
+"ABA”*.\n"
 "\n"
 "    **BSB** - Обов'язковий, 6 цифр і буде автоматично відформатовано.\n"
 "\n"
@@ -834,8 +834,8 @@ msgstr ""
 "\n"
 "    **Номер рахунку** - Обов'язковий.\n"
 "\n"
-"    **Платежі ABA** - Встановіть на *“Дозволити платежі ABA цьому рахунку"
-"”*.\n"
+"    **Платежі ABA** - Встановіть на *“Дозволити платежі ABA цьому "
+"рахунку”*.\n"
 "\n"
 "    **BSB** - Обов'язково, 6 цифр, і буде автоматично відформатовано.\n"
 "\n"
@@ -868,8 +868,8 @@ msgstr ""
 "\n"
 "    За допомогою фільтрів або сортування виберіть платежі, які потрібно "
 "включити. ПІд\n"
-"    *Діями* виберіть *Завантажити платіж ABA*.  З'являється спливаюче вікно "
-"\n"
+"    *Діями* виберіть *Завантажити платіж ABA*.  З'являється спливаюче "
+"вікно \n"
 "з файлом ABA, з якого ви можете натиснути на файл для \n"
 "локального завантаження. Цей файл може бути завантажений до банку.\n"
 
@@ -1412,8 +1412,8 @@ msgid ""
 "=====================================\n"
 "This module includes accounting reports for Czech Republic, including:\n"
 "- VAT Control Statement (creation and XML export). For more information, see "
-"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
-"popis_struktury_detail.faces?zkratka=DPHKH1\n"
+"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/popis_struktury_detail."
+"faces?zkratka=DPHKH1\n"
 "- Souhrnné hlášení VIES Report (creation and XML export). For more "
 "information, see https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
 "popis_struktury_detail.faces?zkratka=DPHSHV\n"
@@ -1898,8 +1898,8 @@ msgid ""
 "=====================================\n"
 "This module includes accounting reports for Slovakia, including:\n"
 "-Balance Sheet + Profit and Loss (XML export)\n"
-"-Tax report (XML export). For more information, see https://"
-"www.financnasprava.sk/sk/podnikatelia/dane/dan-z-pridanej-hodnoty/danove-"
+"-Tax report (XML export). For more information, see https://www."
+"financnasprava.sk/sk/podnikatelia/dane/dan-z-pridanej-hodnoty/danove-"
 "priznanie\n"
 msgstr ""
 
@@ -2294,8 +2294,8 @@ msgid ""
 msgstr ""
 "\n"
 "Додайте інформацію про зв’язок між замовленнями на продаж і замовленнями на "
-"покупку, якщо для одного проданого товару активовано «Зробити на замовлення» "
-"(MTO).\n"
+"покупку, якщо для одного проданого товару активовано «Зробити на "
+"замовлення» (MTO).\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_it_edi_doi
@@ -2938,8 +2938,8 @@ msgstr ""
 "* Показати вкладення у верхній частині форм\n"
 "* Індексація документів: odt, pdf, xlsx, docx\n"
 "\n"
-"Для індексування PDF-файлів необхідно встановити бібліотеку Python "
-"`pdfminer.six`\n"
+"Для індексування PDF-файлів необхідно встановити бібліотеку Python `pdfminer."
+"six`\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_au
@@ -3320,12 +3320,12 @@ msgid ""
 "\n"
 "- Generate certificate files from your SSL certificate (.pfx file) that are "
 "needed to create\n"
-"  a technical user (.cer file) and to authenticate remotely to the ONSS "
-"(.pem) file. On a UNIX\n"
+"  a technical user (.cer file) and to authenticate remotely to the ONSS (."
+"pem) file. On a UNIX\n"
 "  system, you may use the following commands:\n"
 "\n"
-"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys "
-"-clcerts\n"
+"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys -"
+"clcerts\n"
 "\n"
 "  - CRT -> CER: openssl x509 -inform pem -in my_cert.crt -outform der -out "
 "my_cert.cer\n"
@@ -3344,8 +3344,8 @@ msgid ""
 "  - Create a technical user + Activate a SFTP channel: Your client must now "
 "create a technical user in the Access management\n"
 "    online service. The follow this procedure: https://www.socialsecurity.be/"
-"site_fr/general/helpcentre/rest/documents/pdf/"
-"webservices_creer_le_canal_FR.pdf\n"
+"site_fr/general/helpcentre/rest/documents/pdf/webservices_creer_le_canal_FR."
+"pdf\n"
 "\n"
 "  - Configure your SFTP client: https://www.socialsecurity.be/site_fr/"
 "general/helpcentre/batch/document/pdf/step6_sftp_F.pdf\n"
@@ -3387,12 +3387,12 @@ msgid ""
 "\n"
 "- Generate certificate files from your SSL certificate (.pfx file) that are "
 "needed to create\n"
-"  a technical user (.cer file) and to authenticate remotely to the ONSS "
-"(.pem) file. On a UNIX\n"
+"  a technical user (.cer file) and to authenticate remotely to the ONSS (."
+"pem) file. On a UNIX\n"
 "  system, you may use the following commands:\n"
 "\n"
-"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys "
-"-clcerts\n"
+"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys -"
+"clcerts\n"
 "\n"
 "  - CRT -> CER: openssl x509 -inform pem -in my_cert.crt -outform der -out "
 "my_cert.cer\n"
@@ -3406,15 +3406,15 @@ msgid ""
 "  available at https://www.socialsecurity.be/site_fr/employer/applics/dimona/"
 "introduction/webservice.htm)\n"
 "\n"
-"  - User account management: Follow the Procedure https://"
-"www.socialsecurity.be/site_fr/general/helpcentre/rest/documents/pdf/"
+"  - User account management: Follow the Procedure https://www.socialsecurity."
+"be/site_fr/general/helpcentre/rest/documents/pdf/"
 "procedure_pour_gestion_des_acces_UMan_FR.pdf\n"
 "\n"
 "  - Create a technical user: Your client must now create a technical user in "
 "the Access management\n"
 "    online service. The follow this procedure: https://www.socialsecurity.be/"
-"site_fr/general/helpcentre/rest/documents/pdf/"
-"webservices_creer_le_canal_FR.pdf\n"
+"site_fr/general/helpcentre/rest/documents/pdf/webservices_creer_le_canal_FR."
+"pdf\n"
 "\n"
 "  - Activate a web service channel: Once the technical user has been "
 "created, your client must\n"
@@ -3911,8 +3911,8 @@ msgid ""
 "* Latvian bank list.\n"
 "\n"
 "author is Allegro IT (visit for more information https://www.allegro.lv)\n"
-"co-author is Chick.Farm (visit for more information https://"
-"www.myacc.cloud)\n"
+"co-author is Chick.Farm (visit for more information https://www.myacc."
+"cloud)\n"
 msgstr ""
 "\n"
 "Шаблон плану рахунків (COA) для бухгалтерського обліку Латвії.\n"
@@ -3922,8 +3922,8 @@ msgstr ""
 "* Схеми оподаткування,\n"
 "* Список банків Латвії.\n"
 "\n"
-"автор Allegro IT (завітайте для отримання додаткової інформації https://"
-"www.allegro.lv)\n"
+"автор Allegro IT (завітайте для отримання додаткової інформації https://www."
+"allegro.lv)\n"
 "співавтором є Chick.Farm (для отримання додаткової інформації відвідайте "
 "https://www.myacc.cloud)\n"
 
@@ -5837,12 +5837,12 @@ msgid ""
 "lead generation, related revenues (sales orders), recruitment, etc.\n"
 msgstr ""
 "\n"
-"Створюйте короткі посилання за допомогою засобів відстеження аналітики (UTM)"
-", щоб ділитися своїми сторінками через маркетингові кампанії.\n"
+"Створюйте короткі посилання за допомогою засобів відстеження аналітики "
+"(UTM), щоб ділитися своїми сторінками через маркетингові кампанії.\n"
 "Ці трекери можна використовувати в Google Analytics для відстеження кліків і "
 "відвідувачів або у звітах Odoo для аналізу ефективності цих кампаній з точки "
-"зору залучення потенційних клієнтів, пов’язаних доходів (замовлень на продаж)"
-", набору персоналу тощо.\n"
+"зору залучення потенційних клієнтів, пов’язаних доходів (замовлень на "
+"продаж), набору персоналу тощо.\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_website_project
@@ -6356,8 +6356,8 @@ msgid ""
 "Step 1: First you need to create an API username and password in the E-"
 "invoice portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting "
-"-> Configuration -> Settings -> Customer Invoices or find \"E-invoice\" in "
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configuration -> Settings -> Customer Invoices or find \"E-invoice\" in "
 "search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
@@ -6378,8 +6378,8 @@ msgid ""
 "Step 1: First you need to create an API username and password in the E-"
 "waybill portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting "
-"-> Configration -> Settings -> Indian Electronic WayBill or find \"E-"
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configration -> Settings -> Indian Electronic WayBill or find \"E-"
 "waybill\" in search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
@@ -6545,8 +6545,8 @@ msgid ""
 "=======================================\n"
 "This module allows for line-level addresses when getting taxes from avatax.\n"
 "\n"
-"A current limitation is a single order line with more than one stock move "
-"(i.e. 10 units of\n"
+"A current limitation is a single order line with more than one stock move (i."
+"e. 10 units of\n"
 "product A, 2 shipped from warehouse #1 and 8 from warehouse #2). In this "
 "case the sale orders should be\n"
 "split per delivery.\n"
@@ -7713,8 +7713,8 @@ msgid ""
 "Remark on CODA V1 support:\n"
 "~~~~~~~~~~~~~~~~~~~~~~~~~~\n"
 "In some cases a transaction code, transaction category or structured\n"
-"communication code has been given a new or clearer description in CODA "
-"V2.The\n"
+"communication code has been given a new or clearer description in CODA V2."
+"The\n"
 "description provided by the CODA configuration tables is based upon the "
 "CODA\n"
 "V2.2 specifications.\n"
@@ -7983,11 +7983,11 @@ msgstr ""
 "\n"
 "Повторно впровадьте систему імпорту файлів Odoo:\n"
 "\n"
-"* Серверна сторона, попередня система змушує більшу частину логіки клієнту, "
-"\n"
+"* Серверна сторона, попередня система змушує більшу частину логіки "
+"клієнту, \n"
 "що дублює зусилля (між клієнтами), робить \n"
-"систему імпорту набагато важчою для використання без клієнта (прямий RPC або "
-"\n"
+"систему імпорту набагато важчою для використання без клієнта (прямий RPC "
+"або \n"
 "інші форми автоматизації) і дає знання про\n"
 " імпорт/експорт системи набагато важчим, щоб зібрати, оскільки вона "
 "поширюється на\n"
@@ -9115,8 +9115,8 @@ msgid ""
 "Manage user and manager notifications\n"
 msgstr ""
 "\n"
-"Вкажіть оренду товарів (товари, комерційні пропозиції, рахунки-фактури, ...)"
-"\n"
+"Вкажіть оренду товарів (товари, комерційні пропозиції, рахунки-"
+"фактури, ...)\n"
 "Керуйте статусом товарів, оренди, затримок\n"
 "Керуйте сповіщеннями користувачів і менеджерів\n"
 
@@ -9173,8 +9173,8 @@ msgstr ""
 "\n"
 "* створення нового модуля (додавати модуль, пункт меню верхнього рівня та "
 "дія за замовчуванням)\n"
-"* Налаштування існуючого модуля (редагувати меню, дії, перегляди, переклади, "
-"...)\n"
+"* Налаштування існуючого модуля (редагувати меню, дії, перегляди, "
+"переклади, ...)\n"
 "\n"
 "Примітка. Лише адміністратор може робити ці налаштування.\n"
 
@@ -9300,8 +9300,7 @@ msgstr ""
 "\n"
 "Враховуйте графік роботи (лікарняні, неповний робочий день, ...) "
 "співробітників при плануванні зустрічей\n"
-"--------------------------------------------------------------------------------------------------------------"
-"\n"
+"--------------------------------------------------------------------------------------------------------------\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_tz_account
@@ -9667,10 +9666,9 @@ msgstr ""
 "\n"
 "Цей додаток містить технічні вимоги французького регулювання CGI art. 286, "
 "I. 3 ° bis, який передбачає певні критерії щодо незмінності, безпеки, "
-"зберігання та архівування даних, пов'язаних з продажем приватним особам (B2C)"
-".\n"
-"----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
-"\n"
+"зберігання та архівування даних, пов'язаних з продажем приватним особам "
+"(B2C).\n"
+"----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n"
 "\n"
 "Встановіть його, якщо ви використовуєте програму Точка продажу для продажу "
 "фізичним особам.\n"
@@ -9793,8 +9791,8 @@ msgstr ""
 #: model:ir.module.module,description:base.module_website_partner
 msgid ""
 "\n"
-"This is a base module. It holds website-related stuff for Contact model "
-"(res.partner).\n"
+"This is a base module. It holds website-related stuff for Contact model (res."
+"partner).\n"
 msgstr ""
 "\n"
 "Це базовий модуль. Він містить матеріали, пов’язані з веб-сайтом, для моделі "
@@ -10228,8 +10226,8 @@ msgid ""
 "Notes:\n"
 "    * the 2015 chart of taxes is implemented to a large extent,\n"
 "      see the first sheet of tax.xls for details of coverage\n"
-"    * to update the chart of tax template, update tax.xls and run "
-"tax2csv.py\n"
+"    * to update the chart of tax template, update tax.xls and run tax2csv."
+"py\n"
 msgstr ""
 "\n"
 "Це базовий модуль для управління планом рахунків для Люксембургу.\n"
@@ -10824,8 +10822,8 @@ msgid ""
 "\n"
 "This module adds generic features to register an Odoo DB on the proxy "
 "responsible for receiving data (via requests from web-services).\n"
-"- An edi_proxy_user has a unique identification on a specific proxy type "
-"(e.g. l10n_it_edi, peppol) which\n"
+"- An edi_proxy_user has a unique identification on a specific proxy type (e."
+"g. l10n_it_edi, peppol) which\n"
 "allows to identify him when receiving a document addressed to him. It is "
 "linked to a specific company on a specific\n"
 "Odoo database.\n"
@@ -11199,8 +11197,8 @@ msgstr ""
 "\n"
 "Ви можете вибрати між:\n"
 "\n"
-"- Перевірте зверху: стандарт Quicken / QuickBooks (https://"
-"www.checkdepot.net/checks/checkorder/laser_topcheck.htm)\n"
+"- Перевірте зверху: стандарт Quicken / QuickBooks (https://www.checkdepot."
+"net/checks/checkorder/laser_topcheck.htm)\n"
 "- Перевірте посередині: стандарт Peachtree (https://www.checkdepot.net/"
 "checks/checkorder/laser_middlecheck.htm)\n"
 "- Перевірте внизу: стандарт ADP (https://www.checkdepot.net/checks/"
@@ -11638,8 +11636,8 @@ msgid ""
 "It allows the export and signature of the signing of Facturae files.\n"
 "The current version of Facturae supported is the 3.2.2\n"
 "\n"
-"for more informations, see https://www.facturae.gob.es/face/Paginas/"
-"FACE.aspx\n"
+"for more informations, see https://www.facturae.gob.es/face/Paginas/FACE."
+"aspx\n"
 msgstr ""
 "\n"
 "Цей модуль створює файл Facturae, необхідний для надсилання інформації про "
@@ -12659,8 +12657,8 @@ msgid ""
 "You need to configure your certificate and the tax agency.\n"
 msgstr ""
 "\n"
-"Цей модуль надсилає рахунки-фактури та рахунки постачальників до «"
-"Diputaciones\n"
+"Цей модуль надсилає рахунки-фактури та рахунки постачальників до "
+"«Diputaciones\n"
 "Forales\" Араба/Алава, Біскайя та Гіпускоа.\n"
 "\n"
 "Рахунки-фактури та рахунки від постачальників перетворюються на XML і "
@@ -12756,8 +12754,8 @@ msgstr ""
 "\n"
 "* документ factur-x (форма FNFE)\n"
 "* документ peppol-bis-invoice-3 (репозиторій github: https://github.com/"
-"OpenPEPPOL/peppol-bis-invoice-3/tree/master/rules/examples містить приклади)"
-"\n"
+"OpenPEPPOL/peppol-bis-invoice-3/tree/master/rules/examples містить "
+"приклади)\n"
 "* odoo, ці файли проходять усі тести перевірки (з використанням ecosio або "
 "валідатора FNFE)\n"
 "\n"
@@ -13442,8 +13440,8 @@ msgstr "%(integral_amount)s %(currency_unit)s"
 #. odoo-python
 #: code:addons/base/models/res_currency.py:0
 msgid ""
-"%(integral_amount)s %(currency_unit)s and %(fractional_amount)s %"
-"(currency_subunit)s"
+"%(integral_amount)s %(currency_unit)s and %(fractional_amount)s "
+"%(currency_subunit)s"
 msgstr ""
 
 #. module: base
@@ -13467,8 +13465,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"%(xmlid)s is of type %(xmlid_model)s, expected a subclass of "
-"ir.actions.actions"
+"%(xmlid)s is of type %(xmlid_model)s, expected a subclass of ir.actions."
+"actions"
 msgstr ""
 "%(xmlid)s є типом %(xmlid_model)s, очікується підклас ir.actions.actions"
 
@@ -13503,24 +13501,25 @@ msgstr "&amp; Закрити"
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Property value for field '%%"
-"(field)s'. Each property need at least 'name', 'type' and 'string' attribute."
+"'%(value)s' does not seem to be a valid Property value for field '%"
+"%(field)s'. Each property need at least 'name', 'type' and 'string' "
+"attribute."
 msgstr ""
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Selection value for '%"
-"(label_property)s' (subfield of '%%(field)s' field)."
+"'%(value)s' does not seem to be a valid Selection value for "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 msgstr ""
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Tag value for '%(label_property)s' "
-"(subfield of '%%(field)s' field)."
+"'%(value)s' does not seem to be a valid Tag value for "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 msgstr ""
 
 #. module: base
@@ -13633,8 +13632,8 @@ msgstr "- %(description)s (%(model)s)"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"- Only a root company can be set on “%(record)s”. Currently set to “%"
-"(company)s”"
+"- Only a root company can be set on “%(record)s”. Currently set to "
+"“%(company)s”"
 msgstr ""
 
 #. module: base
@@ -13702,8 +13701,8 @@ msgstr "- size ="
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"- “%(record)s” belongs to company “%(company)s” while “%(field)s” (%"
-"(fname)s: %(values)s) belongs to another company."
+"- “%(record)s” belongs to company “%(company)s” while "
+"“%(field)s” (%(fname)s: %(values)s) belongs to another company."
 msgstr ""
 
 #. module: base
@@ -13965,7 +13964,8 @@ msgstr ""
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
 msgid "<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
-msgstr "<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
+msgstr ""
+"<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
@@ -14137,24 +14137,24 @@ msgstr ""
 "<span colspan=\"2\">Поточний рік зі століттям: %(year)s</span>\n"
 "                                <span colspan=\"2\">Поточний рік без "
 "століття: %(y)s</span>\n"
-"                                <span colspan=\"2\">Місяць: %(month)s</span>"
-"\n"
+"                                <span colspan=\"2\">Місяць: %(month)s</"
+"span>\n"
 "                                <span colspan=\"2\">День: %(day)s</span>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.sequence_view
 msgid ""
 "<span colspan=\"2\">Day of the Year: %(doy)s</span>\n"
-"                                <span colspan=\"2\">Week of the Year: %"
-"(woy)s</span>\n"
-"                                <span colspan=\"2\">Day of the Week "
-"(0:Monday): %(weekday)s</span>"
+"                                <span colspan=\"2\">Week of the Year: "
+"%(woy)s</span>\n"
+"                                <span colspan=\"2\">Day of the Week (0:"
+"Monday): %(weekday)s</span>"
 msgstr ""
 "<span colspan=\"2\">День року: %(doy)s</span>\n"
 "                                <span colspan=\"2\">Тиждень року: %(woy)s</"
 "span>\n"
-"                                <span colspan=\"2\">День тижня (0:Понеділок)"
-": %(weekday)s</span>"
+"                                <span colspan=\"2\">День тижня (0:"
+"Понеділок): %(weekday)s</span>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.sequence_view
@@ -14166,8 +14166,8 @@ msgid ""
 "                                <span colspan=\"2\">Second: %(sec)s</span>"
 msgstr ""
 "<span colspan=\"2\">Година 00-&gt;24: %(h24)s</span>\n"
-"                                <span colspan=\"2\">Година 00-&gt;12: %(h12)"
-"s</span>\n"
+"                                <span colspan=\"2\">Година 00-&gt;12: "
+"%(h12)s</span>\n"
 "                                <span colspan=\"2\">Хвилина: %(min)s</span>\n"
 "                                <span colspan=\"2\">Секунда: %(sec)s</span>"
 
@@ -14177,8 +14177,8 @@ msgid ""
 "<span colspan=\"2\">ISO 8601 Week Year with Century: %(isoyear)s</span>\n"
 "                                <span colspan=\"2\">ISO 8601 Week Year "
 "without Century: %(isoy)s</span>\n"
-"                                <span colspan=\"2\">ISO 8601 Week Number: %"
-"(isoweek)s</span>"
+"                                <span colspan=\"2\">ISO 8601 Week Number: "
+"%(isoweek)s</span>"
 msgstr ""
 
 #. module: base
@@ -14387,7 +14387,8 @@ msgstr "<strong>Seq</strong>"
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_users_form
 msgid "<strong>The contact linked to this user is still active</strong>"
-msgstr "<strong>Контакти, пов’язані з цим користувачем, все ще активні</strong>"
+msgstr ""
+"<strong>Контакти, пов’язані з цим користувачем, все ще активні</strong>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_base_module_upgrade
@@ -16065,8 +16066,8 @@ msgstr ""
 "\n"
 "Також можливо мати місцевих користувачів Odoo в базі даних разом з "
 "користувачами, що підтверджують\n"
-" LDAP (автентичний обліковий запис адміністратора - один очевидний приклад)"
-".\n"
+" LDAP (автентичний обліковий запис адміністратора - один очевидний "
+"приклад).\n"
 "\n"
 "Ось як це працює:\n"
 "---------------------\n"
@@ -18015,7 +18016,8 @@ msgstr ""
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.base_partner_merge_automatic_wizard_form
 msgid "Are you sure to execute the automatic merge of your contacts?"
-msgstr "Ви впевнені, що хочете виконати автоматичне об’єднання ваших контактів?"
+msgstr ""
+"Ви впевнені, що хочете виконати автоматичне об’єднання ваших контактів?"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.base_partner_merge_automatic_wizard_form
@@ -21694,8 +21696,8 @@ msgstr "Компанія"
 #. odoo-python
 #: code:addons/base/models/res_users.py:0
 msgid ""
-"Company %(company_name)s is not in the allowed companies for user %"
-"(user_name)s (%(company_allowed)s)."
+"Company %(company_name)s is not in the allowed companies for user "
+"%(user_name)s (%(company_allowed)s)."
 msgstr ""
 "Компанія %(company_name)s не знаходиться в дозволених компаніях для "
 "користувача %(user_name)s (%(company_allowed)s)."
@@ -23801,7 +23803,8 @@ msgstr ""
 msgid ""
 "Determines where the currency symbol should be placed after or before the "
 "amount."
-msgstr "Визначає, де слід розміщувати символ валюти після або перед цією сумою."
+msgstr ""
+"Визначає, де слід розміщувати символ валюти після або перед цією сумою."
 
 #. module: base
 #: model:ir.model.fields,help:base.field_res_country__name_position
@@ -24086,7 +24089,8 @@ msgstr "Показувати рядок заголовку"
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_server_action_form
 msgid "Display an option in the 'More' top-menu in order to run this action."
-msgstr "Відобразіть параметр у верхньому меню \"Більше\", щоб запустити цю дію."
+msgstr ""
+"Відобразіть параметр у верхньому меню \"Більше\", щоб запустити цю дію."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.act_report_xml_view
@@ -24372,9 +24376,10 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"Domain on non-relational field \"%(name)s\" makes no sense (domain:%"
-"(domain)s)"
-msgstr "Домен на нереляційному полі \"%(name)s\" немає сенсу (домен:%(domain)s)"
+"Domain on non-relational field \"%(name)s\" makes no sense (domain:"
+"%(domain)s)"
+msgstr ""
+"Домен на нереляційному полі \"%(name)s\" немає сенсу (домен:%(domain)s)"
 
 #. module: base
 #: model:res.country,name:base.dm
@@ -24633,7 +24638,8 @@ msgstr "Спрощена інтеграція SMS із можливостями 
 #. module: base
 #: model:ir.module.module,summary:base.module_l10n_us_1099
 msgid "Easily export 1099 data for e-filing with a 3rd party."
-msgstr "Легко експортуйте 1099 даних для електронної подачі сторонніми особами."
+msgstr ""
+"Легко експортуйте 1099 даних для електронної подачі сторонніми особами."
 
 #. module: base
 #: model:ir.module.module,description:base.module_data_cleaning
@@ -26585,7 +26591,8 @@ msgstr "Поле `%(name)s` не існує"
 #: code:addons/base/models/ir_model.py:0
 msgid ""
 "Field names can only contain characters, digits and underscores (up to 63)."
-msgstr "Імена полів можуть містити лише символи, цифри та підкреслення (до 63)."
+msgstr ""
+"Імена полів можуть містити лише символи, цифри та підкреслення (до 63)."
 
 #. module: base
 #: model:ir.model.constraint,message:base.constraint_ir_model_fields_name_unique
@@ -27000,12 +27007,12 @@ msgstr "Нижній колонтитул відображається в кін
 #: model:ir.model.fields,help:base.field_ir_cron__value
 msgid ""
 "For Python expressions, this field may hold a Python expression that can use "
-"the same values as for the code field on the server action,e.g. "
-"`env.user.name` to set the current user's name as the value or `record.id` "
-"to set the ID of the record on which the action is run.\n"
+"the same values as for the code field on the server action,e.g. `env.user."
+"name` to set the current user's name as the value or `record.id` to set the "
+"ID of the record on which the action is run.\n"
 "\n"
-"For Static values, the value will be used directly without evaluation, "
-"e.g.`42` or `My custom name` or the selected record."
+"For Static values, the value will be used directly without evaluation, e.g."
+"`42` or `My custom name` or the selected record."
 msgstr ""
 
 #. module: base
@@ -27100,7 +27107,8 @@ msgstr "Відформатована електронна адреса"
 #. odoo-python
 #: code:addons/base/models/ir_qweb_fields.py:0
 msgid "Formatting: long, short, narrow (not used for digital)"
-msgstr "Форматування: довге, коротке, вузьке (не використовується для цифрових)"
+msgstr ""
+"Форматування: довге, коротке, вузьке (не використовується для цифрових)"
 
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_website_forum
@@ -27129,8 +27137,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"Found multiple matches for value \"%(value)s\" in field \"%%(field)s\" (%"
-"(match_count)s matches)"
+"Found multiple matches for value \"%(value)s\" in field \"%"
+"%(field)s\" (%(match_count)s matches)"
 msgstr ""
 
 #. module: base
@@ -29975,8 +29983,8 @@ msgstr "Недійсне поле %(model)s.%(field)s"
 #. odoo-python
 #: code:addons/base/models/assetsbundle.py:0
 msgid ""
-"Invalid inherit mode. Module \"%(module)s\" and template name \"%"
-"(template_name)s\""
+"Invalid inherit mode. Module \"%(module)s\" and template name "
+"\"%(template_name)s\""
 msgstr ""
 
 #. module: base
@@ -30076,8 +30084,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_default.py:0
 msgid ""
-"Invalid value in Default Value field. Expected type '%(field_type)s' for '%"
-"(model_name)s.%(field_name)s'."
+"Invalid value in Default Value field. Expected type '%(field_type)s' for "
+"'%(model_name)s.%(field_name)s'."
 msgstr ""
 
 #. module: base
@@ -33963,20 +33971,20 @@ msgstr ""
 msgid ""
 "No matching record found for %(field_type)s '%(value)s' in field '%%(field)s'"
 msgstr ""
-"Не знайдено відповідного запису для %(field_type)s '%(value)s' в полі '%%"
-"(field)s'"
+"Не знайдено відповідного запису для %(field_type)s '%(value)s' в полі '%"
+"%(field)s'"
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"No matching record found for %(field_type)s '%(value)s' in field '%%"
-"(field)s' and the following error was encountered when we attempted to "
+"No matching record found for %(field_type)s '%(value)s' in field '%"
+"%(field)s' and the following error was encountered when we attempted to "
 "create one: %(error_message)s"
 msgstr ""
-"Не знайдено відповідного запису для %(field_type)s '%(value)s' у полі "
-"'%%field)s'  і виникла наступна помилка, коли ми намагалися створити його: %"
-"(error_message)s"
+"Не знайдено відповідного запису для %(field_type)s '%(value)s' у полі '%"
+"%field)s'  і виникла наступна помилка, коли ми намагалися створити його: "
+"%(error_message)s"
 
 #. module: base
 #: model_terms:ir.actions.act_window,help:base.open_module_tree
@@ -34020,8 +34028,8 @@ msgstr "Неоновлюваний"
 #. odoo-python
 #: code:addons/base/models/ir_model.py:0
 msgid ""
-"Non-relational field name \"%(field_name)s\" in related field \"%"
-"(related_field)s\""
+"Non-relational field name \"%(field_name)s\" in related field "
+"\"%(related_field)s\""
 msgstr ""
 
 #. module: base
@@ -34411,8 +34419,8 @@ msgid ""
 "Lead Automation and Marketing Campaigns\n"
 "---------------------------------------\n"
 "\n"
-"Drive performance by automating tasks with Odoo <a href=\"https://"
-"www.odoo.com/app/crm\">CRM</a>.\n"
+"Drive performance by automating tasks with Odoo <a href=\"https://www.odoo."
+"com/app/crm\">CRM</a>.\n"
 "\n"
 "Use our marketing campaigns to automate lead acquisition, follow ups and\n"
 "promotions. Define automation rules (e.g. ask a salesperson to call, send "
@@ -34498,8 +34506,8 @@ msgid ""
 "Streamline Your Recruitment Process\n"
 "-----------------------------------\n"
 "\n"
-"Index resumes, track applicants, search profiles with <a href=\"https://"
-"www.odoo.com/app/employees\">Odoo HR</a>.\n"
+"Index resumes, track applicants, search profiles with <a href=\"https://www."
+"odoo.com/app/employees\">Odoo HR</a>.\n"
 "\n"
 "Post job offers and keep track of each application received. Follow "
 "applicants\n"
@@ -38768,7 +38776,8 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,summary:base.module_website_crm_partner_assign
 msgid "Publish your resellers/partners and forward leads to them"
-msgstr "Опублікуйте своїх торгових посередників/партнерів і призначайте їм ліди"
+msgstr ""
+"Опублікуйте своїх торгових посередників/партнерів і призначайте їм ліди"
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_ir_module_module__published_version
@@ -41134,7 +41143,8 @@ msgstr ""
 #: model:ir.module.module,description:base.module_project_sms
 #: model:ir.module.module,summary:base.module_project_sms
 msgid "Send text messages when project/task stage move"
-msgstr "Відправляйте текстові повідомлення, коли змінюється етап проекту/задачі"
+msgstr ""
+"Відправляйте текстові повідомлення, коли змінюється етап проекту/задачі"
 
 #. module: base
 #: model:ir.module.module,description:base.module_helpdesk_sms
@@ -41779,8 +41789,8 @@ msgstr "Пропустити ці контакти"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"Skipping a company check for model %(model_name)s. Its fields %"
-"(field_names)s are set as company-dependent, but the model doesn't have a "
+"Skipping a company check for model %(model_name)s. Its fields "
+"%(field_names)s are set as company-dependent, but the model doesn't have a "
 "`company_id` or `company_ids` field!"
 msgstr ""
 
@@ -42787,7 +42797,8 @@ msgstr "Підменю"
 #: model:ir.module.module,summary:base.module_hr_expense
 #: model:ir.module.module,summary:base.module_hr_payroll_expense
 msgid "Submit, validate and reinvoice employee expenses"
-msgstr "Відправляйте, перевіряйте та повторно визначайте витрати співробітників"
+msgstr ""
+"Відправляйте, перевіряйте та повторно визначайте витрати співробітників"
 
 #. module: base
 #: model:ir.module.category,name:base.module_category_sales_subscriptions
@@ -43947,8 +43958,8 @@ msgid ""
 "<code>name, size</code>. You can also refer to\n"
 "                                                fields accessible through "
 "other relational fields, for instance\n"
-"                                                <code>partner_id.company_id.name</"
-"code>."
+"                                                <code>partner_id.company_id."
+"name</code>."
 msgstr ""
 "Поле <strong>Залежності</strong>перелічує поля, від яких\n"
 "                                                 залежить поточне поле. Це "
@@ -43957,8 +43968,8 @@ msgstr ""
 "розмір</code>. Ви також можете звернутися до\n"
 "                                                 поля, доступного через інші "
 "реляційні поля\n"
-"                                                <code>"
-"partner_id.company_id.name</code>."
+"                                                <code>partner_id.company_id."
+"name</code>."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_model_fields_form
@@ -44226,8 +44237,8 @@ msgid ""
 "[('color','=','red')]"
 msgstr ""
 "Необов'язковий домен для обмеження можливих значень для полів взаємозв'язку, "
-"вказаних як вираз Python, який визначає список триплетів. Наприклад: ["
-"('color', '=', 'red')]"
+"вказаних як вираз Python, який визначає список триплетів. Наприклад: "
+"[('color', '=', 'red')]"
 
 #. module: base
 #. odoo-python
@@ -44333,8 +44344,8 @@ msgid ""
 "part before the '.' in the external id. Because the prefix refers to an "
 "existing module, the record would be deleted when the module is upgraded. "
 "Use either no prefix and no dot or a prefix that isn't an existing module. "
-"For example, __import__, resulting in the external id __import__.%"
-"(record_id)s."
+"For example, __import__, resulting in the external id __import__."
+"%(record_id)s."
 msgstr ""
 
 #. module: base
@@ -44358,11 +44369,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"The root node of a %(view_type)s view should be a <%(view_type)s>, not a <%"
-"(tag)s>"
+"The root node of a %(view_type)s view should be a <%(view_type)s>, not a "
+"<%(tag)s>"
 msgstr ""
-"Кореневий вузол перегляду %(view_type)s має бути <%(view_type)s>, а не <%"
-"(tag)s>"
+"Кореневий вузол перегляду %(view_type)s має бути <%(view_type)s>, а не "
+"<%(tag)s>"
 
 #. module: base
 #: model:ir.model.constraint,message:base.constraint_res_currency_rounding_gt_zero
@@ -44529,7 +44540,8 @@ msgstr "Сторонні додатки"
 #. module: base
 #: model:ir.model.fields,help:base.field_res_lang__iso_code
 msgid "This ISO code is the name of po files to use for translations"
-msgstr "Цей код ISO визначає ім'я po-файлів, які використовуються для перекладу"
+msgstr ""
+"Цей код ISO визначає ім'я po-файлів, які використовуються для перекладу"
 
 #. module: base
 #: model:ir.model.fields.selection,name:base.selection__ir_actions_act_url__target__self
@@ -44586,8 +44598,8 @@ msgid ""
 "to (soft) reset a broken view."
 msgstr ""
 "Поле збереже поточне `arch_db` перед записом на ньому.\n"
-"                                                                         "
-"Корисно для (м'якого) скидання перерваного перегляду."
+"                                                                         Корисно "
+"для (м'якого) скидання перерваного перегляду."
 
 #. module: base
 #. odoo-python
@@ -45639,16 +45651,16 @@ msgstr ""
 #. odoo-python
 #: code:addons/translate.py:0
 msgid ""
-"Translations %(translations)s for field %(field)s has invalid language '%"
-"(language)s'"
+"Translations %(translations)s for field %(field)s has invalid language "
+"'%(language)s'"
 msgstr ""
 
 #. module: base
 #. odoo-python
 #: code:addons/translate.py:0
 msgid ""
-"Translations %(translations)s for field %(field)s has technical language %"
-"(technical_language)s but not corresponding language '%(language)s'"
+"Translations %(translations)s for field %(field)s has technical language "
+"%(technical_language)s but not corresponding language '%(language)s'"
 msgstr ""
 
 #. module: base
@@ -46061,8 +46073,8 @@ msgstr "Україна - Бухоблік"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"Unable to delete %(record)s because it is used as the default value of %"
-"(field)s"
+"Unable to delete %(record)s because it is used as the default value of "
+"%(field)s"
 msgstr ""
 
 #. module: base
@@ -48081,8 +48093,8 @@ msgstr "Ви не можете змінити записи '%(document_kind)s' (
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You are trying to install incompatible modules in category \"%(category)s\":%"
-"(module_list)s"
+"You are trying to install incompatible modules in category \"%(category)s\":"
+"%(module_list)s"
 msgstr ""
 
 #. module: base
@@ -48090,7 +48102,8 @@ msgstr ""
 #: code:addons/base/models/ir_module.py:0
 msgid ""
 "You are trying to remove a module that is installed or will be installed."
-msgstr "Ви намагаєтеся видалити встановлений модуль або який буде встановлений."
+msgstr ""
+"Ви намагаєтеся видалити встановлений модуль або який буде встановлений."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_users_form
@@ -48247,8 +48260,8 @@ msgstr "Ви не можете вимкнути користувача, чере
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"You cannot delete %(to_delete_record)s, as it is used by %"
-"(on_restrict_record)s"
+"You cannot delete %(to_delete_record)s, as it is used by "
+"%(on_restrict_record)s"
 msgstr ""
 
 #. module: base
@@ -48362,8 +48375,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"You do not have enough rights to access the field \"%(field)s\" on %"
-"(document_kind)s (%(document_model)s). Please contact your system "
+"You do not have enough rights to access the field \"%(field)s\" on "
+"%(document_kind)s (%(document_model)s). Please contact your system "
 "administrator.\n"
 "\n"
 "Operation: %(operation)s"
@@ -48403,8 +48416,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You try to install module \"%(module)s\" that depends on module \"%"
-"(dependency)s\".\n"
+"You try to install module \"%(module)s\" that depends on module "
+"\"%(dependency)s\".\n"
 "But the latter module is not available in your system."
 msgstr ""
 
@@ -48412,12 +48425,12 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You try to upgrade the module %(module)s that depends on the module: %"
-"(dependency)s.\n"
+"You try to upgrade the module %(module)s that depends on the module: "
+"%(dependency)s.\n"
 "But this module is not available in your system."
 msgstr ""
-"Ви намагаєтесь оновити модуль %(module)s, який залежить від модуля: %"
-"(dependency)s.\n"
+"Ви намагаєтесь оновити модуль %(module)s, який залежить від модуля: "
+"%(dependency)s.\n"
 "Але цей модуль недоступний у вашій системі."
 
 #. module: base

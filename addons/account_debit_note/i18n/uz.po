@@ -353,11 +353,3 @@ msgid ""
 msgstr ""
 "Allaqachon debet qaydnomasiga bog‘langan hisob-faktura uchun debet "
 "qaydnomasini yarata olmaysiz"
-
-#, fuzzy
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Bu debet qaydnomasi quyidagidan yaratildi: %s"
-
-#, fuzzy
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

@@ -161,7 +161,8 @@ msgstr "Razorpay Hatası"
 msgid ""
 "Razorpay POS payment cancel request expected errorCode not found in the "
 "response"
-msgstr "Razorpay POS ödeme iptal isteği yanıtında beklenen errorCode bulunamadı"
+msgstr ""
+"Razorpay POS ödeme iptal isteği yanıtında beklenen errorCode bulunamadı"
 
 #. module: pos_razorpay
 #. odoo-python

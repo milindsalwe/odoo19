@@ -119,25 +119,3 @@ msgid ""
 msgstr ""
 "Je kunt het aantal van een aanwezig product niet veranderen in meerdere "
 "verkooporderregels."
-
-#~ msgid "Add product mode"
-#~ msgstr "Product modus toevoegen"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Configurator: kies kenmerkwaarden om de bijhorend productvariant aan de "
-#~ "order toe te voegen.\n"
-#~ "Matrix: voeg meerdere varianten tegelijk toe uit de matrix van "
-#~ "kenmerkwaarden"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Ordermatrix ingave"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Productconfigurator"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Verkoop variant selectie"

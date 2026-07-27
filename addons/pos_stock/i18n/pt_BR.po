@@ -661,8 +661,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/pos_stock/models/stock_picking.py:0
 msgid ""
-"You cannot archive '%(picking_type)s' as it is used by POS configuration '%"
-"(config)s'."
+"You cannot archive '%(picking_type)s' as it is used by POS configuration "
+"'%(config)s'."
 msgstr ""
 
 #. module: pos_stock
@@ -689,9 +689,3 @@ msgstr ""
 #: code:addons/pos_stock/static/src/app/components/popups/product_info_popup/product_info_popup.xml:0
 msgid "on hand"
 msgstr ""
-
-#~ msgid "On hand:"
-#~ msgstr "Em mãos:"
-
-#~ msgid "Select Date:"
-#~ msgstr "Selecione a data:"

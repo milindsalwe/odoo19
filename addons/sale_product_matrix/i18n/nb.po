@@ -114,12 +114,3 @@ msgid ""
 msgstr ""
 "Du kan ikke endre antall for et produkt som allerede eksisterer i flere "
 "salgslinjer."
-
-#~ msgid "Add product mode"
-#~ msgstr "Legg til produktmodus"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Produktkonfigurator"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Valg av variant"

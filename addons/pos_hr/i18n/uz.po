@@ -468,7 +468,3 @@ msgid ""
 msgstr ""
 "Faol POS seansida ishtirok etayotgan xodimni o‘chira olmaysiz, avval "
 "seans(lar)ni yakunlang:"
-
-#, fuzzy
-#~ msgid "Closed Register"
-#~ msgstr "Yopilgan kassa"

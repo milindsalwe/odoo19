@@ -73,8 +73,8 @@ msgid ""
 "Impossible to update the parent node of the dragged node because no parent "
 "has been found."
 msgstr ""
-"상위 노드를 찾을 수 없으므로 드래그한 노드의 상위 노드를 업데이트할 수 "
-"없습니다."
+"상위 노드를 찾을 수 없으므로 드래그한 노드의 상위 노드를 업데이트할 수 없습니"
+"다."
 
 #. module: web_hierarchy
 #. odoo-python
@@ -83,8 +83,8 @@ msgid ""
 "Invalid attributes (%(invalid_attributes)s) in hierarchy view. Attributes "
 "must be in (%(valid_attributes)s)"
 msgstr ""
-"계층 구조 보기에 잘못된 속성(%(invalid_attributes)s)이 있습니다. 속성은 (%"
-"(valid_attributes)s)에 있어야 합니다."
+"계층 구조 보기에 잘못된 속성(%(invalid_attributes)s)이 있습니다. 속성은 "
+"(%(valid_attributes)s)에 있어야 합니다."
 
 #. module: web_hierarchy
 #. odoo-javascript
@@ -100,8 +100,8 @@ msgid ""
 "The parent of \"%s\" was successfully updated. Reloading records to account "
 "for other changes."
 msgstr ""
-"\"%s\"의 상위 항목이 성공적으로 업데이트되었습니다. 다른 변경 사항을 "
-"확인하기 위해 레코드를 불러오는 중입니다."
+"\"%s\"의 상위 항목이 성공적으로 업데이트되었습니다. 다른 변경 사항을 확인하"
+"기 위해 레코드를 불러오는 중입니다."
 
 #. module: web_hierarchy
 #. odoo-javascript

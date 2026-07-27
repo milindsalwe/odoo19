@@ -322,8 +322,8 @@ msgid ""
 "The unique reference for the partner/token combination in the Authorize.net "
 "backend."
 msgstr ""
-"La referència única per a la combinació soci/token al backend "
-"d'Authorize.net."
+"La referència única per a la combinació soci/token al backend d'Authorize."
+"net."
 
 #. module: payment_authorize
 #. odoo-python
@@ -351,6 +351,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Com pagar amb Authorize.Net"

@@ -71,13 +71,3 @@ msgstr "Order Pembelian"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Pasir"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Tidak ada SPB yang ditemukan. Ayo buat baru."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Setelah Anda memesan produk Anda ke supplier Anda, konfirmasikan "
-#~ "permintaan Anda untuk quotation dan akan diubah menjadi SPB."

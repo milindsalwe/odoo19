@@ -85,15 +85,3 @@ msgstr "Ruch magazynowy"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Reguła zasobów"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Zestawienia materiałów pozwalają zdefiniować listę surowców potrzebnych "
-#~ "do wytworzenia gotowego produktu poprzez zlecenie produkcyjne lub pakiet "
-#~ "produktów."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Nie znaleziono zestawienia materiałów. Stwórzmy jakieś."

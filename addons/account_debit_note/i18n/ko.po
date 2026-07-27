@@ -310,9 +310,3 @@ msgid ""
 "note."
 msgstr ""
 "차변전표를 생성할 수 없습니다. 이미 청구서에 차변전표가 연결되어 있습니다."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "이 차변전표는 다음에서 생성되었습니다: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

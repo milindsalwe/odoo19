@@ -189,8 +189,8 @@ msgid ""
 "Recipients are not available. Please refresh the page to get latest visitors "
 "status."
 msgstr ""
-"宛先が利用できません。最新の訪問者ステータスを取得するには、ページを"
-"リフレッシュして下さい。"
+"宛先が利用できません。最新の訪問者ステータスを取得するには、ページをリフレッ"
+"シュして下さい。"
 
 #. module: website_livechat
 #: model:ir.actions.server,name:website_livechat.website_livechat_send_chat_request_action_server

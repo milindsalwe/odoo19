@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 21:52+0000\n"
 "Last-Translator: Nusara Boonma <nuboo@odoo.com>\n"
 "Language-Team: Thai <https://translate.odoo.com/projects/odoo-master/mrp/th/"
@@ -61,8 +61,9 @@ msgstr " <br/><br/> ส่วนประกอบจะถูกนำมาจ
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
 " <br/><br/> สินค้าที่ผลิตจะถูกเคลื่อนย้ายไปยัง<b>%(destination)s</b><br/> "
 "ที่ระบุจากปลายทาง <b>%(operation)s</b>"
@@ -280,38 +281,45 @@ msgid ":  hours"
 msgstr ":  ชั่วโมง"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2581,14 +2589,6 @@ msgid "Followers (Partners)"
 msgstr "ผู้ติดตาม (พาร์ทเนอร์)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "ไอคอนแบบฟอนต์ที่ยอดเยี่ยมเช่น fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3635,6 +3635,14 @@ msgstr "กำหนดการการผลิตหลัก"
 #: model_terms:ir.ui.view,arch_db:mrp.view_mrp_production_filter
 msgid "Material Availability"
 msgstr "ความพร้อมของวัตถุดิบ"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -5736,8 +5744,8 @@ msgid ""
 "The attribute value %(attribute)s set on product %(product)s does not match "
 "the BoM product %(bom_product)s."
 msgstr ""
-"ค่าคุณลักษณะ%(attribute)s ที่ตั้งบนสินค้า %(product)s ไม่ตรงกับ BoM ของสินค้า%"
-"(bom_product)s"
+"ค่าคุณลักษณะ%(attribute)s ที่ตั้งบนสินค้า %(product)s ไม่ตรงกับ BoM "
+"ของสินค้า%(bom_product)s"
 
 #. module: mrp
 #. odoo-python
@@ -7097,8 +7105,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
 "คุณต้องระบุหมายเลขล็อต/หมายเลขซีเรียลสำหรับผลิตภัณฑ์และ \"บริโภค\" :%(missing_products)s"
 
@@ -7228,150 +7236,3 @@ msgstr "ระยะเวลาจริง"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "แยก"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "รายงานการจัดสรรสำหรับใบสั่งผลิต"
-
-#~ msgid "Create backorder"
-#~ msgstr "สร้างคำสั่งล่วงหน้า"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "รายงานการรับสินค้า MRP"
-
-#~ msgid "No Backorder"
-#~ msgstr "ไม่สร้างคำสั่งล่วงหน้า"
-
-#~ msgid "Produce All"
-#~ msgstr "ผลิตทั้งหมด"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "กำหนดปริมาณและตรวจสอบ"
-
-#~ msgid "Show Produce"
-#~ msgstr "แสดงผลผลิต"
-
-#~ msgid "Show Produce All"
-#~ msgstr "แสดงผลผลิตทั้งหมด"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "รายงานการรับสต็อก"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr "ข้อมูลทางเทคนิคเพื่อตรวจสอบว่าสามารถแสดงปุ่มผลิตทั้งหมดได้หรือไม่"
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr "ข้อมูลทางเทคนิคเพื่อตรวจสอบว่าสามารถแสดงปุ่มผลิตได้หรือไม่"
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "ใช้รายงานการรับสินค้ากับใบสั่งผลิต"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr "ดูและจัดสรรปริมาณการผลิตตามคำสั่งซื้อของลูกค้าหรือใบสั่งผลิตอื่นๆ"
-
-#~ msgid "Check availability"
-#~ msgstr "ตรวจสอบความพร้อม"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "สร้างการขึ้นต่อกันของระดับการปฏิบัติงานที่จะมีอิทธิพลต่อทั้งการวางแผนและสถานะของใบสั่งงานตามการยืนยัน "
-#~ "MO หากเลือกฟีเจอร์นี้และไม่ได้ระบุไว้ Odoo "
-#~ "จะถือว่าการดำเนินการทั้งหมดสามารถเริ่มต้นพร้อมกันได้"
-
-#~ msgid "MO Cancelled"
-#~ msgstr "MO ยกเลิกแล้ว"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "MO ยืนยันแล้ว"
-
-#~ msgid "MO Done"
-#~ msgstr "MO เสร็จสิ้น"
-
-#~ msgid "MO Progress"
-#~ msgstr "MO กำลังดำเนินการ"
-
-#~ msgid "MO To Close"
-#~ msgstr "MO กำลังปิด"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "การดำเนินงานที่ขึ้นต่อกัน"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr ""
-#~ "ตั้งค่าลำดับที่ควรดำเนินการใบสั่งงาน เปิดใช้งานฟีเจอร์ภายในแท็บเบ็ดเตล็ดของ BoM แต่ละแท็บ"
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "จำนวนสินค้าที่จัดการโดยคำสั่งงานนี้แล้ว"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "เวลาคงเหลือ"
-
-#~ msgid "Total To Consume"
-#~ msgstr "การบริโภคทั้งหมด"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "รื้อ: %s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "ใช้การพึ่งพาการดำเนินการ"
-
-#~ msgid "Website Messages"
-#~ msgstr "ข้อความเว็บไซต์"
-
-#~ msgid "Website communication history"
-#~ msgstr "ประวัติการสื่อสารของเว็บไซต์"
-
-#~ msgid "days"
-#~ msgstr "วัน"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "ตำแหน่งสุดท้ายจากการจัดซื้อ"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                       อัปโหลดไฟล์ไปยังสินค้าของคุณ\n"
-#~ "                    </p><p>\n"
-#~ "                       ใช้ฟีเจอร์นี้เพื่อจัดเก็บไฟล์ใดๆ เช่น ภาพวาดหรือข้อมูลจำเพาะ\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "จำนวนสิ่งที่แนบมา"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "ไฟล์ที่แนบมากับสินค้า"
-
-#~ msgid "Hidden"
-#~ msgstr "ซ่อนแล้ว"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "ปล่อยการซ่อนไว้หากเอกสารเข้าถึงได้เฉพาะในแบบฟอร์มผลิตภัณฑ์เท่านั้น\n"
-#~ "เลือก รายการวัสดุ เพื่อให้เห็นภาพเอกสารนี้เป็นเอกสารแนบของผลิตภัณฑ์ "
-#~ "เมื่อผลิตภัณฑ์นี้อยู่ในรายการวัสดุ"
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP : สามารถดูได้ที่"
-
-#~ msgid "Product Attachments"
-#~ msgstr "การแนบสินค้า"
-
-#~ msgid "Product Document"
-#~ msgstr "เอกสารสินค้า"

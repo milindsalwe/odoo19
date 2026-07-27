@@ -602,15 +602,3 @@ msgstr "ثبت رویداد تولیدات مرکز کار"
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr "[WC] ٪s"
-
-#~ msgid "Acme Corp."
-#~ msgstr "شرکت آکمه."
-
-#~ msgid "Laptop"
-#~ msgstr "لپ‌تاپ"
-
-#~ msgid "REF123"
-#~ msgstr "رف123"
-
-#~ msgid "Units"
-#~ msgstr "عدد"

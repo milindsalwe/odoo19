@@ -36,8 +36,8 @@ msgid ""
 "'%s' is not a valid period. Supported formats are \"21/12/2022\", "
 "\"Q1/2022\", \"12/2022\", and \"2022\"."
 msgstr ""
-"'%s' er ikke et gyldigt datoformat. Understøttede formater er \"21/12/"
-"2022\", \"Q1/2022\", \"12/2022\" og \"2022\"."
+"'%s' er ikke et gyldigt datoformat. Understøttede formater er "
+"\"21/12/2022\", \"Q1/2022\", \"12/2022\" og \"2022\"."
 
 #. module: spreadsheet_account
 #: model:ir.model,name:spreadsheet_account.model_account_account
@@ -324,8 +324,8 @@ msgid ""
 "The date range. Supported formats are \"21/12/2022\", \"Q1/2022\", "
 "\"12/2022\", and \"2022\"."
 msgstr ""
-"Datointervallet. Understøttede formater er \"21/12/2022\", \"Q1/2022\", \"12/"
-"2022\" og \"2022\"."
+"Datointervallet. Understøttede formater er \"21/12/2022\", \"Q1/2022\", "
+"\"12/2022\" og \"2022\"."
 
 #. module: spreadsheet_account
 #. odoo-javascript

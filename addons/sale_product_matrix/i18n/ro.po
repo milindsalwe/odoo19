@@ -119,25 +119,3 @@ msgid ""
 msgstr ""
 "Nu puteți schimba cantitatea unui produs prezent în mai multe linii de "
 "vânzare."
-
-#~ msgid "Add product mode"
-#~ msgstr "Adăugare mod produs"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Configurator: alegeți valorile atributelor pentru a adăuga varianta de "
-#~ "produs corespunzătoare la comandă.\n"
-#~ "Grilă: adăugați mai multe variante simultan din grila de valori ale "
-#~ "atributelor"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Intrare grilă comandă"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Configurator produs"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Selecție variantă vânzare"

@@ -256,7 +256,8 @@ msgstr ""
 msgid ""
 "Filter the attendees to include those of this specific event. If not set, no "
 "event restriction will be applied."
-msgstr "筛选与会者以包括此特定事件的与会者。如果未设置，则不会应用任何事件限制。"
+msgstr ""
+"筛选与会者以包括此特定事件的与会者。如果未设置，则不会应用任何事件限制。"
 
 #. module: event_crm
 #: model_terms:ir.ui.view,arch_db:event_crm.event_lead_rule_view_form

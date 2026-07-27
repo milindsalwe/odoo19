@@ -56,8 +56,8 @@ msgstr "<span class=\"o_stat_text\">Bruttomarginal</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
 "En plan behöver finnas i 'Projekt' och dess id måste ställas in som "
 "'analytic.project_plan' i systemvariablerna"
@@ -888,8 +888,8 @@ msgid ""
 "(e.g. create new customer invoice or Sales order if we select this partner, "
 "it will automatically take this as an analytic account)"
 msgstr ""
-"Välj en partnerkategori för vilken den objektdistributionen ska användas "
-"(t.ex. skapa en ny kundfaktura eller försäljningsorder om vi väljer denna "
+"Välj en partnerkategori för vilken den objektdistributionen ska användas (t."
+"ex. skapa en ny kundfaktura eller försäljningsorder om vi väljer denna "
 "partner, kommer den automatiskt att ta detta som ett objektkonto)"
 
 #. module: analytic

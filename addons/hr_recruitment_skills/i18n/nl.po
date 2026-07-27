@@ -319,7 +319,3 @@ msgstr "indien aangevinkt wordt het vaardigheidstype een certificeringstype"
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "onbepaald"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr ""
-#~ "Deze score weerspiegelt de match op vlak van vaardigheden en diploma's"

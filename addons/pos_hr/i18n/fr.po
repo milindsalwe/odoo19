@@ -416,6 +416,3 @@ msgid ""
 msgstr ""
 "Vous ne pouvez pas supprimer un employé qui pourrait être utilisé dans une "
 "session de point de vente active, fermez d'abord la ou les sessions : \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Caisse fermée"

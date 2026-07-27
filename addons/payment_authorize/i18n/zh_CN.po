@@ -153,8 +153,8 @@ msgid ""
 "Could not retrieve the transaction details. (error code: %(error_code)s; "
 "error_details: %(error_message)s)"
 msgstr ""
-"无法检索交易详情。（错误代码：%(error_code)s；error_details：%"
-"(error_message)s）"
+"无法检索交易详情。（错误代码：%(error_code)s；error_details："
+"%(error_message)s）"
 
 #. module: payment_authorize
 #: model:payment.method,name:payment_authorize.payment_method_diners
@@ -348,9 +348,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "如何使用 Authorize.Net 付款"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr "当提供商被禁用时，无法执行此操作。"

@@ -124,7 +124,8 @@ msgstr "Checknummer får endast bestå av siffror"
 #: model:ir.model.fields,help:account_check_printing.field_account_journal__check_manual_sequencing
 #: model:ir.model.fields,help:account_check_printing.field_account_payment__check_manual_sequencing
 msgid "Check this option if your pre-printed checks are not numbered."
-msgstr "Välj det här alternativet om dina förtryckta checkar inte är numrerade."
+msgstr ""
+"Välj det här alternativet om dina förtryckta checkar inte är numrerade."
 
 #. module: account_check_printing
 #: model_terms:ir.ui.view,arch_db:account_check_printing.account_journal_dashboard_kanban_view_inherited
@@ -412,11 +413,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0
 msgid ""
-"The check number you entered (%(num)s) exceeds the maximum allowed value of %"
-"(max)d. Please enter a smaller number."
+"The check number you entered (%(num)s) exceeds the maximum allowed value of "
+"%(max)d. Please enter a smaller number."
 msgstr ""
-"Det checknummer du angett (%(num)s) överstiger det högsta tillåtna värdet %"
-"(max)d. Vänligen ange ett mindre nummer."
+"Det checknummer du angett (%(num)s) överstiger det högsta tillåtna värdet "
+"%(max)d. Vänligen ange ett mindre nummer."
 
 #. module: account_check_printing
 #. odoo-python

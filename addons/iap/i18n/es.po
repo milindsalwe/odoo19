@@ -378,10 +378,3 @@ msgstr "Ver mis servicios"
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "View your IAP Services and recharge your credits"
 msgstr "Vea sus servicios de IAP y recargue sus créditos"
-
-#~ msgid ""
-#~ "The request to the service timed out. Please contact the author of the "
-#~ "app. The URL it tried to contact was %s"
-#~ msgstr ""
-#~ "Se agotó el tiempo de espera de la solicitud al servicio, contacte al "
-#~ "autor de la aplicación. La URL a la que intentó conectarse fue %s"

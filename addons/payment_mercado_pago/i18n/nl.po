@@ -482,6 +482,3 @@ msgid ""
 msgstr ""
 "Je betaling is gecrediteerd. In je overzicht zie je de kosten als een "
 "afschriftbeschrijving."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Ontkoppel je Mercado Pago-account"

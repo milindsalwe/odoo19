@@ -106,8 +106,8 @@ msgstr "Andorra वैट"
 #. odoo-python
 #: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
 msgid ""
-"At least one of the following fields %(field_list)s is required on %"
-"(record)s."
+"At least one of the following fields %(field_list)s is required on "
+"%(record)s."
 msgstr "%(record)s में %(field_list)s में से कम से कम एक जानकारी भरनी ज़रूरी है।"
 
 #. module: account_edi_ubl_cii
@@ -2100,62 +2100,3 @@ msgstr "fx"
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
 msgid "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
 msgstr "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
-
-#~ msgid ""
-#~ "%s should have a KVK or OIN number set in Company ID field or as Peppol e-"
-#~ "address (EAS code 0106 or 0190)."
-#~ msgstr ""
-#~ "%s में कंपनी आईडी फ़ील्ड में एक केवीके या ओआईएन नंबर सेट होना चाहिए या Peppol ई-एड्रेस "
-#~ "(EAS कोड 0106 या 0190) के रूप में होना चाहिए।"
-
-#~ msgid ""
-#~ "Code used to identify the Endpoint for BIS Billing 3.0 and its "
-#~ "derivatives.\n"
-#~ "             List available at https://docs.peppol.eu/poacc/billing/3.0/"
-#~ "codelist/eas/"
-#~ msgstr ""
-#~ "यह एक कोड है जो BIS बिलिंग 3.0 और उससे संबंधित वर्शन के लिए भुगतान प्राप्त करने वाले "
-#~ "सिस्टम की पहचान करता है. \n"
-#~ "इनकी पूरी सूची दिए गए लिंक पर देखी जा सकती है: https://docs.peppol.eu/poacc/"
-#~ "billing/3.0/codelist/eas/"
-
-#~ msgid "Export XML"
-#~ msgstr "XML एक्सपोर्ट करें"
-
-#~ msgid "Is Peppol Edi Format"
-#~ msgstr "Peppol ईडीआई फ़ॉर्मेट"
-
-#~ msgid "Peppol Endpoint"
-#~ msgstr "Peppol एंडपॉइंट"
-
-#~ msgid "Peppol ID"
-#~ msgstr "Peppol आईडी"
-
-#~ msgid ""
-#~ "The Peppol endpoint (%s) is not valid. It should contain only letters and "
-#~ "digit."
-#~ msgstr "Peppol एंडपॉइंट (%s) गलत है. इसमें सिर्फ़ अक्षर और नंबर होने चाहिए।"
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. It should contain exactly 10 digits "
-#~ "(Company Registry number).The expected format is: 1234567890"
-#~ msgstr ""
-#~ "Peppol एंडपॉइंट गलत है. इसमें कंपनी के रजिस्ट्रेशन नंबर की तरह, पूरे 10 अंक होने चाहिए "
-#~ "(जैसे: 1234567890)."
-
-#~ msgid "The Peppol endpoint is not valid. The expected format is: 0239843188"
-#~ msgstr "Peppol एंडपॉइंट गलत है. इसे 0239843188 जैसा होना चाहिए."
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. The expected format is: 73282932000074"
-#~ msgstr "Peppol एंडपॉइंट गलत है. इसे 73282932000074 जैसा होना चाहिए."
-
-#~ msgid ""
-#~ "Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
-#~ "known as 'Endpoint ID'."
-#~ msgstr ""
-#~ "यह एक खास पहचान संख्या है जिसका उपयोग BIS बिलिंग 3.0 और उससे जुड़े सिस्टम करते हैं. "
-#~ "इसे 'एंडपॉइंट आईडी' भी कहते हैं।"
-
-#~ msgid "EN 16931"
-#~ msgstr "EN 16931ॊ"

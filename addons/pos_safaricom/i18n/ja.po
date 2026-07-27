@@ -362,6 +362,3 @@ msgstr "Lipa na M-PESA取引"
 #: model:ir.model.fields,help:pos_safaricom.field_pos_payment_method__safaricom_test_mode
 msgid "Use sandbox environment"
 msgstr "サンドボックス環境を使用"
-
-#~ msgid "Failed to register URLs"
-#~ msgstr "URLの登録に失敗しました"

@@ -54,8 +54,8 @@ msgstr "<span class=\"o_stat_text\">حاشیه سود</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
 "باید از یک برنامه‌ی «پروژه» خارج شده و شناسه‌ی آن با عنوان «برنامه‌ی پروژه‌ی "
 "تحلیلی» در متغیرهای سیستم مشخص شود"

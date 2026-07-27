@@ -642,8 +642,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -653,8 +653,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -677,27 +677,3 @@ msgstr "dage"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "f.eks. Standardkonsulentpakke"
-
-#~ msgid "Online Payment"
-#~ msgstr "Onlinebetaling"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "Forudbetalingsprocent"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr "Anmod kunden om en onlinebetaling for automatisk at godkende ordre."
-
-#~ msgid "Config Settings"
-#~ msgstr "Konfigurationsindstillinger"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "Opret standardiseret tilbud med standardprodukter"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr ""
-#~ "Der mangler både produkt og måleenhed på den relevante salgstilbudslinje."
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "Faktureringsjournal"

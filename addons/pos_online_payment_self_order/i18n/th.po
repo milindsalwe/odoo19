@@ -125,8 +125,7 @@ msgstr "ไม่สามารถชำระเงินคำสั่งซ
 #: model:ir.model.fields,help:pos_online_payment_self_order.field_res_config_settings__pos_self_order_online_payment_method_id
 msgid ""
 "The online payment method to use when a customer pays a self-order online."
-msgstr ""
-"วิธีการชำระเงินออนไลน์ที่ใช้เมื่อลูกค้าชำระค่าสั่งซื้อด้วยตนเองทางออนไลน์"
+msgstr "วิธีการชำระเงินออนไลน์ที่ใช้เมื่อลูกค้าชำระค่าสั่งซื้อด้วยตนเองทางออนไลน์"
 
 #. module: pos_online_payment_self_order
 #. odoo-python
@@ -136,8 +135,8 @@ msgid ""
 "least one published payment provider supporting the currency of that POS "
 "config."
 msgstr ""
-"วิธีการชำระเงินออนไลน์ที่ใช้สำหรับการสั่งซื้อด้วยตนเองในการกำหนดค่า POS ต้องมีผู้ให้บริการการชำระ"
-"เงินที่เผยแพร่อย่างน้อยหนึ่งรายที่รองรับสกุลเงินของการกำหนดค่า POS นั้น"
+"วิธีการชำระเงินออนไลน์ที่ใช้สำหรับการสั่งซื้อด้วยตนเองในการกำหนดค่า POS "
+"ต้องมีผู้ให้บริการการชำระเงินที่เผยแพร่อย่างน้อยหนึ่งรายที่รองรับสกุลเงินของการกำหนดค่า POS นั้น"
 
 #. module: pos_online_payment_self_order
 #: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_order__use_self_order_online_payment

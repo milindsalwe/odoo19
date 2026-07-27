@@ -468,36 +468,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Mã bí mật của máy khách"
-
-#~ msgid "Confirm"
-#~ msgstr "Xác nhận"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Xóa khỏi Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Xóa khỏi cả hai"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Xóa khỏi tài khoản Microsoft Calendar hiện tại"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Giữ nguyên"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Đồng bộ kế tiếp"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Đặt lại tài khoản lịch Outlook"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Đồng bộ hóa tất cả sự kiện hiện có"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Chỉ đồng bộ hóa sự kiện mới"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Sự kiện hiện có của người dùng"

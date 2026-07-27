@@ -27,7 +27,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 04:42+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Czech <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -240,8 +240,8 @@ msgid ""
 "%(operations)s have default source or destination locations within warehouse "
 "%(warehouse)s, therefore you cannot archive it."
 msgstr ""
-"%(operations)s má výchozí zdrojové nebo cílové umístění v rámci skladu %"
-"(warehouse)s a proto ji nemůžete archivovat."
+"%(operations)s má výchozí zdrojové nebo cílové umístění v rámci skladu "
+"%(warehouse)s a proto ji nemůžete archivovat."
 
 #. module: stock
 #. odoo-python
@@ -564,13 +564,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -605,7 +605,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1484,8 +1484,8 @@ msgid ""
 "been used for this product, the change of unit of measure can not be done.If "
 "you want to change it, please archive the product and create a new one."
 msgstr ""
-"Protože pro tento produkt již byly použity jiné měrné jednotky (např.: %"
-"(problem_uom)s) než %(uom)s, změnu měrné jednotky nelze provést. Pokud ji "
+"Protože pro tento produkt již byly použity jiné měrné jednotky (např.: "
+"%(problem_uom)s) než %(uom)s, změnu měrné jednotky nelze provést. Pokud ji "
 "chcete změnit, archivujte tento produkt a následně vytvořte nový."
 
 #. module: stock
@@ -1857,8 +1857,8 @@ msgstr "Nelze najít žádnou obecnou trasu %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1981,8 +1981,8 @@ msgstr "Změna produktu je povolena pouze ve stavu \"Návrh\"."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Znaky používané k oddělení dat obsažených v agregovaném čárovém kódu (tj. "
 "čárovém kódu obsahujícím více kódování čárových kódů)."
@@ -3571,12 +3571,6 @@ msgstr "Odběratelé"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Odběratelé (partneři)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Ikona v rámci awesome font, např. fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5392,6 +5386,12 @@ msgid "Mark as To Do"
 msgstr ""
 
 #. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse_orderpoint_tree_editable
 msgid "Max"
@@ -5858,8 +5858,8 @@ msgid ""
 "No rule has been found to replenish \"%(product)s\" in \"%(location)s\".\n"
 "Verify the routes configuration on the product."
 msgstr ""
-"Nebylo nalezeno žádné pravidlo pro doplnění \"%(product)s\" v \"%"
-"(location)s\".\n"
+"Nebylo nalezeno žádné pravidlo pro doplnění \"%(product)s\" v "
+"\"%(location)s\".\n"
 "Ověřte konfiguraci tras produktu."
 
 #. module: stock
@@ -8121,11 +8121,11 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
-"Pravidlo %(rule)s patří k %(rule_company)s, zatímco trasa patří k %"
-"(route_company)s."
+"Pravidlo %(rule)s patří k %(rule_company)s, zatímco trasa patří k "
+"%(route_company)s."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
@@ -8464,11 +8464,11 @@ msgstr "Seriová čísla"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"Sériové číslo (%(serial_number)s) již existuje v lokacích: %"
-"(location_list)s. Opravte zakódované sériové číslo."
+"Sériové číslo (%(serial_number)s) již existuje v lokacích: "
+"%(location_list)s. Opravte zakódované sériové číslo."
 
 #. module: stock
 #. odoo-python
@@ -9325,8 +9325,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -10262,8 +10262,8 @@ msgstr "Typ výjimečné aktivity na záznamu."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 
 #. module: stock
@@ -10767,8 +10767,8 @@ msgstr "Kdy produkt dorazí do"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 
 #. module: stock
@@ -10782,8 +10782,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 
 #. module: stock
@@ -11027,8 +11027,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 
 #. module: stock
@@ -11126,8 +11126,8 @@ msgid ""
 "You cannot take products from or deliver products to a location of type "
 "\"view\" (%s)."
 msgstr ""
-"Nemůžete odebírat produkty ani je doručovat do umístění typu „zobrazení“ "
-"(%s)."
+"Nemůžete odebírat produkty ani je doručovat do umístění typu "
+"„zobrazení“ (%s)."
 
 #. module: stock
 #. odoo-python
@@ -11542,177 +11542,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} Objednávka (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Zvolte datum"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Čárový kód umístění"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Historie skladových zásob"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Zobrazovací název demo"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Očekávané doručení:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Pokud je toto zaškrtávací políčko zaškrtnuté, Odoo při ověřování "
-#~ "automaticky zobrazí zprávu o příjmu (pokud existují přesuny k alokaci)."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Nenalezeny žádné %s nebo objednávka doručení"
-
-#~ msgid "Print Label"
-#~ msgstr "Tisk štítku"
-
-#~ msgid "Reason"
-#~ msgstr "Důvod"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Zobrazit zprávu o příjmu při ověření"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Výkaz příjmu zboží"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "Tento výkaz nelze použít pro provedené a neprovedené %s současně"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Použít výkaz příjmu"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "Všechny produkty nelze rezervovat. Kliknutím na tlačítko „Zkontrolovat "
-#~ "dostupnost“ se pokusíte rezervovat produkty."
-
-#~ msgid "Check Availability"
-#~ msgstr "Kontrola dostupnosti"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Kliknutím nebo stisknutím klávesy enter přidáte popis"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Spočítej dopravní náklady a odešli DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Spočítat náklady na dopravu a expedovat s Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Spočítat dopravní náklady a odeslat s Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Spočítej dopravní náklady a odešli přes FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Spočítat dopravní náklady a odeslat přes Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Výpočet nákladů na dopravu a odeslání pomocí služby Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Spočítat dopravní náklady a odeslat s Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Spočítat dopravní náklady a odeslat přes UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Spočítej dopravní náklady a odešli přes USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Spočítej dopravní náklady a odešli přes bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express konektor"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost konektor"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com konektor"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx konektor"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Není pro co kontrolovat dostupnost."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Vložte prosím tento dokument do vráceného balíku.<br/> Váš balík musí být "
-#~ "zaslán na tuto adresu:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud konektor"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Konektory na dopravce"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Konektor Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit konektor"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Technické pole používané k výpočtu, zda má být zobrazeno tlačítko "
-#~ "\"Zkontrolovat dostupnost\"."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS konektor"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS konektor"
-
-#~ msgid "Website Messages"
-#~ msgstr "Webové zprávy"
-
-#~ msgid "Website communication history"
-#~ msgstr "Webová historie komunikace"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost konektor"
-
-#~ msgid "On hand:"
-#~ msgstr "K dispozici:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Skutečné množství"

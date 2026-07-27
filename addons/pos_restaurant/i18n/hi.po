@@ -1637,15 +1637,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Options"
-#~ msgstr "विकल्प"
-
-#~ msgid "Message"
-#~ msgstr "मैसेज"
-
-#~ msgid "Note"
-#~ msgstr "ध्यान दें"
-
-#~ msgid "Split"
-#~ msgstr "स्प्लिट करें"

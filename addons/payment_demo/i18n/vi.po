@@ -311,12 +311,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Bạn đã chọn trạng thái thanh toán demo sau: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Thu hồi số tiền theo cách thủ công"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Không thể bật nhà cung cấp demo."
-
-#~ msgid "Test Mode"
-#~ msgstr "Chế độ kiểm thử"

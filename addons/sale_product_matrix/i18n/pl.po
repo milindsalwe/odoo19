@@ -121,24 +121,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple sale lines."
 msgstr ""
 "Nie można zmienić ilości produktu występującego w wielu pozycjach sprzedaży."
-
-#~ msgid "Add product mode"
-#~ msgstr "Dodaj tryb produktu"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Konfigurator: wybierz wartości atrybutów, aby dodać pasujący wariant "
-#~ "produktu do zamówienia.\n"
-#~ "Siatka: dodaj kilka wariantów jednocześnie z siatki wartości atrybutów"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Wpis siatki zamówień"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Konfigurator produktu"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Zaznaczenie wariantów sprzedaży"

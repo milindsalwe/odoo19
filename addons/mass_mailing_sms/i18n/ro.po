@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-19 11:02+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Romanian <https://translate.odoo.com/projects/odoo-master/"
@@ -64,13 +64,16 @@ msgstr "24H Statistici de %(mailing_type)s \"%(mailing_name)s\""
 msgid ""
 "<br/>\n"
 "                    <span class=\"text-muted\">\n"
-"                        <i class=\"fa fa-mobile fa-lg\"/> Contacts\n"
+"                        <i class=\"oi oi-filled\" data-icon=\"phone\"/> "
+"Contacts\n"
 "                    </span>"
 msgstr ""
 
 #. module: mass_mailing_sms
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_kanban
-msgid "<i class=\"fa fa-phone text-primary me-2\" title=\"Phone\"/>"
+msgid ""
+"<i class=\"oi oi-filled text-primary me-2\" data-icon=\"phone\" "
+"title=\"Phone\"/>"
 msgstr ""
 
 #. module: mass_mailing_sms
@@ -1131,36 +1134,3 @@ msgstr "a fost eliminat cu succes din"
 #: model_terms:ir.ui.view,arch_db:mass_mailing_sms.mailing_contact_view_tree
 msgid "📵 Blacklisted"
 msgstr ""
-
-#~ msgid ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Message have been cancelled and will not be sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"canceled_text_sms\" invisible=\"mailing_type != "
-#~ "'sms'\">Mesajul text SMS a fost anulat și nu va fi trimis.</span>"
-
-#~ msgid ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != 'sms'\">SMS "
-#~ "Text Messages could not be delivered.</span>"
-#~ msgstr ""
-#~ "<span name=\"failed_text_sms\" invisible=\"mailing_type != "
-#~ "'sms'\">Mesajele text SMS nu au putut fi livrate.</span>"
-
-#~ msgid ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">SMS Text "
-#~ "Messages have been sent.</span>"
-#~ msgstr ""
-#~ "<span name=\"sent_sms\" invisible=\"mailing_type != 'sms'\">Mesajele text "
-#~ "SMS au fost trimise.</span>"
-
-#~ msgid "Mailing List Contacts"
-#~ msgstr "Persoane de contact cu lista de corespondență"
-
-#~ msgid "Open Recipient"
-#~ msgstr "Deschide destinatar"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mesaje Website"
-
-#~ msgid "Website communication history"
-#~ msgstr "Istoric comunicare website"

@@ -111,6 +111,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple purchase "
 "lines."
 msgstr "คุณไม่สามารถเปลี่ยนแปลงปริมาณของสินค้าที่มีอยู่ในรายการซื้อหลายรายการได้"
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "ค่าคุณลักษณะของสินค้าที่ไม่สร้างรายละเอียดของตัวเลือกสินค้า"

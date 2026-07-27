@@ -1671,33 +1671,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Rechnungsteilung erlauben"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Ermöglicht eine Rechnungsaufteilung im Kassensystem."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Kassensystem Iface Rechnungsteilung"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Teilen Sie die gesamte Rechnung oder einzelne Bestellzeilen"
-
-#~ msgid "Options"
-#~ msgstr "Optionen"
-
-#~ msgid "Sides"
-#~ msgstr "Beilagen"
-
-#~ msgid " and $1"
-#~ msgstr " und $1"
-
-#~ msgid "Message"
-#~ msgstr "Nachricht"
-
-#~ msgid "Note"
-#~ msgstr "Notiz"
-
-#~ msgid "Split"
-#~ msgstr "Aufteilen"

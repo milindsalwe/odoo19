@@ -142,8 +142,8 @@ msgid ""
 "The percentage of the component repartition cost when purchasing a kit.The "
 "total of all components' cost have to be equal to 100."
 msgstr ""
-"키트 구매시 부속품을 다시 배분하는 비용의 백분율입니다. 모든 부속품 원가의 "
-"합계는 100이어야 합니다."
+"키트 구매시 부속품을 다시 배분하는 비용의 백분율입니다. 모든 부속품 원가의 합"
+"계는 100이어야 합니다."
 
 #. module: purchase_mrp
 #. odoo-python

@@ -57,16 +57,14 @@ msgstr "ລຳດັບຂັ້ນ"
 #: code:addons/web_hierarchy/models/ir_ui_view.py:0
 #, fuzzy
 msgid "Hierarchy child can only be field or template, got %s"
-msgstr ""
-"ລູກຂອງລໍາດັບຂັ້ນສາມາດເປັນໄດ້ພຽງແຕ່ ຟິວ ຫຼື ແບບຢ່າງ ເທົ່ານັ້ນ, ແຕ່ລະບົບໄດ້ຮັບ %s"
+msgstr "ລູກຂອງລໍາດັບຂັ້ນສາມາດເປັນໄດ້ພຽງແຕ່ ຟິວ ຫຼື ແບບຢ່າງ ເທົ່ານັ້ນ, ແຕ່ລະບົບໄດ້ຮັບ %s"
 
 #. module: web_hierarchy
 #. odoo-python
 #: code:addons/web_hierarchy/models/ir_ui_view.py:0
 #, fuzzy
 msgid "Hierarchy view can contain only one templates tag"
-msgstr ""
-"ມຸມມອງລໍາດັບຂັ້ນສາມາດມີແທັກແບບຢ່າງ (templates tag) ໄດ້ພຽງແຕ່ອັນດຽວເທົ່ານັ້ນ"
+msgstr "ມຸມມອງລໍາດັບຂັ້ນສາມາດມີແທັກແບບຢ່າງ (templates tag) ໄດ້ພຽງແຕ່ອັນດຽວເທົ່ານັ້ນ"
 
 #. module: web_hierarchy
 #: model:ir.model.fields,field_description:web_hierarchy.field_ir_actions_act_window_view__id
@@ -92,8 +90,8 @@ msgid ""
 "Invalid attributes (%(invalid_attributes)s) in hierarchy view. Attributes "
 "must be in (%(valid_attributes)s)"
 msgstr ""
-"ຄຸນລັກສະນະ (%(invalid_attributes)s) ໃນມຸມມອງລໍາດັບຂັ້ນບໍ່ຖືກຕ້ອງ. ຄຸນລັກສະນະຕ້ອງຢູ່ໃນ (%"
-"(valid_attributes)s)"
+"ຄຸນລັກສະນະ (%(invalid_attributes)s) ໃນມຸມມອງລໍາດັບຂັ້ນບໍ່ຖືກຕ້ອງ. ຄຸນລັກສະນະຕ້ອງຢູ່ໃນ "
+"(%(valid_attributes)s)"
 
 #. module: web_hierarchy
 #. odoo-javascript

@@ -111,8 +111,8 @@ msgstr "Andorra VAT"
 #. odoo-python
 #: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
 msgid ""
-"At least one of the following fields %(field_list)s is required on %"
-"(record)s."
+"At least one of the following fields %(field_list)s is required on "
+"%(record)s."
 msgstr ""
 "Хотя бы одно из следующих полей %(field_list)s обязательно для %(record)s."
 
@@ -280,8 +280,8 @@ msgid ""
 "Could not retrieve partner with details: Name: %(name)s, Vat: %(vat)s, "
 "Phone: %(phone)s, Email: %(email)s"
 msgstr ""
-"Не удалось получить данные партнера: имя: %(name)s, ИНН: %(vat)s, телефон: %"
-"(phone)s, e-mail: %(email)s"
+"Не удалось получить данные партнера: имя: %(name)s, ИНН: %(vat)s, телефон: "
+"%(phone)s, e-mail: %(email)s"
 
 #. module: account_edi_ubl_cii
 #. odoo-python
@@ -2116,71 +2116,3 @@ msgstr "fx"
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
 msgid "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
 msgstr "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
-
-#~ msgid ""
-#~ "%s should have a KVK or OIN number set in Company ID field or as Peppol e-"
-#~ "address (EAS code 0106 or 0190)."
-#~ msgstr ""
-#~ "Для «%s» необходимо указать номер KVK или OIN в поле «ИНН организации» "
-#~ "либо как Peppol-адрес (код EAS 0106 или 0190)."
-
-#~ msgid "Available Peppol Eas"
-#~ msgstr "Доступные адреса Peppol EAS"
-
-#~ msgid ""
-#~ "Code used to identify the Endpoint for BIS Billing 3.0 and its "
-#~ "derivatives.\n"
-#~ "             List available at https://docs.peppol.eu/poacc/billing/3.0/"
-#~ "codelist/eas/"
-#~ msgstr ""
-#~ "Code used to identify the Endpoint for BIS Billing 3.0 and its "
-#~ "derivatives.\n"
-#~ "             List available at https://docs.peppol.eu/poacc/billing/3.0/"
-#~ "codelist/eas/"
-
-#~ msgid "Export XML"
-#~ msgstr "Экспортировать XML"
-
-#~ msgid "Is Peppol Edi Format"
-#~ msgstr "Is Peppol Edi Format"
-
-#~ msgid "Peppol Endpoint"
-#~ msgstr "Peppol Endpoint"
-
-#~ msgid "Peppol ID"
-#~ msgstr "Peppol ID"
-
-#~ msgid ""
-#~ "The Peppol endpoint (%s) is not valid. It should contain only letters and "
-#~ "digit."
-#~ msgstr ""
-#~ "Конечная точка Peppol (%s) недействительна. Она должна содержать только "
-#~ "буквы и цифры."
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. It should contain exactly 10 digits "
-#~ "(Company Registry number).The expected format is: 1234567890"
-#~ msgstr ""
-#~ "Указанный Peppol Endpoint недействителен. Он должен содержать точно 10 "
-#~ "цифр (регистрационный номер компании). Ожидаемый формат: 1234567890."
-
-#~ msgid "The Peppol endpoint is not valid. The expected format is: 0239843188"
-#~ msgstr ""
-#~ "Конечная точка Peppol недействительна. Ожидается следующий формат: "
-#~ "0239843188"
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. The expected format is: 73282932000074"
-#~ msgstr ""
-#~ "Конечная точка Peppol недействительна. Ожидается следующий формат: "
-#~ "73282932000074"
-
-#~ msgid ""
-#~ "Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
-#~ "known as 'Endpoint ID'."
-#~ msgstr ""
-#~ "Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
-#~ "known as 'Endpoint ID'."
-
-#~ msgid "EN 16931"
-#~ msgstr "EN 16931"

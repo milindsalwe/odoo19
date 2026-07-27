@@ -311,9 +311,3 @@ msgid ""
 msgstr ""
 "Et voi tehdä veloitulaskua laskulle, joka on jo linkitetty toiseen "
 "veloituslaskuun."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Tämä veloituslasku luotiin kohteesta: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

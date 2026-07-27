@@ -1375,15 +1375,3 @@ msgstr "stock_move_id"
 #, fuzzy
 msgid "units"
 msgstr "dona"
-
-#, fuzzy
-#~ msgid ""
-#~ "Value of the product (automatically computed in AVCO).\n"
-#~ "        Used to value the product when the purchase cost is not known "
-#~ "(e.g. inventory adjustment).\n"
-#~ "        Used to compute margins on sale orders."
-#~ msgstr ""
-#~ "Mahsulot qiymati (AVCO usulida avtomatik hisoblanadi).         Xarid "
-#~ "narxi noma'lum bo‘lganda mahsulotni baholash uchun ishlatiladi (masalan, "
-#~ "zaxiralarni tuzatish).         Sotuv buyurtmalari bo‘yicha foyda "
-#~ "marjalarini hisoblash uchun qo‘llaniladi."

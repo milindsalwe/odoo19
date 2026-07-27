@@ -49,8 +49,8 @@ msgstr "<span class=\"o_stat_text\">Валовая маржа</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
 "План \"Проект\" должен существовать, и его идентификатор должен быть "
 "установлен как `analytic.project_plan` в системных переменных"

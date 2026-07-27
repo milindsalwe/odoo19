@@ -628,6 +628,3 @@ msgstr "f.eks. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "status"
-
-#~ msgid "Check Availability"
-#~ msgstr "Tjek tilgængelighed"

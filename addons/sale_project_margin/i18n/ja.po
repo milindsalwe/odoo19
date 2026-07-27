@@ -50,9 +50,3 @@ msgstr "ID"
 #: model:ir.model,name:sale_project_margin.model_project_project
 msgid "Project"
 msgstr "プロジェクト"
-
-#~ msgid "Estimated Margin"
-#~ msgstr "見込みマージン"
-
-#~ msgid "Estimated Margins"
-#~ msgstr "見込みマージン"

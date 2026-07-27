@@ -709,8 +709,8 @@ msgstr "Точка заказа"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "За последние x дней; количество продуктов, полученных вовремя, деленное на "
 "количество заказанных продуктов.x - это либо системный параметр "
@@ -1061,8 +1061,8 @@ msgid ""
 "location (%(location)s) of reordering rule (%(reordering_rule)s) for product "
 "%(product)s. Change the operation type or cancel the request for quotation."
 msgstr ""
-"Склад типа операции (%(operation_type)s) не соответствует местоположению (%"
-"(location)s), указанному в правиле повторного заказа (%(reordering_rule)s) "
+"Склад типа операции (%(operation_type)s) не соответствует местоположению "
+"(%(location)s), указанному в правиле повторного заказа (%(reordering_rule)s) "
 "для товара %(product)s. Измените тип операции или отмените запрос котировки."
 
 #. module: purchase_stock
@@ -1310,15 +1310,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>Инкотерм:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "Инкотерм Местонахождение"
-
-#~ msgid "Location from procurement"
-#~ msgstr "Местоположение из закупки"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "Оценка запасов"

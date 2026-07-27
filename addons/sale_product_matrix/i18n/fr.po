@@ -119,25 +119,3 @@ msgid ""
 msgstr ""
 "Vous ne pouvez pas changer les quantités pour un produit présent dans "
 "différentes lignes de commande."
-
-#~ msgid "Add product mode"
-#~ msgstr "Ajouter un mode produit"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Configurateur : choisissez les valeurs d'attribut pour ajouter la "
-#~ "variante de produit correspondante à la commande.\n"
-#~ "Grille : ajouter plusieurs variantes en même temps depuis la grille des "
-#~ "valeurs d'attribut"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Grille des variantes du produit"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Configurateur de produits"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Sélection des variantes de vente"

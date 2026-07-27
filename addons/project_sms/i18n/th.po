@@ -46,16 +46,14 @@ msgstr ""
 msgid ""
 "If set, an SMS Text Message will be automatically sent to the customer when "
 "the project reaches this stage."
-msgstr ""
-"หากตั้งค่าไว้ ข้อความ SMS จะถูกส่งไปยังลูกค้าโดยอัตโนมัติเมื่อโปรเจ็กต์มาถึงขั้นตอนนี้"
+msgstr "หากตั้งค่าไว้ ข้อความ SMS จะถูกส่งไปยังลูกค้าโดยอัตโนมัติเมื่อโปรเจ็กต์มาถึงขั้นตอนนี้"
 
 #. module: project_sms
 #: model:ir.model.fields,help:project_sms.field_project_task_type__sms_template_id
 msgid ""
 "If set, an SMS Text Message will be automatically sent to the customer when "
 "the task reaches this stage."
-msgstr ""
-"หากตั้งค่าไว้ ข้อความ SMS จะถูกส่งไปยังลูกค้าโดยอัตโนมัติเมื่องานถึงขั้นตอนนี้"
+msgstr "หากตั้งค่าไว้ ข้อความ SMS จะถูกส่งไปยังลูกค้าโดยอัตโนมัติเมื่องานถึงขั้นตอนนี้"
 
 #. module: project_sms
 #: model_terms:ir.ui.view,arch_db:project_sms.project_project_stage_view_form_inherit_project_sms

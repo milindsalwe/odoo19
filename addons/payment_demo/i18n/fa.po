@@ -347,7 +347,3 @@ msgstr ""
 #, fuzzy
 msgid "You selected the following demo payment status: %s"
 msgstr "شما وضعیت پرداخت نمایشی زیر را انتخاب کرده‌اید: %s"
-
-#, fuzzy
-#~ msgid "Capture Amount Manually"
-#~ msgstr "دریافت مبلغ به صورت دستی"

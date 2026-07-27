@@ -190,8 +190,8 @@ msgstr "車両用サービス"
 #. odoo-python
 #: code:addons/hr_fleet/models/hr_employee_departure.py:0
 msgid ""
-"The future driver has been removed due to the end of collaboration with %"
-"(employee)s"
+"The future driver has been removed due to the end of collaboration with "
+"%(employee)s"
 msgstr "%(employee)s との提携終了により、今後の担当ドライバーを削除しました"
 
 #. module: hr_fleet

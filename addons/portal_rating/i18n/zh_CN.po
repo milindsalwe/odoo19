@@ -244,12 +244,3 @@ msgstr ""
 #: code:addons/portal_rating/static/src/xml/portal_tools.xml:0
 msgid "reviews"
 msgstr ""
-
-#~ msgid "Average"
-#~ msgstr "平均"
-
-#~ msgid "Details"
-#~ msgstr "详情"
-
-#~ msgid "Remove Selection"
-#~ msgstr "移除选择"

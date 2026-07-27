@@ -190,6 +190,3 @@ msgstr "网络钩子识别码"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "必须使用 HTTPS 连接才能生成网络钩子。"
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "如何设置您的 Paypal 账户？"

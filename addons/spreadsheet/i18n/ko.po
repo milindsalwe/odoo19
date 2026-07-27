@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-19 01:18+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Korean <https://translate.odoo.com/projects/odoo-master/"
@@ -5721,22 +5721,22 @@ msgstr "잘못된 하한 변곡점 수식"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"%(functionName)s 함수에서 인수 개수가 올바르지 않습니다. 예상 최대값은 %"
-"(maxArgPossible)s 개이지만, 반환된 개수는 %(nbrArgSupplied)s 개입니다."
+"%(functionName)s 함수에서 인수 개수가 올바르지 않습니다. 예상 최대값은 "
+"%(maxArgPossible)s 개이지만, 반환된 개수는 %(nbrArgSupplied)s 개입니다."
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
-"%(functionName)s 함수에서 인수 개수가 올바르지 않습니다. 예상 최소값은 %"
-"(maxArgPossible)s 개이지만, 반환된 개수는 %(nbrArgSupplied)s 개입니다."
+"%(functionName)s 함수에서 인수 개수가 올바르지 않습니다. 예상 최소값은 "
+"%(maxArgPossible)s 개이지만, 반환된 개수는 %(nbrArgSupplied)s 개입니다."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -5744,8 +5744,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
 "%(functionName)s 함수에 있는 인수의 수가 잘못되었습니다. 반복 가능한 인수는 "
 "각각 %(nbrArgRepeating)s 개씩 그룹으로 묶여야 하며, 최대 %(nbrArgOptional)s "
@@ -8184,6 +8184,12 @@ msgstr "스프레드시트 필터의 현재값을 반환합니다."
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Return unique columns"
 msgstr "고유한 열 반환"
@@ -10010,8 +10016,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "결과의 형식에서는 대소문자가 구분되며 따옴표로 묶여 있습니다. 예를 들어, "
 "\"0.00\"은 소수점 둘째 자리까지 반올림, \"hh:mm:ss\"는 시:분:초를 나타냅니다."
@@ -10755,8 +10761,8 @@ msgstr "첫 번째 값입니다."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 
 #. module: spreadsheet
@@ -11156,8 +11162,8 @@ msgstr "행렬은 반전할 수 없습니다."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
 "만기일(%(maturity)s)은 반드시 결제일(%(settlement)s) 이후의 날짜여야 합니다."
 
@@ -12042,8 +12048,8 @@ msgstr "소수점 이하 소수점 규칙으로 표시된 가격 견적."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
 "구매일 (%(purchaseDate)s)은 첫 번째 기간 종료일 (%(firstPeriodEnd)s) 이전이어"
 "야 합니다."
@@ -12698,8 +12704,8 @@ msgstr "start_date (%s) 는 양수이거나 null이어야 합니다."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 "start_period (%(start)s) 는 end_period (%(end)s) 보다 작거나 같아야 합니다."
 
@@ -14892,11 +14898,11 @@ msgstr "해당 연도의 주 번호."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
-"주에 대한 값은 %(example)s 형식의 문자열이어야 하나, 수신된 값은 %"
-"(received_value)s 입니다."
+"주에 대한 값은 %(example)s 형식의 문자열이어야 하나, 수신된 값은 "
+"%(received_value)s 입니다."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -15728,31 +15734,3 @@ msgstr "내일"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "어제"
-
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s이 %(sheetName)s)에서 일치합니다"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s이 %(range)s 범위의 %(sheetName)s에서 발견되었습니다."
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "모든 시트에서 일치하는 %s"
-
-#~ msgid "Change color"
-#~ msgstr "색상 변경"
-
-#~ msgid "Filters"
-#~ msgstr "필터"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "날짜 전 달의 첫 번째 날."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "날짜 다음 달의 마지막 날."
-
-#~ msgid "Show Filters"
-#~ msgstr "필터 표시"

@@ -284,10 +284,3 @@ msgstr "Du kan ikke tildele dig selv et badge."
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr ""
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "Denne medarbejder har endnu ingen badges.<br/>\n"
-#~ "                                Tildel det første badge."

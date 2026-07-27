@@ -152,8 +152,8 @@ msgid ""
 "Could not retrieve the transaction details. (error code: %(error_code)s; "
 "error_details: %(error_message)s)"
 msgstr ""
-"تعذر جلب تفاصيل المعاملة. (كود الخطأ: %(error_code)s؛ rror_details: %"
-"(error_message)s)"
+"تعذر جلب تفاصيل المعاملة. (كود الخطأ: %(error_code)s؛ rror_details: "
+"%(error_message)s)"
 
 #. module: payment_authorize
 #: model:payment.method,name:payment_authorize.payment_method_diners
@@ -315,8 +315,8 @@ msgid ""
 "The transaction is not in a status to be refunded. (status: %(status)s, "
 "details: %(message)s)"
 msgstr ""
-"المعاملة ليست في حالة تسمح برد الأموال. (الحالة: %(status)s، التفاصيل: %"
-"(message)s)"
+"المعاملة ليست في حالة تسمح برد الأموال. (الحالة: %(status)s، التفاصيل: "
+"%(message)s)"
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_token__authorize_profile
@@ -352,9 +352,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "كيفية تلقي أموال من خلال Authorize.Net"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr "لا يمكن تنفيذ هذا الإجراء بينما مزود الدفع معطل."

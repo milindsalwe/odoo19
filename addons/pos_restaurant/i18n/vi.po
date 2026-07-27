@@ -1658,30 +1658,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Cho phép tách hóa đơn"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Kích hoạt tính năng Tách hoá đơn ở POS"
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Pos Iface Tách hoá đơn"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Tách tổng tiền hoặc chi tiết đơn hàng"
-
-#~ msgid "Options"
-#~ msgstr "Tùy chọn"
-
-#~ msgid "Sides"
-#~ msgstr "Món phụ"
-
-#~ msgid "Message"
-#~ msgstr "Tin nhắn"
-
-#~ msgid "Note"
-#~ msgstr "Ghi chú"
-
-#~ msgid "Split"
-#~ msgstr "Tách"

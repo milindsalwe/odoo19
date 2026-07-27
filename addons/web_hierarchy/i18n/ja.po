@@ -53,7 +53,8 @@ msgstr "階層"
 #. odoo-python
 #: code:addons/web_hierarchy/models/ir_ui_view.py:0
 msgid "Hierarchy child can only be field or template, got %s"
-msgstr "階層の子にはフィールドかテンプレートしか指定できません。 %sがあります。"
+msgstr ""
+"階層の子にはフィールドかテンプレートしか指定できません。 %sがあります。"
 
 #. module: web_hierarchy
 #. odoo-python
@@ -82,8 +83,8 @@ msgid ""
 "Invalid attributes (%(invalid_attributes)s) in hierarchy view. Attributes "
 "must be in (%(valid_attributes)s)"
 msgstr ""
-"ヒエラルキービューの属性 (%(invalid_attributes)s)が無効です。属性は(%"
-"(valid_attributes)s)である必要があります。"
+"ヒエラルキービューの属性 (%(invalid_attributes)s)が無効です。属性は"
+"(%(valid_attributes)s)である必要があります。"
 
 #. module: web_hierarchy
 #. odoo-javascript

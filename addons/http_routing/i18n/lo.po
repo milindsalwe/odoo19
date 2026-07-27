@@ -137,8 +137,8 @@ msgstr ""
 #. module: http_routing
 #: model_terms:ir.ui.view,arch_db:http_routing.400
 msgid ""
-"The server couldn't understand the request. Take a look at the error message"
-" below."
+"The server couldn't understand the request. Take a look at the error message "
+"below."
 msgstr ""
 
 #. module: http_routing

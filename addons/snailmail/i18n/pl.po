@@ -54,8 +54,8 @@ msgstr "Dodaj okładkę"
 msgid ""
 "An error occurred when sending a letter with Snailmail on “%(record_name)s”"
 msgstr ""
-"Wystąpił błąd podczas wysyłania listu za pomocą poczty tradycyjnej w „%"
-"(record_name)s”"
+"Wystąpił błąd podczas wysyłania listu za pomocą poczty tradycyjnej w "
+"„%(record_name)s”"
 
 #. module: snailmail
 #. odoo-javascript

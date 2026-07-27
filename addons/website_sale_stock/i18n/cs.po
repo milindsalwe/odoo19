@@ -300,7 +300,8 @@ msgstr ""
 #. module: website_sale_stock
 #: model:ir.model.fields,help:website_sale_stock.field_stock_picking__website_id
 msgid "Website where this order has been placed, for eCommerce orders."
-msgstr "Webová stránka, ze které objednávka pochází (pro eCommerce objednávky)."
+msgstr ""
+"Webová stránka, ze které objednávka pochází (pro eCommerce objednávky)."
 
 #. module: website_sale_stock
 #. odoo-python

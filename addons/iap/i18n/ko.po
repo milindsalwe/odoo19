@@ -370,28 +370,3 @@ msgstr "내 서비스 보기"
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "View your IAP Services and recharge your credits"
 msgstr "IAP 서비스를 보고 크레딧을 재충전하십시오"
-
-#~ msgid "Auto-Refill"
-#~ msgstr "자동 리필"
-
-#~ msgid "Auto-refill Pack"
-#~ msgstr "자동 리필 팩"
-
-#~ msgid "Auto-refill Threshold"
-#~ msgstr "자동 리필 임계값"
-
-#~ msgid "Buy"
-#~ msgstr "구매"
-
-#~ msgid "Manage your auto-refill payment method"
-#~ msgstr "자동 재충전 결제 수단 관리하기"
-
-#~ msgid "Set Alerts & Auto-Refill"
-#~ msgstr "알림 설정 및 자동 재충전"
-
-#~ msgid ""
-#~ "The request to the service timed out. Please contact the author of the "
-#~ "app. The URL it tried to contact was %s"
-#~ msgstr ""
-#~ "서비스 요청이 시간 초과되었습니다. 앱 개발자에게 문의하십시오. 연결을 시도"
-#~ "한 URL은 %s입니다."

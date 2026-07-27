@@ -93,7 +93,8 @@ msgstr ""
 msgid ""
 "The Sales Order %(order)s linked to the Project %(project)s must be "
 "validated before validating the stock picking."
-msgstr "在验证库存拣货之前，必须先验证与项目%(project)s相关联的销售订单%(order)s。"
+msgstr ""
+"在验证库存拣货之前，必须先验证与项目%(project)s相关联的销售订单%(order)s。"
 
 #. module: sale_project_stock
 #: model:ir.model,name:sale_project_stock.model_stock_picking

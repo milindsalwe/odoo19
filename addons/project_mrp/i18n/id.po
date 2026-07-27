@@ -84,15 +84,3 @@ msgstr "Pergerakan Stok"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Peraturan Stok"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "BoM memungkinkan Anda untuk mendefinisikan daftar bahan baku yang "
-#~ "digunakan untuk membuat produk jadi; melalui manufacturing order atau "
-#~ "paket produk."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Tidak ada BoM yang ditemukan. Ayo buat baru."

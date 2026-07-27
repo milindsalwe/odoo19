@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-18 23:45+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: German <https://translate.odoo.com/projects/odoo-master/"
@@ -30,14 +30,14 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 "\n"
 "„%(insert_name)s“ kann nicht eingefügt werden:\n"
-"Der Zeittyp „%(name)s“ des Codes „%(code)s“ existiert bereits für das Land „%"
-"(country)s“.\n"
+"Der Zeittyp „%(name)s“ des Codes „%(code)s“ existiert bereits für das Land "
+"„%(country)s“.\n"
 "                    "
 
 #. module: hr_work_entry
@@ -1083,11 +1083,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr "Pflegefamilie"
@@ -1633,6 +1628,11 @@ msgstr "Sonderurlaub bei Hochzeit"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3643,89 +3643,3 @@ msgstr "z. B. ARBEIT100, URLAUB210, ABWESEND …"
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "YSO"
-#~ msgstr "Urlaub für junge Arbeitnehmer"
-
-#~ msgid "Youth / Senior Time Off"
-#~ msgstr "Urlaub für junge/alte Arbeitnehmer"
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Barauszahlung von Urlaubsansprüchen"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "Anderer bezahlter Urlaub"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Überstunden: gesetzlicher Feiertag"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "Überstunden: regulär"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Überstunden: Samstag & gesetzlicher Feiertag"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Überstunden: Sonntag & gesetzlicher Feiertag"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Ungenutzte Urlaubstage bei Kündigung"
-
-#~ msgid "Birth Leave (Father / Co-parent)"
-#~ msgstr "Elternzeit (Vater/Mitelternteil)"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Gelegenheitsurlaub (Geburt)"
-
-#~ msgid "Child Adoption / Long-Term Foster Care"
-#~ msgstr "Adoption von Kindern/Langzeitpflege"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "Doppelter Lohn (Stunden)"
-
-#~ msgid "Overtime Hours (Paid at 150%)"
-#~ msgstr "Überstunden (zu 150 % bezahlt)"
-
-#~ msgid "Prophylactic Time Off"
-#~ msgstr "Präventive Freistellung"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Überstunden rückwirkend"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Reguläre bezahlte Stunden rückwirkend"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Sonderurlaub (kurz)"
-
-#~ msgid "VY1"
-#~ msgstr "Nicht genommener Urlaub – 1. Jahr"
-
-#~ msgid "VY2"
-#~ msgstr "Nicht genommener Urlaub – 2. Jahr"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the first year following the vacation year"
-#~ msgstr ""
-#~ "Urlaub, den ein Arbeitnehmer aufgrund bestimmter Aussetzungen nicht "
-#~ "nehmen konnte und der im ersten Jahr nach dem Urlaubsjahr genommen wird"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the second year following the vacation year"
-#~ msgstr ""
-#~ "Urlaub, den ein Arbeitnehmer aufgrund bestimmter Aussetzungen nicht "
-#~ "nehmen konnte und der im zweiten Jahr nach dem Urlaubsjahr genommen wird"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Arbeitseintragsart"
-
-#~ msgid "Configuration"
-#~ msgstr "Konfiguration"
-
-#~ msgid "Week Days Overtime"
-#~ msgstr "Überstunden an Wochentagen"
-
-#~ msgid "Working Schedules"
-#~ msgstr "Arbeitspläne"

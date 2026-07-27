@@ -114,25 +114,3 @@ msgid ""
 msgstr ""
 "Du kan inte ändra kvantiteten på en produkt som finns i flera "
 "försäljningsrader."
-
-#~ msgid "Add product mode"
-#~ msgstr "Lägg till produktläge"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Konfigurator: välj attributvärden för att lägga till den matchande "
-#~ "produktvarianten i ordern.\n"
-#~ "Rutnät: lägg till flera varianter samtidigt från rutnätet med "
-#~ "attributvärden"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Orderingång i grid"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Produktkonfigurator"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Urval av försäljningsvarianter"

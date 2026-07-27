@@ -161,7 +161,8 @@ msgstr "Uusi kanava"
 #. odoo-python
 #: code:addons/website_livechat/models/website_visitor.py:0
 msgid "No Livechat Channel allows you to send a chat request for website %s."
-msgstr "Et voi lähettää livechat-kanavilla keskustelupyyntöjä verkkosivulle %s."
+msgstr ""
+"Et voi lähettää livechat-kanavilla keskustelupyyntöjä verkkosivulle %s."
 
 #. module: website_livechat
 #: model_terms:ir.ui.view,arch_db:website_livechat.website_visitor_view_kanban

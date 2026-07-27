@@ -117,6 +117,3 @@ msgid ""
 msgstr ""
 "Je kunt het aantal van een product aanwezig in meerdere inkooporderregels "
 "niet wijzigen."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Productkenmerkwaarde dat geen variant aanmaakt"

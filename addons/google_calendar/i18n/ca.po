@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-19 06:24+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Catalan <https://translate.odoo.com/projects/odoo-master/"
@@ -65,7 +65,7 @@ msgstr "(Sense títol)"
 #. module: google_calendar
 #: model_terms:ir.ui.view,arch_db:google_calendar.res_config_settings_view_form
 msgid ""
-"<i class=\"fa fa-info-circle fa-sm me-1\"/>\n"
+"<i class=\"oi oi-filled oi-sm me-1\" data-icon=\"info\"/>\n"
 "                                When checked, Google Calendar will not "
 "automatically add a video call link to events without a location."
 msgstr ""
@@ -454,33 +454,3 @@ msgid ""
 msgstr ""
 "sembla que no teniu permís per modificar aquest esdeveniment al Calendari de "
 "Google"
-
-#~ msgid "Confirm"
-#~ msgstr "Confirmar"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Suprimeix de Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Suprimeix de les dues"
-
-#~ msgid "Delete from the current Google Calendar account"
-#~ msgstr "Suprimeix del compte actual de Google Calendar"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Deixa'ls sense tocar"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Següent sincronització"
-
-#~ msgid "Reset Google Calendar Account"
-#~ msgstr "Restableix el compte del calendari de Google"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Sincronitza tots els esdeveniments existents"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Sincronitza només els esdeveniments nous"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Esdeveniments existents de l'usuari"

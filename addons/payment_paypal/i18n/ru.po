@@ -193,6 +193,3 @@ msgstr "ID вебхука"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "Для создания вебхука у вас должно быть HTTPS-соединение."
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "Как настроить свою учетную запись PayPal?"

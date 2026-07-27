@@ -83,14 +83,3 @@ msgstr "库存移动"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "库存规则"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "物料清单让你可以定义通过制造订单或者产品套装制造一件最终产品所需的原材料清"
-#~ "单。"
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "未找到物料清单。我们来创建一个。"

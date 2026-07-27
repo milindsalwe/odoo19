@@ -205,8 +205,8 @@ msgid ""
 "You cannot delete timesheets that are linked to time off requests. Please "
 "cancel your time off request from the Time Off application instead."
 msgstr ""
-"لا يمكنك حذف جداول زمنية مرتبطة بطلبات إجازات. يرجى إلغاء طلب الإجازة من تطبيق "
-"الإجازات عوضاً عن ذلك."
+"لا يمكنك حذف جداول زمنية مرتبطة بطلبات إجازات. يرجى إلغاء طلب الإجازة من "
+"تطبيق الإجازات عوضاً عن ذلك."
 
 #. module: project_timesheet_holidays
 #. odoo-python

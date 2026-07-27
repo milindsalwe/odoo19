@@ -316,8 +316,8 @@ msgid ""
 "The transaction is not in a status to be refunded. (status: %(status)s, "
 "details: %(message)s)"
 msgstr ""
-"Tapahtuma ei ole palautettavassa tilassa. (status: %(status)s, details: %"
-"(message)s)"
+"Tapahtuma ei ole palautettavassa tilassa. (status: %(status)s, details: "
+"%(message)s)"
 
 #. module: payment_authorize
 #: model:ir.model.fields,help:payment_authorize.field_payment_token__authorize_profile
@@ -325,8 +325,8 @@ msgid ""
 "The unique reference for the partner/token combination in the Authorize.net "
 "backend."
 msgstr ""
-"Yhteistyökumppanin ja tunnisteen yhdistelmän yksilöllinen viite "
-"Authorize.netin taustajärjestelmässä."
+"Yhteistyökumppanin ja tunnisteen yhdistelmän yksilöllinen viite Authorize."
+"netin taustajärjestelmässä."
 
 #. module: payment_authorize
 #. odoo-python
@@ -354,11 +354,3 @@ msgstr "YY"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Miten saat maksun Authorize.Netin avulla"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr ""
-#~ "Tätä toimintoa ei voi suorittaa, kun palveluntarjoaja on poistettu "
-#~ "käytöstä."

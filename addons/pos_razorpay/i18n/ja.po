@@ -158,8 +158,8 @@ msgid ""
 "Razorpay POS payment cancel request expected errorCode not found in the "
 "response"
 msgstr ""
-"Razorpay POSの支払キャンセルリクエストのerrorCodeがレスポンスに見つかりません"
-"。"
+"Razorpay POSの支払キャンセルリクエストのerrorCodeがレスポンスに見つかりませ"
+"ん。"
 
 #. module: pos_razorpay
 #. odoo-python

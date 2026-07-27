@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-19 04:29+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -237,8 +237,8 @@ msgid ""
 "%(warehouse)s can only provide %(free_qty)s %(uom)s, while the quantity to "
 "order is %(qty_to_order)s %(uom)s."
 msgstr ""
-"%(warehouse)s 只能提供 %(free_qty)s %(uom)s，但訂購數量為 %(qty_to_order)s %"
-"(uom)s。"
+"%(warehouse)s 只能提供 %(free_qty)s %(uom)s，但訂購數量為 %(qty_to_order)s "
+"%(uom)s。"
 
 #. module: stock
 #. odoo-python
@@ -532,13 +532,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -573,7 +573,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1810,8 +1810,8 @@ msgstr "找不到通用路線 %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1927,8 +1927,8 @@ msgstr "僅允許在“草稿”狀態下更改產品."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr "用於分開聚合條碼（即包含多組條碼編碼的條碼）內含的資料的分隔字符"
 
 #. module: stock
@@ -3342,8 +3342,8 @@ msgid ""
 "checks, etc. Go to the \"Apps\" menu to activate the barcode interface."
 msgstr ""
 "使用 Odoo 條碼模組享受快節奏的體驗.它速度極快，即使沒有穩定的網路連結也能工"
-"作.它支援全部流程:庫存調整、批次揀選、移動批次或託盤、低庫存檢查等.轉到“模組”"
-"選單以啟用條形碼界面."
+"作.它支援全部流程:庫存調整、批次揀選、移動批次或託盤、低庫存檢查等.轉到“模"
+"組”選單以啟用條形碼界面."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_product_product__tracking
@@ -3492,12 +3492,6 @@ msgstr "關注人"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "關注人（業務夥伴）"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font awesome 圖示，例如，fa-task"
 
 #. module: stock
 #. odoo-javascript
@@ -5288,6 +5282,12 @@ msgstr "三月"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -7993,8 +7993,8 @@ msgstr "將會為這些補充倉庫建立路線，而且您可以在產品和產
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "規則 %(rule)s 屬於 %(rule_company)s 公司，但途程/路徑屬於 %(route_company)s "
 "公司。"
@@ -8331,8 +8331,8 @@ msgstr "序號"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 "序號（%(serial_number)s）已存在於以下位置：%(location_list)s。請更正編碼的序"
 "號。"
@@ -8346,8 +8346,8 @@ msgid ""
 "\n"
 "Please correct this to prevent inconsistent data."
 msgstr ""
-"序號（%(serial_number)s）並不位於 %(source_location)s 中，而是在位置 %"
-"(other_locations)s。\n"
+"序號（%(serial_number)s）並不位於 %(source_location)s 中，而是在位置 "
+"%(other_locations)s。\n"
 "\n"
 "請更正此錯誤，以防止數據出現不一致。"
 
@@ -8360,8 +8360,8 @@ msgid ""
 "\n"
 "Source location for this move will be changed to %(recommended_location)s"
 msgstr ""
-"序號（%(serial_number)s）並不位於 %(source_location)s 中，而是在位置 %"
-"(other_locations)s。\n"
+"序號（%(serial_number)s）並不位於 %(source_location)s 中，而是在位置 "
+"%(other_locations)s。\n"
 "\n"
 "此移動的來源位置將變更為 %(recommended_location)s"
 
@@ -9191,8 +9191,8 @@ msgstr "批次/序號（%s）已連結至另一個產品。"
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -10109,8 +10109,8 @@ msgstr "記錄的異常活動的類型。"
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr "序列號碼不可用。請更正已編碼的序號：%(serial_numbers_to_locations)s"
 
 #. module: stock
@@ -10613,8 +10613,8 @@ msgstr "產品到達時"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "當 <b>%(destination)s</b> 需要產品時，<br>會自動建立 <b>%(operation)s</b> 操"
 "作，由 <b>%(source_location)s</b> 調配產品，以滿足需求。%(suffix)s"
@@ -10632,8 +10632,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "設定為 True（真）時，stock.move 的目標位置會依照規則。否則，會使用提取類型中"
 "的資料。"
@@ -10870,8 +10870,8 @@ msgstr "您不能禁用位置 %s，因為它們仍然包含產品。"
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr "你不可封存位置 %(location)s，因為倉庫 %(warehouse)s 正使用它"
 
 #. module: stock
@@ -11371,209 +11371,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr "{{ object.company_id.name }} 送貨單 (參照 {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "選擇您的日期"
-
-#~ msgid "Location Barcode"
-#~ msgstr "位置條碼"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "產品目錄混入程式"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "庫存數量歷史"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "模擬顯示名稱"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "調派管理系統"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "預計送貨："
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "如果勾選此復選框，Odoo 將在驗證時自動顯示接收報表 (如果有要分配的移動)."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "沒有選擇 %s 或選擇送貨單"
-
-#~ msgid "Print Label"
-#~ msgstr "列印標籤"
-
-#~ msgid "Reason"
-#~ msgstr "原因"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "在驗證時顯示接收報表"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "入庫報告"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "此報表不能同時用於 %s 已完成和未完成"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr "運輸管理：安排你的車隊或外間承運商運送包裹。"
-
-#~ msgid "Use Reception Report"
-#~ msgstr "使用收貨報表"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                無法預訂全部產品.點選“檢查可用性”按鈕嘗試"
-#~ "預訂產品."
-
-#~ msgid "Check Availability"
-#~ msgstr "檢查可用性"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "按一下此處，或按輸入鍵，以加入描述"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "計算運輸成本並用DHL裝運"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "計算運輸成本並用Easypost裝運"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "計算運費並使用 Envia.com 發貨"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "計算運輸成本並用FedEx裝運"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "計算運輸成本並用Sendcloud裝運"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "使用Shiprocket計算運輸成本及發貨"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "計算運送成本，並以 Starshipit 送貨"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "計算運輸成本並用USPS裝運"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "計算運輸成本並用USPS裝運"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "計算運輸成本並用bpost裝運"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL 快遞連接器"
-
-#~ msgid "Default Return Name"
-#~ msgstr "預設退貨名稱"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "模擬地址及名稱"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost 連接器"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com 連接器"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx連接器"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "產生序號/批次號碼"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "匯入序號/批次"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "沒有東西要檢查可用性."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "請將此文件放在退貨包裹內。<br/>\n"
-#~ "                                退貨包裹必須寄往此地址："
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud 連接器"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "貨運連接器"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket連接器"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit 連接器"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr "用於計算是否應顯示“檢查可用性”按鈕的技術欄位."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS 連接器"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS 連接器"
-
-#~ msgid "Website Messages"
-#~ msgstr "網站資訊"
-
-#~ msgid "Website communication history"
-#~ msgstr "網站溝通記錄"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost 連接器"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "模擬批次/序號"
-
-#~ msgid "Demo Product"
-#~ msgstr "模擬產品"
-
-#~ msgid "Final Location"
-#~ msgstr "最終位置"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr "該操作將產品帶到中期位置。但此操作是針對最終位置的操作鏈的一部份。"
-
-#~ msgid "On hand:"
-#~ msgstr "在庫："
-
-#~ msgid "Real Quantity"
-#~ msgstr "實際數量"

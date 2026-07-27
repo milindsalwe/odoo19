@@ -611,6 +611,3 @@ msgstr "pvz. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr ""
-
-#~ msgid "Check Availability"
-#~ msgstr "Tikrinti pasiekiamumą"

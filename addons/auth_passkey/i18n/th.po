@@ -123,8 +123,7 @@ msgstr "ไอดี"
 msgid ""
 "Incorrect Passkey. Please provide a valid passkey or use a different "
 "authentication method."
-msgstr ""
-"รหัสผ่านไม่ถูกต้อง กรุณาระบุรหัสผ่านที่ถูกต้องหรือใช้วิธีการพิสูจน์ตัวตนแบบอื่น"
+msgstr "รหัสผ่านไม่ถูกต้อง กรุณาระบุรหัสผ่านที่ถูกต้องหรือใช้วิธีการพิสูจน์ตัวตนแบบอื่น"
 
 #. module: auth_passkey
 #: model:ir.model.fields,field_description:auth_passkey.field_auth_passkey_key__write_uid

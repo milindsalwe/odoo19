@@ -58,8 +58,8 @@ msgstr "Crear un nuevo lead (/título de lead)"
 #. odoo-python
 #: code:addons/crm_livechat/models/discuss_channel.py:0
 msgid ""
-"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead title%"
-"(i_end)s%(pre_end)s"
+"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead "
+"title%(i_end)s%(pre_end)s"
 msgstr ""
 "Crea un nuevo lead con: %(pre_start)s%(lead_command)s %(i_start)stítulo del "
 "lead%(i_end)s%(pre_end)s"

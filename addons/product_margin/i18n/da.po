@@ -257,7 +257,8 @@ msgstr "Standard pris"
 #. module: product_margin
 #: model:ir.model.fields,help:product_margin.field_product_product__normal_cost
 msgid "Sum of Multiplication of Cost price and quantity of Vendor Bills"
-msgstr "Summen af leverandørfakturaer hvor kostpris er multipliceret med mængde"
+msgstr ""
+"Summen af leverandørfakturaer hvor kostpris er multipliceret med mængde"
 
 #. module: product_margin
 #: model:ir.model.fields,help:product_margin.field_product_product__turnover

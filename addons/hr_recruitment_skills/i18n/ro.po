@@ -317,7 +317,3 @@ msgstr "dacă este bifat, tipul de competență devine un tip de certificare"
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "nedeterminat"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr ""
-#~ "Acest scor reflectă potrivirea competențelor și a nivelului de studii."

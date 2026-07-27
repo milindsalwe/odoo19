@@ -83,15 +83,3 @@ msgstr "Movimento di magazzino"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Regola di magazzino"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Le distinte base consentono di definire l'elenco delle materie prime "
-#~ "necessarie utilizzate per creare un prodotto finito, attraverso un ordine "
-#~ "di produzione o una confezione di prodotti."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Nessuna distinta base trovata. Creane una."

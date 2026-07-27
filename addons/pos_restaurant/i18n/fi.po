@@ -1677,33 +1677,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Salli laskun jakaminen"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Mahdollistaa laskun jakamisen kassassa."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Kassajärjestelmän Iface-jakolasku"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Jaa kokonais- tai tilausrivit"
-
-#~ msgid "Options"
-#~ msgstr "Vaihtoehdot"
-
-#~ msgid "Sides"
-#~ msgstr "Lisukkeet"
-
-#~ msgid " and $1"
-#~ msgstr " ja $1"
-
-#~ msgid "Message"
-#~ msgstr "Viesti"
-
-#~ msgid "Note"
-#~ msgstr "Muistiinpano"
-
-#~ msgid "Split"
-#~ msgstr "Jaa"

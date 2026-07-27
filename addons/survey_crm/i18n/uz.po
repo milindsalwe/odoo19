@@ -136,7 +136,8 @@ msgstr ""
 #: model:survey.question,title:survey_crm.lead_qualification_question_1
 #, fuzzy
 msgid "Before this survey, were you aware of our company?"
-msgstr "Ushbu so‘rovnomadan oldin kompaniyamiz haqida ma'lumotga ega edingizmi?"
+msgstr ""
+"Ushbu so‘rovnomadan oldin kompaniyamiz haqida ma'lumotga ega edingizmi?"
 
 #. module: survey_crm
 #. odoo-python
@@ -259,7 +260,8 @@ msgstr "Keling, bog‘lanaylik!"
 #: code:addons/survey_crm/models/templates/survey_survey.py:0
 #, fuzzy
 msgid "Let's start with a basic question. What's your email address?"
-msgstr "Keling, asosiy savoldan boshlaymiz. Elektron pochta manzilingiz qanday?"
+msgstr ""
+"Keling, asosiy savoldan boshlaymiz. Elektron pochta manzilingiz qanday?"
 
 #. module: survey_crm
 #: model:survey.question.answer,value:survey_crm.lead_qualification_question_7_question_answer_2

@@ -619,9 +619,3 @@ msgstr "مثال: PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "الحالة"
-
-#~ msgid "Check Availability"
-#~ msgstr "التحقق من التوافر"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "تم تسجيله؟"

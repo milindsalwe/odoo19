@@ -384,8 +384,3 @@ msgid ""
 msgstr ""
 "Seu último pagamento %s será processado em breve. Aguarde até 24 horas antes "
 "de tentar novamente ou use outro método de pagamento."
-
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr ""
-#~ "Houve um erro durante o processamento do seu pagamento. Tente novamente."

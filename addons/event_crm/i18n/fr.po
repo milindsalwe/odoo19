@@ -93,7 +93,8 @@ msgstr "Ajouter automatiquement ces étiquettes aux pistes générées."
 #. module: event_crm
 #: model:ir.model.fields,help:event_crm.field_event_lead_rule__lead_sales_team_id
 msgid "Automatically assign the created leads to this Sales Team."
-msgstr "Attribuer automatiquement les pistes créées à cette équipe commerciale."
+msgstr ""
+"Attribuer automatiquement les pistes créées à cette équipe commerciale."
 
 #. module: event_crm
 #: model:ir.model.fields,help:event_crm.field_event_lead_rule__lead_user_id

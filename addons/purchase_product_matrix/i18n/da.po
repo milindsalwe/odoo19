@@ -115,6 +115,3 @@ msgid ""
 msgstr ""
 "Du kan ikke ændre mængden af et produkt, hvis det forekommer i flere "
 "købslinjer."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Produktegenskabsværdier, som ikke opretter varianter"

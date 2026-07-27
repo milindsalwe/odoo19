@@ -80,8 +80,7 @@ msgstr "ไอดี"
 msgid ""
 "Some Google attachments are in use, please migrate cloud storages before "
 "disable the provider"
-msgstr ""
-"ไฟล์แนบ Google บางส่วนถูกใช้งานอยู่ โปรดย้ายที่เก็บข้อมูลบนคลาวด์ก่อนปิดใช้งานผู้ให้บริการ"
+msgstr "ไฟล์แนบ Google บางส่วนถูกใช้งานอยู่ โปรดย้ายที่เก็บข้อมูลบนคลาวด์ก่อนปิดใช้งานผู้ให้บริการ"
 
 #. module: cloud_storage_google
 #. odoo-python

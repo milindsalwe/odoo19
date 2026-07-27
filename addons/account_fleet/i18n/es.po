@@ -36,8 +36,8 @@ msgstr ""
 "<span class=\"o_stat_text text-success\" invisible=\"account_move_state != "
 "'posted'\" title=\"Factura del servicio\">Factura del servicio</span>\n"
 "                            <span class=\"o_stat_text text-warning\" "
-"invisible=\"account_move_state == 'posted'\" title=\"Factura del servicio\">"
-"Factura del servicio</span>"
+"invisible=\"account_move_state == 'posted'\" title=\"Factura del "
+"servicio\">Factura del servicio</span>"
 
 #. module: account_fleet
 #: model_terms:ir.ui.view,arch_db:account_fleet.fleet_vehicle_log_services_view_form

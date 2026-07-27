@@ -31,8 +31,7 @@ msgstr ""
 #. module: partnership
 #: model_terms:ir.actions.act_window,help:partnership.action_pricelist_partners
 msgid ""
-"Add this pricelist to a grade in order to assign it to a partner or a "
-"member."
+"Add this pricelist to a grade in order to assign it to a partner or a member."
 msgstr ""
 
 #. module: partnership
@@ -262,16 +261,16 @@ msgstr ""
 #. odoo-python
 #: code:addons/partnership/models/res_partner.py:0
 msgid ""
-"You are trying to assign two different pricelists (one directly and one from"
-" grade (%(grade_name)s))."
+"You are trying to assign two different pricelists (one directly and one from "
+"grade (%(grade_name)s))."
 msgstr ""
 
 #. module: partnership
 #. odoo-python
 #: code:addons/partnership/models/sale_order.py:0
 msgid ""
-"You cannot confirm Sale Order %(sale_order_name)s because there are products"
-" assigning different grades."
+"You cannot confirm Sale Order %(sale_order_name)s because there are products "
+"assigning different grades."
 msgstr ""
 
 #. module: partnership

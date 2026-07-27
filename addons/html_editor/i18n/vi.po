@@ -2212,8 +2212,8 @@ msgid ""
 "The document was already saved from someone with a different history for "
 "model \"%(model)s\", field \"%(field)s\" with id \"%(id)d\"."
 msgstr ""
-"Tài liệu này đã được lưu từ một người nào đó có lịch sử khác cho mô hình \"%"
-"(model)s\", trường \"%(field)s\" với id \"%(id)d\"."
+"Tài liệu này đã được lưu từ một người nào đó có lịch sử khác cho mô hình "
+"\"%(model)s\", trường \"%(field)s\" với id \"%(id)d\"."
 
 #. module: html_editor
 #. odoo-javascript
@@ -2740,51 +2740,3 @@ msgstr "xử lý thông báo websocket"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "Không tìm thấy chữ tượng hình."
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "Thử tìm kiếm bằng từ khóa khác."
-
-#~ msgid "Insert your signature"
-#~ msgstr "Chèn chữ ký của bạn"
-
-#~ msgid "MM:SS"
-#~ msgstr "Phút:Giây"
-
-#~ msgid "Remove Format"
-#~ msgstr "Gỡ định dạng"
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "Url đã cho không hợp lệ"
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "'Thẻ Alt' xác định văn bản thay thế cho hình ảnh, nếu hình ảnh không thể "
-#~ "hiển thị (kết nối chậm, thiếu hình ảnh, trình đọc màn hình...)."
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr ""
-#~ "'Thẻ tiêu đề' được hiển thị dưới dạng chú thích công cụ khi bạn di chuột "
-#~ "qua ảnh."
-
-#~ msgid "Click again to reset transformation"
-#~ msgstr "Nhấp lại để thiết lập lại chuyển đổi"
-
-#~ msgid "Description"
-#~ msgstr "Mô tả"
-
-#~ msgid "Edit media description"
-#~ msgstr "Chỉnh sửa mô tả phương tiện"
-
-#~ msgid "Tooltip"
-#~ msgstr "Chú thích"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "Chuyển đổi hình ảnh (nhấp hai lần để thiết lập lại chuyển đổi)"
-
-#~ msgid "Select font style"
-#~ msgstr "Chọn kiểu phông chữ"

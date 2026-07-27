@@ -92,17 +92,3 @@ msgstr "Skladový pohyb"
 #, fuzzy
 msgid "Stock Rule"
 msgstr "Skladové pravidlo"
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Kusovníky vám umožňujú definovať zoznam potrebných surovín použitých na "
-#~ "výrobu finálneho výrobku prostredníctvom výrobnej objednávky alebo "
-#~ "balenia výrobkov."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Nenašiel sa žiadny kusovník. Vytvorme nejaký."

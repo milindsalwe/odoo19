@@ -270,8 +270,8 @@ msgid ""
 "You are trying to assign two different pricelists (one directly and one from "
 "grade (%(grade_name)s))."
 msgstr ""
-"Próbujesz przypisać dwa różne cenniki (jeden bezpośrednio, a drugi z rangi (%"
-"(grade_name)s))."
+"Próbujesz przypisać dwa różne cenniki (jeden bezpośrednio, a drugi z rangi "
+"(%(grade_name)s))."
 
 #. module: partnership
 #. odoo-python

@@ -378,10 +378,3 @@ msgstr "Näytä omat palveluni"
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "View your IAP Services and recharge your credits"
 msgstr "Tarkastele omia IAP-palveluja ja lataa krediittejä"
-
-#~ msgid ""
-#~ "The request to the service timed out. Please contact the author of the "
-#~ "app. The URL it tried to contact was %s"
-#~ msgstr ""
-#~ "Pyyntö palveluun päättyi. Ota yhteyttä sovelluksen tekijään. URL-osoite, "
-#~ "johon se yritti ottaa yhteyttä, oli %s"

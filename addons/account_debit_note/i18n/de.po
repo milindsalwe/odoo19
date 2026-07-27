@@ -313,9 +313,3 @@ msgid ""
 msgstr ""
 "Sie können keine Lastschrift für eine Rechnung erstellen, die bereits mit "
 "einer Lastschrift verknüpft ist."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Diese Lastschrift wurde erstellt aus: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

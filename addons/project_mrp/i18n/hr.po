@@ -92,13 +92,3 @@ msgstr "Skladišni prijenos"
 #, fuzzy
 msgid "Stock Rule"
 msgstr "Skladišno pravilo"
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Sastavnica vam omogućuje definiranje popisa potrebnih sirovina koje se "
-#~ "koriste za izradu gotovog proizvoda; kroz proizvodni nalog ili paket "
-#~ "proizvoda."

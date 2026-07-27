@@ -1641,9 +1641,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Note"
-#~ msgstr "Zabilješka"
-
-#~ msgid "Split"
-#~ msgstr "Razdvoji"

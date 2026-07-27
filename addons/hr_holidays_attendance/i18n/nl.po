@@ -405,6 +405,3 @@ msgstr "elk gewerkt uur."
 #: model_terms:ir.ui.view,arch_db:hr_holidays_attendance.hr_attendance_overtime_rule_view_form
 msgid "with a rate of"
 msgstr ""
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Werkboekingstype"

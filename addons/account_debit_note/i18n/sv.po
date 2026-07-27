@@ -316,9 +316,3 @@ msgid ""
 msgstr ""
 "Det går inte att skapa en ändringsfaktura för en faktura som redan är "
 "kopplad till en ändringsfaktura."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Ändringsfakturan skapades från: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

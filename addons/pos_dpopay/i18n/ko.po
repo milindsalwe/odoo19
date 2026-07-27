@@ -24,7 +24,8 @@ msgstr ""
 msgid ""
 "Bearer token used for authenticating requests. Automatically refreshed when "
 "expired."
-msgstr "요청 시 인증에 사용되는 베어러 토큰입니다. 만료 시 자동으로 갱신됩니다."
+msgstr ""
+"요청 시 인증에 사용되는 베어러 토큰입니다. 만료 시 자동으로 갱신됩니다."
 
 #. module: pos_dpopay
 #: model:ir.model.fields.selection,name:pos_dpopay.selection__pos_payment_method__dpopay_payment_mode__card

@@ -406,6 +406,3 @@ msgid ""
 msgstr ""
 "Du kan inte radera en användare som kan använda en aktiv kassa session, "
 "stäng sessionen först \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Stängt register"

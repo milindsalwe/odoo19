@@ -607,15 +607,3 @@ msgstr "Werkplek effectiviteitslog"
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr "[WP] %s"
-
-#~ msgid "Acme Corp."
-#~ msgstr "Acme Corp."
-
-#~ msgid "Laptop"
-#~ msgstr "Laptop"
-
-#~ msgid "REF123"
-#~ msgstr "REF123"
-
-#~ msgid "Units"
-#~ msgstr "Stuk(s)"

@@ -530,7 +530,8 @@ msgstr "Condiciones de tráfico del sitio web"
 #. module: website_crm_iap_reveal
 #: model_terms:ir.ui.view,arch_db:website_crm_iap_reveal.crm_reveal_rule_form
 msgid "additional credit(s) are consumed if the company matches this rule."
-msgstr "créditos adicionales se consumirán si la empresa cumple con esta regla."
+msgstr ""
+"créditos adicionales se consumirán si la empresa cumple con esta regla."
 
 #. module: website_crm_iap_reveal
 #: model_terms:ir.ui.view,arch_db:website_crm_iap_reveal.crm_reveal_rule_form

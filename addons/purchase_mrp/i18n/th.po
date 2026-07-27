@@ -142,12 +142,11 @@ msgid ""
 "The percentage of the component repartition cost when purchasing a kit.The "
 "total of all components' cost have to be equal to 100."
 msgstr ""
-"เปอร์เซ็นต์ของต้นทุนการแบ่งส่วนของส่วนประกอบ เมื่อซื้อชุดอุปกรณ์ ต้นทุนส่วนประกอบทั้งหมดจะต้องเท่ากั"
-"บ 100"
+"เปอร์เซ็นต์ของต้นทุนการแบ่งส่วนของส่วนประกอบ เมื่อซื้อชุดอุปกรณ์ "
+"ต้นทุนส่วนประกอบทั้งหมดจะต้องเท่ากับ 100"
 
 #. module: purchase_mrp
 #. odoo-python
 #: code:addons/purchase_mrp/models/mrp_bom.py:0
 msgid "The total cost share for a BoM's component have to be 100"
-msgstr ""
-"ส่วนแบ่งต้นทุนทั้งหมดสำหรับส่วนประกอบของบิลวัสดุ (BoM) จะต้องเท่ากับ 100"
+msgstr "ส่วนแบ่งต้นทุนทั้งหมดสำหรับส่วนประกอบของบิลวัสดุ (BoM) จะต้องเท่ากับ 100"

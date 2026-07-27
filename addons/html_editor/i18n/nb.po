@@ -2724,23 +2724,3 @@ msgstr "Håndtering av WebSocket-meldinger"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "'Alt'-etiketten spesifiserer en alternativ tekst for et bilde, om bildet "
-#~ "ikke kan vises (treg oppkobling, manglende bilde, skjermleser ...)."
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr ""
-#~ "'Title'-etiketten vises som et verktøytips når du holder over bildet."
-
-#~ msgid "Description"
-#~ msgstr "Beskrivelse"
-
-#~ msgid "Tooltip"
-#~ msgstr "Hjelpetekst"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "Omform bildet (klikk to ganger for å tilbakestille)"

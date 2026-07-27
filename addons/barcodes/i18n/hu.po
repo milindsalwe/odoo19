@@ -326,7 +326,8 @@ msgstr ""
 msgid ""
 "This rule will apply only if the barcode is encoded with the specified "
 "encoding"
-msgstr "Ezt a szabályt csak egyedi szabállyal létrehozott vonalkódra alkalmazza"
+msgstr ""
+"Ezt a szabályt csak egyedi szabállyal létrehozott vonalkódra alkalmazza"
 
 #. module: barcodes
 #: model:ir.model.fields,field_description:barcodes.field_barcode_rule__type

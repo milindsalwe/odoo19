@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 19:52+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Indonesian <https://translate.odoo.com/projects/odoo-master/"
@@ -227,8 +227,8 @@ msgid ""
 "%(operations)s have default source or destination locations within warehouse "
 "%(warehouse)s, therefore you cannot archive it."
 msgstr ""
-"%(operations)s memiliki sumber atau tujuan lokasi di dalam gudang %"
-"(warehouse)s, oleh karena itu Anda tidak dapat mengarsipnya."
+"%(operations)s memiliki sumber atau tujuan lokasi di dalam gudang "
+"%(warehouse)s, oleh karena itu Anda tidak dapat mengarsipnya."
 
 #. module: stock
 #. odoo-python
@@ -568,13 +568,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -609,7 +609,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1880,11 +1880,11 @@ msgstr "Tidak dapat menemukan rute generik manapun %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
-"Tidak dapat menggerakkan container yang memiliki paket di lokasi lain (%"
-"(old_location)s) ke lokasi yang berbeda (%(new_location)s)."
+"Tidak dapat menggerakkan container yang memiliki paket di lokasi lain "
+"(%(old_location)s) ke lokasi yang berbeda (%(new_location)s)."
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
@@ -2006,8 +2006,8 @@ msgstr "Merubah produk hanya diizinkan pada status 'Draft'."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Character yang digunakan untuk memisahkan data yang terdapat di dalam "
 "barcode agregat (contoh barcode yang memiliki lebih dari satu encoding "
@@ -3620,12 +3620,6 @@ msgstr "Follower"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Follower (Mitra)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Ikon font awesome, misalnya fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5481,6 +5475,12 @@ msgid "Mark as To Do"
 msgstr ""
 
 #. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse_orderpoint_tree_editable
 msgid "Max"
@@ -5950,8 +5950,8 @@ msgid ""
 "No rule has been found to replenish \"%(product)s\" in \"%(location)s\".\n"
 "Verify the routes configuration on the product."
 msgstr ""
-"Tidak ada peraturan yang ditemukan untuk memulihkan \"%(product)s\" di \"%"
-"(location)s\".\n"
+"Tidak ada peraturan yang ditemukan untuk memulihkan \"%(product)s\" di "
+"\"%(location)s\".\n"
 "Verifikasi rute konfigurasi pada produk."
 
 #. module: stock
@@ -8232,11 +8232,11 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
-"Peraturan %(rule)s dimiliki %(rule_company)s sementara rute dimiliki %"
-"(route_company)s."
+"Peraturan %(rule)s dimiliki %(rule_company)s sementara rute dimiliki "
+"%(route_company)s."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
@@ -8577,8 +8577,8 @@ msgstr "Nomor Seri"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 "Nomor seri (%(serial_number)s) sudah tersedia di lokasi: %(location_list)s. "
 "Silakan betulkan nomor seri yang di-encode."
@@ -9460,8 +9460,8 @@ msgstr "Nomor Seri/Lot ini (%s) terhubung ke produk lain."
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9469,8 +9469,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"Nomor Seri (%(serial_number)s) sudah digunakan di lokasi: %"
-"(location_list)s.\n"
+"Nomor Seri (%(serial_number)s) sudah digunakan di lokasi: "
+"%(location_list)s.\n"
 "\n"
 "Apakah ini sesuai harapan? Contohnya ini bisa terjadi bila operasi "
 "pengiriman divalidasi sebelum tanda terima operasi yang cocok divalidasi. "
@@ -10449,8 +10449,8 @@ msgstr "Jenis dari aktivitas pengecualian pada rekaman data."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 "Nomor-nomor Seri Tidak Tersedia. Silakan betulkan nomor seri yang di-encode: "
 "%(serial_numbers_to_locations)s"
@@ -10961,8 +10961,8 @@ msgstr "Saat produk tiba dalam"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "Saat produk dibutuhkan di <b>%(destination)s</b>, <br> <b>%(operation)s</b> "
 "dibuat dari <b>%(source_location)s</b> untuk memenuhi kebutuhan. %(suffix)s"
@@ -10980,8 +10980,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "Saat ditetapkan menjadi True lokasi tujuan dari stock.move akan menjadi "
 "peraturan. Bila tidak, akan mengambil dari tipe picking."
@@ -11239,11 +11239,11 @@ msgstr "Anda tidak dapat menonaktifkan lokasi %s karena masih memiliki produk."
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
-"Anda tidak dapat mengarsip %(location)s karena digunakan oleh gudang %"
-"(warehouse)s"
+"Anda tidak dapat mengarsip %(location)s karena digunakan oleh gudang "
+"%(warehouse)s"
 
 #. module: stock
 #. odoo-python
@@ -11463,8 +11463,8 @@ msgid ""
 "You still have ongoing operations for operation types %(operations)s in "
 "warehouse %(warehouse)s"
 msgstr ""
-"Anda masih memiliki operasi yang berlangsung untuk tipe operasi %"
-"(operations)s di gudang %(warehouse)s"
+"Anda masih memiliki operasi yang berlangsung untuk tipe operasi "
+"%(operations)s di gudang %(warehouse)s"
 
 #. module: stock
 #. odoo-javascript
@@ -11782,218 +11782,3 @@ msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Pilih tanggal"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Barcode Lokasi"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mixin Katalog Produk"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Riwayat Kuantitas Stok"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Nama Tampilan Demo"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sistem Manajemen Dispatch"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Pengiriman yang Diharapkan:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Bila kotak ini dicentang, Odoo akan secara otomatis menunjukkan laporan "
-#~ "reseipsi (bila tidak ada pegerakkan untuk dialokasikan) saat memvalidasi."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Tidak ada %s yang dipilih atau pesanan pengiriman yang dipilih"
-
-#~ msgid "Print Label"
-#~ msgstr "Cetak Labe"
-
-#~ msgid "Reason"
-#~ msgstr "Alasan"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Tunjukkan Laporan Resepsi pada Validasi"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Laporan Resepsi Stok"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Laporan ini tidak dapat digunakan untuk selesai dan tidak selesai %s pada "
-#~ "saat yang sama"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Manajemen transport: atur kelompok-kelompok di armada atau carrier Anda."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Gunakan Laporan Resepsi"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Semua produk tidak dapat direservasi. "
-#~ "Klik pada tombol \"Periksa Ketersediaan\" untuk mencoba mereservasi "
-#~ "produk."
-
-#~ msgid "Check Availability"
-#~ msgstr "Periksa Ketersediaan"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Klik atau pencet enter untuk menambahkan keterangan"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Hitung biaya pengiriman dan kirimkan dengan Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Hitung biaya pengiriman dan kirim dengan Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Hitung biaya pengiriman dan kirimkan dengan Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Hitung ongkos pengiriman dan kirim dengan bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express Connector"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Nama Default Pengembalian"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo Alamat dan Nama"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost Connector"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Connector Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx Connector"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Buat Seri/Lot"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Impor Seri/Lot"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Tidak ada yang bisa diperiksa ketersediaannya."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Mohon masukkan dokumen ini di dalam parsel pengembalian.<br/>\n"
-#~ "                                Parsel Anda harus dikirim ke alamat ini:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud Connector"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Konektor Pengiriman"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocket Connector"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipit Connector"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Field teknis yang digunakan untuk menghitung apakah tombol \"Periksa "
-#~ "Ketersediaan\" akan ditampilkan."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS Connector"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS Connector"
-
-#~ msgid "Website Messages"
-#~ msgstr "Pesan situs"
-
-#~ msgid "Website communication history"
-#~ msgstr "Sejarah komunikasi situs"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost Connector"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo Nomor Seri/Lot"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo Produk"
-
-#~ msgid "Final Location"
-#~ msgstr "Lokasi Final"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Operasi membawa produk ke lokasi intermediat. Tapi operasi ini adalah "
-#~ "bagian dari rantai operasi yang menarget lokasi final."
-
-#~ msgid "On hand:"
-#~ msgstr "Di tangan:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Kuantitas Nyata"

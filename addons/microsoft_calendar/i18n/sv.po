@@ -210,8 +210,8 @@ msgstr ""
 "deltagare ha en e-postadress. Vissa evenemang respekterar dock inte detta "
 "villkor. Så länge händelserna är felaktiga kommer kalendrarna inte att "
 "synkroniseras.\n"
-"Uppdatera antingen händelserna/deltagarna eller arkivera dessa händelser %"
-"(details)s:\n"
+"Uppdatera antingen händelserna/deltagarna eller arkivera dessa händelser "
+"%(details)s:\n"
 "%(invalid_events)s"
 
 #. module: microsoft_calendar
@@ -471,36 +471,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Klienthemlighet"
-
-#~ msgid "Confirm"
-#~ msgstr "Bekräfta"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Ta bort från Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Ta bort från båda"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Ta bort från det aktuella Microsoft Kalender-kontot"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Lämna dem orörda"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Nästa synkronisering"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Återställ Outlook Kalenderkonto"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Synkronisera alla befintliga evenemang"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Synkronisera endast nya händelser"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Användarens befintliga händelser"

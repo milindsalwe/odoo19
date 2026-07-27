@@ -39,7 +39,8 @@ msgstr "Booléen"
 #. odoo-python
 #: code:addons/base_sparse_field/models/models.py:0
 msgid "Changing the storing system for field \"%s\" is not allowed."
-msgstr "Changer le système de stockage pour le champ \"%s\" n'est pas autorisé."
+msgstr ""
+"Changer le système de stockage pour le champ \"%s\" n'est pas autorisé."
 
 #. module: base_sparse_field
 #: model:ir.model.fields,field_description:base_sparse_field.field_sparse_fields_test__char
@@ -145,8 +146,8 @@ msgstr "Champ de sérialisation"
 #. odoo-python
 #: code:addons/base_sparse_field/models/models.py:0
 msgid ""
-"Serialization field \"%(serialization_field)s\" not found for sparse field %"
-"(sparse_field)s!"
+"Serialization field \"%(serialization_field)s\" not found for sparse field "
+"%(sparse_field)s!"
 msgstr ""
 "Le champ de sérialisation \"%(serialization_field)s\" n'a pas été trouvé "
 "pour le champ creux %(sparse_field)s !"

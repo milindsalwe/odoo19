@@ -708,8 +708,8 @@ msgstr "訂貨點"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "過去 X 天內依時收到的產品數量除以訂購的產品數量。X 可以是系統參數 "
 "purchase_stock.on_time_delivery_days 或預設值 365。"
@@ -1055,9 +1055,9 @@ msgid ""
 "location (%(location)s) of reordering rule (%(reordering_rule)s) for product "
 "%(product)s. Change the operation type or cancel the request for quotation."
 msgstr ""
-"操作類型 (%(operation_type)s) 的倉庫，與產品 %(product)s 的再訂購規則 (%"
-"(reordering_rule)s) 的位置 (%(location)s) 不一致。請更改操作類型，或取消報價"
-"請求。"
+"操作類型 (%(operation_type)s) 的倉庫，與產品 %(product)s 的再訂購規則 "
+"(%(reordering_rule)s) 的位置 (%(location)s) 不一致。請更改操作類型，或取消報"
+"價請求。"
 
 #. module: purchase_stock
 #. odoo-python
@@ -1296,15 +1296,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>國際貿易術語：</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "國際貿易術語位置"
-
-#~ msgid "Location from procurement"
-#~ msgstr "採購物資位置"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "庫存估值"

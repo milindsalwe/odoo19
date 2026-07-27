@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:39+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-21 15:13+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Finnish <https://translate.odoo.com/projects/odoo-master/"
@@ -6064,8 +6064,8 @@ msgstr "Virheellinen alemman käännepisteen kaava"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(maxArgPossible)s maximum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "Virheellinen määrä argumentteja funktiolle %(functionName)s. Odotettu "
 "maksimi on %(maxArgPossible)s, mutta saatiin %(nbrArgSupplied)s."
@@ -6075,8 +6075,8 @@ msgstr ""
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"Invalid number of arguments for the %(functionName)s function. Expected %"
-"(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
+"Invalid number of arguments for the %(functionName)s function. Expected "
+"%(minArgRequired)s minimum, but got %(nbrArgSupplied)s instead."
 msgstr ""
 "Virheellinen määrä argumentteja funktiolle %(functionName)s. Odotettu "
 "maksimi on %(minArgRequired)s, mutta sen sijaan saatiin %(nbrArgSupplied)s."
@@ -6087,8 +6087,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Invalid number of arguments for the %(functionName)s function. Repeatable "
-"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to %"
-"(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
+"arguments should be supplied in groups of %(nbrArgRepeating)s, with up to "
+"%(nbrArgOptional)s optional. Got %(nbrValueRemaining)s too many."
 msgstr ""
 "Virheellinen määrä argumentteja funktiolle %(functionName)s. Toistettavat "
 "argumentit tulee antaa ryhmissä, joissa on %(nbrArgRepeating)s, ja "
@@ -8667,6 +8667,12 @@ msgstr "Palauttaa laskentataulukkosuodattimen nykyisen arvon."
 
 #. module: spreadsheet
 #. odoo-javascript
+#: code:addons/spreadsheet/static/src/pivot/pivot_functions.js:0
+msgid "Return the label of the current value of a spreadsheet filter."
+msgstr ""
+
+#. module: spreadsheet
+#. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid "Return unique columns"
@@ -10588,8 +10594,8 @@ msgstr ""
 #, fuzzy
 msgid ""
 "The case-sensitive format of the result, enclosed in quotation marks. "
-"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for "
-"hour:minutes:seconds."
+"Examples: \"0.00\" rounded to 2 decimal places, \"hh:mm:ss\" for hour:"
+"minutes:seconds."
 msgstr ""
 "Tuloksen kirjainkokoherkkä muoto lainausmerkeissä. Esimerkiksi: \"0.00\" "
 "kahden desimaalin pyöristys, \"hh:mm:ss\" muodossa tunnit:minuutit:sekunnit."
@@ -11364,8 +11370,8 @@ msgstr "Ensimmäinen arvo."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The first_period (%(first)s) must be smaller or equal to the last_period (%"
-"(last)s)."
+"The first_period (%(first)s) must be smaller or equal to the last_period "
+"(%(last)s)."
 msgstr ""
 "first_period (%(first)s) tulee olla pienempi tai yhtä suuri kuin last_period "
 "(%(last)s)."
@@ -11781,11 +11787,11 @@ msgstr "Matriisi ei ole käännettävissä."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The maturity (%(maturity)s) must be strictly greater than the settlement (%"
-"(settlement)s)."
+"The maturity (%(maturity)s) must be strictly greater than the settlement "
+"(%(settlement)s)."
 msgstr ""
-"Eräpäivän (%(maturity)s) on oltava suurempi kuin tilityspäivän (%"
-"(settlement)s)."
+"Eräpäivän (%(maturity)s) on oltava suurempi kuin tilityspäivän "
+"(%(settlement)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12573,8 +12579,8 @@ msgstr ""
 #, fuzzy
 msgid "The period (%(period)s) must be less than or equal life (%(life)s)."
 msgstr ""
-"Kauden (%(period)s) on oltava pienempi tai yhtä suuri kuin käyttöiän (%"
-"(life)s)."
+"Kauden (%(period)s) on oltava pienempi tai yhtä suuri kuin käyttöiän "
+"(%(life)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -12715,11 +12721,11 @@ msgstr "Hintanoteeraus annetaan käyttäen murto-osien desimaalisuutta."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The purchase_date (%(purchaseDate)s) must be before the first_period_end (%"
-"(firstPeriodEnd)s)."
+"The purchase_date (%(purchaseDate)s) must be before the first_period_end "
+"(%(firstPeriodEnd)s)."
 msgstr ""
-"purchase_date (%(purchaseDate)s) tulee olla ennen first_period_end (%"
-"(firstPeriodEnd)s)."
+"purchase_date (%(purchaseDate)s) tulee olla ennen first_period_end "
+"(%(firstPeriodEnd)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13158,8 +13164,8 @@ msgstr ""
 #, fuzzy
 msgid "The rows arguments must be between -%s and %s (got %s), excluding 0."
 msgstr ""
-"Rivien argumenttien on oltava välillä -%s ja %s (sai %s), lukuun ottamatta "
-"0:ta."
+"Rivien argumenttien on oltava välillä -%s ja %s (sai %s), lukuun ottamatta 0:"
+"ta."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13180,8 +13186,8 @@ msgstr "Sääntö on virheellinen tuntemattomasta syystä."
 msgid ""
 "The salvage (%(salvage)s) must be smaller or equal than the cost (%(cost)s)."
 msgstr ""
-"Lunastuksen (%(salvage)s) on oltava pienempi tai yhtä suuri kuin kulu (%"
-"(cost)s)."
+"Lunastuksen (%(salvage)s) on oltava pienempi tai yhtä suuri kuin kulu "
+"(%(cost)s)."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13292,8 +13298,8 @@ msgid ""
 "The settlement date (%(settlement)s) must at most one year after the "
 "maturity date (%(maturity)s)."
 msgstr ""
-"Tilityspäivän (%(settlement)s) on oltava enintään vuosi eräpäivän (%"
-"(maturity)s) jälkeen."
+"Tilityspäivän (%(settlement)s) on oltava enintään vuosi eräpäivän "
+"(%(maturity)s) jälkeen."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -13414,8 +13420,8 @@ msgstr "Start_date (%s) on oltava positiivinen tai nolla."
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 #, fuzzy
 msgid ""
-"The start_period (%(start)s) must be smaller or equal to the end_period (%"
-"(end)s)."
+"The start_period (%(start)s) must be smaller or equal to the end_period "
+"(%(end)s)."
 msgstr ""
 "start_period (%(start)s) tulee olla pienempi tai yhtä suuri kuin end_period "
 "(%(end)s)."
@@ -15215,8 +15221,8 @@ msgstr "Arvo %s"
 #, fuzzy
 msgid "Value at a given percentile of a dataset exclusive of 0 and 1."
 msgstr ""
-"Arvo tietyssä prosenttiosassa tietokokonaisuudessa, jossa ei ole 0:ta eikä "
-"1:tä."
+"Arvo tietyssä prosenttiosassa tietokokonaisuudessa, jossa ei ole 0:ta eikä 1:"
+"tä."
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -15686,8 +15692,8 @@ msgstr "Vuoden viikon numero."
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/pivot/pivot_time_adapters.js:0
 msgid ""
-"Week value must be a string in the format %(example)s, but received %"
-"(received_value)s instead."
+"Week value must be a string in the format %(example)s, but received "
+"%(received_value)s instead."
 msgstr ""
 "Viikon arvon on oltava merkkijono muodossa %(example)s, mutta sen sijaan "
 "saatiin %(received_value)s."
@@ -16566,33 +16572,3 @@ msgstr "huomenna"
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "yesterday"
 msgstr "eilen"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in %(sheetName)s"
-#~ msgstr "%(matches)s vastaa %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%(matches)s matches in range %(range)s of %(sheetName)s"
-#~ msgstr "%(matches)s osuu alueelle %(range)s välilehdessä %(sheetName)s"
-
-#, fuzzy
-#~ msgid "%s matches in all sheets"
-#~ msgstr "%s vastaavuuksia kaikissa arkeissa"
-
-#, fuzzy
-#~ msgid "Change color"
-#~ msgstr "Vaihda väri"
-
-#~ msgid "Filters"
-#~ msgstr "Suotimet"
-
-#, fuzzy
-#~ msgid "First day of the month preceding a date."
-#~ msgstr "Päivää edeltävän kuukauden ensimmäinen päivä."
-
-#, fuzzy
-#~ msgid "Last day of the month following a date."
-#~ msgstr "Päivää seuraavan kuukauden viimeinen päivä."
-
-#~ msgid "Show Filters"
-#~ msgstr "Lajittele tapahtumat"

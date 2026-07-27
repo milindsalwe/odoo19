@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-21 10:20+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -65,7 +65,7 @@ msgstr ""
 
 #. module: resource
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_multi_create_form
-msgid "<i class=\"fa fa-long-arrow-right\" title=\"to\"/>"
+msgid "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"
 msgstr ""
 
 #. module: resource
@@ -968,52 +968,3 @@ msgstr ""
 #: code:addons/resource/models/resource_calendar.py:0
 msgid "You cannot compute the intervals without a calendar on no resource."
 msgstr ""
-
-#~ msgid "<span class=\"ms-2\">hours/week</span>"
-#~ msgstr "<span class=\"ms-2\">小時/星期</span>"
-
-#~ msgid "<span>hours/week</span>"
-#~ msgstr "<span>小時/星期</span>"
-
-#~ msgid ""
-#~ "Are you sure you want to switch to a 1-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr "確定要切換至一星期日曆檢視？所有工作記項都將遺失。"
-
-#~ msgid ""
-#~ "Are you sure you want to switch to a 2-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr "確定要切換至兩星期日曆檢視？所有工作記項都將遺失。"
-
-#~ msgid "Attendances can't overlap."
-#~ msgstr "出勤時間不能重疊."
-
-#~ msgid "Avg"
-#~ msgstr "平均"
-
-#~ msgid "Calendar in 2 weeks mode"
-#~ msgstr "雙週模式下的日曆"
-
-#~ msgid "Explanation"
-#~ msgstr "說明"
-
-#~ msgid "First"
-#~ msgstr "第一個"
-
-#~ msgid "First week"
-#~ msgstr "第一週"
-
-#~ msgid "Second"
-#~ msgstr "第二個"
-
-#~ msgid "Second week"
-#~ msgstr "第二週"
-
-#~ msgid "Switch"
-#~ msgstr "轉換"
-
-#~ msgid "Total"
-#~ msgstr "總計"
-
-#~ msgid "Week Number"
-#~ msgstr "週數"

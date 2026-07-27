@@ -309,6 +309,3 @@ msgid ""
 "You can't make a debit note for an invoice that is already linked to a debit "
 "note."
 msgstr "לא ניתן ליצור הערת חיוב עבור חשבונית שכבר מקושרת להערת חיוב אחרת."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "הערת חיוב זו נוצרה מ:"

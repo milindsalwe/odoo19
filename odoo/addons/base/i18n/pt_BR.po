@@ -588,12 +588,12 @@ msgid ""
 "\n"
 "* Digital VAT Book - record design https://www.afip.gob.ar/libro-iva-digital/"
 "documentos/libro-iva-digital-diseno-registros.pdf\n"
-"* CITI - record design (same as the Digital VAT Book): https://"
-"www.afip.gob.ar/comprasyventas/documentos/"
+"* CITI - record design (same as the Digital VAT Book): https://www.afip.gob."
+"ar/comprasyventas/documentos/"
 "RegimendeInformaciondeComprasyVentasDisenosdeRegistros1.xls\n"
 "* CITI - specification (provides more information on how to format the "
-"numbers and the fillings of the numeric / alphanumeric fields): https://"
-"www.afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
+"numbers and the fillings of the numeric / alphanumeric fields): https://www."
+"afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
 "Especificaciones.doc\n"
 "\n"
 msgstr ""
@@ -616,12 +616,12 @@ msgstr ""
 "\n"
 "* Livro IVA Digital - design de registro https://www.afip.gob.ar/libro-iva-"
 "digital/documentos/libro-iva-digital-diseno-registros.pdf\n"
-"* CITI - design do registro (igual ao do Livro de IVA Digital): https://"
-"www.afip.gob.ar/comprasyventas/documentos/"
+"* CITI - design do registro (igual ao do Livro de IVA Digital): https://www."
+"afip.gob.ar/comprasyventas/documentos/"
 "RegimendeInformaciondeComprasyVentasDisenosdeRegistros1.xls\n"
 "* CITI - especificação (fornece mais informações sobre como formatar os "
-"números e o preenchimento dos campos numéricos/alfanuméricos): https://"
-"www.afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
+"números e o preenchimento dos campos numéricos/alfanuméricos): https://www."
+"afip.gob.ar/comprasyventas/documentos/Regimen-Informacion-Compras-Ventas-"
 "Especificaciones.doc\n"
 "\n"
 
@@ -1627,8 +1627,8 @@ msgid ""
 "=====================================\n"
 "This module includes accounting reports for Czech Republic, including:\n"
 "- VAT Control Statement (creation and XML export). For more information, see "
-"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
-"popis_struktury_detail.faces?zkratka=DPHKH1\n"
+"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/popis_struktury_detail."
+"faces?zkratka=DPHKH1\n"
 "- Souhrnné hlášení VIES Report (creation and XML export). For more "
 "information, see https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
 "popis_struktury_detail.faces?zkratka=DPHSHV\n"
@@ -1640,8 +1640,8 @@ msgstr ""
 "=====================================\n"
 "This module includes accounting reports for Czech Republic, including:\n"
 "- VAT Control Statement (creation and XML export). For more information, see "
-"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
-"popis_struktury_detail.faces?zkratka=DPHKH1\n"
+"https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/popis_struktury_detail."
+"faces?zkratka=DPHKH1\n"
 "- Souhrnné hlášení VIES Report (creation and XML export). For more "
 "information, see https://adisspr.mfcr.cz/dpr/adis/idpr_pub/epo2_info/"
 "popis_struktury_detail.faces?zkratka=DPHSHV\n"
@@ -2205,8 +2205,8 @@ msgid ""
 "=====================================\n"
 "This module includes accounting reports for Slovakia, including:\n"
 "-Balance Sheet + Profit and Loss (XML export)\n"
-"-Tax report (XML export). For more information, see https://"
-"www.financnasprava.sk/sk/podnikatelia/dane/dan-z-pridanej-hodnoty/danove-"
+"-Tax report (XML export). For more information, see https://www."
+"financnasprava.sk/sk/podnikatelia/dane/dan-z-pridanej-hodnoty/danove-"
 "priznanie\n"
 msgstr ""
 
@@ -3798,12 +3798,12 @@ msgid ""
 "\n"
 "- Generate certificate files from your SSL certificate (.pfx file) that are "
 "needed to create\n"
-"  a technical user (.cer file) and to authenticate remotely to the ONSS "
-"(.pem) file. On a UNIX\n"
+"  a technical user (.cer file) and to authenticate remotely to the ONSS (."
+"pem) file. On a UNIX\n"
 "  system, you may use the following commands:\n"
 "\n"
-"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys "
-"-clcerts\n"
+"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys -"
+"clcerts\n"
 "\n"
 "  - CRT -> CER: openssl x509 -inform pem -in my_cert.crt -outform der -out "
 "my_cert.cer\n"
@@ -3822,8 +3822,8 @@ msgid ""
 "  - Create a technical user + Activate a SFTP channel: Your client must now "
 "create a technical user in the Access management\n"
 "    online service. The follow this procedure: https://www.socialsecurity.be/"
-"site_fr/general/helpcentre/rest/documents/pdf/"
-"webservices_creer_le_canal_FR.pdf\n"
+"site_fr/general/helpcentre/rest/documents/pdf/webservices_creer_le_canal_FR."
+"pdf\n"
 "\n"
 "  - Configure your SFTP client: https://www.socialsecurity.be/site_fr/"
 "general/helpcentre/batch/document/pdf/step6_sftp_F.pdf\n"
@@ -3865,12 +3865,12 @@ msgid ""
 "\n"
 "- Generate certificate files from your SSL certificate (.pfx file) that are "
 "needed to create\n"
-"  a technical user (.cer file) and to authenticate remotely to the ONSS "
-"(.pem) file. On a UNIX\n"
+"  a technical user (.cer file) and to authenticate remotely to the ONSS (."
+"pem) file. On a UNIX\n"
 "  system, you may use the following commands:\n"
 "\n"
-"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys "
-"-clcerts\n"
+"  - PFX -> CRT: openssl pkcs12 -in my_cert.pfx -out my_cert.crt -nokeys -"
+"clcerts\n"
 "\n"
 "  - CRT -> CER: openssl x509 -inform pem -in my_cert.crt -outform der -out "
 "my_cert.cer\n"
@@ -3884,15 +3884,15 @@ msgid ""
 "  available at https://www.socialsecurity.be/site_fr/employer/applics/dimona/"
 "introduction/webservice.htm)\n"
 "\n"
-"  - User account management: Follow the Procedure https://"
-"www.socialsecurity.be/site_fr/general/helpcentre/rest/documents/pdf/"
+"  - User account management: Follow the Procedure https://www.socialsecurity."
+"be/site_fr/general/helpcentre/rest/documents/pdf/"
 "procedure_pour_gestion_des_acces_UMan_FR.pdf\n"
 "\n"
 "  - Create a technical user: Your client must now create a technical user in "
 "the Access management\n"
 "    online service. The follow this procedure: https://www.socialsecurity.be/"
-"site_fr/general/helpcentre/rest/documents/pdf/"
-"webservices_creer_le_canal_FR.pdf\n"
+"site_fr/general/helpcentre/rest/documents/pdf/webservices_creer_le_canal_FR."
+"pdf\n"
 "\n"
 "  - Activate a web service channel: Once the technical user has been "
 "created, your client must\n"
@@ -4445,8 +4445,8 @@ msgid ""
 "* Latvian bank list.\n"
 "\n"
 "author is Allegro IT (visit for more information https://www.allegro.lv)\n"
-"co-author is Chick.Farm (visit for more information https://"
-"www.myacc.cloud)\n"
+"co-author is Chick.Farm (visit for more information https://www.myacc."
+"cloud)\n"
 msgstr ""
 "\n"
 "Chart of Accounts (COA) Template for Latvia's Accounting.\n"
@@ -4457,8 +4457,8 @@ msgstr ""
 "* Latvian bank list.\n"
 "\n"
 "author is Allegro IT (visit for more information https://www.allegro.lv)\n"
-"co-author is Chick.Farm (visit for more information https://www.myacc.cloud)"
-"\n"
+"co-author is Chick.Farm (visit for more information https://www.myacc."
+"cloud)\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_lt
@@ -6328,8 +6328,8 @@ msgstr ""
 "que\n"
 "representam os requisitos mínimos para operar um negócio no Equador em "
 "conformidade\n"
-"com os órgãos reguladores locais, como a autoridade fiscal equatoriana -"
-"SRI - e a\n"
+"com os órgãos reguladores locais, como a autoridade fiscal equatoriana -SRI "
+"- e a\n"
 "Superintendência de Empresas -Super Intendencia de Compañías-\n"
 "\n"
 "Siga as próximas etapas de configuração:\n"
@@ -7095,8 +7095,8 @@ msgid ""
 "Step 1: First you need to create an API username and password in the E-"
 "invoice portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting "
-"-> Configuration -> Settings -> Customer Invoices or find \"E-invoice\" in "
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configuration -> Settings -> Customer Invoices or find \"E-invoice\" in "
 "search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
@@ -7112,9 +7112,9 @@ msgstr ""
 "Step 1: First you need to create an API username and password in the E-"
 "invoice portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/"
-"Accounting -> Configuration -> Settings -> Customer Invoices or find \"E-"
-"invoice\" in search bar)\n"
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configuration -> Settings -> Customer Invoices or find \"E-invoice\" in "
+"search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
 "company only.\n"
@@ -7133,8 +7133,8 @@ msgid ""
 "Step 1: First you need to create an API username and password in the E-"
 "waybill portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting "
-"-> Configration -> Settings -> Indian Electronic WayBill or find \"E-"
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configration -> Settings -> Indian Electronic WayBill or find \"E-"
 "waybill\" in search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
@@ -7149,9 +7149,9 @@ msgstr ""
 "Step 1: First you need to create an API username and password in the E-"
 "waybill portal.\n"
 "Step 2: Switch to company related to that GST number\n"
-"Step 3: Set that username and password in Odoo (Goto: Invoicing/"
-"Accounting -> Configration -> Settings -> Indian Electronic WayBill or find "
-"\"E-waybill\" in search bar)\n"
+"Step 3: Set that username and password in Odoo (Goto: Invoicing/Accounting -"
+"> Configration -> Settings -> Indian Electronic WayBill or find \"E-"
+"waybill\" in search bar)\n"
 "Step 4: Repeat steps 1,2,3 for all GSTIN you have in odoo. If you have a "
 "multi-company with the same GST number then perform step 1 for the first "
 "company only.\n"
@@ -7331,8 +7331,8 @@ msgid ""
 "=======================================\n"
 "This module allows for line-level addresses when getting taxes from avatax.\n"
 "\n"
-"A current limitation is a single order line with more than one stock move "
-"(i.e. 10 units of\n"
+"A current limitation is a single order line with more than one stock move (i."
+"e. 10 units of\n"
 "product A, 2 shipped from warehouse #1 and 8 from warehouse #2). In this "
 "case the sale orders should be\n"
 "split per delivery.\n"
@@ -8597,8 +8597,8 @@ msgid ""
 "Remark on CODA V1 support:\n"
 "~~~~~~~~~~~~~~~~~~~~~~~~~~\n"
 "In some cases a transaction code, transaction category or structured\n"
-"communication code has been given a new or clearer description in CODA "
-"V2.The\n"
+"communication code has been given a new or clearer description in CODA V2."
+"The\n"
 "description provided by the CODA configuration tables is based upon the "
 "CODA\n"
 "V2.2 specifications.\n"
@@ -8615,8 +8615,8 @@ msgstr ""
 "    * Apoio CODA v1.\n"
 "    * Apoio CODA v2.2.\n"
 "    * Apoio Moeda Estrangeira.\n"
-"    * Suporte para todos os tipos de registro de dados (0, 1, 2, 3, 4, 8, 9)"
-".\n"
+"    * Suporte para todos os tipos de registro de dados (0, 1, 2, 3, 4, 8, "
+"9).\n"
 "    * Análise de log e de todos os Códigos de Transação e formato "
 "estruturado\n"
 "      Comunicações.\n"
@@ -10351,8 +10351,7 @@ msgstr ""
 "\n"
 "Considere o cronograma de trabalho (atestados, meio período...) dos "
 "funcionários quando marcar compromissos\n"
-"--------------------------------------------------------------------------------------------------------------"
-"\n"
+"--------------------------------------------------------------------------------------------------------------\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_tz_account
@@ -10571,8 +10570,8 @@ msgstr ""
 "A guia de entrega (Complemento XML Carta de Porte) é necessária como prova \n"
 "de que você está enviando mercadorias entre A e B.\n"
 "\n"
-"Somente quando uma ordem de entrega é validada é que você pode criar a guia "
-"\n"
+"Somente quando uma ordem de entrega é validada é que você pode criar a "
+"guia \n"
 "de entrega.\n"
 
 #. module: base
@@ -10687,8 +10686,8 @@ msgstr ""
 "\n"
 "O propósito desse módulo é implementar campos \"esparsos\", ou seja, \n"
 "campos que são quase sempre nulos. Essa implementação contorna \n"
-"a limitação de números de colunas em uma tabela do PostgreSQL. Esses valores "
-"\n"
+"a limitação de números de colunas em uma tabela do PostgreSQL. Esses "
+"valores \n"
 "são todos campos esparsos armazenados em um campo \"seriado\" na forma de um "
 "mapeamento JSON.\n"
 
@@ -10760,8 +10759,7 @@ msgstr ""
 "286, I. 3° bis que estipula determinados critérios relativos à "
 "inalterabilidade, segurança, armazenamento e arquivamento de dados "
 "relacionados às vendas para pessoas físicas (B2C).\n"
-"-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
-"\n"
+"-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n"
 "\n"
 "Instale-o se você usar o aplicativo Ponto de Venda para vender para pessoas "
 "físicas.\n"
@@ -10901,8 +10899,8 @@ msgstr ""
 #: model:ir.module.module,description:base.module_website_partner
 msgid ""
 "\n"
-"This is a base module. It holds website-related stuff for Contact model "
-"(res.partner).\n"
+"This is a base module. It holds website-related stuff for Contact model (res."
+"partner).\n"
 msgstr ""
 "\n"
 "Este é um módulo de base. Ele contém material relacionado ao site para o "
@@ -11376,8 +11374,8 @@ msgid ""
 "Notes:\n"
 "    * the 2015 chart of taxes is implemented to a large extent,\n"
 "      see the first sheet of tax.xls for details of coverage\n"
-"    * to update the chart of tax template, update tax.xls and run "
-"tax2csv.py\n"
+"    * to update the chart of tax template, update tax.xls and run tax2csv."
+"py\n"
 msgstr ""
 "\n"
 "Este é o módulo básico para gerenciar o plano de contabilidade de "
@@ -12030,8 +12028,8 @@ msgid ""
 "\n"
 "This module adds generic features to register an Odoo DB on the proxy "
 "responsible for receiving data (via requests from web-services).\n"
-"- An edi_proxy_user has a unique identification on a specific proxy type "
-"(e.g. l10n_it_edi, peppol) which\n"
+"- An edi_proxy_user has a unique identification on a specific proxy type (e."
+"g. l10n_it_edi, peppol) which\n"
 "allows to identify him when receiving a document addressed to him. It is "
 "linked to a specific company on a specific\n"
 "Odoo database.\n"
@@ -12264,8 +12262,8 @@ msgid ""
 msgstr ""
 "\n"
 "Este módulo permite que os funcionários façam login no Ponto de Venda com "
-"base em seus turnos programados no módulo de Planejamento (datas e horários)"
-".\n"
+"base em seus turnos programados no módulo de Planejamento (datas e "
+"horários).\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_es_real_estates
@@ -12939,8 +12937,8 @@ msgid ""
 "It allows the export and signature of the signing of Facturae files.\n"
 "The current version of Facturae supported is the 3.2.2\n"
 "\n"
-"for more informations, see https://www.facturae.gob.es/face/Paginas/"
-"FACE.aspx\n"
+"for more informations, see https://www.facturae.gob.es/face/Paginas/FACE."
+"aspx\n"
 msgstr ""
 "\n"
 "This module create the Facturae file required to send the invoices "
@@ -12948,8 +12946,8 @@ msgstr ""
 "It allows the export and signature of the signing of Facturae files.\n"
 "The current version of Facturae supported is the 3.2.1\n"
 "\n"
-"for more informations, see https://www.facturae.gob.es/face/Paginas/"
-"FACE.aspx\n"
+"for more informations, see https://www.facturae.gob.es/face/Paginas/FACE."
+"aspx\n"
 
 #. module: base
 #: model:ir.module.module,description:base.module_l10n_uk_bacs
@@ -13625,8 +13623,8 @@ msgstr ""
 "\n"
 "Após a emissão do CFE, e como a validação da fatura é assíncrona, o Odoo "
 "executará uma ação programada que se conectará ao DGI para verificar/"
-"atualizar o estado do CFE (Aguardando resposta do DGI, Aprovado ou Rejeitado)"
-"\n"
+"atualizar o estado do CFE (Aguardando resposta do DGI, Aprovado ou "
+"Rejeitado)\n"
 "\n"
 "NOTA: Toda conexão é feita usando um software terceirizado chamado Uruware\n"
 "\n"
@@ -14118,8 +14116,8 @@ msgstr ""
 "Os arquivos de teste estão separados por fontes, eles foram retirados de:\n"
 "\n"
 "* o documento factur-x (do FNFE)\n"
-"* o documento peppol-bis-invoice-3 (o repositório do github: https://"
-"github.com/OpenPEPPOL/peppol-bis-invoice-3/tree/master/rules/examples contém "
+"* o documento peppol-bis-invoice-3 (o repositório do github: https://github."
+"com/OpenPEPPOL/peppol-bis-invoice-3/tree/master/rules/examples contém "
 "exemplos)\n"
 "* odoo, esses arquivos passam em todos os testes de validação (usando o "
 "ecosio ou o validador do FNFE)\n"
@@ -14592,8 +14590,8 @@ msgstr ""
 "--------------------------------------------------------\n"
 "    * By default, a simple off-line check is performed using the known "
 "validation\n"
-"      rules for the country, usually a simple check digit. This is quick and "
-"\n"
+"      rules for the country, usually a simple check digit. This is quick "
+"and \n"
 "      always available, but allows numbers that are perhaps not truly "
 "allocated,\n"
 "      or not valid anymore.\n"
@@ -14927,11 +14925,11 @@ msgstr "%(integral_amount)s %(currency_unit)s"
 #. odoo-python
 #: code:addons/base/models/res_currency.py:0
 msgid ""
-"%(integral_amount)s %(currency_unit)s and %(fractional_amount)s %"
-"(currency_subunit)s"
+"%(integral_amount)s %(currency_unit)s and %(fractional_amount)s "
+"%(currency_subunit)s"
 msgstr ""
-"%(integral_amount)s %(currency_unit)s e %(fractional_amount)s %"
-"(currency_subunit)s"
+"%(integral_amount)s %(currency_unit)s e %(fractional_amount)s "
+"%(currency_subunit)s"
 
 #. module: base
 #. odoo-python
@@ -14956,11 +14954,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"%(xmlid)s is of type %(xmlid_model)s, expected a subclass of "
-"ir.actions.actions"
+"%(xmlid)s is of type %(xmlid_model)s, expected a subclass of ir.actions."
+"actions"
 msgstr ""
-"%(xmlid)s é do tipo %(xmlid_model)s, esperava-se uma subclasse de "
-"ir.actions.actions"
+"%(xmlid)s é do tipo %(xmlid_model)s, esperava-se uma subclasse de ir.actions."
+"actions"
 
 #. module: base
 #. odoo-python
@@ -14993,32 +14991,33 @@ msgstr "e fechar"
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Property value for field '%%"
-"(field)s'. Each property need at least 'name', 'type' and 'string' attribute."
+"'%(value)s' does not seem to be a valid Property value for field '%"
+"%(field)s'. Each property need at least 'name', 'type' and 'string' "
+"attribute."
 msgstr ""
-"'%(value)s' não parece ser um valor de propriedade válido para o campo '%%"
-"(field)s'. Cada propriedade precisa ter pelo menos os atributos \"name\", "
+"'%(value)s' não parece ser um valor de propriedade válido para o campo '%"
+"%(field)s'. Cada propriedade precisa ter pelo menos os atributos \"name\", "
 "\"type\" e \"string\"."
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Selection value for '%"
-"(label_property)s' (subfield of '%%(field)s' field)."
+"'%(value)s' does not seem to be a valid Selection value for "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 msgstr ""
-"'%(value)s' não parece ser um valor de seleção válido para '%(label_property)"
-"s' (subcampo do campao '%%(field)s')."
+"'%(value)s' não parece ser um valor de seleção válido para "
+"'%(label_property)s' (subcampo do campao '%%(field)s')."
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"'%(value)s' does not seem to be a valid Tag value for '%(label_property)s' "
-"(subfield of '%%(field)s' field)."
+"'%(value)s' does not seem to be a valid Tag value for "
+"'%(label_property)s' (subfield of '%%(field)s' field)."
 msgstr ""
-"'%(value)s' não parece ser um valor de marcador válido para '%"
-"(label_property)s' (subcampo do campo '%%(field)s')."
+"'%(value)s' não parece ser um valor de marcador válido para "
+"'%(label_property)s' (subcampo do campo '%%(field)s')."
 
 #. module: base
 #. odoo-python
@@ -15027,8 +15026,8 @@ msgid ""
 "'%(value)s' does not seem to be an float for field '%(label_property)s' "
 "property (subfield of '%%(field)s' field)."
 msgstr ""
-"'%(value)s' não parece ser um float para a propriedade do campo '%"
-"(label_property)s' (subcampo do campo '%%(field)s')."
+"'%(value)s' não parece ser um float para a propriedade do campo "
+"'%(label_property)s' (subcampo do campo '%%(field)s')."
 
 #. module: base
 #. odoo-python
@@ -15037,8 +15036,8 @@ msgid ""
 "'%(value)s' does not seem to be an integer for field '%(label_property)s' "
 "property (subfield of '%%(field)s' field)."
 msgstr ""
-"'%(value)s' não parece ser um número inteiro para a propriedade do campo '%"
-"(label_property)s' (subcampo do campo '%%(field)s')."
+"'%(value)s' não parece ser um número inteiro para a propriedade do campo "
+"'%(label_property)s' (subcampo do campo '%%(field)s')."
 
 #. module: base
 #. odoo-python
@@ -15134,8 +15133,8 @@ msgstr "- %(description)s (%(model)s)"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"- Only a root company can be set on “%(record)s”. Currently set to “%"
-"(company)s”"
+"- Only a root company can be set on “%(record)s”. Currently set to "
+"“%(company)s”"
 msgstr ""
 "- Somente uma empresa raiz pode ser definida em \"%(record)s\". Atualmente "
 "definido como \"%(company)s\""
@@ -15147,8 +15146,8 @@ msgid ""
 "- Record is company “%(company)s” while “%(field)s” (%(fname)s: %(values)s) "
 "belongs to another company."
 msgstr ""
-"- O registro é da empresa \"%(company)s\" e \"%(field)s\"(%(fname)s: %"
-"(values)s) pertencem a outra empresa."
+"- O registro é da empresa \"%(company)s\" e \"%(field)s\"(%(fname)s: "
+"%(values)s) pertencem a outra empresa."
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.report_irmodeloverview
@@ -15208,11 +15207,11 @@ msgstr "- tamanho ="
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"- “%(record)s” belongs to company “%(company)s” while “%(field)s” (%"
-"(fname)s: %(values)s) belongs to another company."
+"- “%(record)s” belongs to company “%(company)s” while "
+"“%(field)s” (%(fname)s: %(values)s) belongs to another company."
 msgstr ""
-"- “%(record)s” pertence à empresa “%(company)s”, enquanto “%(field)s” (%"
-"(fname)s: %(values)s) pertence a outra empresa."
+"- “%(record)s” pertence à empresa “%(company)s”, enquanto "
+"“%(field)s” (%(fname)s: %(values)s) pertence a outra empresa."
 
 #. module: base
 #: model:ir.model.fields.selection,name:base.selection__base_enable_profiling_wizard__duration__days_1
@@ -15280,7 +15279,8 @@ msgstr ""
 #: model_terms:res.partner,website_description:base.res_partner_5
 msgid ""
 "<a href=\"#\" class=\"btn btn-primary o_translate_inline\">Discover more</a>"
-msgstr "<a href=\"#\" class=\"btn btn-primary o_translate_inline\">Ver mais</a>"
+msgstr ""
+"<a href=\"#\" class=\"btn btn-primary o_translate_inline\">Ver mais</a>"
 
 #. module: base
 #: model_terms:ir.actions.act_window,help:base.action_ir_mail_server_list
@@ -15406,8 +15406,8 @@ msgid ""
 "<code>time</code>, <code>datetime</code>, <code>dateutil</code>, "
 "<code>timezone</code>: useful Python libraries"
 msgstr ""
-"<code>time</code>, <code>datetime</code>, <code>dateutil</code>, <code>"
-"timezone</code>: bibliotecas Python úteis"
+"<code>time</code>, <code>datetime</code>, <code>dateutil</code>, "
+"<code>timezone</code>: bibliotecas Python úteis"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_partner_form
@@ -15477,7 +15477,8 @@ msgstr ""
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
 msgid "<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
-msgstr "<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
+msgstr ""
+"<i class=\"fa fa-circle\" role=\"img\" aria-label=\"Ok\" title=\"Ok\"/>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_res_users_kanban
@@ -15647,7 +15648,8 @@ msgstr "<span class=\"text-white text-uppercase\">Zona de perigo</span>"
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_server_action_form
 msgid "<span colspan=\"2\" class=\"text-muted\"> Available variables: </span>"
-msgstr "<span colspan=\"2\" class=\"text-muted\">Variáveis disponíveis: </span>"
+msgstr ""
+"<span colspan=\"2\" class=\"text-muted\">Variáveis disponíveis: </span>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.sequence_view
@@ -15659,8 +15661,8 @@ msgid ""
 "                                <span colspan=\"2\">Day: %(day)s</span>"
 msgstr ""
 "<span colspan=\"2\">Ano atual com século: %(year)s</span>\n"
-"                                <span colspan=\"2\">Ano atual sem século: %"
-"(y)s</span>\n"
+"                                <span colspan=\"2\">Ano atual sem século: "
+"%(y)s</span>\n"
 "                                <span colspan=\"2\">Mês: %(month)s</span>\n"
 "                                <span colspan=\"2\">Dia: %(day)s</span>"
 
@@ -15668,16 +15670,16 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base.sequence_view
 msgid ""
 "<span colspan=\"2\">Day of the Year: %(doy)s</span>\n"
-"                                <span colspan=\"2\">Week of the Year: %"
-"(woy)s</span>\n"
-"                                <span colspan=\"2\">Day of the Week "
-"(0:Monday): %(weekday)s</span>"
+"                                <span colspan=\"2\">Week of the Year: "
+"%(woy)s</span>\n"
+"                                <span colspan=\"2\">Day of the Week (0:"
+"Monday): %(weekday)s</span>"
 msgstr ""
 "<span colspan=\"2\">Dia do ano: %(doy)s</span>\n"
 "                                <span colspan=\"2\">Semana do ano: %(woy)s</"
 "span>\n"
-"                                <span colspan=\"2\">Dia da semana (0:Segunda)"
-": %(weekday)s</span>"
+"                                <span colspan=\"2\">Dia da semana (0:"
+"Segunda): %(weekday)s</span>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.sequence_view
@@ -15700,8 +15702,8 @@ msgid ""
 "<span colspan=\"2\">ISO 8601 Week Year with Century: %(isoyear)s</span>\n"
 "                                <span colspan=\"2\">ISO 8601 Week Year "
 "without Century: %(isoy)s</span>\n"
-"                                <span colspan=\"2\">ISO 8601 Week Number: %"
-"(isoweek)s</span>"
+"                                <span colspan=\"2\">ISO 8601 Week Number: "
+"%(isoweek)s</span>"
 msgstr ""
 "<span colspan=\"2\">ISO 8601 Semana do ano com século: %(isoyear)s</span>\n"
 "                                <span colspan=\"2\">ISO 8601 Semana do ano "
@@ -16142,7 +16144,8 @@ msgstr "Um módulo para verificar o mecanismo do pacote de ativos."
 #. module: base
 #: model:ir.module.module,description:base.module_test_inherit_depends
 msgid "A module to verify the inheritance using _inherit across modules."
-msgstr "Um módulo para verificar a herança usando using _inherit pelos módulos."
+msgstr ""
+"Um módulo para verificar a herança usando using _inherit pelos módulos."
 
 #. module: base
 #: model:ir.module.module,description:base.module_test_inherits_depends
@@ -16202,7 +16205,8 @@ msgstr "Um provedor de pagamentos que cobre a Turquia."
 #. module: base
 #: model:ir.module.module,summary:base.module_payment_mercado_pago
 msgid "A payment provider covering several countries in Latin America."
-msgstr "Um provedor de pagamento que abrange diversos países da América Latina."
+msgstr ""
+"Um provedor de pagamento que abrange diversos países da América Latina."
 
 #. module: base
 #: model:ir.module.module,summary:base.module_payment_toss_payments
@@ -17357,7 +17361,8 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,summary:base.module_sale_product_matrix
 msgid "Add variants to Sales Order through a grid entry."
-msgstr "Adicione variantes ao pedido de venda por meio de uma entrada de grade."
+msgstr ""
+"Adicione variantes ao pedido de venda por meio de uma entrada de grade."
 
 #. module: base
 #: model:ir.module.module,summary:base.module_purchase_product_matrix
@@ -17641,8 +17646,8 @@ msgstr ""
 "menu General Settings (Configurações gerais). Empresas diferentes podem ter "
 "servidores\n"
 "servidores LDAP diferentes, desde que tenham nomes de usuário exclusivos (os "
-"nomes de usuário precisam ser exclusivos no Odoo, mesmo em várias empresas)"
-".\n"
+"nomes de usuário precisam ser exclusivos no Odoo, mesmo em várias "
+"empresas).\n"
 "no Odoo, mesmo em várias empresas).\n"
 "\n"
 "A vinculação LDAP anônima também é suportada (para servidores LDAP que a "
@@ -21265,7 +21270,8 @@ msgstr "Campo de base"
 #. module: base
 #: model:ir.module.module,summary:base.module_test_import_export
 msgid "Base Import & Export Tests: Ensure Flow Robustness"
-msgstr "Testes de importação e exportação de base: garantir a robustez do fluxo"
+msgstr ""
+"Testes de importação e exportação de base: garantir a robustez do fluxo"
 
 #. module: base
 #. odoo-python
@@ -21941,7 +21947,8 @@ msgstr "Módulo ponte entre Margem de Vendas e Planilha de Horas de Vendas"
 #. module: base
 #: model:ir.module.module,summary:base.module_timesheet_grid_hr_attendance
 msgid "Bridge module between Timesheets Grid and Attendance"
-msgstr "Módulo Ponte entre a Grade de Planilhas de Horas e Controle de Presença"
+msgstr ""
+"Módulo Ponte entre a Grade de Planilhas de Horas e Controle de Presença"
 
 #. module: base
 #: model:ir.module.module,summary:base.module_mail_bot_hr
@@ -23386,11 +23393,11 @@ msgstr "Empresa"
 #. odoo-python
 #: code:addons/base/models/res_users.py:0
 msgid ""
-"Company %(company_name)s is not in the allowed companies for user %"
-"(user_name)s (%(company_allowed)s)."
+"Company %(company_name)s is not in the allowed companies for user "
+"%(user_name)s (%(company_allowed)s)."
 msgstr ""
-"A empresa %(company_name)s não está nas empresas autorizadas para o usuário %"
-"(user_name)s (%(company_allowed)s)."
+"A empresa %(company_name)s não está nas empresas autorizadas para o usuário "
+"%(user_name)s (%(company_allowed)s)."
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_res_currency_rate__company_currency_id
@@ -24617,8 +24624,8 @@ msgid ""
 "times. More information can be found in the server logs around %(time)s."
 msgstr ""
 "O job Cron %(name)s (%(id)s) foi desativado após falhar %(count)s vezes. "
-"Mais informações podem ser encontradas nos logs do servidor em torno de %"
-"(time)s."
+"Mais informações podem ser encontradas nos logs do servidor em torno de "
+"%(time)s."
 
 #. module: base
 #: model:res.country,name:base.cu
@@ -24717,7 +24724,8 @@ msgstr "Código numérico da moeda."
 #. odoo-python
 #: code:addons/base/models/res_currency.py:0
 msgid "Currency rates should only be created for main companies"
-msgstr "As taxas de câmbio devem ser criadas apenas para as principais empresas"
+msgstr ""
+"As taxas de câmbio devem ser criadas apenas para as principais empresas"
 
 #. module: base
 #: model:ir.model.fields,help:base.field_res_currency__symbol
@@ -26099,11 +26107,11 @@ msgstr "Domínio aplicado ao id ativo do modelo principal"
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"Domain on non-relational field \"%(name)s\" makes no sense (domain:%"
-"(domain)s)"
+"Domain on non-relational field \"%(name)s\" makes no sense (domain:"
+"%(domain)s)"
 msgstr ""
-"O domínio em campo não relacional \"%(name)s\" não faz sentido (domínio: %"
-"(domain)s)"
+"O domínio em campo não relacional \"%(name)s\" não faz sentido (domínio: "
+"%(domain)s)"
 
 #. module: base
 #: model:res.country,name:base.dm
@@ -27920,7 +27928,8 @@ msgstr "Exporte pagamentos como arquivos de transferência de crédito ABA"
 #. module: base
 #: model:ir.module.module,summary:base.module_l10n_uk_bacs
 msgid "Export payments as BACS Direct Debit and Direct Credit files"
-msgstr "Exporte pagamentos como arquivos de débito direto e crédito direto BACS"
+msgstr ""
+"Exporte pagamentos como arquivos de débito direto e crédito direto BACS"
 
 #. module: base
 #: model:ir.module.module,summary:base.module_l10n_ca_payment_cpa005
@@ -28790,17 +28799,17 @@ msgstr "Texto a ser mostrado no rodapé de todos os relatórios."
 #: model:ir.model.fields,help:base.field_ir_cron__value
 msgid ""
 "For Python expressions, this field may hold a Python expression that can use "
-"the same values as for the code field on the server action,e.g. "
-"`env.user.name` to set the current user's name as the value or `record.id` "
-"to set the ID of the record on which the action is run.\n"
+"the same values as for the code field on the server action,e.g. `env.user."
+"name` to set the current user's name as the value or `record.id` to set the "
+"ID of the record on which the action is run.\n"
 "\n"
-"For Static values, the value will be used directly without evaluation, "
-"e.g.`42` or `My custom name` or the selected record."
+"For Static values, the value will be used directly without evaluation, e.g."
+"`42` or `My custom name` or the selected record."
 msgstr ""
 "Para expressões Python, esse campo pode conter uma expressão Python que pode "
 "usar os mesmos valores do campo de código na ação do servidor, por exemplo, "
-"`env.user.name` para definir o nome do usuário atual como o valor ou "
-"`record.id` para definir o ID do registro no qual a ação é executada.\n"
+"`env.user.name` para definir o nome do usuário atual como o valor ou `record."
+"id` para definir o ID do registro no qual a ação é executada.\n"
 "\n"
 "Para valores estáticos, o valor será usado diretamente sem avaliação, por "
 "exemplo, `42` ou `My custom name` ou o registro selecionado."
@@ -28933,8 +28942,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"Found multiple matches for value \"%(value)s\" in field \"%%(field)s\" (%"
-"(match_count)s matches)"
+"Found multiple matches for value \"%(value)s\" in field \"%"
+"%(field)s\" (%(match_count)s matches)"
 msgstr ""
 "Foram encontradas múltiplas correspondências para o valor \"%(value)s\" no "
 "campo \"%%(field)s\" (%(match_count)scorrespondências)"
@@ -29635,7 +29644,8 @@ msgstr "Baseado em grupo"
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_rule_form
 msgid "Group-specific rules are combined together with a logical OR operator"
-msgstr "As regras específicas do grupo são combinadas com um operador lógico OR"
+msgstr ""
+"As regras específicas do grupo são combinadas com um operador lógico OR"
 
 #. module: base
 #. odoo-python
@@ -30611,8 +30621,8 @@ msgid ""
 "few records (e.g. Stages, Job Positions, Event Types, etc.)."
 msgstr ""
 "Se marcado, todos os registros do modelo de destino serão incluídos em um "
-"resultado agrupado (por exemplo, filtros 'Agrupar por', colunas Kanban etc.)"
-".\n"
+"resultado agrupado (por exemplo, filtros 'Agrupar por', colunas Kanban "
+"etc.).\n"
 "Observe que isso pode reduzir significativamente o desempenho se o modelo de "
 "destino do campo contém muitos registros; geralmente usado em modelos com "
 "poucos registros (por exemplo, estágios, cargos, tipos de eventos etc.)."
@@ -31828,11 +31838,11 @@ msgstr "Campo inválido %(model)s.%(field)s"
 #. odoo-python
 #: code:addons/base/models/assetsbundle.py:0
 msgid ""
-"Invalid inherit mode. Module \"%(module)s\" and template name \"%"
-"(template_name)s\""
+"Invalid inherit mode. Module \"%(module)s\" and template name "
+"\"%(template_name)s\""
 msgstr ""
-"Modo de herança inválido. Módulo \"%(module)s\" e nome de modelo \"%"
-"(template_name)s\""
+"Modo de herança inválido. Módulo \"%(module)s\" e nome de modelo "
+"\"%(template_name)s\""
 
 #. module: base
 #: model:ir.model.constraint,message:base.constraint_ir_ui_view_inheritance_mode
@@ -31935,11 +31945,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_default.py:0
 msgid ""
-"Invalid value in Default Value field. Expected type '%(field_type)s' for '%"
-"(model_name)s.%(field_name)s'."
+"Invalid value in Default Value field. Expected type '%(field_type)s' for "
+"'%(model_name)s.%(field_name)s'."
 msgstr ""
-"Valor inválido no campo Valor Padrão. Tipo esperado '%(field_type)s' para '%"
-"(model_name)s.%(field_name)s'."
+"Valor inválido no campo Valor Padrão. Tipo esperado '%(field_type)s' para "
+"'%(model_name)s.%(field_name)s'."
 
 #. module: base
 #. odoo-python
@@ -33218,7 +33228,8 @@ msgstr ""
 #: model:ir.module.module,description:base.module_hr_referral
 #: model:ir.module.module,summary:base.module_hr_referral
 msgid "Let your employees share job positions and refer their friends"
-msgstr "Permita que seus funcionários compartilhem vagas e indiquem seus amigos"
+msgstr ""
+"Permita que seus funcionários compartilhem vagas e indiquem seus amigos"
 
 #. module: base
 #: model:ir.module.module,description:base.module_whatsapp_hr_referral
@@ -34404,7 +34415,8 @@ msgstr "Gerencie suas atividades de estoque e logística"
 #. module: base
 #: model:ir.module.module,summary:base.module_l10n_fr_hr_holidays
 msgid "Management of leaves for part-time workers in France"
-msgstr "Gerenciamento de licenças para trabalhadores em tempo parcial na França"
+msgstr ""
+"Gerenciamento de licenças para trabalhadores em tempo parcial na França"
 
 #. module: base
 #: model:res.currency,currency_unit_label:base.AZN
@@ -35404,7 +35416,8 @@ msgstr "Módulos"
 #: code:addons/base/models/ir_module.py:0
 msgid ""
 "Modules \"%(module)s\" and \"%(incompatible_module)s\" are incompatible."
-msgstr "Módulos \"%(module)s\" e \"%(incompatible_module)s\" são incompatíveis."
+msgstr ""
+"Módulos \"%(module)s\" e \"%(incompatible_module)s\" são incompatíveis."
 
 #. module: base
 #: model:res.country,name:base.md
@@ -35977,20 +35990,20 @@ msgstr ""
 msgid ""
 "No matching record found for %(field_type)s '%(value)s' in field '%%(field)s'"
 msgstr ""
-"Nenhum registro encontrado para %(field_type)s '%(value)s' no campo '%%"
-"(field)s'"
+"Nenhum registro encontrado para %(field_type)s '%(value)s' no campo '%"
+"%(field)s'"
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_fields.py:0
 msgid ""
-"No matching record found for %(field_type)s '%(value)s' in field '%%"
-"(field)s' and the following error was encountered when we attempted to "
+"No matching record found for %(field_type)s '%(value)s' in field '%"
+"%(field)s' and the following error was encountered when we attempted to "
 "create one: %(error_message)s"
 msgstr ""
 "Nenhum registro correspondente encontrado para %(field_type)s '%(value)s' no "
-"campo '%%(field)s' e o seguinte erro foi encontrado ao tentar criar um: %"
-"(error_message)s"
+"campo '%%(field)s' e o seguinte erro foi encontrado ao tentar criar um: "
+"%(error_message)s"
 
 #. module: base
 #: model_terms:ir.actions.act_window,help:base.open_module_tree
@@ -36035,11 +36048,11 @@ msgstr "Não atualizável"
 #. odoo-python
 #: code:addons/base/models/ir_model.py:0
 msgid ""
-"Non-relational field name \"%(field_name)s\" in related field \"%"
-"(related_field)s\""
+"Non-relational field name \"%(field_name)s\" in related field "
+"\"%(related_field)s\""
 msgstr ""
-"Nome de campo não relacional \"%(field_name)s\" em um campo relacionado \"%"
-"(related_field)s\""
+"Nome de campo não relacional \"%(field_name)s\" em um campo relacionado "
+"\"%(related_field)s\""
 
 #. module: base
 #. odoo-python
@@ -36528,8 +36541,8 @@ msgid ""
 "Lead Automation and Marketing Campaigns\n"
 "---------------------------------------\n"
 "\n"
-"Drive performance by automating tasks with Odoo <a href=\"https://"
-"www.odoo.com/app/crm\">CRM</a>.\n"
+"Drive performance by automating tasks with Odoo <a href=\"https://www.odoo."
+"com/app/crm\">CRM</a>.\n"
 "\n"
 "Use our marketing campaigns to automate lead acquisition, follow ups and\n"
 "promotions. Define automation rules (e.g. ask a salesperson to call, send "
@@ -36668,8 +36681,8 @@ msgstr ""
 "## Aproveite o desejo natural de competição da sua equipe\n"
 "\n"
 "Reforce os bons hábitos e melhore as taxas de vitórias com reconhecimento em "
-"tempo real e recompensas inspiradas na [mecânica de jogos] (http://"
-"en.wikipedia.org/wiki/Gamification).\n"
+"tempo real e recompensas inspiradas na [mecânica de jogos] (http://en."
+"wikipedia.org/wiki/Gamification).\n"
 "Alinhe as equipes de vendas em torno de objetivos comerciais claros com "
 "desafios, objetivos pessoais e quadros de líderes de equipe.\n"
 "\n"
@@ -36713,8 +36726,8 @@ msgid ""
 "Streamline Your Recruitment Process\n"
 "-----------------------------------\n"
 "\n"
-"Index resumes, track applicants, search profiles with <a href=\"https://"
-"www.odoo.com/app/employees\">Odoo HR</a>.\n"
+"Index resumes, track applicants, search profiles with <a href=\"https://www."
+"odoo.com/app/employees\">Odoo HR</a>.\n"
 "\n"
 "Post job offers and keep track of each application received. Follow "
 "applicants\n"
@@ -36998,8 +37011,8 @@ msgstr ""
 "\n"
 "Gerencie listas de materiais, planeje ordens de produção, rastreie ordens de "
 "trabalho com o \n"
-"aplicativo Odoo de <a href=\"https://www.odoo.com/app/manufacturing\">"
-"Fabricação de código aberto</a>.\n"
+"aplicativo Odoo de <a href=\"https://www.odoo.com/app/"
+"manufacturing\">Fabricação de código aberto</a>.\n"
 "\n"
 "Tenha todas as suas operações de montagem ou fabricação gerenciadas pelo "
 "Odoo. Programe ordens de produção e ordens de trabalho automaticamente. "
@@ -37195,10 +37208,10 @@ msgstr ""
 "-----------------\n"
 "\n"
 "Envie facilmente mala direta em massa para seus leads, oportunidades ou "
-"clientes com o Odoo <a href=\"https://www.odoo.com/app/email-marketing\">"
-"Marketing de e-mail</a>. Acompanhe o desempenho das campanhas de marketing "
-"para melhorar as taxas de conversão. Crie e-mails profissionais e reutilize "
-"modelos com apenas alguns cliques.\n"
+"clientes com o Odoo <a href=\"https://www.odoo.com/app/email-"
+"marketing\">Marketing de e-mail</a>. Acompanhe o desempenho das campanhas de "
+"marketing para melhorar as taxas de conversão. Crie e-mails profissionais e "
+"reutilize modelos com apenas alguns cliques.\n"
 "\n"
 "Envie e-mails profissionais\n"
 "------------------------\n"
@@ -37213,8 +37226,8 @@ msgstr ""
 "Organize campanhas de marketing\n"
 "----------------------------\n"
 "\n"
-"Desenhe, envie, Acompanhe as campanhas com nosso app <a href=\"https://"
-"www.odoo.com/app/email-marketing\">Automação de leads</a>.\n"
+"Desenhe, envie, Acompanhe as campanhas com nosso app <a href=\"https://www."
+"odoo.com/app/email-marketing\">Automação de leads</a>.\n"
 "\n"
 "Obtenha estatísticas em tempo real sobre o desempenho das campanhas para "
 "melhorar sua taxa de conversão. Acompanhe os e-mails enviados, recebidos, "
@@ -37231,9 +37244,10 @@ msgstr ""
 "\n"
 "Envie um modelo de e-mails do Odoo <a href=\"https://www.odoo.com/app/email-"
 "marketing\">Oportunidades de CRM</a>, selecionar leads com base em segmentos "
-"de marketing, enviar <a href=\"https://www.odoo.com/app/recruitment\">"
-"ofertas de emprego</a> e automatize as respostas aos candidatos, reutilizar "
-"o modelo de e-mail nas campanhas de marketing de automação de leads.\n"
+"de marketing, enviar <a href=\"https://www.odoo.com/app/"
+"recruitment\">ofertas de emprego</a> e automatize as respostas aos "
+"candidatos, reutilizar o modelo de e-mail nas campanhas de marketing de "
+"automação de leads.\n"
 "\n"
 "As respostas aos seus e-mails aparecem automaticamente no histórico de cada "
 "documento com o módulo de rede social.\n"
@@ -37656,11 +37670,11 @@ msgid ""
 "\n"
 msgstr ""
 "Cadeia de suprimentos Odoo ----------------- Automatize requisição a pagar, "
-"controle o faturamento com a <a href=\"https://www.odoo.com/app/purchase\">"
-"cadeia de suprimentos de código aberto</a> Odoo. Automatize as propostas de "
-"aquisição, inicie a solicitação de cotação, rastreie os pedidos de compra, "
-"gerencie as informações dos fornecedores, controle o recebimento de produtos "
-"e verifique as faturas dos fornecedores. Propostas de aquisição "
+"controle o faturamento com a <a href=\"https://www.odoo.com/app/"
+"purchase\">cadeia de suprimentos de código aberto</a> Odoo. Automatize as "
+"propostas de aquisição, inicie a solicitação de cotação, rastreie os pedidos "
+"de compra, gerencie as informações dos fornecedores, controle o recebimento "
+"de produtos e verifique as faturas dos fornecedores. Propostas de aquisição "
 "automatizadas ----------------------------------- Reduza o nível de estoque "
 "com as regras de aquisição. Obtenha a proposta certa de compra no momento "
 "certo para reduzir seu nível de estoque. Melhore sua compra e o desempenho "
@@ -37685,12 +37699,12 @@ msgstr ""
 "do fornecedor para tomar decisões de compra mais inteligentes com base em "
 "promoções, preços que dependem das quantidades e condições especiais do "
 "contrato. Você pode até mesmo basear seu preço de venda dependendo dos "
-"preços do seu fornecedor. Controle produtos e "
-"faturas ----------------------------- Nenhum produto ou pedido é deixado "
-"para trás, o controle de estoque permite gerenciar pedidos pendentes, "
-"reembolsos, recebimento de produtos e controle de qualidade. Escolha o "
-"método de controle correto de acordo com sua necessidade. Controle faturas "
-"de fornecedores sem esforço. Escolha o método certo de acordo com sua "
+"preços do seu fornecedor. Controle produtos e faturas "
+"----------------------------- Nenhum produto ou pedido é deixado para trás, "
+"o controle de estoque permite gerenciar pedidos pendentes, reembolsos, "
+"recebimento de produtos e controle de qualidade. Escolha o método de "
+"controle correto de acordo com sua necessidade. Controle faturas de "
+"fornecedores sem esforço. Escolha o método certo de acordo com sua "
 "necessidade: gere faturas provisórias com base em pedidos de compra, em "
 "recebimentos de produtos ou crie faturas manualmente e importe linhas a "
 "partir dos pedidos de compra, etc.\n"
@@ -37833,8 +37847,8 @@ msgstr ""
 "Odoo Criador de Sites\n"
 "--------------------\n"
 "\n"
-"Tenha um site incrível e <a href=\"https://www.odoo.com/app/website\">"
-"gratuito</a>,\n"
+"Tenha um site incrível e <a href=\"https://www.odoo.com/app/"
+"website\">gratuito</a>,\n"
 "facilmente personalizável com o Odoo <a href=\"https://www.odoo.com/app/"
 "website\">Criador de Sites</a>.\n"
 "\n"
@@ -38200,8 +38214,8 @@ msgid ""
 "Odoo is unable to merge the generated PDFs because of %(num_errors)s "
 "corrupted file(s)"
 msgstr ""
-"O Odoo não conseguiu mesclar os PDFs gerados devido a %(num_errors)s arquivo"
-"(s) corrompido(s)"
+"O Odoo não conseguiu mesclar os PDFs gerados devido a %(num_errors)s "
+"arquivo(s) corrompido(s)"
 
 #. module: base
 #. odoo-python
@@ -42218,8 +42232,8 @@ msgstr "Usuário relacionado"
 msgid ""
 "Related field \"%(related_field)s\" does not have comodel \"%(comodel)s\""
 msgstr ""
-"Campo relacionado \"%(related_field)s\" não possui um comodelo \"%(comodel)"
-"s\""
+"Campo relacionado \"%(related_field)s\" não possui um comodelo "
+"\"%(comodel)s\""
 
 #. module: base
 #. odoo-python
@@ -43129,7 +43143,8 @@ msgstr "Venda"
 #. module: base
 #: model:ir.module.module,summary:base.module_test_sale_purchase_edi_ubl
 msgid "Sale & Purchase Order EDI Tests: Ensure Flow Robustness"
-msgstr "Testes de EDI de pedidos de compra e venda: Garanta a robustez do fluxo"
+msgstr ""
+"Testes de EDI de pedidos de compra e venda: Garanta a robustez do fluxo"
 
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_sale_sms
@@ -43701,7 +43716,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid "Searchpanel item with select multi cannot have a domain."
-msgstr "O item do painel de busca com seleção múltipla não pode ter um domínio."
+msgstr ""
+"O item do painel de busca com seleção múltipla não pode ter um domínio."
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_res_company__secondary_color
@@ -43958,7 +43974,8 @@ msgstr "Enviar mensagens de texto para notificar o status da intervenção"
 #: model:ir.module.module,description:base.module_stock_sms
 #: model:ir.module.module,summary:base.module_stock_sms
 msgid "Send text messages when final stock move"
-msgstr "Envie mensagens de texto quando atingir a movimentação de estoque final"
+msgstr ""
+"Envie mensagens de texto quando atingir a movimentação de estoque final"
 
 #. module: base
 #: model:ir.module.module,description:base.module_project_sms
@@ -44003,9 +44020,9 @@ msgid ""
 "(which have their own credentials)."
 msgstr ""
 "Envie suas remessas pela DHL e acompanhe-as online. Esta versão do conector "
-"DHL é compatível com a API REST da DHL disponível em https://"
-"developer.dhl.com/. Ela não é mais compatível com as APIs SOAP mais antigas "
-"da DHL (que possuem suas próprias credenciais)."
+"DHL é compatível com a API REST da DHL disponível em https://developer.dhl."
+"com/. Ela não é mais compatível com as APIs SOAP mais antigas da DHL (que "
+"possuem suas próprias credenciais)."
 
 #. module: base
 #: model:ir.module.module,description:base.module_delivery_fedex_rest
@@ -44629,12 +44646,12 @@ msgstr "Pular estes contatos"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"Skipping a company check for model %(model_name)s. Its fields %"
-"(field_names)s are set as company-dependent, but the model doesn't have a "
+"Skipping a company check for model %(model_name)s. Its fields "
+"%(field_names)s are set as company-dependent, but the model doesn't have a "
 "`company_id` or `company_ids` field!"
 msgstr ""
-"Ignorando uma verificação de empresa do modelo %(model_name)s. O seu campo %"
-"(field_names)s está definido como dependente de empresa, mas o modelo não "
+"Ignorando uma verificação de empresa do modelo %(model_name)s. O seu campo "
+"%(field_names)s está definido como dependente de empresa, mas o modelo não "
 "tem um campo `company_id` ou `company_ids`."
 
 #. module: base
@@ -46432,7 +46449,8 @@ msgstr ""
 #. module: base
 #: model:ir.module.module,summary:base.module_test_discuss_full
 msgid "Test of Discuss with all possible overrides installed."
-msgstr "Teste do app Mensagens com todas as possíveis substituições instaladas."
+msgstr ""
+"Teste do app Mensagens com todas as possíveis substituições instaladas."
 
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_l10n_account_edi_ubl_cii_tests
@@ -46828,8 +46846,8 @@ msgid ""
 "<code>name, size</code>. You can also refer to\n"
 "                                                fields accessible through "
 "other relational fields, for instance\n"
-"                                                <code>partner_id.company_id.name</"
-"code>."
+"                                                <code>partner_id.company_id."
+"name</code>."
 msgstr ""
 "O campo <strong>Dependencies</strong> lista os campos dos quais o campo "
 "atual depende. É uma lista separada por vírgulas de nomes de campos, como "
@@ -47224,15 +47242,15 @@ msgid ""
 "part before the '.' in the external id. Because the prefix refers to an "
 "existing module, the record would be deleted when the module is upgraded. "
 "Use either no prefix and no dot or a prefix that isn't an existing module. "
-"For example, __import__, resulting in the external id __import__.%"
-"(record_id)s."
+"For example, __import__, resulting in the external id __import__."
+"%(record_id)s."
 msgstr ""
 "O registro %(xml_id)s possui o prefixo de módulo %(module_name)s. Essa é a "
 "parte antes do '.' no ID externo. Como o prefixo se refere a um módulo "
 "existente, o registro seria excluído quando o módulo fosse atualizado. Use "
 "nenhum prefixo e nenhum ponto ou um prefixo que não seja um módulo "
-"existente. Por exemplo, __import__, resultando no ID externo __import__.%"
-"(record_id)s."
+"existente. Por exemplo, __import__, resultando no ID externo __import__."
+"%(record_id)s."
 
 #. module: base
 #: model:ir.model.fields,help:base.field_res_company__company_registry
@@ -47255,8 +47273,8 @@ msgstr "O anexo relacionado não existe."
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid ""
-"The root node of a %(view_type)s view should be a <%(view_type)s>, not a <%"
-"(tag)s>"
+"The root node of a %(view_type)s view should be a <%(view_type)s>, not a "
+"<%(tag)s>"
 msgstr ""
 "O nó raiz de uma visualização %(view_type)s deve ser <%(view_type)s>, e não "
 "<%(tag)s>"
@@ -47300,8 +47318,8 @@ msgstr ""
 msgid ""
 "The server refused the sender address (%(email_from)s) with error %(repl)s"
 msgstr ""
-"O servidor recusou o endereço do remetente (%(email_from)s) com o erro %"
-"(repl)s"
+"O servidor recusou o endereço do remetente (%(email_from)s) com o erro "
+"%(repl)s"
 
 #. module: base
 #. odoo-python
@@ -47493,8 +47511,8 @@ msgid ""
 "to (soft) reset a broken view."
 msgstr ""
 "Este campo salvará o ʻarch_db` atual antes de escrever nele.\n"
-"                                                                         "
-"Útil para redefinir (suavemente) uma visualização quebrada."
+"                                                                         Útil "
+"para redefinir (suavemente) uma visualização quebrada."
 
 #. module: base
 #. odoo-python
@@ -47515,8 +47533,8 @@ msgid ""
 "file encoding, please be sure to view and edit\n"
 "                               using the same encoding."
 msgstr ""
-"Este arquivo foi gerado usando a codificação universal de arquivo <strong>"
-"Unicode/UTF-8</strong>; certifique-se de visualizar e editar\n"
+"Este arquivo foi gerado usando a codificação universal de arquivo "
+"<strong>Unicode/UTF-8</strong>; certifique-se de visualizar e editar\n"
 "usando a mesma codificação."
 
 #. module: base
@@ -48399,8 +48417,8 @@ msgid ""
 "remaining=task_remaining_count)</code>"
 msgstr ""
 "Para notificar o progresso da chamada CRON e reativar uma chamada se houver "
-"tarefas restantes, use <code>env['ir.cron']._notify_progress"
-"(done=task_done_count, remaining=task_remaining_count)</code>"
+"tarefas restantes, use <code>env['ir.cron']."
+"_notify_progress(done=task_done_count, remaining=task_remaining_count)</code>"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_server_action_form
@@ -48633,16 +48651,16 @@ msgstr ""
 #. odoo-python
 #: code:addons/translate.py:0
 msgid ""
-"Translations %(translations)s for field %(field)s has invalid language '%"
-"(language)s'"
+"Translations %(translations)s for field %(field)s has invalid language "
+"'%(language)s'"
 msgstr ""
 
 #. module: base
 #. odoo-python
 #: code:addons/translate.py:0
 msgid ""
-"Translations %(translations)s for field %(field)s has technical language %"
-"(technical_language)s but not corresponding language '%(language)s'"
+"Translations %(translations)s for field %(field)s has technical language "
+"%(technical_language)s but not corresponding language '%(language)s'"
 msgstr ""
 
 #. module: base
@@ -49076,11 +49094,11 @@ msgstr "Ucrânia - Contabilidade"
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"Unable to delete %(record)s because it is used as the default value of %"
-"(field)s"
+"Unable to delete %(record)s because it is used as the default value of "
+"%(field)s"
 msgstr ""
-"Não é possível excluir %(record)s porque ele é usado como valor padrão %"
-"(field)s"
+"Não é possível excluir %(record)s porque ele é usado como valor padrão "
+"%(field)s"
 
 #. module: base
 #. odoo-python
@@ -49350,8 +49368,8 @@ msgstr "Campo desconhecido \"%(model)s.%(field)s\" em %(use)s)"
 msgid ""
 "Unknown field name \"%(field_name)s\" in related field \"%(related_field)s\""
 msgstr ""
-"Nome de campo desconhecido \"%(field_name)s\" em um campo relacionado \"%"
-"(related_field)s\""
+"Nome de campo desconhecido \"%(field_name)s\" em um campo relacionado "
+"\"%(related_field)s\""
 
 #. module: base
 #. odoo-python
@@ -49365,8 +49383,8 @@ msgstr "Campo desconhecido especificado “%s” em currency_field"
 msgid ""
 "Unknown field “%(field)s” in \"group_by\" value in %(attribute)s=“%(value)s”"
 msgstr ""
-"Campo desconhecido “%(field)s” no valor \"group_by\" em %(attribute)s=“%"
-"(value)s”"
+"Campo desconhecido “%(field)s” no valor \"group_by\" em "
+"%(attribute)s=“%(value)s”"
 
 #. module: base
 #. odoo-python
@@ -49393,8 +49411,8 @@ msgid ""
 "Unknown value '%(value)s' for boolean '%(label_property)s' property "
 "(subfield of '%%(field)s' field)."
 msgstr ""
-"Valor desconhecido '%(value)s' para propriedade do booleano '%"
-"(label_property)s' (subcampo do campo '%%(field)s')."
+"Valor desconhecido '%(value)s' para propriedade do booleano "
+"'%(label_property)s' (subcampo do campo '%%(field)s')."
 
 #. module: base
 #. odoo-python
@@ -49408,8 +49426,8 @@ msgstr "Valor desconhecido '%s' para o campo booleano '%%(field)s'"
 msgid ""
 "Unrecognized extension: must be one of .csv, .po, or .tgz (received .%s)."
 msgstr ""
-"Extensão não reconhecida. Deve ser uma destas: .csv, .po, ou .tgz (recebeu "
-".%s)."
+"Extensão não reconhecida. Deve ser uma destas: .csv, .po, ou .tgz (recebeu ."
+"%s)."
 
 #. module: base
 #. odoo-python
@@ -49427,7 +49445,8 @@ msgstr "Biblioteca de imagens Unsplash"
 #. odoo-python
 #: code:addons/domains.py:0
 msgid "Unsupported operator on %(field_label)s %(model_label)s in %(domain)s"
-msgstr "Operador não suportado em %(field_label)s %(model_label)s em %(domain)s"
+msgstr ""
+"Operador não suportado em %(field_label)s %(model_label)s em %(domain)s"
 
 #. module: base
 #: model:ir.module.module,summary:base.module_appointment_account_payment
@@ -49789,8 +49808,8 @@ msgstr "Usuário"
 msgid ""
 "User %(user)s cannot be at the same time in exclusive groups %(groups)s."
 msgstr ""
-"O usuário %(user)s não podem estar ao mesmo tempo nos grupos exclusivos %"
-"(groups)s."
+"O usuário %(user)s não podem estar ao mesmo tempo nos grupos exclusivos "
+"%(groups)s."
 
 #. module: base
 #: model:ir.model,name:base.model_res_users_apikeys
@@ -50477,7 +50496,8 @@ msgstr "Testes de Gantt na Web"
 #. module: base
 #: model:ir.module.module,summary:base.module_test_web_gantt
 msgid "Web Gantt Tests: Tests specific to the gantt view"
-msgstr "Testes de Gantt da Web: Testes específicos para a visualização de Gantt"
+msgstr ""
+"Testes de Gantt da Web: Testes específicos para a visualização de Gantt"
 
 #. module: base
 #: model:ir.module.module,shortdesc:base.module_web_hierarchy
@@ -50878,8 +50898,8 @@ msgid ""
 msgstr ""
 "Quando subsequências por intervalo de data são usadas, você pode prefixar as "
 "variáveis com 'range_'\n"
-"para usar o início do intervalo de  ao invés da data atual, por exemplo, %"
-"(range_year)s ao invés de %(year)s."
+"para usar o início do intervalo de  ao invés da data atual, por exemplo, "
+"%(range_year)s ao invés de %(year)s."
 
 #. module: base
 #: model:ir.model.fields,help:base.field_ir_model_fields__copied
@@ -51118,8 +51138,8 @@ msgid ""
 "You are not allowed to access '%(document_kind)s' (%(document_model)s) "
 "records."
 msgstr ""
-"Você não tem permissão para acessar registros de '%(document_kind)s' (%"
-"(document_model)s)."
+"Você não tem permissão para acessar registros de "
+"'%(document_kind)s' (%(document_model)s)."
 
 #. module: base
 #. odoo-python
@@ -51128,8 +51148,8 @@ msgid ""
 "You are not allowed to create '%(document_kind)s' (%(document_model)s) "
 "records."
 msgstr ""
-"Você não tem permissões para criar registros de '%(document_kind)s' (%"
-"(document_model)s)."
+"Você não tem permissões para criar registros de "
+"'%(document_kind)s' (%(document_model)s)."
 
 #. module: base
 #. odoo-python
@@ -51138,8 +51158,8 @@ msgid ""
 "You are not allowed to delete '%(document_kind)s' (%(document_model)s) "
 "records."
 msgstr ""
-"Você não tem permissão para excluir registros de '%(document_kind)s' (%"
-"(document_model)s)."
+"Você não tem permissão para excluir registros de "
+"'%(document_kind)s' (%(document_model)s)."
 
 #. module: base
 #. odoo-python
@@ -51148,18 +51168,18 @@ msgid ""
 "You are not allowed to modify '%(document_kind)s' (%(document_model)s) "
 "records."
 msgstr ""
-"Você não tem permissão para modificar registros de '%(document_kind)s' (%"
-"(document_model)s)."
+"Você não tem permissão para modificar registros de "
+"'%(document_kind)s' (%(document_model)s)."
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You are trying to install incompatible modules in category \"%(category)s\":%"
-"(module_list)s"
+"You are trying to install incompatible modules in category \"%(category)s\":"
+"%(module_list)s"
 msgstr ""
-"Você está tentando instalar módulos incompatíveis na categoria \"%(category)"
-"s\":%(module_list)s"
+"Você está tentando instalar módulos incompatíveis na categoria "
+"\"%(category)s\":%(module_list)s"
 
 #. module: base
 #. odoo-python
@@ -51283,8 +51303,8 @@ msgid ""
 "they are still used in the following case(s):\n"
 "%(usage_details)s"
 msgstr ""
-"Não é possível arquivar esses servidores de envio de e-mail (%(server_usage)"
-"s) porque eles ainda são usados nos seguintes casos:\n"
+"Não é possível arquivar esses servidores de envio de e-mail "
+"(%(server_usage)s) porque eles ainda são usados nos seguintes casos:\n"
 "%(usage_details)s"
 
 #. module: base
@@ -51331,11 +51351,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"You cannot delete %(to_delete_record)s, as it is used by %"
-"(on_restrict_record)s"
+"You cannot delete %(to_delete_record)s, as it is used by "
+"%(on_restrict_record)s"
 msgstr ""
-"Não é possível excluir %(to_delete_record)s, pois é usado por %"
-"(on_restrict_record)s"
+"Não é possível excluir %(to_delete_record)s, pois é usado por "
+"%(on_restrict_record)s"
 
 #. module: base
 #. odoo-python
@@ -51446,21 +51466,21 @@ msgid ""
 "You cannot use “%(property_name)s” because the linked “%(model_name)s” model "
 "doesn't exist or is invalid"
 msgstr ""
-"Não é possível usar “%(property_name)s” porque o modelo vinculado “%"
-"(model_name)s” não existe ou é inválido"
+"Não é possível usar “%(property_name)s” porque o modelo vinculado "
+"“%(model_name)s” não existe ou é inválido"
 
 #. module: base
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
-"You do not have enough rights to access the field \"%(field)s\" on %"
-"(document_kind)s (%(document_model)s). Please contact your system "
+"You do not have enough rights to access the field \"%(field)s\" on "
+"%(document_kind)s (%(document_model)s). Please contact your system "
 "administrator.\n"
 "\n"
 "Operation: %(operation)s"
 msgstr ""
-"Você não tem direitos suficientes para acessar os campos \"%(fields)s\" em %"
-"(document_kind)s (%(document_model)s). Entre em contato com o administrador "
+"Você não tem direitos suficientes para acessar os campos \"%(fields)s\" em "
+"%(document_kind)s (%(document_model)s). Entre em contato com o administrador "
 "do sistema.\n"
 "\n"
 "Operação: %(operation)s"
@@ -51500,24 +51520,24 @@ msgstr "Você precisa atualizar esse documento para refletir seu T&amp;C."
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You try to install module \"%(module)s\" that depends on module \"%"
-"(dependency)s\".\n"
+"You try to install module \"%(module)s\" that depends on module "
+"\"%(dependency)s\".\n"
 "But the latter module is not available in your system."
 msgstr ""
-"Você tentou instalar o módulo \"%(module)s\", que depende do módulo \"%"
-"(dependency)s\",\n"
+"Você tentou instalar o módulo \"%(module)s\", que depende do módulo "
+"\"%(dependency)s\",\n"
 "mas este último não está disponível em seu sistema."
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_module.py:0
 msgid ""
-"You try to upgrade the module %(module)s that depends on the module: %"
-"(dependency)s.\n"
+"You try to upgrade the module %(module)s that depends on the module: "
+"%(dependency)s.\n"
 "But this module is not available in your system."
 msgstr ""
-"Você tentou fazer upgrade do módulo %(module)s, que depende do módulo %"
-"(dependency)s,\n"
+"Você tentou fazer upgrade do módulo %(module)s, que depende do módulo "
+"%(dependency)s,\n"
 "mas esse módulo não está disponível no seu sistema."
 
 #. module: base
@@ -52187,7 +52207,8 @@ msgstr "pos_mrp"
 #. module: base
 #: model:ir.module.module,summary:base.module_hr_expense_predict_product
 msgid "predict the product from the expense description based on old ones"
-msgstr "Preveja o produto a partir da descrição da despesa com base nas antigas"
+msgstr ""
+"Preveja o produto a partir da descrição da despesa com base nas antigas"
 
 #. module: base
 #: model:ir.module.module,summary:base.module_project_account

@@ -683,11 +683,3 @@ msgstr ""
 #: code:addons/spreadsheet_dashboard/static/src/public/public_dashboard.xml:0
 msgid "x"
 msgstr ""
-
-#, fuzzy
-#~ msgid "Group"
-#~ msgstr "Skupina"
-
-#, fuzzy
-#~ msgid "Is Published"
-#~ msgstr "Publikované"

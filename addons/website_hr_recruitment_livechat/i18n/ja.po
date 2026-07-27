@@ -99,7 +99,8 @@ msgstr "どうぞ、ご覧ください。"
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_services_community_position
 msgid ""
 "We have a community manager position in stock, it should fit your needs!"
-msgstr "コミュニティマネージャーの求人があります。ご希望に合っている可能性が高いです!"
+msgstr ""
+"コミュニティマネージャーの求人があります。ご希望に合っている可能性が高いです!"
 
 #. module: website_hr_recruitment_livechat
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_services_consultant_position
@@ -110,7 +111,8 @@ msgstr "コンサルタントの職種があります。きっとご要望に合
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_rd_dev_position
 msgid ""
 "We have an experienced developer position in stock, it should fit your needs!"
-msgstr "経験豊富な開発者のポジションをご用意しています。きっとご希望に合うはずです!"
+msgstr ""
+"経験豊富な開発者のポジションをご用意しています。きっとご希望に合うはずです!"
 
 #. module: website_hr_recruitment_livechat
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_details_service

@@ -710,8 +710,8 @@ msgstr "지시점"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "지난 x일 동안 정시에 수령한 품목 수를 주문한 품목 수로 나눈 값입니다. x는시스"
 "템 파라미터 purchase_stock.on_time_delivery_days 또는 기본값 365입니다."
@@ -1306,15 +1306,3 @@ msgstr "단위"
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>인코텀:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "인코텀즈 지역"
-
-#~ msgid "Location from procurement"
-#~ msgstr "조달 위치"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "재고 평가"

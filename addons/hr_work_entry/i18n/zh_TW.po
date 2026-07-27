@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-20 05:42+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -31,8 +31,8 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 
@@ -1061,11 +1061,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr ""
@@ -1596,6 +1591,11 @@ msgstr "婚假"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3572,42 +3572,3 @@ msgstr ""
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "在職期間休假折算現金"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "其他有薪休假"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "加班：公眾假期"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "加班：一般"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "加班：星期六兼公眾假期"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "加班：星期日兼公眾假期"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "終止僱用時未用假期"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "短暫休假（分娩）"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "雙倍薪金工時"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "追溯加班工時"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "追溯正常工資工時"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "短暫失業（短暫休假）"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "工時紀錄類型"

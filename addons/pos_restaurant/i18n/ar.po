@@ -1657,30 +1657,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "السماح بتقسيم الفاتورة"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "يسمح بتقسيم الفاتورة في نقطة البيع."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "تقسيم فاتورة Iface نقطة البيع"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "تقسيم المجموع أو بنود الطلب"
-
-#~ msgid "Options"
-#~ msgstr "الخيارات"
-
-#~ msgid "Sides"
-#~ msgstr "الأطباق الجانبية"
-
-#~ msgid "Message"
-#~ msgstr "الرسالة"
-
-#~ msgid "Note"
-#~ msgstr "الملاحظات"
-
-#~ msgid "Split"
-#~ msgstr "تقسيم"

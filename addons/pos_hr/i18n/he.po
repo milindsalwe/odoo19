@@ -411,6 +411,3 @@ msgid ""
 "close the session(s) first: \n"
 msgstr ""
 "אינך יכול למחוק עובד שדרוש למשמרת קופה פעילה, סגור תחילה את המשמרות: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "קופה סגורה"

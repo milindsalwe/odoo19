@@ -115,23 +115,3 @@ msgstr ""
 msgid ""
 "You cannot change the quantity of a product present in multiple sale lines."
 msgstr "您不能更改存在於多個銷售明細中的產品數量。"
-
-#~ msgid "Add product mode"
-#~ msgstr "加入產品模式"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "配置器：選擇屬性值，將相符的產品款式加至訂單。\n"
-#~ "網格：從屬性值網格中一次過加入多個款式。"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "訂單網格記項"
-
-#~ msgid "Product Configurator"
-#~ msgstr "產品配置器"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "銷售款式選擇"

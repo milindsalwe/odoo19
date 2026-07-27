@@ -83,15 +83,3 @@ msgstr "Mutare stoc"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Regulă de stoc"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Listele de materiale vă permit să definiți lista de materii prime "
-#~ "necesare pentru a produce un produs finit; printr-o comandă de producție "
-#~ "sau un pachet de produse."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Nu a fost găsită nicio listă de materiale. Hai să creăm una."

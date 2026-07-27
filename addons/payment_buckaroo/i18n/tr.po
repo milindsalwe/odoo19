@@ -260,9 +260,3 @@ msgstr ""
 #: model:payment.method,name:payment_buckaroo.payment_method_in3
 msgid "in3"
 msgstr ""
-
-#~ msgid ""
-#~ "An error occurred during processing of your payment (code %s). Please try "
-#~ "again."
-#~ msgstr ""
-#~ "Ödemeniz işlenirken bir hata oluştu (code %s). Lütfen tekrar deneyin."

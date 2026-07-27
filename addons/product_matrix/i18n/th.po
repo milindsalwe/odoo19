@@ -24,8 +24,7 @@ msgstr ""
 msgid ""
 "<small>Switch to the \"else\" condition of this block to view or edit the "
 "table.</small>"
-msgstr ""
-"<small>สลับไปที่เงื่อนไข \"else\" ของบล็อกนี้เพื่อดูหรือแก้ไขตาราง</small>"
+msgstr "<small>สลับไปที่เงื่อนไข \"else\" ของบล็อกนี้เพื่อดูหรือแก้ไขตาราง</small>"
 
 #. module: product_matrix
 #: model_terms:ir.ui.view,arch_db:product_matrix.matrix

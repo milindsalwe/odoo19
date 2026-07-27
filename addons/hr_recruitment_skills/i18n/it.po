@@ -319,6 +319,3 @@ msgstr "se spuntato, il tipo di competenza diventa un tipo di certificazione"
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "non definito"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr "Questo punteggio riflette le competenze e il grado di compatibilità"

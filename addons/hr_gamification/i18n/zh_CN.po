@@ -278,10 +278,3 @@ msgstr "不允许给自己颁发徽章。"
 #: model_terms:ir.ui.view,arch_db:hr_gamification.view_current_badge_form
 msgid "on"
 msgstr ""
-
-#~ msgid ""
-#~ "There are no badges for this employee.<br/>\n"
-#~ "                                It's time to allow the first one."
-#~ msgstr ""
-#~ "此员工未有奖章。<br/>\n"
-#~ "                                是时候授予一个了。"

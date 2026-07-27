@@ -55,8 +55,8 @@ msgstr "No se pudo descubrir: %s"
 #: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
 msgid "Failed to load resource: net::ERR_INTERNET_DISCONNECTED."
 msgstr ""
-"Ocurrió un error al cargar el siguiente recurso: "
-"net::ERR_INTERNET_DISCONNECTED."
+"Ocurrió un error al cargar el siguiente recurso: net::"
+"ERR_INTERNET_DISCONNECTED."
 
 #. module: pos_stripe
 #. odoo-javascript
@@ -134,8 +134,8 @@ msgstr "Lectores de Stripe %s que no aparecen en su cuenta"
 msgid ""
 "Terminal %(terminal)s is already used on payment method %(payment_method)s."
 msgstr ""
-"El terminal %(terminal)s a se utiliza en el método de pago %"
-"(payment_method)s."
+"El terminal %(terminal)s a se utiliza en el método de pago "
+"%(payment_method)s."
 
 #. module: pos_stripe
 #. odoo-javascript

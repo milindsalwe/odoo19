@@ -210,8 +210,8 @@ msgstr ""
 "osallistujilla on oltava sähköpostiosoite. Jotkin tapahtumat eivät "
 "kuitenkaan noudata tätä ehtoa. Niin kauan kuin tapahtumat ovat virheellisiä, "
 "kalentereita ei synkronoida.\n"
-"Joko päivitä tapahtumat/osallistujat tai arkistoi nämä tapahtumat %"
-"(details)s:\n"
+"Joko päivitä tapahtumat/osallistujat tai arkistoi nämä tapahtumat "
+"%(details)s:\n"
 "%(invalid_events)s"
 
 #. module: microsoft_calendar
@@ -472,36 +472,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Asiakasohjelman salasana"
-
-#~ msgid "Confirm"
-#~ msgstr "Vahvista"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Poista Odoosta"
-
-#~ msgid "Delete from both"
-#~ msgstr "Poistetaan molemmista"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Poista nykyisestä Microsoft Calendar -tilistä"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Jätä ne koskematta"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Seuraava synkronointi"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Nollaa Outlook-kalenteritili"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Synkronoi kaikki olemassa olevat tapahtumat"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Synkronoi vain uudet tapahtumat"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Käyttäjän olemassa olevat tapahtumat"

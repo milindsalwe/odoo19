@@ -292,7 +292,8 @@ msgstr "Hech qanday fayl yuborilmadi."
 #: code:addons/base_import_module/models/ir_module.py:0
 #, fuzzy
 msgid "No manifest found in '%(modules)s'. Can't import the zip file."
-msgstr "'%(modules)s' da manifest topilmadi. Zip faylni import qilib bo‘lmaydi."
+msgstr ""
+"'%(modules)s' da manifest topilmadi. Zip faylni import qilib bo‘lmaydi."
 
 #. module: base_import_module
 #: model_terms:ir.ui.view,arch_db:base_import_module.view_base_module_import
@@ -308,8 +309,8 @@ msgstr ""
 #: model:ir.model.fields,help:base_import_module.field_ir_module_module__total_lines_of_code
 msgid ""
 "Number of lines of code that may be billed under an Enterprise subscription. "
-"For exact pricing details, please contact your account manager or visit "
-"odoo.com/pricing."
+"For exact pricing details, please contact your account manager or visit odoo."
+"com/pricing."
 msgstr ""
 
 #. module: base_import_module

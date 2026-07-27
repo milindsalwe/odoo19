@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 18:11+0000\n"
+"POT-Creation-Date: 2026-07-24 18:39+0000\n"
 "PO-Revision-Date: 2025-11-13 14:28+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -312,8 +312,8 @@ msgid "Approved By:"
 msgstr ""
 
 #. module: l10n_ph
-#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__branch_code
-#: model:ir.model.fields,field_description:l10n_ph.field_res_users__branch_code
+#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__l10n_ph_branch_code
+#: model:ir.model.fields,field_description:l10n_ph.field_res_users__l10n_ph_branch_code
 msgid "Branch Code"
 msgstr ""
 
@@ -333,7 +333,7 @@ msgid "Company"
 msgstr ""
 
 #. module: l10n_ph
-#: model:ir.model.fields,field_description:l10n_ph.field_res_company__branch_code
+#: model:ir.model.fields,field_description:l10n_ph.field_res_company__l10n_ph_branch_code
 msgid "Company Branch Code"
 msgstr ""
 
@@ -345,6 +345,11 @@ msgstr ""
 #. module: l10n_ph
 #: model:ir.model.fields.selection,name:l10n_ph.selection__res_partner__l10n_ph_entity_type__corporation
 msgid "Corporation"
+msgstr ""
+
+#. module: l10n_ph
+#: model:ir.model,website_form_label:l10n_ph.model_res_partner
+msgid "Create a Customer"
 msgstr ""
 
 #. module: l10n_ph
@@ -382,9 +387,15 @@ msgid "Entity type"
 msgstr ""
 
 #. module: l10n_ph
-#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__first_name
-#: model:ir.model.fields,field_description:l10n_ph.field_res_users__first_name
+#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__l10n_ph_first_name
+#: model:ir.model.fields,field_description:l10n_ph.field_res_users__l10n_ph_first_name
 msgid "First Name"
+msgstr ""
+
+#. module: l10n_ph
+#: model:ir.model.fields,help:l10n_ph.field_res_partner__l10n_ph_first_name
+#: model:ir.model.fields,help:l10n_ph.field_res_users__l10n_ph_first_name
+msgid "First name and suffix used for BIR Alphalist and tax reporting."
 msgstr ""
 
 #. module: l10n_ph
@@ -419,9 +430,15 @@ msgid "Journal:"
 msgstr ""
 
 #. module: l10n_ph
-#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__last_name
-#: model:ir.model.fields,field_description:l10n_ph.field_res_users__last_name
+#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__l10n_ph_last_name
+#: model:ir.model.fields,field_description:l10n_ph.field_res_users__l10n_ph_last_name
 msgid "Last Name"
+msgstr ""
+
+#. module: l10n_ph
+#: model:ir.model.fields,help:l10n_ph.field_res_partner__l10n_ph_last_name
+#: model:ir.model.fields,help:l10n_ph.field_res_users__l10n_ph_last_name
+msgid "Last name used for BIR Alphalist and tax reporting."
 msgstr ""
 
 #. module: l10n_ph
@@ -440,9 +457,15 @@ msgid "Less: Tax Credits/Payments"
 msgstr ""
 
 #. module: l10n_ph
-#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__middle_name
-#: model:ir.model.fields,field_description:l10n_ph.field_res_users__middle_name
+#: model:ir.model.fields,field_description:l10n_ph.field_res_partner__l10n_ph_middle_name
+#: model:ir.model.fields,field_description:l10n_ph.field_res_users__l10n_ph_middle_name
 msgid "Middle Name"
+msgstr ""
+
+#. module: l10n_ph
+#: model:ir.model.fields,help:l10n_ph.field_res_partner__l10n_ph_middle_name
+#: model:ir.model.fields,help:l10n_ph.field_res_users__l10n_ph_middle_name
+msgid "Middle name used for BIR Alphalist and tax reporting."
 msgstr ""
 
 #. module: l10n_ph

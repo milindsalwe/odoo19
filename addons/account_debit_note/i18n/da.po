@@ -309,6 +309,3 @@ msgid ""
 msgstr ""
 "Du kan ikke lave en debit nota for en faktura, der allerede er knyttet til "
 "en debit nota."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Denne debit note er oprettet fra: %s"

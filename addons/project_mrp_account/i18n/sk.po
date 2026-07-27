@@ -24,8 +24,8 @@ msgstr ""
 #: code:addons/project_mrp_account/models/stock_move.py:0
 #, fuzzy
 msgid ""
-"'%(missing_plan_names)s' analytic plan(s) required on the project '%"
-"(project_name)s' linked to the manufacturing order."
+"'%(missing_plan_names)s' analytic plan(s) required on the project "
+"'%(project_name)s' linked to the manufacturing order."
 msgstr ""
 "Analytický plán (plány) „%(missing_plan_names)s“ požadovaný (požadované) v "
 "projekte „%(project_name)s“ prepojenom s výrobnou objednávkou."

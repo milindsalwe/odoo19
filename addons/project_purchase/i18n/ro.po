@@ -71,13 +71,3 @@ msgstr "Comenzi de achiziție"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Nisip"
-
-#~ msgid "No purchase order found. Let's create one."
-#~ msgstr "Nu a fost găsită nicio comandă de achiziție. Hai să creăm una."
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "Odată ce ați comandat produsele de la furnizorul dvs., confirmați cererea "
-#~ "de ofertă și aceasta se va transforma într-o comandă de achiziție."

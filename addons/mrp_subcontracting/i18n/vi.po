@@ -621,9 +621,3 @@ msgstr "VD: PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "trạng thái"
-
-#~ msgid "Check Availability"
-#~ msgstr "Kiểm tra tình trạng còn hàng"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Đã được ghi nhận?"

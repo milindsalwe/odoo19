@@ -1651,18 +1651,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Atļaut rēķina dalīšanu"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Iespējo rēķina sadalīšanu Pārdošanas punktā"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Sadalīt kopsummu vai pasūtījuma rindas"
-
-#~ msgid "Note"
-#~ msgstr "Piezīme"
-
-#~ msgid "Split"
-#~ msgstr "Sadalīt"

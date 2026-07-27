@@ -298,8 +298,8 @@ msgid ""
 "The date range. Supported formats are \"21/12/2022\", \"Q1/2022\", "
 "\"12/2022\", and \"2022\"."
 msgstr ""
-"O intervalo de datas. Os formatos compatíveis são \"21/12/2022\", \"Q1/"
-"2022\", \"12/2022\" e \"2022\"."
+"O intervalo de datas. Os formatos compatíveis são \"21/12/2022\", "
+"\"Q1/2022\", \"12/2022\" e \"2022\"."
 
 #. module: spreadsheet_account
 #. odoo-javascript

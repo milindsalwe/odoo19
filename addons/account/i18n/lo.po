@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 11.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-18 23:37+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Lao <https://translate.odoo.com/projects/odoo-master/account/"
@@ -158,11 +158,11 @@ msgstr "%(amount)s ຄົບກຳນົດ %(date)s"
 #: code:addons/account/models/ir_attachment.py:0
 #, fuzzy
 msgid ""
-"%(attachment_name)s (detached by %(user)s on %(date)s)%"
-"(attachment_extension)s"
+"%(attachment_name)s (detached by %(user)s on "
+"%(date)s)%(attachment_extension)s"
 msgstr ""
-"%(attachment_name)s (ຖືກແຍກອອກໂດຍ %(user)s ໃນວັນທີ %(date)s)%"
-"(attachment_extension)s"
+"%(attachment_name)s (ຖືກແຍກອອກໂດຍ %(user)s ໃນວັນທີ "
+"%(date)s)%(attachment_extension)s"
 
 #. module: account
 #. odoo-python
@@ -235,30 +235,30 @@ msgid ""
 "%(order)s - %(order_line)s; %(qty_invoiced)s invoiced, %(qty_delivered)s "
 "delivered at %(unit_price)s"
 msgstr ""
-"%(order)s - %(order_line)s; ອອກໃບແຈ້ງໜີ້ແລ້ວ %(qty_invoiced)s, ສົ່ງມອບແລ້ວ %"
-"(qty_delivered)s ໃນລາຄາ %(unit_price)s"
+"%(order)s - %(order_line)s; ອອກໃບແຈ້ງໜີ້ແລ້ວ %(qty_invoiced)s, ສົ່ງມອບແລ້ວ "
+"%(qty_delivered)s ໃນລາຄາ %(unit_price)s"
 
 #. module: account
 #. odoo-python
 #: code:addons/account/wizard/accrued_orders.py:0
 #, fuzzy
 msgid ""
-"%(order)s - %(order_line)s; %(quantity_billed)s Billed, %"
-"(quantity_received)s Received at %(unit_price)s each"
+"%(order)s - %(order_line)s; %(quantity_billed)s Billed, "
+"%(quantity_received)s Received at %(unit_price)s each"
 msgstr ""
-"%(order)s - %(order_line)s; ອອກບິນແລ້ວ %(quantity_billed)s, ຮັບແລ້ວ %"
-"(quantity_received)s ໃນລາຄາຫົວໜ່ວຍລະ %(unit_price)s"
+"%(order)s - %(order_line)s; ອອກບິນແລ້ວ %(quantity_billed)s, ຮັບແລ້ວ "
+"%(quantity_received)s ໃນລາຄາຫົວໜ່ວຍລະ %(unit_price)s"
 
 #. module: account
 #. odoo-python
 #: code:addons/account/wizard/accrued_orders.py:0
 #, fuzzy
 msgid ""
-"%(order)s - %(order_line)s; %(quantity_invoiced)s Invoiced, %"
-"(quantity_delivered)s Delivered at %(unit_price)s each"
+"%(order)s - %(order_line)s; %(quantity_invoiced)s Invoiced, "
+"%(quantity_delivered)s Delivered at %(unit_price)s each"
 msgstr ""
-"%(order)s - %(order_line)s; ອອກໃບແຈ້ງໜີ້ແລ້ວ %(quantity_invoiced)s, ສົ່ງມອບແລ້ວ %"
-"(quantity_delivered)s ໃນລາຄາຫົວໜ່ວຍລະ %(unit_price)s"
+"%(order)s - %(order_line)s; ອອກໃບແຈ້ງໜີ້ແລ້ວ %(quantity_invoiced)s, ສົ່ງມອບແລ້ວ "
+"%(quantity_delivered)s ໃນລາຄາຫົວໜ່ວຍລະ %(unit_price)s"
 
 #. module: account
 #. odoo-python
@@ -615,8 +615,8 @@ msgid ""
 "t>.\n"
 "                <br/><br/>\n"
 "                Do not hesitate to contact us if you have any questions.\n"
-"                <t t-if=\"not is_html_empty(object.invoice_user_id.signature)"
-"\">\n"
+"                <t t-if=\"not is_html_empty(object.invoice_user_id."
+"signature)\">\n"
 "                    <br/><br/>\n"
 "                    <div data-o-mail-quote=\"1\">--<br data-o-mail-"
 "quote=\"1\"/><t t-out=\"object.invoice_user_id.signature or ''\">Mitchell "
@@ -673,8 +673,8 @@ msgid ""
 "                Please use the following communication for your payment: "
 "<strong t-out=\"object.payment_reference or ''\">INV/2021/05/0005</strong>\n"
 "                <t t-if=\"object.partner_bank_id\">\n"
-"                    on the account <strong t-"
-"out=\"object.partner_bank_id.account_number\"/>\n"
+"                    on the account <strong t-out=\"object.partner_bank_id."
+"account_number\"/>\n"
 "                </t>\n"
 "                .\n"
 "            </t>\n"
@@ -772,8 +772,8 @@ msgid ""
 "        <br/><br/>\n"
 "        Here is your\n"
 "        <t t-if=\"object.name\">\n"
-"            credit note <span style=\"font-weight:bold;\" t-"
-"out=\"object.name or ''\">RINV/2021/05/0001</span>\n"
+"            credit note <span style=\"font-weight:bold;\" t-out=\"object."
+"name or ''\">RINV/2021/05/0001</span>\n"
 "        </t>\n"
 "        <t t-else=\"\">\n"
 "            credit note\n"
@@ -809,9 +809,9 @@ msgid ""
 "        Here is your payment receipt <span style=\"font-weight:bold;\" t-"
 "out=\"(object.name or '').replace('/','-') or ''\">BNK1-2021-05-0002</span> "
 "amounting\n"
-"        to <span style=\"font-weight:bold;\" t-"
-"out=\"format_amount(object.amount, object.currency_id) or ''\">$ 10.00</"
-"span> from <t t-out=\"object.company_id.name or ''\">YourCompany</t>.\n"
+"        to <span style=\"font-weight:bold;\" t-out=\"format_amount(object."
+"amount, object.currency_id) or ''\">$ 10.00</span> from <t t-out=\"object."
+"company_id.name or ''\">YourCompany</t>.\n"
 "        <br/><br/>\n"
 "        Do not hesitate to contact us if you have any questions.\n"
 "        <br/><br/>\n"
@@ -832,128 +832,91 @@ msgid "<em>Draft Invoice</em>"
 msgstr "<em>ໃບແຈ້ງໜີ້ຮ່າງ</em>"
 
 #. module: account
-#: model_terms:ir.ui.view,arch_db:account.account_move_line_view_kanban
-#, fuzzy
+#: model_terms:ir.ui.view,arch_db:account.view_account_journal_form
 msgid ""
-"<i class=\"fa fa-clock-o\" aria-label=\"Date\" role=\"img\" title=\"Date\"/>"
+"<i class=\"o_button_icon oi me-2\" data-icon=\"east\"/> Configure Alias "
+"Domain"
 msgstr ""
-"<i class=\"fa fa-clock-o\" aria-label=\"Date\" role=\"img\" title=\"Date\"/>"
 
 #. module: account
-#: model_terms:ir.ui.view,arch_db:account.portal_invoice_page
-#, fuzzy
-msgid "<i class=\"fa fa-download\"/> Download"
-msgstr "<i class=\"fa fa-download\"/> ດາວໂຫຼດ"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
-#, fuzzy
-msgid ""
-"<i class=\"fa fa-fw fa-check\" aria-label=\"Paid\" title=\"Paid\" "
-"role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"Paid</span>"
+#: model_terms:ir.ui.view,arch_db:account.account_terms_conditions_setting_banner
+msgid "<i class=\"oi me-1\" data-icon=\"east\"/>Back to settings"
 msgstr ""
-"<i class=\"fa fa-fw fa-check\" aria-label=\"Paid\" title=\"Paid\" "
-"role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"ຊໍາລະແລ້ວ</span>"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
-#, fuzzy
-msgid ""
-"<i class=\"fa fa-fw fa-check\" aria-label=\"Reversed\" title=\"Reversed\" "
-"role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"Reversed</span>"
-msgstr ""
-"<i class=\"fa fa-fw fa-check\" aria-label=\"Reversed\" title=\"Reversed\" "
-"role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"ກັບຄືນລາຍການແລ້ວ</span>"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
-#, fuzzy
-msgid ""
-"<i class=\"fa fa-fw fa-check\" aria-label=\"processing_payment\" "
-"title=\"Processing Payment\" role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"Processing Payment</span>"
-msgstr ""
-"<i class=\"fa fa-fw fa-check\" aria-label=\"processing_payment\" "
-"title=\"Processing Payment\" role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"ກຳລັງດຳເນີນການຊຳລະເງິນ</span>"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
-#, fuzzy
-msgid ""
-"<i class=\"fa fa-fw fa-clock-o\" aria-label=\"Opened\" title=\"Opened\" "
-"role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"Waiting for Payment</span>"
-msgstr ""
-"<i class=\"fa fa-fw fa-clock-o\" aria-label=\"Opened\" title=\"Opened\" "
-"role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"ລໍຖ້າການຊໍາລະ</span>"
-
-#. module: account
-#: model_terms:ir.ui.view,arch_db:account.autopost_bills_wizard
-#, fuzzy
-msgid ""
-"<i class=\"fa fa-lightbulb-o\" role=\"img\"/>\n"
-"                        Don't worry, you can always change this setting "
-"later on the vendor's form.\n"
-"                        You also have the option to disable the feature for "
-"all vendors in the accounting settings."
-msgstr ""
-"<i class=\"fa fa-lightbulb-o\" role=\"img\"/>\n"
-"                        ບໍ່ຕ້ອງກັງວົນ, "
-"ທ່ານສາມາດປ່ຽນການຕັ້ງຄ່ານີ້ໄດ້ສະເໝີໃນພາຍຫຼັງໃນຟອມຂອງຜູ້ສະໜອງ.\n"
-"                        ທ່ານຍັງມີທາງເລືອກໃນການປິດການໃຊ້ງານຄຸນສົມບັດນີ້ສຳລັບຜູ້ສະໜອງທັງໝົດໃນການຕັ້ງຄ່າບັນຊີ."
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.view_move_form
-#, fuzzy
 msgid ""
-"<i class=\"fa fa-trash text-danger\"/>\n"
+"<i class=\"oi oi-filled text-danger\" data-icon=\"delete\"/>\n"
 "                            <span class=\"text-danger\" "
 "invisible=\"duplicated_ref_ids.length == 1\">Delete all duplicates</span>\n"
 "                            <span class=\"text-danger\" "
 "invisible=\"duplicated_ref_ids.length &gt; 1\">Delete duplicate</span>"
 msgstr ""
-"<i class=\"fa fa-trash text-danger\"/>\n"
-"                            <span class=\"text-danger\" "
-"invisible=\"duplicated_ref_ids.length == 1\">ລຶບລາຍການທີ່ຊ້ຳກັນທັງໝົດ</span>\n"
-"                            <span class=\"text-danger\" "
-"invisible=\"duplicated_ref_ids.length &gt; 1\">ລຶບລາຍການທີ່ຊ້ຳກັນ</span>"
 
 #. module: account
-#: model_terms:ir.ui.view,arch_db:account.account_terms_conditions_setting_banner
-#, fuzzy
-msgid "<i class=\"oi oi-arrow-right me-1\"/>Back to settings"
-msgstr "<i class=\"oi oi-arrow-right me-1\"/>ກັບຄືນສູ່ການຕັ້ງຄ່າ"
+#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"check\" aria-label=\"Paid\" title=\"Paid\" "
+"role=\"img\"/>\n"
+"                                    <span class=\"d-none d-md-inline\"> "
+"Paid</span>"
+msgstr ""
+
+#. module: account
+#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"check\" aria-label=\"Reversed\" "
+"title=\"Reversed\" role=\"img\"/>\n"
+"                                    <span class=\"d-none d-md-inline\"> "
+"Reversed</span>"
+msgstr ""
+
+#. module: account
+#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"check\" aria-label=\"processing_payment\" "
+"title=\"Processing Payment\" role=\"img\"/>\n"
+"                                    <span class=\"d-none d-md-inline\"> "
+"Processing Payment</span>"
+msgstr ""
+
+#. module: account
+#: model_terms:ir.ui.view,arch_db:account.portal_invoice_page
+msgid "<i class=\"oi oi-fw\" data-icon=\"download\"/> Download"
+msgstr ""
+
+#. module: account
+#: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
+msgid ""
+"<i class=\"oi oi-fw\" data-icon=\"schedule\" aria-label=\"Opened\" "
+"title=\"Opened\" role=\"img\"/>\n"
+"                                    <span class=\"d-none d-md-inline\"> "
+"Waiting for Payment</span>"
+msgstr ""
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
-#, fuzzy
 msgid ""
-"<i class=\"oi oi-arrow-right\"/>\n"
+"<i class=\"oi\" data-icon=\"east\"/>\n"
 "                                                Preview"
 msgstr ""
-"<i class=\"oi oi-arrow-right\"/>\n"
-"                                                ເບິ່ງຕົວຢ່າງ"
 
 #. module: account
-#: model_terms:ir.ui.view,arch_db:account.view_account_journal_form
-#, fuzzy
+#: model_terms:ir.ui.view,arch_db:account.autopost_bills_wizard
 msgid ""
-"<i class=\"oi oi-fw o_button_icon oi-arrow-right\"/> Configure Alias Domain"
-msgstr "<i class=\"oi oi-fw o_button_icon oi-arrow-right\"/> ຕັ້ງຄ່າ Alias Domain"
+"<i class=\"oi\" data-icon=\"lightbulb\" role=\"img\"/>\n"
+"                        Don't worry, you can always change this setting "
+"later on the vendor's form.\n"
+"                        You also have the option to disable the feature for "
+"all vendors in the accounting settings."
+msgstr ""
+
+#. module: account
+#: model_terms:ir.ui.view,arch_db:account.account_move_line_view_kanban
+msgid ""
+"<i class=\"oi\" data-icon=\"schedule\" aria-label=\"Date\" role=\"img\" "
+"title=\"Date\"/>"
+msgstr ""
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_details
@@ -979,21 +942,14 @@ msgstr ""
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.portal_my_invoices
-#, fuzzy
 msgid ""
 "<span class=\"badge rounded-pill text-bg-warning\">\n"
-"                                    <i class=\"fa fa-fw fa-remove\" aria-"
-"label=\"Cancelled\" title=\"Cancelled\" role=\"img\"/>\n"
+"                                    <i class=\"oi oi-fw\" data-"
+"icon=\"close\" aria-label=\"Cancelled\" title=\"Cancelled\" role=\"img\"/>\n"
 "                                    <span class=\"d-none d-md-inline\"> "
 "Cancelled</span>\n"
 "                                </span>"
 msgstr ""
-"<span class=\"badge rounded-pill text-bg-warning\">\n"
-"                                    <i class=\"fa fa-fw fa-remove\" aria-"
-"label=\"Cancelled\" title=\"Cancelled\" role=\"img\"/>\n"
-"                                    <span class=\"d-none d-md-inline\"> "
-"ຍົກເລີກແລ້ວ</span>\n"
-"                                </span>"
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.setup_financial_year_opening_form
@@ -1672,10 +1628,10 @@ msgid ""
 "                                    <td style=\"font-size: 14px;\">\n"
 "                                        <h3 style=\"font-size: 20px; margin-"
 "bottom: 20px;\">\n"
-"                                            <t t-"
-"if=\"object.company_id.name\">\n"
-"                                                Hi <t t-"
-"out=\"object.company_id.name\"/>,\n"
+"                                            <t t-if=\"object.company_id."
+"name\">\n"
+"                                                Hi <t t-out=\"object."
+"company_id.name\"/>,\n"
 "                                            </t>\n"
 "                                            <t t-else=\"\">\n"
 "                                                Hi,\n"
@@ -1688,33 +1644,33 @@ msgid ""
 "                                        </p>\n"
 "                                        <t t-set=\"MAX_INVOICES_TO_DISPLAY\" "
 "t-value=\"5\"/>\n"
-"                                        <t t-"
-"foreach=\"invoices[:MAX_INVOICES_TO_DISPLAY]\" t-as=\"inv\">\n"
+"                                        <t t-foreach=\"invoices[:"
+"MAX_INVOICES_TO_DISPLAY]\" t-as=\"inv\">\n"
 "                                            <t t-if=\"not inv_first\">\n"
 "                                                <div style=\"background-"
 "color:#EEEEEE; height:1px; width: 60%; margin: 16px auto; border:none;\"/>\n"
 "                                            </t>\n"
 "                                            <p style=\"line-height: 1.7em; "
 "padding-top: 16px;\">\n"
-"                                                <t t-if=\"inv.name or "
-"inv.ref\">\n"
+"                                                <t t-if=\"inv.name or inv."
+"ref\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">Invoice Ref:</span> <t t-out=\"inv.name or inv.ref\"/><br/>\n"
 "                                                </t>\n"
-"                                                <t t-"
-"if=\"inv.partner_id.name\">\n"
+"                                                <t t-if=\"inv.partner_id."
+"name\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">Vendor:</span> <t t-out=\"inv.partner_id.name\"/><br/>\n"
 "                                                </t>\n"
-"                                                <t t-"
-"if=\"inv.amount_total\">\n"
+"                                                <t t-if=\"inv."
+"amount_total\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">Amount:</span> <t t-out=\"inv.amount_total\" t-"
 "options=\"{'widget': 'monetary', 'display_currency': inv.currency_id or "
 "object.company_id.currency_id}\"/><br/>\n"
 "                                                </t>\n"
-"                                                <t t-"
-"if=\"inv.invoice_date_due\">\n"
+"                                                <t t-if=\"inv."
+"invoice_date_due\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">Due date:</span> <t t-out=\"inv.invoice_date_due\"/>\n"
 "                                                </t>\n"
@@ -1724,12 +1680,11 @@ msgid ""
 "                                        <div style=\"text-align: center; "
 "padding-top: 24px;\">\n"
 "                                            <a t-if=\"invoice_count != 1\" t-"
-"attf-href=\"/odoo/accounting/action-"
-"account.action_account_moves_email_preview?"
-"active_ids={{ invoice_preview_ids }}\" target=\"_blank\" t-attf-"
-"style=\"padding: 12px 24px; font-size: 14px; font-weight: bold; color: "
-"#FFFFFF; text-decoration: none !important; background-color: #008384; border-"
-"radius:3px; display: inline-block;\">\n"
+"attf-href=\"/odoo/accounting/action-account."
+"action_account_moves_email_preview?active_ids={{ invoice_preview_ids }}\" "
+"target=\"_blank\" t-attf-style=\"padding: 12px 24px; font-size: 14px; font-"
+"weight: bold; color: #FFFFFF; text-decoration: none !important; background-"
+"color: #008384; border-radius:3px; display: inline-block;\">\n"
 "                                               Consult Invoices\n"
 "                                            </a>\n"
 "                                            <a t-else=\"\" t-attf-href=\"/"
@@ -1808,10 +1763,10 @@ msgstr ""
 "                                    <td style=\"font-size: 14px;\">\n"
 "                                        <h3 style=\"font-size: 20px; margin-"
 "bottom: 20px;\">\n"
-"                                            <t t-"
-"if=\"object.company_id.name\">\n"
-"                                                ສະບາຍດີ <t t-"
-"out=\"object.company_id.name\"/>,\n"
+"                                            <t t-if=\"object.company_id."
+"name\">\n"
+"                                                ສະບາຍດີ <t t-out=\"object."
+"company_id.name\"/>,\n"
 "                                            </t>\n"
 "                                            <t t-else=\"\">\n"
 "                                                ສະບາຍດີ,\n"
@@ -1823,33 +1778,33 @@ msgstr ""
 "                                        </p>\n"
 "                                        <t t-set=\"MAX_INVOICES_TO_DISPLAY\" "
 "t-value=\"5\"/>\n"
-"                                        <t t-"
-"foreach=\"invoices[:MAX_INVOICES_TO_DISPLAY]\" t-as=\"inv\">\n"
+"                                        <t t-foreach=\"invoices[:"
+"MAX_INVOICES_TO_DISPLAY]\" t-as=\"inv\">\n"
 "                                            <t t-if=\"not inv_first\">\n"
 "                                                <div style=\"background-"
 "color:#EEEEEE; height:1px; width: 60%; margin: 16px auto; border:none;\"/>\n"
 "                                            </t>\n"
 "                                            <p style=\"line-height: 1.7em; "
 "padding-top: 16px;\">\n"
-"                                                <t t-if=\"inv.name or "
-"inv.ref\">\n"
+"                                                <t t-if=\"inv.name or inv."
+"ref\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">ອ້າງອີງໃບແຈ້ງໜີ້:</span> <t t-out=\"inv.name or inv.ref\"/><br/>\n"
 "                                                </t>\n"
-"                                                <t t-"
-"if=\"inv.partner_id.name\">\n"
+"                                                <t t-if=\"inv.partner_id."
+"name\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">ຜູ້ສະໜອງ:</span> <t t-out=\"inv.partner_id.name\"/><br/>\n"
 "                                                </t>\n"
-"                                                <t t-"
-"if=\"inv.amount_total\">\n"
+"                                                <t t-if=\"inv."
+"amount_total\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">ຈຳນວນເງິນ:</span> <t t-out=\"inv.amount_total\" t-"
 "options=\"{'widget': 'monetary', 'display_currency': inv.currency_id or "
 "object.company_id.currency_id}\"/><br/>\n"
 "                                                </t>\n"
-"                                                <t t-"
-"if=\"inv.invoice_date_due\">\n"
+"                                                <t t-if=\"inv."
+"invoice_date_due\">\n"
 "                                                    <span style=\"font-"
 "weight:bold;\">ວັນທີຄົບກຳນົດ:</span> <t t-out=\"inv.invoice_date_due\"/>\n"
 "                                                </t>\n"
@@ -1859,12 +1814,11 @@ msgstr ""
 "                                        <div style=\"text-align: center; "
 "padding-top: 24px;\">\n"
 "                                            <a t-if=\"invoice_count != 1\" t-"
-"attf-href=\"/odoo/accounting/action-"
-"account.action_account_moves_email_preview?"
-"active_ids={{ invoice_preview_ids }}\" target=\"_blank\" t-attf-"
-"style=\"padding: 12px 24px; font-size: 14px; font-weight: bold; color: "
-"#FFFFFF; text-decoration: none !important; background-color: #008384; border-"
-"radius:3px; display: inline-block;\">\n"
+"attf-href=\"/odoo/accounting/action-account."
+"action_account_moves_email_preview?active_ids={{ invoice_preview_ids }}\" "
+"target=\"_blank\" t-attf-style=\"padding: 12px 24px; font-size: 14px; font-"
+"weight: bold; color: #FFFFFF; text-decoration: none !important; background-"
+"color: #008384; border-radius:3px; display: inline-block;\">\n"
 "                                               ກວດສອບໃບແຈ້ງໜີ້\n"
 "                                            </a>\n"
 "                                            <a t-else=\"\" t-attf-href=\"/"
@@ -1921,8 +1875,8 @@ msgid ""
 "                                <tr>\n"
 "                                    <td style=\"font-size:13px; letter-"
 "spacing:0.3px; text-transform:uppercase; opacity:0.78;\">\n"
-"                                        <t t-"
-"if=\"object.is_sale_document(include_receipts=True)\">Outbound Invoice</t>\n"
+"                                        <t t-if=\"object."
+"is_sale_document(include_receipts=True)\">Outbound Invoice</t>\n"
 "                                        <t t-else=\"\">Incoming Bill</t>\n"
 "                                    </td>\n"
 "                                    <td align=\"right\">\n"
@@ -1935,16 +1889,16 @@ msgid ""
 "                                    <td colspan=\"2\" style=\"padding-"
 "top:22px; font-size:26px; line-height:1.45; font-weight:600; color:#ffffff;"
 "\">\n"
-"                                        New invoice in <t t-"
-"out=\"object.journal_id.display_name\"/>\n"
+"                                        New invoice in <t t-out=\"object."
+"journal_id.display_name\"/>\n"
 "                                    </td>\n"
 "                                </tr>\n"
 "                                <tr>\n"
 "                                    <td colspan=\"2\" style=\"padding-"
 "top:18px; font-size:14px; opacity:0.85; line-height:1.6; color:#ffffff;\">\n"
 "                                        A new invoice was created in <t t-"
-"out=\"object.journal_id.display_name\"/> journal of <t t-"
-"out=\"object.company_id.name\"/>!\n"
+"out=\"object.journal_id.display_name\"/> journal of <t t-out=\"object."
+"company_id.name\"/>!\n"
 "                                    </td>\n"
 "                                </tr>\n"
 "                            </table>\n"
@@ -1969,16 +1923,16 @@ msgid ""
 "                                                    <div style=\"margin-"
 "top:8px; font-size:20px; font-weight:600; color:#2c2431; word-break:break-"
 "word;\">\n"
-"                                                        <t t-"
-"out=\"object._get_move_display_name()\"/>\n"
+"                                                        <t t-out=\"object."
+"_get_move_display_name()\"/>\n"
 "                                                    </div>\n"
 "                                                    <t t-if=\"object.ref\">\n"
 "                                                        <div style=\"margin-"
 "top:6px; color:#7f6c84;\">Ref: <t t-out=\"object.ref\"/></div>\n"
 "                                                    </t>\n"
 "                                                </td>\n"
-"                                                <t t-if=\"not "
-"object.currency_id.is_zero(object.amount_total)\">\n"
+"                                                <t t-if=\"not object."
+"currency_id.is_zero(object.amount_total)\">\n"
 "                                                    <td style=\"padding:24px "
 "26px; border-left:1px solid #efe6f3;\" align=\"right\">\n"
 "                                                        <div style=\"font-"
@@ -2001,11 +1955,10 @@ msgid ""
 "cellspacing=\"0\" border=\"0\" style=\"width:100%; margin-top:18px;\">\n"
 "                                            <tr>\n"
 "                                                <td style=\"padding:0;\">\n"
-"                                                    <div "
-"style=\"display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-start;"
-"\">\n"
-"                                                        <t t-"
-"if=\"object.partner_id\">\n"
+"                                                    <div style=\"display:"
+"flex; flex-wrap:wrap; gap:12px; justify-content:flex-start;\">\n"
+"                                                        <t t-if=\"object."
+"partner_id\">\n"
 "                                                            <div "
 "style=\"flex:0 1 180px; min-width:160px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2032,8 +1985,8 @@ msgid ""
 "out=\"format_date(object.invoice_date or object.date)\"/>\n"
 "                                                            </div>\n"
 "                                                        </div>\n"
-"                                                        <t t-"
-"if=\"object.invoice_date_due\">\n"
+"                                                        <t t-if=\"object."
+"invoice_date_due\">\n"
 "                                                            <div "
 "style=\"flex:0 1 150px; min-width:140px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2047,8 +2000,8 @@ msgid ""
 "                                                                </div>\n"
 "                                                            </div>\n"
 "                                                        </t>\n"
-"                                                        <t t-"
-"if=\"object.payment_state in ('paid', 'in_payment')\">\n"
+"                                                        <t t-if=\"object."
+"payment_state in ('paid', 'in_payment')\">\n"
 "                                                            <div "
 "style=\"flex:0 1 180px; min-width:160px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2056,15 +2009,15 @@ msgid ""
 "style=\"font-size:12px; color:#8d7a92; text-transform:uppercase; letter-"
 "spacing:0.45px;\">Payment Status</div>\n"
 "                                                                <div "
-"style=\"margin-top:6px; font-size:15px; color:#2c2431; text-"
-"transform:capitalize;\">\n"
+"style=\"margin-top:6px; font-size:15px; color:#2c2431; text-transform:"
+"capitalize;\">\n"
 "                                                                    This "
 "invoice is already paid\n"
 "                                                                </div>\n"
 "                                                            </div>\n"
 "                                                        </t>\n"
-"                                                        <t t-"
-"if=\"object.currency_id != object.company_currency_id\">\n"
+"                                                        <t t-if=\"object."
+"currency_id != object.company_currency_id\">\n"
 "                                                            <div "
 "style=\"flex:0 1 150px; min-width:140px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2098,10 +2051,9 @@ msgid ""
 "\" t-if=\"object.move_type != 'in_invoice'\">\n"
 "                                <a t-if=\"portal_url\" t-attf-"
 "href=\"{{ portal_url }}\" style=\"display:inline-block; margin:0 10px 14px; "
-"padding:13px 30px; min-width:210px; background:linear-"
-"gradient(135deg,#714B67 0%,#9b77a3 100%); color:#FFFFFF; text-"
-"decoration:none; border-radius:12px; font-weight:600; font-size:14px;\" "
-"target=\"_blank\">\n"
+"padding:13px 30px; min-width:210px; background:linear-gradient(135deg,"
+"#714B67 0%,#9b77a3 100%); color:#FFFFFF; text-decoration:none; border-"
+"radius:12px; font-weight:600; font-size:14px;\" target=\"_blank\">\n"
 "                                    View on Portal\n"
 "                                </a>\n"
 "                            </div>\n"
@@ -2110,14 +2062,14 @@ msgid ""
 "color:#8f8596; text-align:center;\">\n"
 "                                You receive this message because you are "
 "listed as a watcher on\n"
-"                                <strong t-"
-"out=\"object.journal_id.display_name or 'this journal'\"/>.\n"
+"                                <strong t-out=\"object.journal_id."
+"display_name or 'this journal'\"/>.\n"
 "                                <span style=\"display:block; margin:18px "
 "auto; height:1px; max-width:420px; background:#ece3ed;\"/>\n"
 "                                <t t-if=\"unsubscribe_url\">\n"
 "                                    Prefer to stop receiving these? <a t-"
-"attf-href=\"{{ unsubscribe_url }}\" style=\"color:#8f8596; text-"
-"decoration:underline;\" target=\"_blank\">Unsubscribe here</a>.\n"
+"attf-href=\"{{ unsubscribe_url }}\" style=\"color:#8f8596; text-decoration:"
+"underline;\" target=\"_blank\">Unsubscribe here</a>.\n"
 "                                </t>\n"
 "                            </p>\n"
 "                        </td>\n"
@@ -2151,8 +2103,8 @@ msgstr ""
 "                                <tr>\n"
 "                                    <td style=\"font-size:13px; letter-"
 "spacing:0.3px; text-transform:uppercase; opacity:0.78;\">\n"
-"                                        <t t-"
-"if=\"object.is_sale_document(include_receipts=True)\">ໃບເກັບເງິນຂາອອກ</t>\n"
+"                                        <t t-if=\"object."
+"is_sale_document(include_receipts=True)\">ໃບເກັບເງິນຂາອອກ</t>\n"
 "                                        <t t-else=\"\">ໃບບິນຂາເຂົ້າ</t>\n"
 "                                    </td>\n"
 "                                    <td align=\"right\">\n"
@@ -2165,16 +2117,16 @@ msgstr ""
 "                                    <td colspan=\"2\" style=\"padding-"
 "top:22px; font-size:26px; line-height:1.45; font-weight:600; color:#ffffff;"
 "\">\n"
-"                                        ໃບເກັບເງິນໃໝ່ໃນ <t t-"
-"out=\"object.journal_id.display_name\"/>\n"
+"                                        ໃບເກັບເງິນໃໝ່ໃນ <t t-out=\"object."
+"journal_id.display_name\"/>\n"
 "                                    </td>\n"
 "                                </tr>\n"
 "                                <tr>\n"
 "                                    <td colspan=\"2\" style=\"padding-"
 "top:18px; font-size:14px; opacity:0.85; line-height:1.6; color:#ffffff;\">\n"
 "                                        ໃບເກັບເງິນໃໝ່ຖືກສ້າງຂຶ້ນໃນ ບັນຊີລາຍວັນ <t t-"
-"out=\"object.journal_id.display_name\"/> ຂອງ <t t-"
-"out=\"object.company_id.name\"/>!\n"
+"out=\"object.journal_id.display_name\"/> ຂອງ <t t-out=\"object.company_id."
+"name\"/>!\n"
 "                                    </td>\n"
 "                                </tr>\n"
 "                            </table>\n"
@@ -2199,16 +2151,16 @@ msgstr ""
 "                                                    <div style=\"margin-"
 "top:8px; font-size:20px; font-weight:600; color:#2c2431; word-break:break-"
 "word;\">\n"
-"                                                        <t t-"
-"out=\"object._get_move_display_name()\"/>\n"
+"                                                        <t t-out=\"object."
+"_get_move_display_name()\"/>\n"
 "                                                    </div>\n"
 "                                                    <t t-if=\"object.ref\">\n"
 "                                                        <div style=\"margin-"
 "top:6px; color:#7f6c84;\">ອ້າງອີງ: <t t-out=\"object.ref\"/></div>\n"
 "                                                    </t>\n"
 "                                                </td>\n"
-"                                                <t t-if=\"not "
-"object.currency_id.is_zero(object.amount_total)\">\n"
+"                                                <t t-if=\"not object."
+"currency_id.is_zero(object.amount_total)\">\n"
 "                                                    <td style=\"padding:24px "
 "26px; border-left:1px solid #efe6f3;\" align=\"right\">\n"
 "                                                        <div style=\"font-"
@@ -2231,11 +2183,10 @@ msgstr ""
 "cellspacing=\"0\" border=\"0\" style=\"width:100%; margin-top:18px;\">\n"
 "                                            <tr>\n"
 "                                                <td style=\"padding:0;\">\n"
-"                                                    <div "
-"style=\"display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-start;"
-"\">\n"
-"                                                        <t t-"
-"if=\"object.partner_id\">\n"
+"                                                    <div style=\"display:"
+"flex; flex-wrap:wrap; gap:12px; justify-content:flex-start;\">\n"
+"                                                        <t t-if=\"object."
+"partner_id\">\n"
 "                                                            <div "
 "style=\"flex:0 1 180px; min-width:160px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2262,8 +2213,8 @@ msgstr ""
 "out=\"format_date(object.invoice_date or object.date)\"/>\n"
 "                                                            </div>\n"
 "                                                        </div>\n"
-"                                                        <t t-"
-"if=\"object.invoice_date_due\">\n"
+"                                                        <t t-if=\"object."
+"invoice_date_due\">\n"
 "                                                            <div "
 "style=\"flex:0 1 150px; min-width:140px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2277,8 +2228,8 @@ msgstr ""
 "                                                                </div>\n"
 "                                                            </div>\n"
 "                                                        </t>\n"
-"                                                        <t t-"
-"if=\"object.payment_state in ('paid', 'in_payment')\">\n"
+"                                                        <t t-if=\"object."
+"payment_state in ('paid', 'in_payment')\">\n"
 "                                                            <div "
 "style=\"flex:0 1 180px; min-width:160px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2286,14 +2237,14 @@ msgstr ""
 "style=\"font-size:12px; color:#8d7a92; text-transform:uppercase; letter-"
 "spacing:0.45px;\">ສະຖານະການຊຳລະ</div>\n"
 "                                                                <div "
-"style=\"margin-top:6px; font-size:15px; color:#2c2431; text-"
-"transform:capitalize;\">\n"
+"style=\"margin-top:6px; font-size:15px; color:#2c2431; text-transform:"
+"capitalize;\">\n"
 "                                                                    ໃບເກັບເງິນນີ້ຊຳລະແລ້ວ\n"
 "                                                                </div>\n"
 "                                                            </div>\n"
 "                                                        </t>\n"
-"                                                        <t t-"
-"if=\"object.currency_id != object.company_currency_id\">\n"
+"                                                        <t t-if=\"object."
+"currency_id != object.company_currency_id\">\n"
 "                                                            <div "
 "style=\"flex:0 1 150px; min-width:140px; background:#fff; border:1px solid "
 "#efe6f3; border-radius:12px; padding:12px 16px;\">\n"
@@ -2326,10 +2277,9 @@ msgstr ""
 "\" t-if=\"object.move_type != 'in_invoice'\">\n"
 "                                <a t-if=\"portal_url\" t-attf-"
 "href=\"{{ portal_url }}\" style=\"display:inline-block; margin:0 10px 14px; "
-"padding:13px 30px; min-width:210px; background:linear-"
-"gradient(135deg,#714B67 0%,#9b77a3 100%); color:#FFFFFF; text-"
-"decoration:none; border-radius:12px; font-weight:600; font-size:14px;\" "
-"target=\"_blank\">\n"
+"padding:13px 30px; min-width:210px; background:linear-gradient(135deg,"
+"#714B67 0%,#9b77a3 100%); color:#FFFFFF; text-decoration:none; border-"
+"radius:12px; font-weight:600; font-size:14px;\" target=\"_blank\">\n"
 "                                    ເບິ່ງຜ່ານພອດທັລ\n"
 "                                </a>\n"
 "                            </div>\n"
@@ -2337,14 +2287,14 @@ msgstr ""
 "                            <p style=\"margin:28px 0 0; font-size:12px; "
 "color:#8f8596; text-align:center;\">\n"
 "                                ທ່ານໄດ້ຮັບຂໍ້ຄວາມນີ້ເນື່ອງຈາກທ່ານຢູ່ໃນລາຍຊື່ຜູ້ຕິດຕາມຂອງ\n"
-"                                <strong t-"
-"out=\"object.journal_id.display_name or 'ບັນຊີລາຍວັນນີ້'\"/>.\n"
+"                                <strong t-out=\"object.journal_id."
+"display_name or 'ບັນຊີລາຍວັນນີ້'\"/>.\n"
 "                                <span style=\"display:block; margin:18px "
 "auto; height:1px; max-width:420px; background:#ece3ed;\"/>\n"
 "                                <t t-if=\"unsubscribe_url\">\n"
 "                                    ບໍ່ຕ້ອງການຮັບຂໍ້ຄວາມເຫຼົ່ານີ້ອີກບໍ? <a t-attf-"
-"href=\"{{ unsubscribe_url }}\" style=\"color:#8f8596; text-"
-"decoration:underline;\" target=\"_blank\">ຍົກເລີກການຕິດຕາມທີ່ນີ້</a>.\n"
+"href=\"{{ unsubscribe_url }}\" style=\"color:#8f8596; text-decoration:"
+"underline;\" target=\"_blank\">ຍົກເລີກການຕິດຕາມທີ່ນີ້</a>.\n"
 "                                </t>\n"
 "                            </p>\n"
 "                        </td>\n"
@@ -2400,8 +2350,8 @@ msgstr "ບັນຊີທະນາຄານສາມາດຂຶ້ນກັບ
 #: code:addons/account/models/res_partner_bank.py:0
 #, fuzzy
 msgid ""
-"A bank account with Account Number %(number)s already exists for Partner %"
-"(partner)s, but is archived. Please unarchive it instead."
+"A bank account with Account Number %(number)s already exists for Partner "
+"%(partner)s, but is archived. Please unarchive it instead."
 msgstr ""
 "ບັນຊີທະນາຄານທີ່ມີເລກບັນຊີ %(number)s ມີຢູ່ແລ້ວສຳລັບຄູ່ຮ່ວມຄ້າ %(partner)s, ແຕ່ຖືກຈັດເກັບໄວ້ "
 "(archived). ກະລຸນາເປີດໃຊ້ງານມັນຄືນໃໝ່ແທນ."
@@ -6479,8 +6429,8 @@ msgstr "ພິຈາລະນາການຈ່າຍແບບ %(btn_start)sເ�
 #: code:addons/account/wizard/account_payment_register.py:0
 #, fuzzy
 msgid ""
-"Consider paying the amount with %(btn_start)searly payment discount%"
-"(btn_end)s instead."
+"Consider paying the amount with %(btn_start)searly payment "
+"discount%(btn_end)s instead."
 msgstr "ພິຈາລະນາການຈ່າຍເງິນດ້ວຍ %(btn_start)sສ່ວນຫຼຸດການຊຳລະກ່ອນກຳນົດ%(btn_end)s ແທນ."
 
 #. module: account
@@ -8182,6 +8132,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:account.field_account_account__description
 #: model:ir.model.fields,field_description:account.field_account_tax__description
 #: model_terms:ir.ui.view,arch_db:account.view_account_form
+#: model_terms:ir.ui.view,arch_db:account.view_message_tree_audit_log
 #: model_terms:ir.ui.view,arch_db:account.view_message_tree_audit_log_search
 #: model_terms:ir.ui.view,arch_db:account.view_move_form
 msgid "Description"
@@ -9466,8 +9417,8 @@ msgid ""
 "country %(country_name)s. You should probably update your localization app "
 "first."
 msgstr ""
-"ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ໂຫຼດຂໍ້ມູນທ້ອງຖິ່ນ: ບໍ່ພົບແທັກພາສີ %(tag_name)s ສຳລັບປະເທດ %"
-"(country_name)s. ທ່ານຄວນອັບເດດແອັບ localization ຂອງທ່ານກ່ອນ."
+"ເກີດຂໍ້ຜິດພາດໃນຂະນະທີ່ໂຫຼດຂໍ້ມູນທ້ອງຖິ່ນ: ບໍ່ພົບແທັກພາສີ %(tag_name)s ສຳລັບປະເທດ "
+"%(country_name)s. ທ່ານຄວນອັບເດດແອັບ localization ຂອງທ່ານກ່ອນ."
 
 #. module: account
 #. odoo-python
@@ -10129,18 +10080,6 @@ msgid "Followers (Partners)"
 msgstr "ຜູ້ຕິດຕາມ (ຄູ່ຄ້າ)"
 
 #. module: account
-#: model:ir.model.fields,help:account.field_account_account__activity_type_icon
-#: model:ir.model.fields,help:account.field_account_bank_statement_line__activity_type_icon
-#: model:ir.model.fields,help:account.field_account_journal__activity_type_icon
-#: model:ir.model.fields,help:account.field_account_move__activity_type_icon
-#: model:ir.model.fields,help:account.field_account_payment__activity_type_icon
-#: model:ir.model.fields,help:account.field_account_setup_bank_manual_config__activity_type_icon
-#: model:ir.model.fields,help:account.field_res_partner_bank__activity_type_icon
-#, fuzzy
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "ໄອຄອນ Font awesome ເຊັ່ນ fa-tasks"
-
-#. module: account
 #: model:account.account,description:account.22_account_account_us_food
 #, fuzzy
 msgid ""
@@ -10687,8 +10626,8 @@ msgid ""
 "Groupby feature isn't supported by '%(engine)s' engine. Please remove the "
 "groupby value on '%(report_line)s'"
 msgstr ""
-"ຄຸນສົມບັດ Groupby ບໍ່ຮອງຮັບໂດຍລະບົບ '%(engine)s'. ກະລຸນາລຶບຄ່າ groupby ອອກໃນ '%"
-"(report_line)s'"
+"ຄຸນສົມບັດ Groupby ບໍ່ຮອງຮັບໂດຍລະບົບ '%(engine)s'. ກະລຸນາລຶບຄ່າ groupby ອອກໃນ "
+"'%(report_line)s'"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_account_merge_wizard_line__grouping_key
@@ -11438,8 +11377,8 @@ msgstr "ຢູ່ໃນລະຫວ່າງການຊຳລະ"
 #: code:addons/account/models/account_report.py:0
 #, fuzzy
 msgid ""
-"In report '%(report_name)s', on line '%(line_name)s', with label '%"
-"(label)s',\n"
+"In report '%(report_name)s', on line '%(line_name)s', with label "
+"'%(label)s',\n"
 "Failed to parse the cross report id or xml_id.\n"
 msgstr ""
 "ໃນລາຍງານ '%(report_name)s', ໃນແຖວ '%(line_name)s', ທີ່ມີປ້າຍຊື່ '%(label)s', "
@@ -11449,8 +11388,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/account/models/account_report.py:0
 msgid ""
-"In report '%(report_name)s', on line '%(line_name)s', with label '%"
-"(label)s',\n"
+"In report '%(report_name)s', on line '%(line_name)s', with label "
+"'%(label)s',\n"
 "The format of the cross report expression is invalid. \n"
 "Expected: cross_report(<report_id>|<xml_id>[,force_date_sope])Example:  "
 "cross_report(my_module.my_report) or cross_report(123)"
@@ -13766,6 +13705,17 @@ msgstr ""
 "ຊື່ຂອງການກວດສອບກະທົບຍອດເຕັມຫາກມີຢູ່."
 
 #. module: account
+#: model:ir.model.fields,help:account.field_account_account__activity_type_icon
+#: model:ir.model.fields,help:account.field_account_bank_statement_line__activity_type_icon
+#: model:ir.model.fields,help:account.field_account_journal__activity_type_icon
+#: model:ir.model.fields,help:account.field_account_move__activity_type_icon
+#: model:ir.model.fields,help:account.field_account_payment__activity_type_icon
+#: model:ir.model.fields,help:account.field_account_setup_bank_manual_config__activity_type_icon
+#: model:ir.model.fields,help:account.field_res_partner_bank__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: account
 #: model:ir.model.fields,field_description:account.field_account_partial_reconcile__max_date
 #, fuzzy
 msgid "Max Date of Matched Lines"
@@ -14910,8 +14860,8 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
 #, fuzzy
 msgid ""
-"Once installed, set 'Bank Feeds' to 'File Import' in bank account "
-"settings.This adds a button to import from the Accounting dashboard."
+"Once installed, set 'Bank Feeds' to 'File Import' in bank account settings."
+"This adds a button to import from the Accounting dashboard."
 msgstr ""
 "ເມື່ອຕິດຕັ້ງແລ້ວ, ໃຫ້ຕັ້ງ 'Bank Feeds' ເປັນ 'File Import' ໃນການຕັ້ງຄ່າບັນຊີທະນາຄານ. "
 "ນີ້ຈະເພີ່ມປຸ່ມນຳເຂົ້າຈາກໜ້າຈໍຄວບຄຸມການບັນຊີ."
@@ -15142,8 +15092,8 @@ msgid ""
 "e.g. {{ object.partner_id.lang }}."
 msgstr ""
 "ພາສາແປທີ່ເລືອກໄດ້ (ລະຫັດ ISO) ເພື່ອເລືອກເມື່ອສົ່ງອີເມວ. ຖ້າບໍ່ໄດ້ກຳນົດ, ຈະໃຊ້ພາສາຫຼັກຂອງຄູ່ຄ້າ. "
-"ໂດຍປົກກະຕິຄວນເປັນຮູບແບບ Placeholder ທີ່ໃຫ້ພາສາທີ່ເໝາະສົມ, ເຊັ່ນ: "
-"{{ object.partner_id.lang }}."
+"ໂດຍປົກກະຕິຄວນເປັນຮູບແບບ Placeholder ທີ່ໃຫ້ພາສາທີ່ເໝາະສົມ, ເຊັ່ນ: {{ object.partner_id."
+"lang }}."
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_account_resequence_wizard__ordering
@@ -16202,8 +16152,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/account/models/res_partner_bank.py:0
 msgid ""
-"Phishing risk: %(label1)s is in %(country1)s but %(label2)s is in %"
-"(country2)s"
+"Phishing risk: %(label1)s is in %(country1)s but %(label2)s is in "
+"%(country2)s"
 msgstr ""
 
 #. module: account
@@ -20496,8 +20446,8 @@ msgstr "ໃບແຈ້ງຍອດທະນາຄານທີ່ໃຊ້ສຳ
 #, fuzzy
 msgid ""
 "The billing frequency for %(partner_name)s appears unusual. Based on your "
-"historical data, the expected next invoice date is not before %"
-"(expected_date)s (every %(mean)s (± %(wiggle)s) days).\n"
+"historical data, the expected next invoice date is not before "
+"%(expected_date)s (every %(mean)s (± %(wiggle)s) days).\n"
 "Please verify if this date is accurate."
 msgstr ""
 "ຄວາມຖີ່ໃນການອອກໃບແຈ້ງໜີ້ສຳລັບ %(partner_name)s ເບິ່ງຄືວ່າຜິດປົກກະຕິ. "
@@ -20621,8 +20571,8 @@ msgstr "ເລກສູງສຸດໃນປັດຈຸບັນແມ່ນ"
 #: code:addons/account/models/account_move.py:0
 #, fuzzy
 msgid ""
-"The current total is %(current_total)s but the expected total is %"
-"(expected_total)s. In order to post the invoice/bill, you can adjust its "
+"The current total is %(current_total)s but the expected total is "
+"%(expected_total)s. In order to post the invoice/bill, you can adjust its "
 "lines or the expected Total (tax inc.)."
 msgstr ""
 "ຍອດລວມປະຈຸບັນແມ່ນ %(current_total)s ແຕ່ຍອດລວມທີ່ຄາດໄວ້ແມ່ນ %(expected_total)s. "
@@ -20636,8 +20586,8 @@ msgid ""
 "The date is being set prior to: %(lock_date_info)s. The Journal Entry will "
 "be accounted on %(invoice_date)s upon posting."
 msgstr ""
-"ວັນທີກຳລັງຖືກກຳນົດກ່ອນວັນທີ: %(lock_date_info)s. ລາຍການບັນທຶກປະຈຳວັນຈະຖືກລົງບັນຊີໃນວັນທີ %"
-"(invoice_date)s ເມື່ອມີການລົງບັນຊີ."
+"ວັນທີກຳລັງຖືກກຳນົດກ່ອນວັນທີ: %(lock_date_info)s. ລາຍການບັນທຶກປະຈຳວັນຈະຖືກລົງບັນຊີໃນວັນທີ "
+"%(invoice_date)s ເມື່ອມີການລົງບັນຊີ."
 
 #. module: account
 #. odoo-python
@@ -20850,8 +20800,8 @@ msgstr "ສະກຸນເງິນຕ່າງປະເທດຕ້ອງແຕ
 #: code:addons/account/models/account_account.py:0
 #, fuzzy
 msgid ""
-"The foreign currency set on the journal '%(journal)s' and the account '%"
-"(account)s' must be the same."
+"The foreign currency set on the journal '%(journal)s' and the account "
+"'%(account)s' must be the same."
 msgstr ""
 "ສະກຸນເງິນຕ່າງປະເທດທີ່ຕັ້ງຢູ່ໃນສະມຸດບັນຊີ '%(journal)s' ແລະ ບັນຊີ '%(account)s' ຕ້ອງຄືກັນ."
 
@@ -21090,11 +21040,11 @@ msgstr "Regex ບໍ່ຖືກຕ້ອງ"
 #: code:addons/account/wizard/account_payment_register.py:0
 #, fuzzy
 msgid ""
-"The register payment wizard should only be called on account.move or "
-"account.move.line records."
+"The register payment wizard should only be called on account.move or account."
+"move.line records."
 msgstr ""
-"ຕົວຊ່ວຍລົງທະບຽນການຊຳລະເງິນຄວນຖືກເອີ້ນໃຊ້ສະເພາະໃນບັນທຶກ account.move ຫຼື "
-"account.move.line ເທົ່ານັ້ນ."
+"ຕົວຊ່ວຍລົງທະບຽນການຊຳລະເງິນຄວນຖືກເອີ້ນໃຊ້ສະເພາະໃນບັນທຶກ account.move ຫຼື account.move."
+"line ເທົ່ານັ້ນ."
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_report__root_report_id
@@ -21371,8 +21321,8 @@ msgstr "ປະເພດຂອງບັນຊີ ເດບິດ/ເຄຣດິ�
 #: model:ir.model.fields,help:account.field_res_currency__display_rounding_warning
 #, fuzzy
 msgid ""
-"The warning informs a rounding factor change might be dangerous on "
-"res.currency's form view."
+"The warning informs a rounding factor change might be dangerous on res."
+"currency's form view."
 msgstr ""
 "ຄຳເຕືອນແຈ້ງໃຫ້ຊາບວ່າ ການປ່ຽນແປງປັດໄຈການປັດເສດ ອາດຈະເປັນອັນຕະລາຍໃນໜ້າຟອມຂອງສະກຸນເງິນ."
 
@@ -21423,8 +21373,8 @@ msgstr "ຍັງມີລາຍການສະບັບຮ່າງໃນຊ່
 #, fuzzy
 msgid ""
 "There are still unreconciled bank statement lines before the selected date. "
-"The entries from journal prefixes containing them will not be secured: %"
-"(prefix_info)s"
+"The entries from journal prefixes containing them will not be secured: "
+"%(prefix_info)s"
 msgstr ""
 "ຍັງມີລາຍການໃນໃບລາຍງານທະນາຄານທີ່ບໍ່ທັນໄດ້ສາງບັນຊີກ່ອນວັນທີທີ່ເລືອກ. "
 "ລາຍການຈາກຄຳນຳໜ້າປຶ້ມບັນຊີທີ່ປະກອບມີພວກມັນຈະບໍ່ຖືກປົກປ້ອງ: %(prefix_info)s"
@@ -22033,8 +21983,8 @@ msgid ""
 "in order to validate it."
 msgstr ""
 "ເພື່ອບັນທຶກການຊຳລະດ້ວຍ %(method_name)s, "
-"ບັນຊີທະນາຄານຂອງຜູ້ຮັບຕ້ອງໄດ້ຮັບການຍືນຍັນດ້ວຍຕົນເອງກ່ອນ. ເຈົ້າຄວນໄປທີ່ບັນຊີທະນາຄານຂອງ %"
-"(partner)s ເພື່ອຍືນຍັນມັນ."
+"ບັນຊີທະນາຄານຂອງຜູ້ຮັບຕ້ອງໄດ້ຮັບການຍືນຍັນດ້ວຍຕົນເອງກ່ອນ. ເຈົ້າຄວນໄປທີ່ບັນຊີທະນາຄານຂອງ "
+"%(partner)s ເພື່ອຍືນຍັນມັນ."
 
 #. module: account
 #. odoo-python
@@ -23690,8 +23640,8 @@ msgstr "ເຈົ້າບໍ່ສາມາດສ້າງໃບແແຈ້ງ
 #: code:addons/account/models/account_journal.py:0
 #, fuzzy
 msgid ""
-"You can't have two payment method lines of the same payment type (%"
-"(payment_type)s) and with the same name (%(name)s) on a single journal."
+"You can't have two payment method lines of the same payment type "
+"(%(payment_type)s) and with the same name (%(name)s) on a single journal."
 msgstr ""
 "ເຈົ້າບໍ່ສາມາດມີແຖວວິທີການຊຳລະສອງແຖວທີ່ມີປະເພດການຊຳລະດຽວກັນ (%(payment_type)s) ແລະ "
 "ມີຊື່ດຽວກັນ (%(name)s) ໃນປຶ້ມບັນຊີດຽວກັນໄດ້."
@@ -23921,8 +23871,8 @@ msgid ""
 "The following entries are already hashed:\n"
 "%(entries)s"
 msgstr ""
-"ເຈົ້າບໍ່ສາມາດແກ້ໄຂຫ້ອງຂໍ້ມູນຕໍ່ໄປນີ້: %(fields)s. ລາຍການຕໍ່ໄປນີ້ໄດ້ຖືກເຂົ້າລະຫັດ hash ແລ້ວ: %"
-"(entries)s"
+"ເຈົ້າບໍ່ສາມາດແກ້ໄຂຫ້ອງຂໍ້ມູນຕໍ່ໄປນີ້: %(fields)s. ລາຍການຕໍ່ໄປນີ້ໄດ້ຖືກເຂົ້າລະຫັດ hash ແລ້ວ: "
+"%(entries)s"
 
 #. module: account
 #. odoo-python
@@ -24990,11 +24940,11 @@ msgstr "{amount} ({debit_credit}) ຈາກ {link}"
 #: model:mail.template,subject:account.mail_template_invoice_subscriber
 #, fuzzy
 msgid ""
-"{{ object.company_id.name }} - New invoice in "
-"{{ object.journal_id.display_name or 'Invoices' }} journal"
+"{{ object.company_id.name }} - New invoice in {{ object.journal_id."
+"display_name or 'Invoices' }} journal"
 msgstr ""
-"{{ object.company_id.name }} - ມີໃບແແຈ້ງໜີ້ໃໝ່ໃນປຶ້ມບັນຊີ "
-"{{ object.journal_id.display_name or 'Invoices' }}"
+"{{ object.company_id.name }} - ມີໃບແແຈ້ງໜີ້ໃໝ່ໃນປຶ້ມບັນຊີ {{ object.journal_id."
+"display_name or 'Invoices' }}"
 
 #. module: account
 #: model:mail.template,subject:account.email_template_edi_credit_note
@@ -25037,135 +24987,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} ໃບແແຈ້ງໜີ້ທີ່ອອກໃຫ້ຕົນເອງ (Ref {{ object.name or 'n/"
 "a' }})"
-
-#, fuzzy
-#~ msgid "PEPPOL Electronic Invoicing"
-#~ msgstr "ການອອກໃບເກັບເງິນເອເລັກໂຕຣນິກ PEPPOL"
-
-#, fuzzy
-#~ msgid "%s, or / if not applicable"
-#~ msgstr "%s, ຫຼື / ຖ້າບໍ່ມີ"
-
-#, fuzzy
-#~ msgid "%s, or not applicable"
-#~ msgstr "%s, ຫຼື ບໍ່ມີ"
-
-#, fuzzy
-#~ msgid "/ if not applicable"
-#~ msgstr "/ ຖ້າບໍ່ມີ"
-
-#, fuzzy
-#~ msgid "Display the total amount of an invoice in letters"
-#~ msgstr "ສະແດງຈຳນວນເງິນລວມຂອງໃບແຈ້ງໜີ້ເປັນຕົວໜັງສື"
-
-#, fuzzy
-#~ msgid ""
-#~ "The Tax Identification Number. Values here will be validated based on the "
-#~ "country format. You can use '/' to indicate that the partner is not "
-#~ "subject to tax."
-#~ msgstr ""
-#~ "ເລກປະຈຳຕົວຜູ້ເສຍພາສີ. ຄ່າຢູ່ບ່ອນນີ້ຈະຖືກຢັ້ງຢືນຕາມຮູບແບບຂອງປະເທດ. ທ່ານສາມາດໃຊ້ '/' "
-#~ "ເພື່ອລະບຸວ່າຄູ່ຄ້າບໍ່ໄດ້ຢູ່ໃນຂ່າຍເສຍພາສີ."
-
-#, fuzzy
-#~ msgid "Total amount of invoice in letters"
-#~ msgstr "ຈຳນວນເງິນລວມຂອງໃບແຈ້ງໜີ້ເປັນຕົວໜັງສື"
-
-#, fuzzy
-#~ msgid "not applicable"
-#~ msgstr "ບໍ່ສາມາດນຳໃຊ້ໄດ້"
-
-#, fuzzy
-#~ msgid "Account Reconcile"
-#~ msgstr "ການກວດສອບຍອດບັນຊີ"
-
-#, fuzzy
-#~ msgid ""
-#~ "Cannot change Price Tax computation method on a company that has already "
-#~ "started invoicing."
-#~ msgstr "ບໍ່ສາມາດປ່ຽນວິທີການຄິດໄລ່ພາສີລາຄາໃນບໍລິສັດທີ່ເລີ່ມອອກໃບແຈ້ງໜີ້ໄປແລ້ວ."
-
-#, fuzzy
-#~ msgid "This setting locks once a journal entry is created."
-#~ msgstr "ການຕັ້ງຄ່ານີ້ຈະຖືກລັອກທັນທີເມື່ອລາຍການບັນຊີຖືກສ້າງຂຶ້ນ."
-
-#, fuzzy
-#~ msgid "1-01-85004-3 or 101850043"
-#~ msgstr "1-01-85004-3 ຫຼື 101850043"
-
-#, fuzzy
-#~ msgid ""
-#~ "10XXXXXXXXY or 20XXXXXXXXY or 15XXXXXXXXY or 16XXXXXXXXY or 17XXXXXXXXY"
-#~ msgstr "10XXXXXXXXY ຫຼື 20XXXXXXXXY ຫຼື 15XXXXXXXXY ຫຼື 16XXXXXXXXY ຫຼື 17XXXXXXXXY"
-
-#, fuzzy
-#~ msgid "11111111111 (NIN) or 2222222222 (VKN)"
-#~ msgstr "11111111111 (NIN) ຫຼື 2222222222 (VKN)"
-
-#, fuzzy
-#~ msgid ""
-#~ "12345678 or UA12345678 (EDRPOU), 1234567890 (RNOPP) or 123456789012 (IPN)"
-#~ msgstr ""
-#~ "12345678 ຫຼື UA12345678 (EDRPOU), 1234567890 (RNOPP) ຫຼື 123456789012 (IPN)"
-
-#, fuzzy
-#~ msgid "1792060346001 or 1792060346"
-#~ msgstr "1792060346001 ຫຼື 1792060346"
-
-#, fuzzy
-#~ msgid ""
-#~ "310175397400003 [Fifteen digits, first and last digits should be \"3\"]"
-#~ msgstr "310175397400003 [ສິບຫ້າຫຼັກ, ຫຼັກທຳອິດ ແລະ ຫຼັກສຸດທ້າຍຕ້ອງແມ່ນ \"3\"]"
-
-#, fuzzy
-#~ msgid "49-098-576 or 49098576"
-#~ msgstr "49-098-576 ຫຼື 49098576"
-
-#, fuzzy
-#~ msgid "CHE-123.456.788 TVA or CHE-123.456.788 MWST or CHE-123.456.788 IVA"
-#~ msgstr "CHE-123.456.788 TVA ຫຼື CHE-123.456.788 MWST ຫຼື CHE-123.456.788 IVA"
-
-#, fuzzy
-#~ msgid "Click here to add a description to your product."
-#~ msgstr "ຄລິກທີ່ນີ້ເພື່ອເພີ່ມຄຳອະທິບາຍໃຫ້ກັບສິນຄ້າຂອງທ່ານ."
-
-#, fuzzy
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "ຄລິກ ຫຼື ກົດ enter ເພື່ອເພີ່ມຄຳອະທິບາຍ"
-
-#, fuzzy
-#~ msgid "DE123456788 or 12/345/67890"
-#~ msgstr "DE123456788 ຫຼື 12/345/67890"
-
-#, fuzzy
-#~ msgid "France FRCTC Electronic Address"
-#~ msgstr "France FRCTC Electronic Address"
-
-#, fuzzy
-#~ msgid "France Register of legal persons"
-#~ msgstr "ທະບຽນນິຕິບຸກຄົນຝຣັ່ງ"
-
-#, fuzzy
-#~ msgid "GB123456782 or XI123456782"
-#~ msgstr "GB123456782 ຫຼື XI123456782"
-
-#, fuzzy
-#~ msgid "GS1 identification keys"
-#~ msgstr "ລະຫັດລະບຸຕົວຕົນ GS1"
-
-#, fuzzy
-#~ msgid "Stock Variation"
-#~ msgstr "ສ່ວນຕ່າງສິນຄ້າໃນສາງ"
-
-#, fuzzy
-#~ msgid "Website Messages"
-#~ msgstr "ຂໍ້ຄວາມຈາກເວັບໄຊ"
-
-#, fuzzy
-#~ msgid "Website communication history"
-#~ msgstr "ປະຫວັດການສື່ສານຜ່ານເວັບໄຊ"
-
-#, fuzzy
-#~ msgid ""
-#~ "XXXXXXXXX [9 digits] and it should respect the Luhn algorithm checksum"
-#~ msgstr "XXXXXXXXX [9 ຫຼັກ] ແລະ ມັນຄວນຈະເປັນໄປຕາມການກວດສອບຂອງ Luhn algorithm"

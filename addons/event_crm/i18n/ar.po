@@ -106,8 +106,8 @@ msgstr "إسناد العملاء المهتمين إلى مندوب المبي�
 #: code:addons/event_crm/models/event_event.py:0
 msgid "Aww! No Leads created, check your Lead Generation Rules and try again."
 msgstr ""
-"أوه لا! لم يتم إنشاء أي عملاء مهتمين. ألقِ نظرة على قواعد إنشاء العملاء المهتمين "
-"ثم حاول مجدداً."
+"أوه لا! لم يتم إنشاء أي عملاء مهتمين. ألقِ نظرة على قواعد إنشاء العملاء "
+"المهتمين ثم حاول مجدداً."
 
 #. module: event_crm
 #: model:ir.model.fields,field_description:event_crm.field_event_lead_rule__company_id
@@ -254,8 +254,8 @@ msgid ""
 "Filter the attendees to include those of this specific event category. If "
 "not set, no event category restriction will be applied."
 msgstr ""
-"قم بتصفية الحاضرين لتتضمن حاضري فئة هذه الفعالية بالذات. إذا لم تقم بتعيينها"
-"، لن يتم تطبيق أي تقييد على فئة الفعالية."
+"قم بتصفية الحاضرين لتتضمن حاضري فئة هذه الفعالية بالذات. إذا لم تقم "
+"بتعيينها، لن يتم تطبيق أي تقييد على فئة الفعالية."
 
 #. module: event_crm
 #: model:ir.model.fields,help:event_crm.field_event_lead_rule__event_id

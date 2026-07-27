@@ -29,8 +29,8 @@ msgstr ""
 msgid ""
 "%(equipments_count)s equipments have been unassigned from %(employee_name)s"
 msgstr ""
-"%(equipments_count)s apparaten zijn niet langer toegewezen aan %"
-"(employee_name)s"
+"%(equipments_count)s apparaten zijn niet langer toegewezen aan "
+"%(employee_name)s"
 
 #. module: hr_maintenance
 #. odoo-python

@@ -576,8 +576,8 @@ msgid ""
 "We have noticed you did not connect these last few days. We have "
 "automatically switched your preference to %(new_perioridicy_str)s Digests."
 msgstr ""
-"我们注意到您最近几天没有连接。 我们已自动将您的偏好切换到%"
-"(new_perioridicy_str)s 摘要。"
+"我们注意到您最近几天没有连接。 我们已自动将您的偏好切换"
+"到%(new_perioridicy_str)s 摘要。"
 
 #. module: digest
 #: model:ir.model.fields.selection,name:digest.selection__digest_digest__periodicity__weekly
@@ -637,10 +637,3 @@ msgstr "季度"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "周"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "键入 \"@\" 来在一个消息中引起某人的注意，或通过 \"#\"来链接到一个频道。尝"
-#~ "试用 @OdooBot 来测试这个特性。"

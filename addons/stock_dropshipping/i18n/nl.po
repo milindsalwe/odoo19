@@ -144,6 +144,3 @@ msgstr "Verplaatsing"
 #: model:ir.model.fields,field_description:stock_dropshipping.field_stock_picking_type__code
 msgid "Type of Operation"
 msgstr ""
-
-#~ msgid "Operation Category"
-#~ msgstr "Bewerkingscategorie"

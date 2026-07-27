@@ -245,9 +245,3 @@ msgstr "bezczynności"
 #: model:ir.model,name:auth_timeout.model_ir_websocket
 msgid "websocket message handling"
 msgstr "obsługa komunikatów websocket"
-
-#~ msgid "Inactivity"
-#~ msgstr "Bezczynność"
-
-#~ msgid "Session"
-#~ msgstr "Sesja"

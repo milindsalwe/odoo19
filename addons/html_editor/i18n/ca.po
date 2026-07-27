@@ -2737,38 +2737,3 @@ msgstr "gestió de missatges websocket"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "No s'ha trobat cap pictograma."
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "Proveu de cercar amb altres paraules clau."
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "L'URL proporcionada no és vàlida"
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "L'etiqueta '*Alt' especifica un text alternatiu per a una imatge, si la "
-#~ "imatge no pot mostrar-se (connexió lenta, falta d'imatge, lector de "
-#~ "pantalla...)."
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr ""
-#~ "L'\"etiqueta del títol\" es mostra com un tooltip quan es passa per sobre "
-#~ "de la imatge."
-
-#~ msgid "Description"
-#~ msgstr "Descripció"
-
-#~ msgid "Edit media description"
-#~ msgstr "Modificar la descripció del contingut multimèdia"
-
-#~ msgid "Tooltip"
-#~ msgstr "Informació sobre eines"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr ""
-#~ "Transforma la imatge (fes clic dos cops per reiniciar la transformació)"

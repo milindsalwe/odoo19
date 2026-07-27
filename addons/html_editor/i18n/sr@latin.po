@@ -2724,9 +2724,3 @@ msgstr ""
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "Description"
-#~ msgstr "Opis"
-
-#~ msgid "Tooltip"
-#~ msgstr "Objašnjenje"

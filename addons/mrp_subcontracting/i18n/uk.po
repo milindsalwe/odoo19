@@ -627,9 +627,3 @@ msgstr "напр. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr ""
-
-#~ msgid "Check Availability"
-#~ msgstr "Перевірте наявність"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Було записано?"

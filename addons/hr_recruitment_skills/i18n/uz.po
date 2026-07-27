@@ -360,7 +360,3 @@ msgstr "belgilansa, ko‘nikma turi sertifikat turiga aylanadi"
 #, fuzzy
 msgid "indefinite"
 msgstr "muddatsiz"
-
-#, fuzzy
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr "Ushbu bal ko‘nikmalar va daraja mosligini aks ettiradi"

@@ -694,7 +694,3 @@ msgstr "ຕົວຢ່າງ: PO0032"
 #, fuzzy
 msgid "state"
 msgstr "ສະຖານະ"
-
-#, fuzzy
-#~ msgid "Check Availability"
-#~ msgstr "ກວດສອບສິນຄ້າທີ່ມີ"

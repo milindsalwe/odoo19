@@ -385,10 +385,3 @@ msgstr "Hizmetlerimi Göster"
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "View your IAP Services and recharge your credits"
 msgstr "IAP Hizmetlerinizi görüntüleyin ve kredilerinizi yeniden yükleyin"
-
-#~ msgid ""
-#~ "The request to the service timed out. Please contact the author of the "
-#~ "app. The URL it tried to contact was %s"
-#~ msgstr ""
-#~ "Hizmete yapılan istek zaman aşımına uğradı. Lütfen uygulamanın yazarıyla "
-#~ "iletişime geçin. İletişim kurmaya çalıştığı URL şöyleydi %s"

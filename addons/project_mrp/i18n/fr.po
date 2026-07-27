@@ -83,15 +83,3 @@ msgstr "Mouvement de stock"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "Règle de stock"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Les nomenclatures permettent de définir la liste des matières premières "
-#~ "nécessaires à la fabrication d'un produit fini via un ordre de "
-#~ "fabrication ou un kit de produits."
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Aucune nomenclature n'a été trouvée. Créons-en une."

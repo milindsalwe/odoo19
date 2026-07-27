@@ -28,7 +28,8 @@ msgstr ""
 #: code:addons/hr_maintenance/models/hr_employee_departure.py:0
 msgid ""
 "%(equipments_count)s equipments have been unassigned from %(employee_name)s"
-msgstr "%(equipments_count)s件の設備が %(employee_name)sから割り当て解除されました"
+msgstr ""
+"%(equipments_count)s件の設備が %(employee_name)sから割り当て解除されました"
 
 #. module: hr_maintenance
 #. odoo-python

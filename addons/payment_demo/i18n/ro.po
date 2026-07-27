@@ -306,12 +306,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Ați selectat următorul status demo pentru plată: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Capturare manuală a sumei"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Furnizorii demo nu ar trebui niciodată activați."
-
-#~ msgid "Test Mode"
-#~ msgstr "Mod testare"

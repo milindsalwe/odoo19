@@ -112,6 +112,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple purchase "
 "lines."
 msgstr "여러 구매 내역에 걸쳐 있는 제품 수량은 변경할 수 없습니다."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "세부값 생성 없는 품목 속성"

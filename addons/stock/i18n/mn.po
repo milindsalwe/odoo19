@@ -34,7 +34,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-20 04:31+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Mongolian <https://translate.odoo.com/projects/odoo-master/"
@@ -531,13 +531,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -572,7 +572,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1823,8 +1823,8 @@ msgstr "Ямар нэг ерөнхий дамжлага олдсонгүй %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1945,8 +1945,8 @@ msgstr "Зөвхөн 'Ноорог' төлөвтэй үед барааг өөр�
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 
 #. module: stock
@@ -3505,12 +3505,6 @@ msgstr "Дагагчид"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Дагагчид (Харилцагчид)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font awesome icon ж.ш. fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5307,6 +5301,12 @@ msgstr "3-р сар"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -8017,8 +8017,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 
 #. module: stock
@@ -8355,8 +8355,8 @@ msgstr "Цуврал дугаарлалт"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 
 #. module: stock
@@ -9198,8 +9198,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9618,8 +9618,8 @@ msgid ""
 "This note is added to internal transfer orders (e.g. where to pick the "
 "product in the warehouse)."
 msgstr ""
-"Энэ тайлбар нь дотоод хөдөлгөөний баримт дээр нэмэлт мэдээлэл болж очино "
-"(ж.ш агуулахын яг аль хэсгээс цуглуулах гэх мэт)."
+"Энэ тайлбар нь дотоод хөдөлгөөний баримт дээр нэмэлт мэдээлэл болж очино (ж."
+"ш агуулахын яг аль хэсгээс цуглуулах гэх мэт)."
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.product_template_form_view_stock
@@ -10113,8 +10113,8 @@ msgstr "Бичлэг дээрх асуудал бүхий ажилбарын т�
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 
 #. module: stock
@@ -10612,8 +10612,8 @@ msgstr "Бараа энэ байрлалд ирвэл"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 
 #. module: stock
@@ -10627,8 +10627,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 
 #. module: stock
@@ -10851,11 +10851,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
-"Та %(location)s байрлалыг архивлах боломжгүй учир нь энэ байрлал нь  %"
-"(warehouse)s агуулахад ашиглагдаж байна."
+"Та %(location)s байрлалыг архивлах боломжгүй учир нь энэ байрлал нь  "
+"%(warehouse)s агуулахад ашиглагдаж байна."
 
 #. module: stock
 #. odoo-python
@@ -11351,96 +11351,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
-
-#~ msgid "Choose your date"
-#~ msgstr "Огноо сонгоно уу"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Байрлалын баркод"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Агуулахын нөөцийн түүх"
-
-#~ msgid "Print Label"
-#~ msgstr "Шошго хэвлэх"
-
-#~ msgid "Reason"
-#~ msgstr "Шалтгаан"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Бүх барааны нөөц бүрэн хангагдсангүй. "
-#~ "\"Нөөц хүрэлцээ шалгах\" товч дээр дарж нөөцийг хангана уу."
-
-#~ msgid "Check Availability"
-#~ msgstr "Нөөцийн хүрэлцээг шалгах"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Энд дарах эсвэл Enter дарж тайлбар нэмнэ"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "DHL-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Easypost-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "FedEx-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Sendcloud ашиглан хүргэлтийн өртөг болон аргыг тооцоолох"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "UPS-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "USPS-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "bpost-н хүргэлт болон хүргэлтийн өртгийг тооцох"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Express Connector"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost холболт"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx холболт"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Цувралын дугаар үүсгэх"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Цувралын дугаар импортлох"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Нөөцийн хүрэлцээг шалгах зүйл алга."
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Тээврийн үйлчилгээний холболт"
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS холболт"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS холболт"
-
-#~ msgid "Website Messages"
-#~ msgstr "Вебсайтын зурвас"
-
-#~ msgid "Website communication history"
-#~ msgstr "Вебсайтын харилцааны түүх"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bpost холболт"
-
-#~ msgid "On hand:"
-#~ msgstr "Гарт байгаа:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Бодит тоо хэмжээ"

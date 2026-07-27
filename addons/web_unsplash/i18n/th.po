@@ -148,8 +148,7 @@ msgstr "อะไรบางอย่างผิดปกติ"
 msgid ""
 "The max number of searches is exceeded. Please retry in an hour or extend to "
 "a better account."
-msgstr ""
-"เกินจำนวนสูงสุดของการค้นหา โปรดลองอีกครั้งในอีกหนึ่งชั่วโมงหรือขยายไปยังบัญชีที่ดีกว่า"
+msgstr "เกินจำนวนสูงสุดของการค้นหา โปรดลองอีกครั้งในอีกหนึ่งชั่วโมงหรือขยายไปยังบัญชีที่ดีกว่า"
 
 #. module: web_unsplash
 #. odoo-javascript

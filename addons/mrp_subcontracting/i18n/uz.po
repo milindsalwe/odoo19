@@ -709,11 +709,3 @@ msgstr "masalan, PO0032"
 #, fuzzy
 msgid "state"
 msgstr "holat"
-
-#, fuzzy
-#~ msgid "Check Availability"
-#~ msgstr "Mavjudligini tekshirish"
-
-#, fuzzy
-#~ msgid "Has been recorded?"
-#~ msgstr "Qayd etilganmi?"

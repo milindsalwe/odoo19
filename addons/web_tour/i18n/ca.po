@@ -101,7 +101,8 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/web_tour/static/src/tour_utils.js:0
 msgid "Click the top left corner to navigate across apps."
-msgstr "Fes clic a la part superior esquerra per navegar entre les aplicacions."
+msgstr ""
+"Fes clic a la part superior esquerra per navegar entre les aplicacions."
 
 #. module: web_tour
 #. odoo-javascript

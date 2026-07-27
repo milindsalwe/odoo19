@@ -247,9 +247,3 @@ msgstr "epäaktiivisuutta"
 #: model:ir.model,name:auth_timeout.model_ir_websocket
 msgid "websocket message handling"
 msgstr "websocket-viestien käsittely"
-
-#~ msgid "Inactivity"
-#~ msgstr "Epäaktiivisuus"
-
-#~ msgid "Session"
-#~ msgstr "Istunto"

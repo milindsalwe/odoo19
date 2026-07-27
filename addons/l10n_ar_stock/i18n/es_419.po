@@ -56,8 +56,8 @@ msgstr "- %(names)s deben estar validadas antes de generar un remito."
 #. odoo-python
 #: code:addons/l10n_ar_stock/models/stock_picking.py:0
 msgid ""
-"- No delivery guide has been generated yet for the following deliveries: %"
-"(names)s."
+"- No delivery guide has been generated yet for the following deliveries: "
+"%(names)s."
 msgstr "- Aún no se generó un remito para las siguientes entregas: %(names)s."
 
 #. module: l10n_ar_stock
@@ -454,8 +454,8 @@ msgid ""
 "The delivery guide number %s exceeds the range specified in the CAI. Please "
 "update the range or use a different CAI with a different range."
 msgstr ""
-"El número de remito %s excede el rango especificado en el CAI. Por "
-"favor,actualizá el rango o utilizá un CAI diferente con otro rango."
+"El número de remito %s excede el rango especificado en el CAI. Por favor,"
+"actualizá el rango o utilizá un CAI diferente con otro rango."
 
 #. module: l10n_ar_stock
 #. odoo-python
@@ -482,8 +482,8 @@ msgstr "a"
 #. module: l10n_ar_stock
 #: model:mail.template,subject:l10n_ar_stock.email_template_ar_remitos_delivery_guide
 msgid ""
-"{{ object.company_id.name }} Document (Ref "
-"{{ object.l10n_ar_delivery_guide_number }})"
+"{{ object.company_id.name }} Document (Ref {{ object."
+"l10n_ar_delivery_guide_number }})"
 msgstr ""
-"Documento de {{ object.company_id.name }} (Ref "
-"{{ object.l10n_ar_delivery_guide_number }})"
+"Documento de {{ object.company_id.name }} (Ref {{ object."
+"l10n_ar_delivery_guide_number }})"

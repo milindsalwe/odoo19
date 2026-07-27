@@ -382,7 +382,8 @@ msgstr "Nessuna registrazione trovata"
 #. odoo-python
 #: code:addons/event_crm/models/event_event.py:0
 msgid "Only Event Managers are allowed to re-generate all leads."
-msgstr "Solo i responsabili dell'evento possono generare di nuovo tutti i lead."
+msgstr ""
+"Solo i responsabili dell'evento possono generare di nuovo tutti i lead."
 
 #. module: event_crm
 #: model:ir.model.fields.selection,name:event_crm.selection__event_lead_rule__lead_type__opportunity

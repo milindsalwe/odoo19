@@ -470,36 +470,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Пароль клієнта"
-
-#~ msgid "Confirm"
-#~ msgstr "Підтвердити"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Видалити з Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Видалити з обох"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Видалити з поточного облікового запису каленадря Microsoft"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Залиште його незайманим"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Наступна синхронізація"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Скидання облікового запису календаря Outlook"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Синхронізувати всі існуючі події"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Синхронізувати лише нові події"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Існуючі події користувача"

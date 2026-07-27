@@ -119,7 +119,8 @@ msgstr "아직 %s 이(가) 없습니다!"
 msgid ""
 "Note that Odoo cannot track replies if they are sent towards email addresses "
 "to this database."
-msgstr "Odoo 에서는 이 데이터베이스의 이메일 주소로 보낸 답신을 추적할 수 없습니다."
+msgstr ""
+"Odoo 에서는 이 데이터베이스의 이메일 주소로 보낸 답신을 추적할 수 없습니다."
 
 #. module: mass_mailing_crm
 #. odoo-python

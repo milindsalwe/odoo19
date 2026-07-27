@@ -604,15 +604,3 @@ msgstr "作業区 生産記録"
 #: code:addons/mrp_account/models/mrp_workorder.py:0
 msgid "[WC] %s"
 msgstr "[WC] %s"
-
-#~ msgid "Acme Corp."
-#~ msgstr "Acme Corp."
-
-#~ msgid "Laptop"
-#~ msgstr "ノートパソコン"
-
-#~ msgid "REF123"
-#~ msgstr "REF123"
-
-#~ msgid "Units"
-#~ msgstr "個"

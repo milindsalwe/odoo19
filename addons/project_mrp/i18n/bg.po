@@ -91,17 +91,3 @@ msgstr "Движение в склада"
 #, fuzzy
 msgid "Stock Rule"
 msgstr "Правило зс наличност"
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "Спецификациите на материалите Ви позволяват да дефинирате списъка с "
-#~ "необходимите суровини, използвани за производството на завършен продукт; "
-#~ "чрез производствена поръчка или пакет от продукти."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "Не е намерена спецификация на материалите. Нека да създадем една!"

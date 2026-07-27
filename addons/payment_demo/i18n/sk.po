@@ -347,7 +347,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #, fuzzy
 msgid "You selected the following demo payment status: %s"
 msgstr "Vybrali ste nasledujúci stav demo platby: %s"
-
-#, fuzzy
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Zachytiť sumu ručne"

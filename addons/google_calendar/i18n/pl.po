@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-19 17:37+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-21 23:27+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Polish <https://translate.odoo.com/projects/odoo-master/"
@@ -70,7 +70,7 @@ msgstr "(Bez tytułu)"
 #. module: google_calendar
 #: model_terms:ir.ui.view,arch_db:google_calendar.res_config_settings_view_form
 msgid ""
-"<i class=\"fa fa-info-circle fa-sm me-1\"/>\n"
+"<i class=\"oi oi-filled oi-sm me-1\" data-icon=\"info\"/>\n"
 "                                When checked, Google Calendar will not "
 "automatically add a video call link to events without a location."
 msgstr ""
@@ -464,33 +464,3 @@ msgid ""
 msgstr ""
 "wydaje się, że nie masz uprawnień do modyfikacji tego wydarzenia w "
 "Kalendarzu Google"
-
-#~ msgid "Confirm"
-#~ msgstr "Potwierdź"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Usuń z Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Usuń z obu"
-
-#~ msgid "Delete from the current Google Calendar account"
-#~ msgstr "Usuń z bieżącego konta Kalendarza Google"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Zostaw je nietknięte"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Następna synchronizacja"
-
-#~ msgid "Reset Google Calendar Account"
-#~ msgstr "Zresetuj konto Kalendarza Google"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Zsynchronizuj wszystkie istniejące wydarzenia"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Zsynchronizuj tylko nowe wydarzenia"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Istniejące wydarzenia użytkownika"

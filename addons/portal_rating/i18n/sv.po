@@ -249,18 +249,3 @@ msgstr ""
 #: code:addons/portal_rating/static/src/xml/portal_tools.xml:0
 msgid "reviews"
 msgstr ""
-
-#~ msgid "Average"
-#~ msgstr "Genomsnitt"
-
-#~ msgid "Details"
-#~ msgstr "Detaljer"
-
-#~ msgid "Remove Selection"
-#~ msgstr "Ta bort markerade"
-
-#~ msgid "comments"
-#~ msgstr "kommentarer"
-
-#~ msgid "stars"
-#~ msgstr "stjärnor"

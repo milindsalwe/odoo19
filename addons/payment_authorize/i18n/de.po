@@ -152,8 +152,8 @@ msgid ""
 "Could not retrieve the transaction details. (error code: %(error_code)s; "
 "error_details: %(error_message)s)"
 msgstr ""
-"Die Transaktionsdetails konnten nicht abgerufen werden. (Fehlercode: %"
-"(error_code)s; error_details: %(error_message)s)"
+"Die Transaktionsdetails konnten nicht abgerufen werden. (Fehlercode: "
+"%(error_code)s; error_details: %(error_message)s)"
 
 #. module: payment_authorize
 #: model:payment.method,name:payment_authorize.payment_method_diners
@@ -355,11 +355,3 @@ msgstr "JJ"
 #: code:addons/payment_authorize/models/payment_provider.py:0
 msgid "Your Authorize.Net webhook was successfully set up!"
 msgstr ""
-
-#~ msgid "How to get paid with Authorize.Net"
-#~ msgstr "Über Authorize.Net bezahlt werden"
-
-#~ msgid "This action cannot be performed while the provider is disabled."
-#~ msgstr ""
-#~ "Diese Aktion kann nicht durchgeführt werden, wenn der Anbieter "
-#~ "deaktiviert ist."

@@ -424,6 +424,3 @@ msgid ""
 msgstr ""
 "Nie możesz usunąć pracownika który może być użyty w aktywnej sesji PoS, "
 "najpierw zamknij sesję: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Kasa zamknięta"

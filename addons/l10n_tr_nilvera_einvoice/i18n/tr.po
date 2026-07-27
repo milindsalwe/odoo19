@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 18:12+0000\n"
+"POT-Creation-Date: 2026-07-24 18:40+0000\n"
 "PO-Revision-Date: 2026-01-17 12:51+0000\n"
 "Last-Translator: \"Deniz Guvener Unal (degu)\" <degu@odoo.com>\n"
 "Language-Team: Turkish <https://translate.odoo.com/projects/odoo-s19-1-l10n/"
@@ -239,6 +239,17 @@ msgstr ""
 
 #. module: l10n_tr_nilvera_einvoice
 #. odoo-python
+#: code:addons/l10n_tr_nilvera_einvoice/models/account_move.py:0
+msgid "Cancellation request created on Nilvera."
+msgstr ""
+
+#. module: l10n_tr_nilvera_einvoice
+#: model:ir.model.fields.selection,name:l10n_tr_nilvera_einvoice.selection__account_move__l10n_tr_nilvera_send_status__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: l10n_tr_nilvera_einvoice
+#. odoo-python
 #: code:addons/l10n_tr_nilvera_einvoice/models/account_move_send.py:0
 msgid "Check Invoice Type"
 msgstr ""
@@ -413,6 +424,11 @@ msgid "Cotton, Mohair, Wool and Fleece, Raw Hide and Skin Deliveries"
 msgstr ""
 
 #. module: l10n_tr_nilvera_einvoice
+#: model:ir.model,website_form_label:l10n_tr_nilvera_einvoice.model_res_partner
+msgid "Create a Customer"
+msgstr ""
+
+#. module: l10n_tr_nilvera_einvoice
 #: model_terms:ir.actions.act_window,help:l10n_tr_nilvera_einvoice.action_l10n_tr_nilvera_einvoice_account_tax_code_list
 msgid "Create a GIB Reason"
 msgstr ""
@@ -570,8 +586,8 @@ msgstr ""
 #. module: l10n_tr_nilvera_einvoice
 #: model:ir.model.fields,help:l10n_tr_nilvera_einvoice.field_l10n_tr_nilvera_einvoice_account_tax_code__percentage
 msgid ""
-"Enter the applicable withholding tax rate for this code as a whole number "
-"(e.g., 40 for 40%). \n"
+"Enter the applicable withholding tax rate for this code as a whole number (e."
+"g., 40 for 40%). \n"
 "This field is used specifically for withholding tax codes and defines the "
 "percentage to be withheld from the total amount."
 msgstr ""
@@ -995,6 +1011,14 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_tr_nilvera_einvoice/models/account_move.py:0
 msgid ""
+"Only e-Archive invoices that have been sent successfully to Nilvera can be "
+"cancelled."
+msgstr ""
+
+#. module: l10n_tr_nilvera_einvoice
+#. odoo-python
+#: code:addons/l10n_tr_nilvera_einvoice/models/account_move.py:0
+msgid ""
 "Oops, seems like you're unauthorised to do this. Try another API key with "
 "more rights or contact Nilvera."
 msgstr ""
@@ -1166,6 +1190,11 @@ msgstr ""
 msgid ""
 "Renovation, Maintenance and Repair Services for Machinery, Equipment, Fixed "
 "Assets and Vehicles"
+msgstr ""
+
+#. module: l10n_tr_nilvera_einvoice
+#: model_terms:ir.ui.view,arch_db:l10n_tr_nilvera_einvoice.account_nilvera_view_move_form
+msgid "Request Nilvera Cancellation"
 msgstr ""
 
 #. module: l10n_tr_nilvera_einvoice
@@ -1785,18 +1814,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:l10n_tr_nilvera_einvoice.account_nilvera_view_move_form
 msgid "is"
 msgstr ""
-
-#~ msgid "Check tags on company(s)"
-#~ msgstr "Şirket(ler) üzerindeki etiketleri kontrol edin"
-
-#~ msgid ""
-#~ "Please ensure that your company contact has either the 'MERSISNO' or "
-#~ "'TICARETSICILNO' tag with a value assigned."
-#~ msgstr ""
-#~ "Lütfen şirket kontaktınızda 'MERSISNO' veya 'TICARETSICILNO' etiketinin "
-#~ "değerle birlikte ekli olduğundan emin olun."
-
-#~ msgid "You cannot reset to draft an entry that has been sent to Nilvera."
-#~ msgstr ""
-#~ "Nilvera'ya gönderilmiş bir girişi taslak haline getirmek için "
-#~ "sıfırlayamazsınız."

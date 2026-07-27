@@ -129,7 +129,8 @@ msgstr ""
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_services_consultant_mail
 msgid ""
 "Would you mind leaving your email address so that we can reach you back?"
-msgstr "Har du noget imod at give os din e-mailadresse, så vi kan kontakte dig?"
+msgstr ""
+"Har du noget imod at give os din e-mailadresse, så vi kan kontakte dig?"
 
 #. module: website_hr_recruitment_livechat
 #: model:chatbot.script.answer,name:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_rd_chat_hr_yes

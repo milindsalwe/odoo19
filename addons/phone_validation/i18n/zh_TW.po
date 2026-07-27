@@ -111,8 +111,8 @@ msgid ""
 "Blocked by deletion of portal account %(portal_user_name)s by %(user_name)s "
 "(#%(user_id)s)"
 msgstr ""
-"已封鎖，因為 %(user_name)s（#%(user_id)s）已刪除客戶頁面帳號 %"
-"(portal_user_name)s"
+"已封鎖，因為 %(user_name)s（#%(user_id)s）已刪除客戶頁面帳號 "
+"%(portal_user_name)s"
 
 #. module: phone_validation
 #: model:ir.model,name:phone_validation.model_res_partner
@@ -205,7 +205,8 @@ msgstr "勾選代表有訊息發生傳送錯誤。"
 msgid ""
 "If the sanitized phone number is on the blacklist, the contact won't receive "
 "mass mailing sms anymore, from any list"
-msgstr "如果已清理的電話號碼在黑名單中，則該聯絡人將不會再收到來自任何列表的群發簡訊"
+msgstr ""
+"如果已清理的電話號碼在黑名單中，則該聯絡人將不會再收到來自任何列表的群發簡訊"
 
 #. module: phone_validation
 #. odoo-python

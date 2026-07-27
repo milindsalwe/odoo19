@@ -409,6 +409,3 @@ msgid ""
 msgstr ""
 "활성화 중인 PoS 세션을 사용하는 사원은 삭제할 수가 없으니, 먼저 세션(들)을 닫"
 "아주세요: \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "마감된 금전 등록기"

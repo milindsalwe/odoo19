@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-19 23:41+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Romanian <https://translate.odoo.com/projects/odoo-master/"
@@ -231,8 +231,8 @@ msgid ""
 "%(operations)s have default source or destination locations within warehouse "
 "%(warehouse)s, therefore you cannot archive it."
 msgstr ""
-"%(operations)s au locații sursă sau destinație implicite în depozitul %"
-"(warehouse)s, prin urmare nu puteți arhiva."
+"%(operations)s au locații sursă sau destinație implicite în depozitul "
+"%(warehouse)s, prin urmare nu puteți arhiva."
 
 #. module: stock
 #. odoo-python
@@ -346,8 +346,8 @@ msgstr "'Pachete - %s' % (object.name)"
 msgid ""
 "'Picking Operations - %s - %s' % (object.partner_id.name or '', object.name)"
 msgstr ""
-"'Operațiuni de ridicare - %s - %s' % (object.partner_id.name or '', "
-"object.name)"
+"'Operațiuni de ridicare - %s - %s' % (object.partner_id.name or '', object."
+"name)"
 
 #. module: stock
 #. odoo-python
@@ -573,13 +573,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -614,7 +614,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1885,11 +1885,11 @@ msgstr "Nu se poate găsi o rută generică %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
-"Nu se poate muta un container care are pachete într-o altă locație (%"
-"(old_location)s) într-o locație diferită (%(new_location)s)."
+"Nu se poate muta un container care are pachete într-o altă locație "
+"(%(old_location)s) într-o locație diferită (%(new_location)s)."
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
@@ -2012,8 +2012,8 @@ msgstr "Modificarea produsului este permisă doar în starea „Ciornă”."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Caracter(e) folosit(e) pentru a separa datele conținute într-un cod de bare "
 "agregat (adică un cod de bare care conține mai multe codificări de coduri de "
@@ -3639,12 +3639,6 @@ msgstr "Persoane interesate"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Urmăritori (Parteneri)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Pictogramă minunată pentru font, de ex. fa-sarcini"
 
 #. module: stock
 #. odoo-javascript
@@ -5506,6 +5500,12 @@ msgid "Mark as To Do"
 msgstr ""
 
 #. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse_orderpoint_tree_editable
 msgid "Max"
@@ -5975,8 +5975,8 @@ msgid ""
 "No rule has been found to replenish \"%(product)s\" in \"%(location)s\".\n"
 "Verify the routes configuration on the product."
 msgstr ""
-"Nu a fost găsită nicio regulă care să se reumple \"%(product)s\" în \"%"
-"(location)s\".\n"
+"Nu a fost găsită nicio regulă care să se reumple \"%(product)s\" în "
+"\"%(location)s\".\n"
 "Verificați configurația fișelor tehnologice pe produs."
 
 #. module: stock
@@ -8261,11 +8261,11 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
-"Regula %(rule)s îi aparține %(rule_company)s în timp ce ruta îi aparține %"
-"(route_company)s."
+"Regula %(rule)s îi aparține %(rule_company)s în timp ce ruta îi aparține "
+"%(route_company)s."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
@@ -8612,11 +8612,11 @@ msgstr "Numere de serie"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"Numărul de serie (%(serial_number)s) există deja în locație (locuri): %"
-"(location_list)s. Vă rugăm să corectați numărul de serie codificat."
+"Numărul de serie (%(serial_number)s) există deja în locație (locuri): "
+"%(location_list)s. Vă rugăm să corectați numărul de serie codificat."
 
 #. module: stock
 #. odoo-python
@@ -8627,9 +8627,9 @@ msgid ""
 "\n"
 "Please correct this to prevent inconsistent data."
 msgstr ""
-"Numărul de serie (%(serial_number)s) nu este localizat în %"
-"(source_location)s, dar este localizat în locație (locuri): %"
-"(other_locations)s."
+"Numărul de serie (%(serial_number)s) nu este localizat în "
+"%(source_location)s, dar este localizat în locație (locuri): "
+"%(other_locations)s."
 
 #. module: stock
 #. odoo-python
@@ -8640,11 +8640,11 @@ msgid ""
 "\n"
 "Source location for this move will be changed to %(recommended_location)s"
 msgstr ""
-"Numărul de serie (%(serial_number)s) nu este localizat în %"
-"(source_location)s, dar este localizat în locație (locuri): %"
-"(other_locations)s.\n"
-"Locația sursă pentru acest transfer va fi schimbată în %"
-"(recommended_location)s"
+"Numărul de serie (%(serial_number)s) nu este localizat în "
+"%(source_location)s, dar este localizat în locație (locuri): "
+"%(other_locations)s.\n"
+"Locația sursă pentru acest transfer va fi schimbată în "
+"%(recommended_location)s"
 
 #. module: stock
 #. odoo-javascript
@@ -9494,8 +9494,8 @@ msgstr "Numărul de lot/serie (%s) este asociat cu alt produs."
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9503,8 +9503,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"Numărul de serie (%(serial_number)s) este deja folosit în locația(i): %"
-"(location_list)s.\n"
+"Numărul de serie (%(serial_number)s) este deja folosit în locația(i): "
+"%(location_list)s.\n"
 "\n"
 "Este de așteptat acest lucru? De exemplu, acest lucru poate apărea dacă o "
 "operațiune de livrare este validată înainte ca operațiunea de recepție "
@@ -10484,8 +10484,8 @@ msgstr "Tipul activității de excepție din înregistrare."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
 "Numere de serie indisponibile. Vă rugăm să corectați numerele de serie "
 "introduse: %(serial_numbers_to_locations)s"
@@ -10997,12 +10997,12 @@ msgstr "Când produsul ajunge în"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
-"Când produsele sunt necesare în <b>%(destination)s</b>, <br> <b>%"
-"(operation)s</b> sunt create din <b>%(source_location)s</b> pentru a acoperi "
-"necesarul. %(suffix)s"
+"Când produsele sunt necesare în <b>%(destination)s</b>, <br> "
+"<b>%(operation)s</b> sunt create din <b>%(source_location)s</b> pentru a "
+"acoperi necesarul. %(suffix)s"
 
 #. module: stock
 #. odoo-python
@@ -11017,8 +11017,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "Când este setat pe Adevărat, locația de destinație a mutării de stoc va fi "
 "cea din regulă. În caz contrar, va fi preluată din tipul de ridicare."
@@ -11278,11 +11278,11 @@ msgstr "Nu puteți dezactiva locațiile %s deoarece acestea încă conțin produ
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
-"Nu puteți arhiva locația %(location)s deoarece este folosită de depozitul %"
-"(warehouse)s"
+"Nu puteți arhiva locația %(location)s deoarece este folosită de depozitul "
+"%(warehouse)s"
 
 #. module: stock
 #. odoo-python
@@ -11495,8 +11495,8 @@ msgid ""
 "You still have ongoing operations for operation types %(operations)s in "
 "warehouse %(warehouse)s"
 msgstr ""
-"Încă aveți operațiuni în desfășurare pentru tipurile de operațiuni %"
-"(operations)s în depozitul %(warehouse)s"
+"Încă aveți operațiuni în desfășurare pentru tipurile de operațiuni "
+"%(operations)s în depozitul %(warehouse)s"
 
 #. module: stock
 #. odoo-javascript
@@ -11817,258 +11817,3 @@ msgid ""
 msgstr ""
 "{{ object.company_id.name }} Comanda de livrare (Ref {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Alegeți data"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Cod de bare Locație"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mixin catalog produs"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Istoricul cantităților de stoc"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DATA_DEMO"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "NUME_ORIGINE_DEMO_AFIȘAT"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "NUME_PARTENER_DEMONSTRATIV"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "NUME_PRODUS_DEMO_AFIȘAT"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "CANTITATE_DEMONSTRATIVA"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "NUME_AFIȘAT_SURSĂ_DEMO"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Nume Afișat Demonstrativ"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sistem de management al livrărilor"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Livrare estimată:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Dacă această casetă de selectare este bifată, Odoo va afișa automat "
-#~ "raportul de primire (dacă există mișcări de alocare) la validare."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "Niciun %s selectat sau o comandă de livrare selectată"
-
-#~ msgid "Print Label"
-#~ msgstr "Tipăriți eticheta"
-
-#~ msgid "Reason"
-#~ msgstr "Motiv"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Afișare raport de primire la validare"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Raport de primire stoc"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "Acest raport nu poate fi utilizat pentru %s finalizat și nefinalizat în "
-#~ "același timp"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Managementul transportului: organizează pachetele în flota ta sau la "
-#~ "transportatori."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Folosește raportul de primire"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "Nu toate componentele au putut fi rezervate. Faceți clic pe butonul "
-#~ "\"Verificați disponibilitatea\" pentru a încerca rezervarea componentelor."
-
-#~ msgid "Check Availability"
-#~ msgstr "Verifică disponibilitatea"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Apasă sau apasă Enter pentru a adăuga o descriere"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Calculați costurile de transport și expediați cu DHL"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calculați costurile de transport și expediați cu DHL<br/>\n"
-#~ "                                    <strong>(vă rugăm să mergeți la "
-#~ "Acasă&gt;Aplicații pentru instalare)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Calculați costurile de transport și expediați cu Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Calculați costurile de transport și expediați cu Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Calculați costurile de transport și expediați cu FedEx"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calculați costurile de transport și expediați cu FedEx<br/>\n"
-#~ "                                    <strong>(vă rugăm să mergeți la "
-#~ "Acasă&gt;Aplicații pentru instalare)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Calculați costurile de transport și expediați cu Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Calculați costurile de transport și expediați cu Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Calculează costurile de transport și expediază cu Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Calculați costurile de transport și expediați cu UPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calculați costurile de transport și expediați cu UPS<br/>\n"
-#~ "                                    <strong>(vă rugăm să mergeți la "
-#~ "Acasă&gt;Aplicații pentru instalare)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Calculați costurile de transport și expediați cu USPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calculați costurile de transport și expediați cu USPS<br/>\n"
-#~ "                                    <strong>(vă rugăm să mergeți la "
-#~ "Acasă&gt;Aplicații pentru instalare)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Calculați costurile de transport și expediați cu bpost"
-
-#~ msgid "DHL Connector"
-#~ msgstr "Conector DHL"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "Conector DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Returnează Nume Implicit"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Nume și Adresă Demonstrative"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Conector Easypost"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Conector Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Conector FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Generați Serii/Loturi"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Importați Seriile/Loturile"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Nu trebuie făcută verificarea disponibilități."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Puneți acest document în coletul de retur.<br/>\n"
-#~ "Coletul trebuie trimis la această adresă:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Conector pentru Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Conectori de transport"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Conector Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Conector Starshipit"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Câmp tehnic folosit pentru a calcula dacă butonul \"Check Availability\" "
-#~ "ar trebui să fie afișat."
-
-#~ msgid "UPS Connector"
-#~ msgstr "Conector UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "Conector USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mesaje Website"
-
-#~ msgid "Website communication history"
-#~ msgstr "Istoric comunicare website"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Conector bPost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Lot/SN demonstrativ"
-
-#~ msgid "Demo Product"
-#~ msgstr "Produs Demonstrativ"
-
-#~ msgid "Final Location"
-#~ msgstr "Locație finală"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Operațiunea aduce produsele într-o locație intermediară. Dar această "
-#~ "operațiune face parte dintr-un lanț de operațiuni care vizează locația "
-#~ "finală."
-
-#~ msgid "On hand:"
-#~ msgstr "În stoc:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Cantitate faptică"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo 9.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 18:54+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Hindi <https://translate.odoo.com/projects/odoo-master/mrp/hi/"
@@ -54,11 +54,12 @@ msgstr " <br/><br/> कॉम्पोनेंट यहां से लिए
 #: code:addons/mrp/models/stock_rule.py:0
 #, fuzzy
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
-" <br/><br/> तैयार प्रॉडक्ट को <b>%(destination)s</b> पर भेजें, <br/> जैसा कि <b>%"
-"(operation)s</b> में दिया गया है।"
+" <br/><br/> तैयार प्रॉडक्ट को <b>%(destination)s</b> पर भेजें, <br/> जैसा कि "
+"<b>%(operation)s</b> में दिया गया है।"
 
 #. module: mrp
 #: model:ir.model.fields.selection,name:mrp.selection__mrp_bom__ready_to_produce__all_available
@@ -308,38 +309,45 @@ msgid ":  hours"
 msgstr ":  घंटे"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2839,14 +2847,6 @@ msgid "Followers (Partners)"
 msgstr "फ़ॉलोवर (पार्टनर)"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "फॉन्ट के बेहतरीन आइकॉन जैसे, फा-टॉस्क"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3996,6 +3996,14 @@ msgstr "मास्टर प्रॉडक्शन शेड्यूल"
 #, fuzzy
 msgid "Material Availability"
 msgstr "सामग्री की उपलब्धता"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -6321,8 +6329,8 @@ msgid ""
 "The attribute value %(attribute)s set on product %(product)s does not match "
 "the BoM product %(bom_product)s."
 msgstr ""
-"प्रॉडक्ट %(product)s पर सेट किया गया एट्रिब्यूट वैल्यू %(attribute)s, बीओएम प्रॉडक्ट %"
-"(bom_product)s से मेल नहीं खाता है।"
+"प्रॉडक्ट %(product)s पर सेट किया गया एट्रिब्यूट वैल्यू %(attribute)s, बीओएम प्रॉडक्ट "
+"%(bom_product)s से मेल नहीं खाता है।"
 
 #. module: mrp
 #. odoo-python
@@ -7842,11 +7850,11 @@ msgstr ""
 #: code:addons/mrp/models/mrp_production.py:0
 #, fuzzy
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr ""
-"आपको प्रॉडक्ट के लिए लॉट/सीरियल नंबर देना होगा और उन्हें 'उपभोग' करना होगा: %"
-"(missing_products)s"
+"आपको प्रॉडक्ट के लिए लॉट/सीरियल नंबर देना होगा और उन्हें 'उपभोग' करना होगा: "
+"%(missing_products)s"
 
 #. module: mrp
 #: model:ir.actions.act_window,name:mrp.action_mrp_production_backorder
@@ -7990,91 +7998,3 @@ msgstr "वास्तविक अवधि"
 #, fuzzy
 msgid "split"
 msgstr "स्प्लिट करें"
-
-#, fuzzy
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "मैन्युफ़ैक्चरिंग ऑर्डर के लिए अलोकेशन रिपोर्ट"
-
-#, fuzzy
-#~ msgid "Create backorder"
-#~ msgstr "बैकऑर्डर बनाएं"
-
-#, fuzzy
-#~ msgid "MRP Reception Report"
-#~ msgstr "एमआरपी रिसेप्शन रिपोर्ट"
-
-#, fuzzy
-#~ msgid "No Backorder"
-#~ msgstr "कोई बैकऑर्डर नहीं"
-
-#, fuzzy
-#~ msgid "Produce All"
-#~ msgstr "सभी प्रोड्यूस करें"
-
-#, fuzzy
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "मात्राएं सेट करें और पुष्टि करें"
-
-#, fuzzy
-#~ msgid "Show Produce"
-#~ msgstr "प्रोड्यूस दिखाएं"
-
-#, fuzzy
-#~ msgid "Show Produce All"
-#~ msgstr "'सभी प्रोेड्यूस' दिखाएं"
-
-#, fuzzy
-#~ msgid "Stock Reception Report"
-#~ msgstr "स्टॉक रिसेप्शन रिपोर्ट"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr ""
-#~ "एक टेक्निकल फ़ील्ड जो यह चेक करता है कि \"सब कुछ बनाएं\" वाला बटन स्क्रीन पर दिखना "
-#~ "चाहिए या नहीं"
-
-#, fuzzy
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr ""
-#~ "एक टेक्निकल फ़ील्ड जो यह चेक करता है कि \"बनाएं\" बटन स्क्रीन पर दिखना चाहिए या नहीं"
-
-#, fuzzy
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "मैन्युफ़ैक्चरिंग ऑर्डर के साथ रिसेप्शन रिपोर्ट का इस्तेमाल करें"
-
-#, fuzzy
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr "कस्टमर ऑर्डर या अन्य मैन्युफ़ैक्चरिंग ऑर्डर के लिए प्रॉडक्शन मात्रा देखें और आवंटित करें"
-
-#, fuzzy
-#~ msgid "Check availability"
-#~ msgstr "उपलब्धता देखें"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "ऑपरेशन पर निर्भरता"
-
-#, fuzzy
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "इस वर्क ऑर्डर से अब तक हैंडल किए गए प्रॉडक्ट की संख्या"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "बचा हुआ समय"
-
-#, fuzzy
-#~ msgid "Unbuild: %s"
-#~ msgstr "अनबिल्ड: %s"
-
-#~ msgid "Website Messages"
-#~ msgstr "वेबसाइट मैसेज"
-
-#~ msgid "Website communication history"
-#~ msgstr "वेबसाइट कम्यूनिकेशन हिस्ट्री"
-
-#~ msgid "days"
-#~ msgstr "दिन"
-
-#~ msgid "Hidden"
-#~ msgstr "छिपाया गया"

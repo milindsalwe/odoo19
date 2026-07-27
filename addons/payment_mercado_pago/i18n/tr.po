@@ -483,6 +483,3 @@ msgid ""
 msgstr ""
 "Ödemeniz alacak kaydedildi. Özetinizde ücreti bir ekstre tanımlayıcısı "
 "olarak göreceksiniz."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Mercado Pago Hesabınızın Bağlantısını Kesme"

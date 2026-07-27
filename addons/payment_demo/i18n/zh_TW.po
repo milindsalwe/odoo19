@@ -304,12 +304,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "您選擇了以下演示付款狀態： %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "手動獲取金額"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "永遠不應啟用模擬服務商。"
-
-#~ msgid "Test Mode"
-#~ msgstr "測試模式"

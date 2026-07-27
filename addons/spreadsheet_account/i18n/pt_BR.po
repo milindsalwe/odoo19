@@ -265,7 +265,8 @@ msgstr "Defina como TRUE para incluir entradas não lançadas."
 #. odoo-javascript
 #: code:addons/spreadsheet_account/static/src/plugins/accounting_plugin.js:0
 msgid "The balance for given account tag could not be computed."
-msgstr "Não foi possível calcular o saldo de uma determinada etiqueta de conta."
+msgstr ""
+"Não foi possível calcular o saldo de uma determinada etiqueta de conta."
 
 #. module: spreadsheet_account
 #. odoo-javascript
@@ -298,8 +299,8 @@ msgid ""
 "The date range. Supported formats are \"21/12/2022\", \"Q1/2022\", "
 "\"12/2022\", and \"2022\"."
 msgstr ""
-"O intervalo de datas. Os formatos compatíveis são \"21/12/2022\", \"Q1/"
-"2022\", \"12/2022\" e \"2022\"."
+"O intervalo de datas. Os formatos compatíveis são \"21/12/2022\", "
+"\"Q1/2022\", \"12/2022\" e \"2022\"."
 
 #. module: spreadsheet_account
 #. odoo-javascript

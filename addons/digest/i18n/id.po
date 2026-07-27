@@ -580,8 +580,8 @@ msgid ""
 "automatically switched your preference to %(new_perioridicy_str)s Digests."
 msgstr ""
 "Kita menyadari Anda tidak masuk dalam beberapa hari terakhir. Kita secara "
-"otomatis telah mengganti preferensi Anda menjadi Digest %"
-"(new_perioridicy_str)s."
+"otomatis telah mengganti preferensi Anda menjadi Digest "
+"%(new_perioridicy_str)s."
 
 #. module: digest
 #: model:ir.model.fields.selection,name:digest.selection__digest_digest__periodicity__weekly
@@ -644,10 +644,3 @@ msgstr "triwulan"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "mingguan"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Ketik \"@\" untuk menotifikasi seseorang di pesan, atau \"#\" untuk "
-#~ "menghubungkan channel. Coba notifikasi @OdooBot untuk mengetes fitur ini."

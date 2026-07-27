@@ -64,8 +64,7 @@ msgstr "โทเค็นผู้ใช้ Microsoft"
 msgid ""
 "Something went wrong during your token generation. Maybe your Authorization "
 "Code is invalid"
-msgstr ""
-"มีข้อผิดพลาดเกิดขึ้นระหว่างการสร้างโทเค็นของคุณ รหัสการยืนยันของคุณอาจไม่ถูกต้อง"
+msgstr "มีข้อผิดพลาดเกิดขึ้นระหว่างการสร้างโทเค็นของคุณ รหัสการยืนยันของคุณอาจไม่ถูกต้อง"
 
 #. module: microsoft_account
 #: model:ir.model,name:microsoft_account.model_res_users

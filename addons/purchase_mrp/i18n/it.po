@@ -152,4 +152,5 @@ msgstr ""
 #. odoo-python
 #: code:addons/purchase_mrp/models/mrp_bom.py:0
 msgid "The total cost share for a BoM's component have to be 100"
-msgstr "La quota totale del costo per il componente di una DiBa deve essere 100"
+msgstr ""
+"La quota totale del costo per il componente di una DiBa deve essere 100"

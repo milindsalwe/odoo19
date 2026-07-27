@@ -250,9 +250,3 @@ msgstr "hareketsizlik"
 #: model:ir.model,name:auth_timeout.model_ir_websocket
 msgid "websocket message handling"
 msgstr "websocket mesaj işleme"
-
-#~ msgid "Inactivity"
-#~ msgstr "Hareketsizlik"
-
-#~ msgid "Session"
-#~ msgstr "Oturum"

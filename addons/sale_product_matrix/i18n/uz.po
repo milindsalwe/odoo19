@@ -131,29 +131,3 @@ msgid ""
 msgstr ""
 "Bir nechta sotish qatorlarida mavjud bo‘lgan mahsulot miqdorini o‘zgartira "
 "olmaysiz."
-
-#, fuzzy
-#~ msgid "Add product mode"
-#~ msgstr "Mahsulot rejimini qo‘shish"
-
-#, fuzzy
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Konfigurator: buyurtmaga mos keladigan mahsulot variantini qo‘shish uchun "
-#~ "xususiyat qiymatlarini tanlang. To‘r: xususiyat qiymatlari jadvalidan bir "
-#~ "vaqtning o‘zida bir nechta variantni qo‘shing"
-
-#, fuzzy
-#~ msgid "Order Grid Entry"
-#~ msgstr "Buyurtma jadvali yozuvi"
-
-#, fuzzy
-#~ msgid "Product Configurator"
-#~ msgstr "Mahsulot konfiguratori"
-
-#, fuzzy
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Sotish varianti tanlovi"

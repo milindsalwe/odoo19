@@ -487,6 +487,3 @@ msgid ""
 msgstr ""
 "Il pagamento è stato accreditato. Nel riepilogo vedrai l'addebito come "
 "identificatore dell'estratto conto."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Disconnetti account Mercado Pago"

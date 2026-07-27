@@ -192,7 +192,8 @@ msgstr "查看休假"
 msgid ""
 "You cannot delete timesheets that are linked to time off requests. Please "
 "cancel your time off request from the Time Off application instead."
-msgstr "不可刪除連結至休假請求的工時表。請改為在「休假」應用程式取消你的休假請求。"
+msgstr ""
+"不可刪除連結至休假請求的工時表。請改為在「休假」應用程式取消你的休假請求。"
 
 #. module: project_timesheet_holidays
 #. odoo-python

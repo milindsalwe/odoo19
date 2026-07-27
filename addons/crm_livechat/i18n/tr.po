@@ -66,11 +66,11 @@ msgstr "Bir yeni aday oluştur (/aday başlığı)"
 #. odoo-python
 #: code:addons/crm_livechat/models/discuss_channel.py:0
 msgid ""
-"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead title%"
-"(i_end)s%(pre_end)s"
+"Create a new lead with: %(pre_start)s%(lead_command)s %(i_start)slead "
+"title%(i_end)s%(pre_end)s"
 msgstr ""
-"Şununla yeni bir müşteri adayı oluşturun: %(pre_start)s%(lead_command)s %"
-"(i_start)s müşteri adayı başlığı%(i_end)s%(pre_end)s"
+"Şununla yeni bir müşteri adayı oluşturun: %(pre_start)s%(lead_command)s "
+"%(i_start)s müşteri adayı başlığı%(i_end)s%(pre_end)s"
 
 #. module: crm_livechat
 #: model:ir.model,website_form_label:crm_livechat.model_crm_lead

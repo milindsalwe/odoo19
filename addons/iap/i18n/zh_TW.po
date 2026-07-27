@@ -369,8 +369,3 @@ msgstr "查看我的服務"
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "View your IAP Services and recharge your credits"
 msgstr "查看您的 IAP 服務並為您的點數加值"
-
-#~ msgid ""
-#~ "The request to the service timed out. Please contact the author of the "
-#~ "app. The URL it tried to contact was %s"
-#~ msgstr "對服務的請求逾時。請聯絡應用程式的作者。嘗試聯絡的網址是 %s"

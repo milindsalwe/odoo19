@@ -107,8 +107,8 @@ msgid ""
 "Some Azure attachments are in use, please migrate their cloud storages "
 "before disable this module"
 msgstr ""
-"ມີສິ່ງຄັດຕິດ Azure ບາງຢ່າງກຳລັງຖືກນຳໃຊ້ຢູ່, ກະລຸນາຍ້າຍຂໍ້ມູນການເກັບຮັກສາຄລາວຂອງພວກມັນ ກ່ອນທີ່ຈະປິດກາ"
-"ນນຳໃຊ້ມໍດູນນີ້"
+"ມີສິ່ງຄັດຕິດ Azure ບາງຢ່າງກຳລັງຖືກນຳໃຊ້ຢູ່, ກະລຸນາຍ້າຍຂໍ້ມູນການເກັບຮັກສາຄລາວຂອງພວກມັນ "
+"ກ່ອນທີ່ຈະປິດການນຳໃຊ້ມໍດູນນີ້"
 
 #. module: cloud_storage_azure
 #. odoo-python

@@ -314,9 +314,3 @@ msgid ""
 msgstr ""
 "Zaten bir borç dekontuyla ilişkilendirilmiş bir fatura için tekrar borç "
 "dekontu oluşturamazsınız."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Bu borç notu %s 'dan oluşturulmuştur"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

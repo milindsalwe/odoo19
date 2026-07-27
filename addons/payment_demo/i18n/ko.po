@@ -299,12 +299,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "다음 데모 결제 상태를 선택했습니다: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "수동으로 금액 포착"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "데모 공급업체는 활성화해서는 안됩니다."
-
-#~ msgid "Test Mode"
-#~ msgstr "테스트 모드"

@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-03 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 20:26+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
@@ -58,11 +58,12 @@ msgstr " <br/><br/>组件将取自<b>%s</b>。"
 #. odoo-python
 #: code:addons/mrp/models/stock_rule.py:0
 msgid ""
-" <br/><br/> The manufactured products will be moved towards <b>%"
-"(destination)s</b>, <br/> as specified from <b>%(operation)s</b> destination."
+" <br/><br/> The manufactured products will be moved towards "
+"<b>%(destination)s</b>, <br/> as specified from <b>%(operation)s</b> "
+"destination."
 msgstr ""
-" <br/><br/>制成产品将<br/>按照<b>%(operation)s</b>定义的目的地，被运往<b>%"
-"(destination)s</b>。"
+" <br/><br/>制成产品将<br/>按照<b>%(operation)s</b>定义的目的地，被运往"
+"<b>%(destination)s</b>。"
 
 #. module: mrp
 #: model:ir.model.fields.selection,name:mrp.selection__mrp_bom__ready_to_produce__all_available
@@ -280,38 +281,45 @@ msgid ":  hours"
 msgstr "：小时"
 
 #. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
 msgid ""
-"<i class=\"fa fa-calendar-o mx-1 mt-1\" role=\"img\" title=\"Deadline\"/>"
+"<i class=\"oi me-1 my-auto\" data-icon=\"schedule\" title=\"planned date "
+"start\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-clock-o me-1 my-auto\" title=\"planned date start\"/>"
+msgid ""
+"<i class=\"oi me-1\" data-icon=\"hourglass_bottom\" title=\"time remaining\"/"
+">"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-cubes mx-1 mt-1\" role=\"img\" title=\"Components "
-"Availability\"/>"
-msgstr ""
-
-#. module: mrp
-#: model_terms:ir.ui.view,arch_db:mrp.workcenter_line_kanban
-msgid "<i class=\"fa fa-hourglass-half me-1\" title=\"time remaining\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"build\" role=\"img\" title=\"Child "
+"MO's\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
 msgid ""
-"<i class=\"fa fa-hourglass-half mx-1 mt-1\" role=\"img\" title=\"Remaining "
-"Time\"/>"
+"<i class=\"oi mx-1 mt-1\" data-icon=\"calendar_today\" role=\"img\" "
+"title=\"Deadline\"/>"
 msgstr ""
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
-msgid "<i class=\"fa fa-wrench mx-1 mt-1\" role=\"img\" title=\"Child MO's\"/>"
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"hourglass_bottom\" role=\"img\" "
+"title=\"Remaining Time\"/>"
+msgstr ""
+
+#. module: mrp
+#: model_terms:ir.ui.view,arch_db:mrp.mrp_production_card_view
+msgid ""
+"<i class=\"oi mx-1 mt-1\" data-icon=\"inventory_2\" role=\"img\" "
+"title=\"Components Availability\"/>"
 msgstr ""
 
 #. module: mrp
@@ -2580,14 +2588,6 @@ msgid "Followers (Partners)"
 msgstr "关注者（合作伙伴）"
 
 #. module: mrp
-#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
-#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font Awesome图标，例如：fa-tasks"
-
-#. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_control_panel/mrp_bom_overview_control_panel.xml:0
 msgid "Forecast"
@@ -3623,6 +3623,14 @@ msgstr "主生产计划"
 #: model_terms:ir.ui.view,arch_db:mrp.view_mrp_production_filter
 msgid "Material Availability"
 msgstr "物料可用性"
+
+#. module: mrp
+#: model:ir.model.fields,help:mrp.field_mrp_production__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_routing_workcenter__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_unbuild__activity_type_icon
+#: model:ir.model.fields,help:mrp.field_mrp_workorder__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production_split__max_batch_size
@@ -5727,8 +5735,8 @@ msgid ""
 "The attribute value %(attribute)s set on product %(product)s does not match "
 "the BoM product %(bom_product)s."
 msgstr ""
-"产品%(product)s中设置的属性值%(attribute)s与物料清单（BOM）产品%"
-"(bom_product)s不匹配。"
+"产品%(product)s中设置的属性值%(attribute)s与物料清单（BOM）产"
+"品%(bom_product)s不匹配。"
 
 #. module: mrp
 #. odoo-python
@@ -7078,8 +7086,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid ""
-"You need to supply Lot/Serial Number for products and 'consume' them: %"
-"(missing_products)s"
+"You need to supply Lot/Serial Number for products and 'consume' them: "
+"%(missing_products)s"
 msgstr "您需要提供产品的批次/序列号并 “消耗” 它们： %(missing_products)s"
 
 #. module: mrp
@@ -7208,151 +7216,3 @@ msgstr "实际时长"
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "split"
 msgstr "拆分"
-
-#~ msgid "Allocation Report for Manufacturing Orders"
-#~ msgstr "制造订单分配报表"
-
-#~ msgid "Create backorder"
-#~ msgstr "创建欠单"
-
-#~ msgid "MRP Reception Report"
-#~ msgstr "物料需求计划（MRP）接收报表"
-
-#~ msgid "No Backorder"
-#~ msgstr "无欠单"
-
-#, fuzzy
-#~ msgid "Operation Category"
-#~ msgstr "操作类别"
-
-#~ msgid "Produce All"
-#~ msgstr "生产全部"
-
-#~ msgid "Set Quantities & Validate"
-#~ msgstr "设置数量和验证"
-
-#~ msgid "Show Produce"
-#~ msgstr "显示生产"
-
-#~ msgid "Show Produce All"
-#~ msgstr "显示生产全部"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "库存接收报表"
-
-#~ msgid "Technical field to check if produce all button can be shown"
-#~ msgstr "查看是否显示“生产全部”按钮的技术字段"
-
-#~ msgid "Technical field to check if produce button can be shown"
-#~ msgstr "查看是否显示“生产”按钮的技术字段"
-
-#~ msgid "Use Reception Report with Manufacturing Orders"
-#~ msgstr "将接收报表与制造订单一起使用"
-
-#~ msgid ""
-#~ "View and allocate production quantities to customer orders or other "
-#~ "manufacturing orders"
-#~ msgstr "查看并分配客户订单或其他制造订单的生产数量"
-
-#~ msgid "Check availability"
-#~ msgstr "检查可用性"
-
-#~ msgid ""
-#~ "Create operation level dependencies that will influence both planning and "
-#~ "the status of work orders upon MO confirmation. If this feature is "
-#~ "ticked, and nothing is specified, Odoo will assume that all operations "
-#~ "can be started simultaneously."
-#~ msgstr ""
-#~ "创建会影响制造订单（MO）确定后安排和工单状态的作业级依赖项。如果勾选该功"
-#~ "能，且未指定任何内容，Odoo将假定所有作业可以同时开始。"
-
-#~ msgid "MO Cancelled"
-#~ msgstr "MO 已取消"
-
-#~ msgid "MO Confirmed"
-#~ msgstr "MO 已确认"
-
-#~ msgid "MO Done"
-#~ msgstr "MO 已完成"
-
-#~ msgid "MO Progress"
-#~ msgstr "制造订单进度"
-
-#~ msgid "MO To Close"
-#~ msgstr "待关闭制造订单"
-
-#~ msgid "Operation Dependencies"
-#~ msgstr "作业依赖性"
-
-#~ msgid ""
-#~ "Set the order that work orders should be processed in. Activate the "
-#~ "feature within each BoM's Miscellaneous tab"
-#~ msgstr "设置工单处理顺序。在各物料清单（BOM）的杂项标签中启用该功能"
-
-#~ msgid "The number of products already handled by this work order"
-#~ msgstr "该工单已处理的产品数量"
-
-#, fuzzy
-#~ msgid "Time Remaining"
-#~ msgstr "剩余时间"
-
-#~ msgid "Total To Consume"
-#~ msgstr "待消耗总计"
-
-#~ msgid "Unbuild: %s"
-#~ msgstr "分解：%s"
-
-#~ msgid "Use Operation Dependencies"
-#~ msgstr "使用作业依赖性"
-
-#~ msgid "Website Messages"
-#~ msgstr "网站消息"
-
-#~ msgid "Website communication history"
-#~ msgstr "网站沟通记录"
-
-#~ msgid "days"
-#~ msgstr "天"
-
-#~ msgid "Final Location from procurement"
-#~ msgstr "采购物资最终位置"
-
-#~ msgid ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        Upload files to your product\n"
-#~ "                    </p><p>\n"
-#~ "                        Use this feature to store any files, like "
-#~ "drawings or specifications.\n"
-#~ "                    </p>"
-#~ msgstr ""
-#~ "<p class=\"o_view_nocontent_smiling_face\">\n"
-#~ "                        上传文件至产品\n"
-#~ "                    </p><p>\n"
-#~ "                        使用该功能保存任何文件，如图纸或规范。\n"
-#~ "                    </p>"
-
-#~ msgid "Attachments Count"
-#~ msgstr "附件数量"
-
-#~ msgid "Files attached to the product."
-#~ msgstr "附至产品的文件。"
-
-#~ msgid "Hidden"
-#~ msgstr "隐藏"
-
-#~ msgid ""
-#~ "Leave hidden if document only accessible on product form.\n"
-#~ "Select Bill of Materials to visualise this document as a product "
-#~ "attachment when this product is in a bill of material."
-#~ msgstr ""
-#~ "如果文档只能在产品表单中访问，则保持隐藏。\n"
-#~ "选择“物料清单”，当该产品在物料清单中时，将此文档可视化为产品附件。"
-
-#~ msgid "MRP : Visible at"
-#~ msgstr "MRP ：可见于"
-
-#~ msgid "Product Attachments"
-#~ msgstr "产品附件"
-
-#~ msgid "Product Document"
-#~ msgstr "产品文件"

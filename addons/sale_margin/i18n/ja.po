@@ -190,10 +190,3 @@ msgstr "販売数量 合計"
 #: model:ir.model.fields,field_description:sale_margin.field_sale_order_template_line__purchase_price
 msgid "Unit Cost"
 msgstr "単位原価"
-
-#~ msgid "Estimated Margins"
-#~ msgstr "見込みマージン"
-
-#~ msgid "This report performs analysis on estimated margins of sales orders."
-#~ msgstr ""
-#~ "このレポートは、販売オーダの見込マージンに関する分析を行うものです。"

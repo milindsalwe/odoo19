@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-21 12:45+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Uzbek <https://translate.odoo.com/projects/odoo-master/"
@@ -47,8 +47,8 @@ msgstr "# Mahsulotlar"
 msgid ""
 "%(base)s with a %(discount)s %% %(discount_type)s and %(surcharge)s extra "
 "fee\n"
-"Example: %(amount)s * %(discount_charge)s + %(price_surcharge)s → %"
-"(total_amount)s"
+"Example: %(amount)s * %(discount_charge)s + %(price_surcharge)s → "
+"%(total_amount)s"
 msgstr ""
 "%(base)s ga %(discount)s %% %(discount_type)s va %(surcharge)s qo‘shimcha "
 "to‘lov bilan. Misol: %(amount)s * %(discount_charge)s + %(price_surcharge)s "
@@ -59,11 +59,11 @@ msgstr ""
 #: code:addons/product/models/product_pricelist_item.py:0
 #, fuzzy
 msgid ""
-"%(item_name)s: end date (%(end_date)s) should be after start date (%"
-"(start_date)s)"
+"%(item_name)s: end date (%(end_date)s) should be after start date "
+"(%(start_date)s)"
 msgstr ""
-"%(item_name)s: tugash sanasi (%(end_date)s) boshlanish sanasidan (%"
-"(start_date)s) keyin bo‘lishi kerak"
+"%(item_name)s: tugash sanasi (%(end_date)s) boshlanish sanasidan "
+"(%(start_date)s) keyin bo‘lishi kerak"
 
 #. module: product
 #. odoo-python
@@ -278,23 +278,17 @@ msgstr "<b>Maslahat: 9.99 ga yaxlitlamoqchimisiz?</b>"
 
 #. module: product
 #: model_terms:ir.ui.view,arch_db:product.product_pricelist_item_form_view
-#, fuzzy
 msgid ""
-"<i class=\"fa fa-long-arrow-right mx-2 oe_edit_only\" aria-label=\"Arrow "
+"<i class=\"oi mx-2 oe_edit_only\" data-icon=\"east\" aria-label=\"Arrow "
 "icon\" title=\"Arrow\"/>"
 msgstr ""
-"<i class=\"fa fa-long-arrow-right mx-2 oe_edit_only\" aria-label=\"Arrow "
-"icon\" title=\"Arrow\"/>"
 
 #. module: product
 #: model_terms:ir.ui.view,arch_db:product.product_pricelist_view_kanban
-#, fuzzy
 msgid ""
-"<i class=\"fa fa-money\" role=\"img\" aria-label=\"Currency\" "
+"<i class=\"oi\" data-icon=\"payments\" role=\"img\" aria-label=\"Currency\" "
 "title=\"Currency\"/>"
 msgstr ""
-"<i class=\"fa fa-money\" role=\"img\" aria-label=\"Currency\" "
-"title=\"Currency\"/>"
 
 #. module: product
 #: model_terms:ir.ui.view,arch_db:product.product_category_form_view
@@ -1085,13 +1079,13 @@ msgstr ""
 #: code:addons/product/models/product_template.py:0
 #, fuzzy
 msgid ""
-"Changing the unit of measure for your product will apply a conversion 1 %"
-"(old_uom_name)s = 1 %(new_uom_name)s.\n"
+"Changing the unit of measure for your product will apply a conversion 1 "
+"%(old_uom_name)s = 1 %(new_uom_name)s.\n"
 "All existing records (Sales orders, Purchase orders, etc.) using this "
 "product will be updated by replacing the unit name."
 msgstr ""
-"Mahsulotingiz uchun o‘lchov birligini o‘zgartirish 1 %(old_uom_name)s = 1 %"
-"(new_uom_name)s konvertatsiyani qo‘llaydi. Ushbu mahsulotdan foydalanilgan "
+"Mahsulotingiz uchun o‘lchov birligini o‘zgartirish 1 %(old_uom_name)s = 1 "
+"%(new_uom_name)s konvertatsiyani qo‘llaydi. Ushbu mahsulotdan foydalanilgan "
 "barcha mavjud yozuvlar (Sotish buyurtmalari, Xarid buyurtmalari va "
 "boshqalar) birlik nomini almashtirish orqali yangilanadi."
 
@@ -2021,14 +2015,6 @@ msgid "Followers (Partners)"
 msgstr "Obunachilar (Hamkorlar)"
 
 #. module: product
-#: model:ir.model.fields,help:product.field_product_pricelist__activity_type_icon
-#: model:ir.model.fields,help:product.field_product_product__activity_type_icon
-#: model:ir.model.fields,help:product.field_product_template__activity_type_icon
-#, fuzzy
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font awesome belgisi, masalan fa-tasks"
-
-#. module: product
 #: model:ir.model.fields,help:product.field_product_pricelist_item__min_quantity
 #, fuzzy
 msgid ""
@@ -2820,6 +2806,13 @@ msgid "Material"
 msgstr ""
 
 #. module: product
+#: model:ir.model.fields,help:product.field_product_pricelist__activity_type_icon
+#: model:ir.model.fields,help:product.field_product_product__activity_type_icon
+#: model:ir.model.fields,help:product.field_product_template__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: product
 #: model_terms:ir.ui.view,arch_db:product.product_pricelist_item_form_view
 #, fuzzy
 msgid "Max. Margin"
@@ -3230,8 +3223,8 @@ msgstr ""
 #: code:addons/product/models/product_template_attribute_line.py:0
 #, fuzzy
 msgid ""
-"On the product %(product)s you cannot transform the attribute %"
-"(attribute_src)s into the attribute %(attribute_dest)s."
+"On the product %(product)s you cannot transform the attribute "
+"%(attribute_src)s into the attribute %(attribute_dest)s."
 msgstr ""
 "%(product)s mahsulotida %(attribute_src)s xususiyatini %(attribute_dest)s "
 "xususiyatiga o‘zgartira olmaysiz."
@@ -4623,8 +4616,8 @@ msgstr "'%s' ma'lumotnomasi allaqachon mavjud."
 #: code:addons/product/models/product_template_attribute_line.py:0
 #, fuzzy
 msgid ""
-"The attribute %(attribute)s must have at least one value for the product %"
-"(product)s."
+"The attribute %(attribute)s must have at least one value for the product "
+"%(product)s."
 msgstr ""
 "%(attribute)s atributi %(product)s mahsuloti uchun kamida bitta qiymatga ega "
 "bo‘lishi kerak."
@@ -4672,8 +4665,8 @@ msgstr "Mahsulot konfiguratorida ishlatiladigan ko‘rsatish turi."
 #: code:addons/product/models/product_product.py:0
 msgid ""
 "The exitings product has different attribute value. \"%(imported_values)s\" "
-"is not equivalent to \"%(existing_values)s\" for \"%(external_id)s\", \"%"
-"(id)s\""
+"is not equivalent to \"%(existing_values)s\" for \"%(external_id)s\", "
+"\"%(id)s\""
 msgstr ""
 
 #. module: product
@@ -5673,8 +5666,8 @@ msgstr ""
 #: code:addons/product/models/product_template_attribute_value.py:0
 #, fuzzy
 msgid ""
-"You cannot change the product of the value %(value)s set on product %"
-"(product)s."
+"You cannot change the product of the value %(value)s set on product "
+"%(product)s."
 msgstr ""
 "%(product)s mahsulotiga o‘rnatilgan %(value)s qiymatining mahsulotini "
 "o‘zgartira olmaysiz."
@@ -5684,8 +5677,8 @@ msgstr ""
 #: code:addons/product/models/product_template_attribute_value.py:0
 #, fuzzy
 msgid ""
-"You cannot change the value of the value %(value)s set on product %"
-"(product)s."
+"You cannot change the value of the value %(value)s set on product "
+"%(product)s."
 msgstr ""
 "%(product)s mahsulotiga o‘rnatilgan %(value)s qiymatini o‘zgartira olmaysiz."
 
@@ -6050,43 +6043,3 @@ msgstr "ga"
 #, fuzzy
 msgid "xlsx"
 msgstr "xlsx"
-
-#, fuzzy
-#~ msgid "Attached To"
-#~ msgstr "Biriktirilgan:"
-
-#, fuzzy
-#~ msgid "Creation"
-#~ msgstr "Yaratish"
-
-#, fuzzy
-#~ msgid "Document"
-#~ msgstr "Hujjat"
-
-#, fuzzy
-#~ msgid "History"
-#~ msgstr "Tarix"
-
-#, fuzzy
-#~ msgid "Image is a link"
-#~ msgstr "Rasm havola"
-
-#, fuzzy
-#~ msgid "on"
-#~ msgstr "da"
-
-#, fuzzy
-#~ msgid "<strong>Qty: </strong>"
-#~ msgstr "<strong>Miqdor: </strong>"
-
-#, fuzzy
-#~ msgid "Eco-friendly Wooden Chair"
-#~ msgstr "Ekologik yog‘och stul"
-
-#, fuzzy
-#~ msgid "Package Type A"
-#~ msgstr "A turdagi qadoq"
-
-#, fuzzy
-#~ msgid "Price:"
-#~ msgstr "Narx:"

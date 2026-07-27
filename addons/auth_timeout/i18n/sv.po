@@ -245,9 +245,3 @@ msgstr "av inaktivitet"
 #: model:ir.model,name:auth_timeout.model_ir_websocket
 msgid "websocket message handling"
 msgstr "hantering av websocket-meddelanden"
-
-#~ msgid "Inactivity"
-#~ msgstr "Inaktivitet"
-
-#~ msgid "Session"
-#~ msgstr "Session"

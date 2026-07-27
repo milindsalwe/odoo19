@@ -51,9 +51,10 @@ msgstr "<span class=\"o_stat_text\">毛利</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
-msgstr "\"項目\"計劃必須存在，其 id 必須在系統變量中設置為 analytic.project_plan"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
+msgstr ""
+"\"項目\"計劃必須存在，其 id 必須在系統變量中設置為 analytic.project_plan"
 
 #. module: analytic
 #. odoo-javascript

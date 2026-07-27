@@ -265,7 +265,8 @@ msgstr ""
 #. module: purchase_alternative
 #: model:ir.model,name:purchase_alternative.model_purchase_order_group
 msgid "Technical model to group PO for call to tenders"
-msgstr "Technisch model voor het groeperen van inkooporders voor aanbestedingen"
+msgstr ""
+"Technisch model voor het groeperen van inkooporders voor aanbestedingen"
 
 #. module: purchase_alternative
 #: model:ir.model.fields,help:purchase_alternative.field_purchase_alternative_create__origin_po_id

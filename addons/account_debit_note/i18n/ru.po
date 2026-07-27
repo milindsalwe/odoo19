@@ -315,9 +315,3 @@ msgid ""
 msgstr ""
 "Вы не можете создать дебетовую заметку для счета-фактуры, который уже связан "
 "с дебетовой заметкой."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Этот дебет-нот был создан из: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

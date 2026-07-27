@@ -310,9 +310,3 @@ msgid ""
 msgstr ""
 "既にデビットノートにリンクされている請求書に対してデビットノートを作成するこ"
 "とはできません。"
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "デビットノートが以下から作成されました：%s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

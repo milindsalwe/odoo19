@@ -113,24 +113,3 @@ msgstr ""
 msgid ""
 "You cannot change the quantity of a product present in multiple sale lines."
 msgstr "Et voi muuttaa useissa myyntiriveissä olevan tuotteen määrää."
-
-#~ msgid "Add product mode"
-#~ msgstr "Lisää tuotetila"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Konfiguraattori: valitse määritteen arvot lisätäksesi tilaukseen "
-#~ "vastaavan tuotevariantin.\n"
-#~ "Ruudukko: Lisää useita variantteja kerralla määritteen arvojen ruudukosta"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Tilausruudun merkintä"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Tuotekonfiguraattori"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Myyntivariantin valinta"

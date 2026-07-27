@@ -106,8 +106,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
 msgid ""
-"At least one of the following fields %(field_list)s is required on %"
-"(record)s."
+"At least one of the following fields %(field_list)s is required on "
+"%(record)s."
 msgstr "حداقل یکی از فیلدهای زیر %(field_list)s در %(record)s موردنیاز است."
 
 #. module: account_edi_ubl_cii
@@ -1998,40 +1998,3 @@ msgstr "fx"
 #: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
 msgid "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
 msgstr "urn:factur-x:pdfa:CrossIndustryDocument:invoice:1p0#"
-
-#~ msgid ""
-#~ "Code used to identify the Endpoint for BIS Billing 3.0 and its "
-#~ "derivatives.\n"
-#~ "             List available at https://docs.peppol.eu/poacc/billing/3.0/"
-#~ "codelist/eas/"
-#~ msgstr ""
-#~ "کد مورد استفاده برای شناسایی مقصد صدور صورت‌حساب BIS 3.0 و مشتقات آن.\n"
-#~ "فهرست کدها در https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/ قابل "
-#~ "دسترسی است"
-
-#~ msgid "Peppol Endpoint"
-#~ msgstr "مقصد Peppol"
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. It should contain exactly 10 digits "
-#~ "(Company Registry number).The expected format is: 1234567890"
-#~ msgstr ""
-#~ "پورتال Peppol معتبر نیست. این شماره باید دقیقاً 10 رقم (شماره ثبت شرکت) "
-#~ "داشته باشد. فرمت مورد انتظار به این شکل است: 1234567890"
-
-#~ msgid "The Peppol endpoint is not valid. The expected format is: 0239843188"
-#~ msgstr "مقصد Peppol معتبر نیست. قالب مورد نظر این است: 0239843188"
-
-#~ msgid ""
-#~ "The Peppol endpoint is not valid. The expected format is: 73282932000074"
-#~ msgstr "مقصد Peppol معتبر نیست. قالب موردنظر این است: 73282932000074"
-
-#~ msgid ""
-#~ "Unique identifier used by the BIS Billing 3.0 and its derivatives, also "
-#~ "known as 'Endpoint ID'."
-#~ msgstr ""
-#~ "شناسه‌ی منحصر به فرد مورد استفاده‌ی BIS Billing 3.0 و مشتقات آن، که «شناسه‌ی "
-#~ "مقصد» نیز نامیده می‌شود."
-
-#~ msgid "EN 16931"
-#~ msgstr "EN 16931"

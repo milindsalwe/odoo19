@@ -630,8 +630,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -641,8 +641,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -665,26 +665,3 @@ msgstr "天"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr "例如标准咨询套餐"
-
-#~ msgid "Online Payment"
-#~ msgstr "线上支付"
-
-#~ msgid "Prepayment percentage"
-#~ msgstr "预付百分比"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr "向客户申请线上支付，以便自动确认订单。"
-
-#~ msgid "Config Settings"
-#~ msgstr "配置设置"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "使用默认产品创建标准化优惠"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr "在责任销售报价上缺少所需产品和计量单位。"
-
-#~ msgid "Invoicing Journal"
-#~ msgstr "发票日记账"

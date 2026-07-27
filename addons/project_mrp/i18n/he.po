@@ -92,16 +92,3 @@ msgstr "תנועת מלאי"
 #, fuzzy
 msgid "Stock Rule"
 msgstr "כלל מלאי "
-
-#, fuzzy
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "עצי מוצר מאפשרים להגדיר את רשימת חומרי הגלם הדרושים לייצור מוצר מוגמר – "
-#~ "באמצעות פקודת ייצור או כחלק מסל מוצרים."
-
-#, fuzzy
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "לא נמצא עץ מוצר. בוא ניצור אחד"

@@ -425,10 +425,3 @@ msgid ""
 msgstr ""
 "Oxirgi %s to‘lovingiz tez orada amalga oshiriladi. Iltimos, qayta urinishdan "
 "oldin 24 soatgacha kuting yoki boshqa to‘lov usulidan foydalaning."
-
-#, fuzzy
-#~ msgid ""
-#~ "An error occurred during the processing of your payment. Please try again."
-#~ msgstr ""
-#~ "To‘lovni amalga oshirishda xatolik yuz berdi. Iltimos, qaytadan urinib "
-#~ "ko‘ring."

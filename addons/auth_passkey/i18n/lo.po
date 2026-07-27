@@ -138,8 +138,7 @@ msgstr "ລະຫັດ"
 msgid ""
 "Incorrect Passkey. Please provide a valid passkey or use a different "
 "authentication method."
-msgstr ""
-"ກະແຈຜ່ານບໍ່ຖືກຕ້ອງ. ກະລຸນາໃຊ້ກະແຈຜ່ານທີ່ຖືກຕ້ອງ ຫຼື ໃຊ້ວິທີການຢືນຢັນຕົວຕົນອື່ນ."
+msgstr "ກະແຈຜ່ານບໍ່ຖືກຕ້ອງ. ກະລຸນາໃຊ້ກະແຈຜ່ານທີ່ຖືກຕ້ອງ ຫຼື ໃຊ້ວິທີການຢືນຢັນຕົວຕົນອື່ນ."
 
 #. module: auth_passkey
 #: model:ir.model.fields,field_description:auth_passkey.field_auth_passkey_key__write_uid

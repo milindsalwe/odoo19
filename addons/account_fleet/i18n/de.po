@@ -37,8 +37,8 @@ msgstr ""
 "<span class=\"o_stat_text text-success\" invisible=\"account_move_state != "
 "'posted'\" title=\"Service's Bill\">Rechnung für Dienstleistung</span>\n"
 "                            <span class=\"o_stat_text text-warning\" "
-"invisible=\"account_move_state == 'posted'\" title=\"Service's Bill\">"
-"Rechnung für Dienstleistung</span>"
+"invisible=\"account_move_state == 'posted'\" title=\"Service's "
+"Bill\">Rechnung für Dienstleistung</span>"
 
 #. module: account_fleet
 #: model_terms:ir.ui.view,arch_db:account_fleet.fleet_vehicle_log_services_view_form
@@ -48,8 +48,8 @@ msgid ""
 "span>"
 msgstr ""
 "<span class=\"o_stat_value\">Neue</span>\n"
-"                                <span class=\"o_stat_text\">"
-"Dienstleistungsrechnung</span>"
+"                                <span "
+"class=\"o_stat_text\">Dienstleistungsrechnung</span>"
 
 #. module: account_fleet
 #: model:ir.model,name:account_fleet.model_account_account

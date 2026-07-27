@@ -71,10 +71,3 @@ msgstr "คำสั่งซื้อ"
 #: model:product.template,name:project_purchase.product_product_sand_product_template
 msgid "Sand"
 msgstr "Sand"
-
-#~ msgid ""
-#~ "Once you ordered your products from your supplier, confirm your request "
-#~ "for quotation and it will turn into a purchase order."
-#~ msgstr ""
-#~ "เมื่อคุณสั่งซื้อผลิตภัณฑ์จากซัพพลายเออร์แล้ว โปรดยืนยันคำขอใบเสนอราคาของคุณ "
-#~ "และมันจะเปลี่ยนเป็นใบสั่งซื้อ"

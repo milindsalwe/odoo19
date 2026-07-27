@@ -409,6 +409,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_holidays_attendance.hr_attendance_overtime_rule_view_form
 msgid "with a rate of"
 msgstr "con una tasa de"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Tipo de entrada de trabajo"

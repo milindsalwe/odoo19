@@ -2733,35 +2733,3 @@ msgstr "websocket mesajlarının idarə edilməsi"
 #: code:addons/html_editor/static/src/main/table/table_picker.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "No pictograms found."
-#~ msgstr "Heç bir piktoqram tapılmadı."
-
-#~ msgid "Try searching with other keywords."
-#~ msgstr "Digər açar sözlərlə axtarış etməyə çalışın."
-
-#~ msgid "The provided url is invalid"
-#~ msgstr "Təqdim olunan url etibarsızdır"
-
-#~ msgid ""
-#~ "'Alt tag' specifies an alternate text for an image, if the image cannot "
-#~ "be displayed (slow connection, missing image, screen reader ...)."
-#~ msgstr ""
-#~ "“Alt teq” şəkil göstərilmədikdə (yavaş bağlantı, şəkil yoxdur, ekran "
-#~ "oxuyucu və s.) onun əvəzinə göstəriləcək alternativ mətni təyin edir."
-
-#~ msgid "'Title tag' is shown as a tooltip when you hover the picture."
-#~ msgstr ""
-#~ "\"Başlıq teq”i şəklin üzərinə gətirdiyiniz zaman ipucu kimi göstərilir."
-
-#~ msgid "Description"
-#~ msgstr "Təsvir"
-
-#~ msgid "Edit media description"
-#~ msgstr "Media təsvirini redaktə edin"
-
-#~ msgid "Tooltip"
-#~ msgstr "Çıxan izah"
-
-#~ msgid "Transform the picture (click twice to reset transformation)"
-#~ msgstr "Şəkli çevirin (çevirməni sıfırlamaq üçün iki dəfə klikləyin)"

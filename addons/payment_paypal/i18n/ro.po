@@ -189,6 +189,3 @@ msgstr "ID Webhook"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "Trebuie să aveți o conexiune HTTPS pentru a genera un webhook."
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "Cum vă configurați contul de paypal?"

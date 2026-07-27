@@ -124,8 +124,8 @@ msgstr "定数値として許可されているのは、int、float、または 
 #: code:addons/account_tax_python/models/account_tax.py:0
 msgid "Only primitive types are allowed in python tax formula context."
 msgstr ""
-"Pythonの税計算式の文脈では、プリミティブタイプ(基本型)のみが許可されています"
-"。"
+"Pythonの税計算式の文脈では、プリミティブタイプ(基本型)のみが許可されていま"
+"す。"
 
 #. module: account_tax_python
 #. odoo-python

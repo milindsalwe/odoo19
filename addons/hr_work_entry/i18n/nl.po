@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:41+0000\n"
+"POT-Creation-Date: 2026-07-26 19:09+0000\n"
 "PO-Revision-Date: 2026-06-19 03:35+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/"
@@ -30,14 +30,14 @@ msgstr ""
 msgid ""
 "\n"
 "Cannot insert \"%(insert_name)s\":\n"
-"Time type \"%(name)s\" of code \"%(code)s\" already exists for country \"%"
-"(country)s\".\n"
+"Time type \"%(name)s\" of code \"%(code)s\" already exists for country "
+"\"%(country)s\".\n"
 "                    "
 msgstr ""
 "\n"
 "Kan \"%(insert_name)s\" niet invoegen:\n"
-"Tijdtype \"%(name)s\" van code \"%(code)s\" bestaat al voor land \"%"
-"(country)s\".\n"
+"Tijdtype \"%(name)s\" van code \"%(code)s\" bestaat al voor land "
+"\"%(country)s\".\n"
 "                    "
 
 #. module: hr_work_entry
@@ -1081,11 +1081,6 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: hr_work_entry
-#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
-
-#. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_foster_care
 msgid "Foster care"
 msgstr "Pleegzorg"
@@ -1632,6 +1627,11 @@ msgstr "Klein verlet"
 #. module: hr_work_entry
 #: model:hr.work.entry.type,name:hr_work_entry.l10n_be_work_entry_type_marriage_family
 msgid "Marriage of a Family Member (Circumstantial leave)"
+msgstr ""
+
+#. module: hr_work_entry
+#: model:ir.model.fields,help:hr_work_entry.field_hr_work_entry_type__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: hr_work_entry
@@ -3638,123 +3638,3 @@ msgstr "bv. WERK100,VERLOF210, OUT..."
 #: code:addons/hr_work_entry/wizard/hr_export_work_entries.py:0
 msgid "workentries_"
 msgstr ""
-
-#~ msgid "YSO"
-#~ msgstr "YSO"
-
-#~ msgid "Youth / Senior Time Off"
-#~ msgstr "Jeugdverlof/ Seniorenverlof"
-
-#~ msgid "Cash Out of Leave in Service"
-#~ msgstr "Uitbetaling van verlof tijdens dienstverband"
-
-#~ msgid "Other Paid Leave"
-#~ msgstr "Overig betaald verlof"
-
-#~ msgid "Overtime: Public Time Off"
-#~ msgstr "Overuren: Feestdagen"
-
-#~ msgid "Overtime: Regular"
-#~ msgstr "Overuren: Standaard"
-
-#~ msgid "Overtime: Saturday & Public Time Off"
-#~ msgstr "Overuren: Zaterdag & Feestdagen"
-
-#~ msgid "Overtime: Sunday & Public Time Off"
-#~ msgstr "Overuren: Zondag & Feestdagen"
-
-#~ msgid "Unused Leave on Termination"
-#~ msgstr "Ongebruikte vakantiedagen bij ontslag"
-
-#~ msgid "Birth Leave (Father / Co-parent)"
-#~ msgstr "Geboorteverlof (Vader / Co-ouder)"
-
-#~ msgid "Brief Holiday (Birth)"
-#~ msgstr "Geboorteverlof"
-
-#~ msgid "Child Adoption / Long-Term Foster Care"
-#~ msgstr "Adoptie van kinderen / Langdurige pleegzorg"
-
-#~ msgid "Child Ceremony (Communion / Secular Youth)"
-#~ msgstr "Kinderceremonie (Communie / Secular Youth)"
-
-#~ msgid "Civic or Judicial Duty"
-#~ msgstr "Burgerlijke of gerechtelijke plicht"
-
-#~ msgid "Death (One Day Leave)"
-#~ msgstr "Overlijden (één dag verlof)"
-
-#~ msgid "Death of Extended Family Member"
-#~ msgstr "Overlijden van een familielid"
-
-#~ msgid "Death of Parent or In-law"
-#~ msgstr "Overlijden van een (schoon)ouder"
-
-#~ msgid "Death of Partner or Child"
-#~ msgstr "Overlijden van partner of kind"
-
-#~ msgid "Double Time Hours"
-#~ msgstr "Dubbele uren"
-
-#~ msgid "Marriage (Employee)"
-#~ msgstr "Bruiloft (Werknemer)"
-
-#~ msgid "Marriage of a Family Member"
-#~ msgstr "Bruiloft van een familielid"
-
-#~ msgid "Overtime Hours (Paid at 150%)"
-#~ msgstr "Overuren (betaald tegen 150%)"
-
-#~ msgid "Prophylactic Time Off"
-#~ msgstr "Preventief verlof"
-
-#~ msgid "Retro Overtime Hours"
-#~ msgstr "Achterstallige overuren"
-
-#~ msgid "Retro Regular Pay Hours"
-#~ msgstr "Achterstallige reguliere werkuren"
-
-#~ msgid "Small Unemployment (Brief Holiday)"
-#~ msgstr "Klein verlet (korte vakantie)"
-
-#~ msgid "Urgent Family or Social Reason (Unpaid)"
-#~ msgstr "Dwingende reden (familiaal, sociaal)(Onbetaald)"
-
-#~ msgid "VY1"
-#~ msgstr "VY1"
-
-#~ msgid "VY2"
-#~ msgstr "VY2"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the first year following the vacation year"
-#~ msgstr ""
-#~ "Verlof dat een arbeider vanwege bepaalde schorsingen niet heeft kunnen "
-#~ "opnemen en dat wordt opgenomen tijdens het eerste jaar volgend op het "
-#~ "verlofjaar"
-
-#~ msgid ""
-#~ "Vacation that a worker was unable to take due to certain suspensions and "
-#~ "which is taken during the second year following the vacation year"
-#~ msgstr ""
-#~ "Verlof dat een arbeider bepaalde schorsingen niet heeft kunnen opnemen en "
-#~ "dat wordt opgenomen in het tweede jaar volgend op het verlofjaar"
-
-#~ msgid "Work Entry Type"
-#~ msgstr "Type werkboeking"
-
-#~ msgid "Configuration"
-#~ msgstr "Configuratie"
-
-#~ msgid "Time"
-#~ msgstr "Tijd"
-
-#~ msgid "Week Days Overtime"
-#~ msgstr "Overuren op weekdagen"
-
-#~ msgid "Working Schedules"
-#~ msgstr "Werktijden"
-
-#~ msgid "Time Type Name"
-#~ msgstr "Naam tijdtype"

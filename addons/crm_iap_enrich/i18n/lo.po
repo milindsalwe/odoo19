@@ -123,6 +123,6 @@ msgstr ""
 #. module: crm_iap_enrich
 #: model:ir.model.fields,help:crm_iap_enrich.field_crm_lead__iap_enrich_done
 msgid ""
-"Whether IAP service for lead enrichment based on email has been performed on"
-" this lead."
+"Whether IAP service for lead enrichment based on email has been performed on "
+"this lead."
 msgstr ""

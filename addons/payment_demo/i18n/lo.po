@@ -343,7 +343,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #, fuzzy
 msgid "You selected the following demo payment status: %s"
 msgstr "ທ່ານໄດ້ເລືອກສະຖານະການຊຳລະເງິນແບບເດໂມດັ່ງນີ້: %s"
-
-#, fuzzy
-#~ msgid "Capture Amount Manually"
-#~ msgstr "ຕັດເງິນດ້ວຍຕົນເອງ"

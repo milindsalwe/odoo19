@@ -478,6 +478,3 @@ msgid ""
 msgstr ""
 "お支払いが入金されました。お客様の概要には、明細の説明として請求が表示されま"
 "す。"
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Mercado Pagoアカウントの接続解除"

@@ -1639,9 +1639,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Message"
-#~ msgstr "မက်ဆေ့ဂျ်"
-
-#~ msgid "Note"
-#~ msgstr "မှတ်စု"

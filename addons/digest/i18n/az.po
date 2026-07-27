@@ -632,11 +632,3 @@ msgstr "Rüblük"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "Həftəlik"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Kimisə mesajda etiketləmək etmək üçün, \"@\" və ya hansısa kanala "
-#~ "yönləndirmə etmək üçün \"#\"  daxil edin. Hansısa özəlliyi test etmək "
-#~ "üçün @OdooBot -u etiketləyin"

@@ -314,9 +314,3 @@ msgid ""
 msgstr ""
 "Nu puteți crea o notă de debit pentru o factură care este deja legată de o "
 "notă de debit."
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "Această notă de debit a fost creată din: %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

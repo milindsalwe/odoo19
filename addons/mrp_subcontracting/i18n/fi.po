@@ -617,9 +617,3 @@ msgstr "esim. PO0032"
 #: code:addons/mrp_subcontracting/controllers/portal.py:0
 msgid "state"
 msgstr "tila"
-
-#~ msgid "Check Availability"
-#~ msgstr "Tarkista saatavuus"
-
-#~ msgid "Has been recorded?"
-#~ msgstr "Onko tallennettu?"

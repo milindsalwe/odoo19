@@ -319,6 +319,3 @@ msgstr "jeśli zaznaczono, typ umiejętności staje się typem certyfikacji"
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "nieokreślony"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr "Ten wynik odzwierciedla dopasowanie umiejętności i stopnia"

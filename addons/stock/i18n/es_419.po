@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 23:38+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
@@ -570,13 +570,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -618,13 +618,13 @@ msgstr ""
 "        <t t-else=\"\">\n"
 "            Nos complace informarte que hemos enviado tu orden.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Tu referencia de rastreo es\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -657,7 +657,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1941,11 +1941,11 @@ msgstr "No se puede encontrar ninguna ruta genérica %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
-"No es posible mover un contenedor que tiene paquetes en otra ubicación (%"
-"(old_location)s) a una ubicación diferente (%(new_location)s)."
+"No es posible mover un contenedor que tiene paquetes en otra ubicación "
+"(%(old_location)s) a una ubicación diferente (%(new_location)s)."
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
@@ -2069,8 +2069,8 @@ msgstr "Cambiar el producto solo está permitido en estado 'Borrador'."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Caracteres utilizados para separar los datos contenidos en un código de "
 "barras agregado (es decir, un código de barras que contiene varias "
@@ -3703,12 +3703,6 @@ msgstr "Seguidores"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Seguidores (contactos)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Icono de Font Awesome, por ejemplo, fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5571,6 +5565,12 @@ msgid "Mark as To Do"
 msgstr "Marcar como tarea pendiente"
 
 #. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_replenishment_info__product_max_qty
 #: model_terms:ir.ui.view,arch_db:stock.view_warehouse_orderpoint_tree_editable
 msgid "Max"
@@ -6040,8 +6040,8 @@ msgid ""
 "No rule has been found to replenish \"%(product)s\" in \"%(location)s\".\n"
 "Verify the routes configuration on the product."
 msgstr ""
-"No se encontró ninguna regla de reabastecimiento \"%(product)s\" en \"%"
-"(location)s\".\n"
+"No se encontró ninguna regla de reabastecimiento \"%(product)s\" en "
+"\"%(location)s\".\n"
 "Verifique la configuración de rutas en el producto."
 
 #. module: stock
@@ -8339,11 +8339,11 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
-"La regla %(rule)s pertenece a %(rule_company)s y la ruta pertenece a %"
-"(route_company)s."
+"La regla %(rule)s pertenece a %(rule_company)s y la ruta pertenece a "
+"%(route_company)s."
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_rule__rule_message
@@ -8690,11 +8690,11 @@ msgstr "Números de serie"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"El número de serie (%(serial_number)s) ya existe en las ubicaciones: %"
-"(location_list)s. Corrija el número de serie codificado."
+"El número de serie (%(serial_number)s) ya existe en las ubicaciones: "
+"%(location_list)s. Corrija el número de serie codificado."
 
 #. module: stock
 #. odoo-python
@@ -8722,8 +8722,8 @@ msgstr ""
 "El número de serie (%(serial_number)s) no está en %(source_location)s, pero "
 "sí en las siguientes ubicaciones: %(other_locations)s.\n"
 "\n"
-"La ubicación de origen para este movimiento cambiará a %"
-"(recommended_location)s"
+"La ubicación de origen para este movimiento cambiará a "
+"%(recommended_location)s"
 
 #. module: stock
 #. odoo-javascript
@@ -9580,8 +9580,8 @@ msgstr "El número de serie o lote (%s) está vinculado a otro producto."
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9589,8 +9589,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"El número de serie (%(serial_number)s) ya se usa en estas ubicaciones: %"
-"(location_list)s.\n"
+"El número de serie (%(serial_number)s) ya se usa en estas ubicaciones: "
+"%(location_list)s.\n"
 "\n"
 "¿Se esperaba que ocurriera esto? Puede suceder, por ejemplo, si valida una "
 "operación antes de validar su operación de recepción correspondiente. En "
@@ -10576,11 +10576,11 @@ msgstr "Tipo de la actividad de excepción registrada."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"Números de serie no disponibles. Corrija los números de serie codificados: %"
-"(serial_numbers_to_locations)s"
+"Números de serie no disponibles. Corrija los números de serie codificados: "
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -11096,8 +11096,8 @@ msgstr "Cuando el producto llega a"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "Cuando se necesita productos en <b>%(destination)s</b>,<br> se creará una "
 "operación de <b>%(operation)s</b> desde <b>%(source_location)s</b> para "
@@ -11110,14 +11110,14 @@ msgid ""
 "When products arrive in <b>%(source_location)s</b>, <br> <b>%(operation)s</"
 "b> are created to send them to <b>%(destination)s</b>."
 msgstr ""
-"Cuando los productos llegan a <b>%(source_location)s</b>, <br>se crean <b>%"
-"(operation)s</b> para enviarlos a <b>%(destination)s</b>."
+"Cuando los productos llegan a <b>%(source_location)s</b>, <br>se crean "
+"<b>%(operation)s</b> para enviarlos a <b>%(destination)s</b>."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "Cuando está configurado como True la ubicación de destino del stock.move "
 "será la regla. De lo contrario, la ubicación de destino se tomará del tipo "
@@ -11382,8 +11382,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
 "No puede archivar la ubicación %(location)s. El almacén %(warehouse)s la "
 "utiliza."
@@ -11601,8 +11601,8 @@ msgid ""
 "You still have ongoing operations for operation types %(operations)s in "
 "warehouse %(warehouse)s"
 msgstr ""
-"Todavía tiene operaciones en curso para los tipos de operación %"
-"(operations)s en el almacén %(warehouse)s"
+"Todavía tiene operaciones en curso para los tipos de operación "
+"%(operations)s en el almacén %(warehouse)s"
 
 #. module: stock
 #. odoo-javascript
@@ -11930,261 +11930,3 @@ msgid ""
 msgstr ""
 "Orden de entrega de {{ object.company_id.name }} (Ref {{ object.name or 'n/"
 "a' }})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Elija su fecha"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Código de barras de ubicación"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Mixin de catálogo de producto"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Historial de cantidad de existencias"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Nombre de la demostración"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Sistema de gestión de despacho"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Entrega esperada:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Si selecciona esta casilla, Odoo mostrará de forma automática el reporte "
-#~ "de recepción (si hay movimientos a lo que asignar) al asignar."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "No se seleccionó %s u orden de entrega"
-
-#~ msgid "Print Label"
-#~ msgstr "Imprimir etiqueta"
-
-#~ msgid "Reason"
-#~ msgstr "Motivo"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Mostrar reporte de recepción en la validación"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Reporte de recepción de existencias"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr ""
-#~ "No se puede usar este reporte para %s hechos y no hechos al mismo tiempo"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Gestión de transporte: Organiza los paquetes en tu flotilla o con los "
-#~ "transportistas."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Utilizar reporte de recepción"
-
-#~ msgid "View and allocate received quantities"
-#~ msgstr "Ver y asignar las cantidades recibidas"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                No se pudieron reservar todos los "
-#~ "productos. Haga clic en el botón \"comprobar disponibilidad\" para "
-#~ "intentar reservar productos."
-
-#~ msgid "Check Availability"
-#~ msgstr "Comprobar disponibilidad"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Haz clic o presiona enter para agregar una descripción"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con DHL"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los gastos de envío y envía con DHL<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Easypost"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Envia.com"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con FedEx"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los costos de envío y envía con FedEx<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con UPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los gastos de envío y envía con UPS<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con USPS"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Calcula los gastos de envío y envía con USPS<br/>\n"
-#~ "                                    <strong>(ve a Inicio &gt; "
-#~ "Aplicaciones para instalar el módulo)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Calcule los costos de envío y haga sus envíos con bpost"
-
-#~ msgid "DHL Connector"
-#~ msgstr "Conector de DHL"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "Conector de DHL Express"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Nombre predeterminado de devolución"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Dirección y nombre de la demostración"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Conector de Easypost"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Conector de Envia.com"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "Conector de FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Generar números de serie o lote"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Importar números de serie o lote"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "No hay nada para lo que comprobar disponibilidad."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Coloque este documento dentro de su paquete de devolución.<br/>\n"
-#~ "                                Debe enviarlo a esta dirección:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Conector de Sendcloud"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Conectores de envío"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Conector de Shiprocket"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Conector de Starshipit"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Campo técnico que se utiliza para calcular si se debe mostrar el botón "
-#~ "\"Verificar disponibilidad\"."
-
-#~ msgid "UPS Connector"
-#~ msgstr "Conector de UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "Conector de USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "Mensajes del sitio web"
-
-#~ msgid "Website communication history"
-#~ msgstr "Historial de comunicación del sitio web"
-
-#~ msgid "bpost Connector"
-#~ msgstr "Conector de bpost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Número de serie/lote de demostración"
-
-#~ msgid "Demo Product"
-#~ msgstr "Producto de demostración"
-
-#~ msgid "Final Location"
-#~ msgstr "Ubicación final"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "La operación trae los productos a una ubicación intermedia. Esta "
-#~ "operación es parte de una cadena de operaciones cuyo objetivo es la "
-#~ "ubicación final."
-
-#~ msgid "On hand:"
-#~ msgstr "A la mano:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Cantidad real"

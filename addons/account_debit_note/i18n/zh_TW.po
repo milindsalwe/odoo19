@@ -307,9 +307,3 @@ msgid ""
 "You can't make a debit note for an invoice that is already linked to a debit "
 "note."
 msgstr "不可為已經連結至借記單的發票，再建立借記單。"
-
-#~ msgid "This debit note was created from: %s"
-#~ msgstr "借記單建立自： %s"
-
-#~ msgid "debit_origin_id"
-#~ msgstr "debit_origin_id"

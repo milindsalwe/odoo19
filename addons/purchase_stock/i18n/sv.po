@@ -718,8 +718,8 @@ msgstr "Beställningspunkt"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "Under de senaste x dagarna; antalet produkter som mottagits i tid dividerat "
 "med antalet beställda produkter.x är antingen systemparametern "
@@ -1315,12 +1315,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "<strong>Incoterm:</strong>"
-#~ msgstr "<strong>Incoterm:</strong>"
-
-#~ msgid "Incoterm Location"
-#~ msgstr "Incoterm Plats"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "Lagervärdering"

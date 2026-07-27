@@ -1655,21 +1655,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Įjungia sąskaitų skaidymą pardavimo taške."
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Skaidyti sumą ar užsakymų eilutes"
-
-#~ msgid "Options"
-#~ msgstr "Pasirinkimai"
-
-#~ msgid "Message"
-#~ msgstr "Žinutė"
-
-#~ msgid "Note"
-#~ msgstr "Pastaba"
-
-#~ msgid "Split"
-#~ msgstr "Išskaidyti"

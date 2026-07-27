@@ -273,8 +273,8 @@ msgstr ""
 #: model:ir.model.fields,help:base_import_module.field_ir_module_module__total_lines_of_code
 msgid ""
 "Number of lines of code that may be billed under an Enterprise subscription. "
-"For exact pricing details, please contact your account manager or visit "
-"odoo.com/pricing."
+"For exact pricing details, please contact your account manager or visit odoo."
+"com/pricing."
 msgstr ""
 "Número de líneas de código que puedes facturar con una suscripción "
 "Enterprise. Para conocer el precio exacto, comunícate con tu gerente de "
@@ -321,8 +321,8 @@ msgid ""
 "The assets path in the manifest of imported module '%(module_name)s' cannot "
 "contain glob wildcards (e.g., *, **)."
 msgstr ""
-"La ruta de los activos en el manifiesto del módulo importado \"%(module_name)"
-"s\" no puede contener comodines (por ejemplo, *, **)."
+"La ruta de los activos en el manifiesto del módulo importado "
+"\"%(module_name)s\" no puede contener comodines (por ejemplo, *, **)."
 
 #. module: base_import_module
 #. odoo-python
@@ -332,8 +332,8 @@ msgid ""
 "can't be found in the addons-path:\n"
 msgstr ""
 "La instalación del módulo de datos fallaría, ya que las siguientes "
-"dependencias no se pueden encontrar en la ruta de complementos (addons-path)"
-":\n"
+"dependencias no se pueden encontrar en la ruta de complementos (addons-"
+"path):\n"
 
 #. module: base_import_module
 #. odoo-python

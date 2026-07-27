@@ -52,8 +52,8 @@ msgstr "<span class=\"o_stat_text\">الهامش الإجمالي</span>"
 #. odoo-python
 #: code:addons/analytic/models/analytic_plan.py:0
 msgid ""
-"A 'Project' plan needs to exist and its id needs to be set as "
-"`analytic.project_plan` in the system variables"
+"A 'Project' plan needs to exist and its id needs to be set as `analytic."
+"project_plan` in the system variables"
 msgstr ""
 "يجب أن تكون هناك خطة 'للمشروع' ويجب أن يتم تعيين المعرف الخاص بها كـ "
 "`analytic.project_plan` في متغيرات النظام"

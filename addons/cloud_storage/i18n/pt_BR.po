@@ -143,7 +143,8 @@ msgstr "Carregar anexos de registros para o armazenamento em nuvem"
 #. odoo-javascript
 #: code:addons/cloud_storage/static/src/core/common/attachment_upload_service_patch.js:0
 msgid "You are not allowed to upload file to the cloud storage"
-msgstr "Você não tem permissão para carregar arquivos no armazenamento em nuvem"
+msgstr ""
+"Você não tem permissão para carregar arquivos no armazenamento em nuvem"
 
 #. module: cloud_storage
 #: model:ir.model.fields,help:cloud_storage.field_ir_attachment__type

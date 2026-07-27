@@ -639,8 +639,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from company (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from company (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -650,8 +650,8 @@ msgstr ""
 #: code:addons/sale_management/models/sale_order_template.py:0
 msgid ""
 "Your template belongs to company %(template_company)s but contains products "
-"from other companies (%(product_company)s) that are not accessible to %"
-"(template_company)s.\n"
+"from other companies (%(product_company)s) that are not accessible to "
+"%(template_company)s.\n"
 "Please change the company of your template or remove the products from other "
 "companies."
 msgstr ""
@@ -674,20 +674,3 @@ msgstr "ימים"
 #: model_terms:ir.ui.view,arch_db:sale_management.sale_order_template_view_form
 msgid "e.g. Standard Consultancy Package"
 msgstr ""
-
-#~ msgid "Online Payment"
-#~ msgstr "תשלום מקוון"
-
-#~ msgid ""
-#~ "Request an online payment to the customer in order to confirm orders "
-#~ "automatically."
-#~ msgstr "בקש תשלום מקוון מלקוח על מנת לאשר הזמנות באופן אוטומטי."
-
-#~ msgid "Config Settings"
-#~ msgstr "הגדר הגדרות"
-
-#~ msgid "Create standardized offers with default products"
-#~ msgstr "צור הצעות סטנדרטיות עם מוצרי ברירת מחדל"
-
-#~ msgid "Missing required product and UoM on accountable sale quote line."
-#~ msgstr "חסרים מוצר ויחידת מידה הנדרשים בשורת הצעת מחיר החייבת רישום."

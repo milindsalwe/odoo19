@@ -308,7 +308,8 @@ msgstr "Potensial mijozlarni yaratish ko‘rinishlari"
 #: model:ir.actions.server,name:website_crm_iap_reveal.ir_cron_crm_reveal_lead_ir_actions_server
 #, fuzzy
 msgid "Lead Generation: Leads/Opportunities Generation"
-msgstr "Potensial mijozlarni yaratish: Potensial mijozlar/imkoniyatlar yaratish"
+msgstr ""
+"Potensial mijozlarni yaratish: Potensial mijozlar/imkoniyatlar yaratish"
 
 #. module: website_crm_iap_reveal
 #: model:ir.model.fields,help:website_crm_iap_reveal.field_crm_reveal_rule__industry_tag_ids

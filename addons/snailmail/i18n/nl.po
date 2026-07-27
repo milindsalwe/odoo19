@@ -41,8 +41,8 @@ msgstr "Een voorpagina toevoegen"
 msgid ""
 "An error occurred when sending a letter with Snailmail on “%(record_name)s”"
 msgstr ""
-"Er is een fout opgetreden bij het verzenden van een brief met Snailmail op “%"
-"(record_name)s”"
+"Er is een fout opgetreden bij het verzenden van een brief met Snailmail op "
+"“%(record_name)s”"
 
 #. module: snailmail
 #. odoo-javascript
@@ -591,8 +591,8 @@ msgstr ""
 "componist\n"
 "'email_outgoing': gegenereerd door een mailing\n"
 "'melding': gegenereerd door systeem, b.v. berichten volgen\n"
-"'auto_comment': gegenereerd door een geautomatiseerd meldingsmechanisme, "
-"b.v. erkenning\n"
+"'auto_comment': gegenereerd door een geautomatiseerd meldingsmechanisme, b."
+"v. erkenning\n"
 "'user_notification': gegenereerd voor een specifieke ontvanger"
 
 #. module: snailmail

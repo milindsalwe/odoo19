@@ -642,11 +642,3 @@ msgstr "kvartal"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "ugentlig"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Skriv \"@\" for at underrette nogen i en besked, eller \"#\" for at linke "
-#~ "til en kanal. Prøv at notificere @OdooBot for at afprøve denne "
-#~ "funktionalitet."

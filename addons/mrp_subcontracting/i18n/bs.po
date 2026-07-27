@@ -633,7 +633,3 @@ msgstr "npr. PO0032"
 #, fuzzy
 msgid "state"
 msgstr "stanje"
-
-#, fuzzy
-#~ msgid "Check Availability"
-#~ msgstr "Provjeri dostupnost"

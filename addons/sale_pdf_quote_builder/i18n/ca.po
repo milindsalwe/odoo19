@@ -667,6 +667,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale_pdf_quote_builder.quotation_document_form
 msgid "on"
 msgstr "en"
-
-#~ msgid "Sale : Visible at"
-#~ msgstr "Vendes: visibles a"

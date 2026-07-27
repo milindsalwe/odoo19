@@ -146,7 +146,8 @@ msgstr ""
 #: model:ir.model.fields,help:pos_discount.field_pos_config__discount_pc
 #: model:ir.model.fields,help:pos_discount.field_res_config_settings__pos_discount_pc
 msgid "The default discount percentage when clicking on the Discount button"
-msgstr "El percentatge predeterminat de descompte en fer clic al botó Descompte"
+msgstr ""
+"El percentatge predeterminat de descompte en fer clic al botó Descompte"
 
 #. module: pos_discount
 #. odoo-javascript

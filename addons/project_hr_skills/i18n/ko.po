@@ -81,8 +81,8 @@ msgstr ""
 "        !! 작업 우선순위를 높음으로 설정\n"
 "        !!! 작업의 우선순위를 긴급으로 설정\n"
 "\n"
-"        형식과 순서가 알맞게 지정되어 있는지 확인하세요. 예: 환경설정 화면 "
-"개선 5h #feature #v16 @Mitchell !"
+"        형식과 순서가 알맞게 지정되어 있는지 확인하세요. 예: 환경설정 화면 개"
+"선 5h #feature #v16 @Mitchell !"
 
 #. module: project_hr_skills
 #: model:ir.model,name:project_hr_skills.model_res_users

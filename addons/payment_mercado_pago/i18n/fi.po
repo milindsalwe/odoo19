@@ -470,6 +470,3 @@ msgid ""
 "statement descriptor."
 msgstr ""
 "Maksusi on hyvitetty. Yhteenvedossasi näet veloituksen tiliotteen kuvauksena."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Poista Mercado Pago -tilisi"

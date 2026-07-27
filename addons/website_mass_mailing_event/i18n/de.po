@@ -42,12 +42,14 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_aside
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_card
 msgid "<strong>Pick an event to promote it!</strong>"
-msgstr "<strong>Wählen Sie eine Veranstaltung aus, um sie zu bewerben!</strong>"
+msgstr ""
+"<strong>Wählen Sie eine Veranstaltung aus, um sie zu bewerben!</strong>"
 
 #. module: website_mass_mailing_event
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_columns
 msgid "<strong>Pick an event to promote it.</strong>"
-msgstr "<strong>Wählen Sie eine Veranstaltung aus, um sie zu bewerben.</strong>"
+msgstr ""
+"<strong>Wählen Sie eine Veranstaltung aus, um sie zu bewerben.</strong>"
 
 #. module: website_mass_mailing_event
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.email_designer_snippets

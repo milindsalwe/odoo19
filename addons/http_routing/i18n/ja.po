@@ -98,8 +98,8 @@ msgid ""
 "It looks like the URL you are accessing doesn't support the format of the "
 "request. Take a look at the error message below."
 msgstr ""
-"アクセスしているURLは、リクエストの形式に対応していないようです。以下の"
-"エラーメッセージをご確認ください。"
+"アクセスしているURLは、リクエストの形式に対応していないようです。以下のエラー"
+"メッセージをご確認ください。"
 
 #. module: http_routing
 #: model:ir.model,name:http_routing.model_res_lang

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server saas~18.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-24 17:42+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-20 01:14+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
@@ -115,8 +115,8 @@ msgid ""
 "Could not create an online payment method (company_id=%(company_id)d, "
 "pos_config_id=%(pos_config_id)d)"
 msgstr ""
-"未能建立網上付款方式（company_id=%(company_id)d，pos_config_id=%"
-"(pos_config_id)d）"
+"未能建立網上付款方式（company_id=%(company_id)d，"
+"pos_config_id=%(pos_config_id)d）"
 
 #. module: pos_online_payment
 #: model:ir.model.fields,field_description:pos_online_payment.field_account_payment__display_name
@@ -304,7 +304,7 @@ msgstr "伺服器錯誤"
 
 #. module: pos_online_payment
 #: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_status
-msgid "Skip <i class=\"fa fa-long-arrow-right ms-1\"/>"
+msgid "Skip <i class=\"oi ms-1\" data-icon=\"east\"/>"
 msgstr ""
 
 #. module: pos_online_payment
@@ -557,15 +557,3 @@ msgstr "付款服務商"
 #: model_terms:ir.ui.view,arch_db:pos_online_payment.pos_payment_method_view_form_inherit_pos_online_payment
 msgid "to allow online payments."
 msgstr "以允許網上付款。"
-
-#~ msgid "Point of Sale Session"
-#~ msgstr "銷售點操作時段"
-
-#~ msgid "The partner of the POS online payment (id=%d) could not be found"
-#~ msgstr "無法找到POS網上付款的合作夥伴(id=%d)"
-
-#~ msgid ""
-#~ "Use this payment method for online payments (payments made on a web page "
-#~ "with online payment providers)"
-#~ msgstr ""
-#~ "使用此付款方式進行網上付款（即透過網上付款服務商，在網頁上進行的付款）"

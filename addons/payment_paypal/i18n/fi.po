@@ -192,6 +192,3 @@ msgstr "Webhook-tunnus"
 #: code:addons/payment_paypal/models/payment_provider.py:0
 msgid "You must have an HTTPS connection to generate a webhook."
 msgstr "Webhookin luominen edellyttää HTTPS-yhteyttä."
-
-#~ msgid "How to configure your paypal account?"
-#~ msgstr "Kuinka määrittää Paypal-tilisi?"

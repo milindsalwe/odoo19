@@ -29,7 +29,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-18 22:57+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Estonian <https://translate.odoo.com/projects/odoo-master/"
@@ -58,8 +58,8 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"Siirded %(transfer_list)s: vaja määrata partii/seerianumber toodetele %"
-"(product_list)s."
+"Siirded %(transfer_list)s: vaja määrata partii/seerianumber toodetele "
+"%(product_list)s."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_product_product__serial_prefix_format
@@ -558,8 +558,8 @@ msgid ""
 "<br>The products will be moved towards <b>%(destination)s</b>, <br/> as "
 "specified from <b>%(operation)s</b> destination."
 msgstr ""
-"<br>Tooted liiguvad <b>%(destination)s</b> suunas, <br/> täpsustatult <b>%"
-"(operation)s</b> asukohast."
+"<br>Tooted liiguvad <b>%(destination)s</b> suunas, <br/> täpsustatult "
+"<b>%(operation)s</b> asukohast."
 
 #. module: stock
 #: model:mail.template,body_html:stock.mail_template_data_delivery_confirmation
@@ -575,13 +575,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -616,7 +616,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1877,8 +1877,8 @@ msgstr "Ei leia ühtegi tavalist marsruuti %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 "Ei saa liigutada konteinerit, mille sees olevad pakid asuvad teises asukohas "
 "%(old_location)s ,teisse asukohta %(new_location)s ."
@@ -2002,8 +2002,8 @@ msgstr "Toote muutmine on lubatud vaid \"Mustandi\" staatuses."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 "Märk/märgid, mida kasutatakse koondatud triipkoodis (st triipkood, mis "
 "sisaldab mitut triipkoodi kodeeringut) andmete eraldamiseks"
@@ -3627,12 +3627,6 @@ msgstr "Jälgijad"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Jälgijad (partnerid)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "Font awesome icon nt. fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5466,6 +5460,12 @@ msgstr "Märts"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -8209,8 +8209,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "Reegel %(rule)s kuulub ettevõttele %(rule_company)s, marsruut kuulub "
 "ettevõttele %(route_company)s."
@@ -8550,11 +8550,11 @@ msgstr "Seerianumbrid"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
-"Seerianumber (%(serial_number)s) on juba asukohas (kohtades): %"
-"(location_list)s olemas. Parandage kodeeritud seerianumber."
+"Seerianumber (%(serial_number)s) on juba asukohas (kohtades): "
+"%(location_list)s olemas. Parandage kodeeritud seerianumber."
 
 #. module: stock
 #. odoo-python
@@ -9427,8 +9427,8 @@ msgstr "See partii/seerianumber (%s) on seotud teise tootega."
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -9436,8 +9436,8 @@ msgid ""
 "Otherwise, the serial number should be corrected to prevent inconsistent "
 "data."
 msgstr ""
-"Seerianumber (%(serial_number)s) on juba kasutusel järgmistes asukohtades: %"
-"(location_list)s.\n"
+"Seerianumber (%(serial_number)s) on juba kasutusel järgmistes asukohtades: "
+"%(location_list)s.\n"
 "\n"
 "Kas see on oodatav? Näiteks võib see juhtuda, kui tarnetoiming on kinnitatud "
 "enne selle vastava vastuvõtutoimingu kinnitamist. Sel juhul lahendatakse "
@@ -10388,11 +10388,11 @@ msgstr "Kirjel oleva erandtegevuse tüüp."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"Seerianumbrid pole saadaval. Palun parandage kodeeritud seerianumbrid: %"
-"(serial_numbers_to_locations)s"
+"Seerianumbrid pole saadaval. Palun parandage kodeeritud seerianumbrid: "
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -10898,8 +10898,8 @@ msgstr "Kui toode saabub asukohta"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 "Kui tooteid on vaja asukohta <b>%(destination)s</b>, <br> <b>%(operation)s</"
 "b> luuakse kauba väljastus <b>%(source_location)s</b> asukohast vajaduse "
@@ -10918,8 +10918,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "Kui Tõene väärtus on määratud, siis määratakse stock.move sihtasukohaks "
 "reeglis määratud asukoht. Vastasel juhul võetakse sihtasukoht "
@@ -11175,11 +11175,11 @@ msgstr "Ei saa eemaldada asukohti %s sest nendes on ikka veel tooteid."
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
-"Te ei saa arhiveerida asukohta %(location)s kuna see on kasutusel teie laos %"
-"(warehouse)s"
+"Te ei saa arhiveerida asukohta %(location)s kuna see on kasutusel teie laos "
+"%(warehouse)s"
 
 #. module: stock
 #. odoo-python
@@ -11709,255 +11709,3 @@ msgid ""
 msgstr ""
 "{{object.company_id.name}} kohaletoimetamise järjekord (ref {{object.name or "
 "'n/a'}})"
-
-#~ msgid "Choose your date"
-#~ msgstr "Vali kuupäev"
-
-#~ msgid "Location Barcode"
-#~ msgstr "Asukoha triipkood"
-
-#~ msgid "Product Catalog Mixin"
-#~ msgstr "Tootekataloogi kombinatsioon"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "Lao koguse ajalugu"
-
-#~ msgid "Andrwep"
-#~ msgstr "Andrwep"
-
-#~ msgid "DEMO_DATE"
-#~ msgstr "DEMO_DATE"
-
-#~ msgid "DEMO_ORIGIN_DISPLAY_NAME"
-#~ msgstr "DEMO_ORIGIN_DISPLAY_NAME"
-
-#~ msgid "DEMO_PARTNER_NAME"
-#~ msgstr "DEMO_PARTNER_NAME"
-
-#~ msgid "DEMO_PRODUCT_DISPLAY_NAME"
-#~ msgstr "DEMO_PRODUCT_DISPLAY_NAME"
-
-#~ msgid "DEMO_QUANTITY"
-#~ msgstr "DEMO_QUANTITY"
-
-#~ msgid "DEMO_SOURCE_DISPLAY_NAME"
-#~ msgstr "DEMO_SOURCE_DISPLAY_NAME"
-
-#~ msgid "DEMO_UOM"
-#~ msgstr "DEMO_UOM"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "Kuvatav demo nimi"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "Väljastuste haldussüsteem"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "Eeldatav tarne:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "Kui see väli on valitud, näitab Odoo kinnitamisel automaatselt "
-#~ "vastuvõtmise aruannet."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "%s pole valitud või on valitud tarnetellimus"
-
-#~ msgid "Print Label"
-#~ msgstr "Prindi silt"
-
-#~ msgid "Reason"
-#~ msgstr "Põhjus"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "Kuva valideerimisel vastuvõturaport"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "Laovastuvõtu aruanne"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "Seda aruannet ei saa kasutada korraga tehtud ja tegemata %s jaoks"
-
-#~ msgid "Transport management: organize packs in your fleet, or carriers."
-#~ msgstr ""
-#~ "Transpordihaldus: organiseeri pakid oma transpordivahendite või vedajate "
-#~ "vahel."
-
-#~ msgid "Use Reception Report"
-#~ msgstr "Kasutage vastuvõtuaruannet"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                Kõiki tooteid ei õnnestunud reserveerida. "
-#~ "Palun vajuta \"kontrolli saadavust\" nuppu laolehel."
-
-#~ msgid "Check Availability"
-#~ msgstr "Kontrolli saadavust"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "Kliki või vajuta enterit, et lisada kirjeldus"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "Arvuta saatmiskulud ja saada DHLga"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with DHL<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Arvuta saatmiskulud ja saada DHL'ga<br/>\n"
-#~ "                                    <strong>(palun mine "
-#~ "Avalehele&gt;Rakendused allalaadimiseks)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "Arvuta saatmiskulud ja saada Easypostiga"
-
-#~ msgid "Compute shipping costs and ship with Envia.com"
-#~ msgstr "Arvuta saatmiskulud ja saada Envia.com-ga"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "Arvuta saatmiskulud ja saada FedExiga"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with FedEx<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Arvuta saatmiskulud ja saada FedExiga<br/>\n"
-#~ "                                    <strong>(palun mine "
-#~ "Avalehele&gt;Rakendused allalaadimiseks)</strong>"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "Arvuta saatmiskulud ja saada Sendcloudiga"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "Arvuta saatmiskulud ja saada Shiprocketiga"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "Arvuta saatmiskulud ja saada Starshipitiga"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "Arvuta saatmiskulud ja saada UPSiga"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with UPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Arvuta saatmiskulud ja saada UPSiga<br/>\n"
-#~ "                                    <strong>(palun mine "
-#~ "Avalehele&gt;Rakendused allalaadimiseks)</strong>"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "Arvuta saatmiskulud ja saada USPSiga"
-
-#~ msgid ""
-#~ "Compute shipping costs and ship with USPS<br/>\n"
-#~ "                                    <strong>(please go to Home&gt;Apps to "
-#~ "install)</strong>"
-#~ msgstr ""
-#~ "Arvuta saatmiskulud ja saada USPSiga<br/>\n"
-#~ "                                    <strong>(palun mine "
-#~ "Avalehele&gt;Rakendused allalaadimiseks)</strong>"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "Arvuta saatmiskulud ja saada bpostiga"
-
-#~ msgid "DHL Connector"
-#~ msgstr "DHL liides"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Expressi liides"
-
-#~ msgid "Default Return Name"
-#~ msgstr "Vaikimisi tagastuse nimi"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "Demo aadress ja nimi"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "Easypost ühendus"
-
-#~ msgid "Envia.com Connector"
-#~ msgstr "Envia.com liides"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "FedEx ühendus"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "Loo seerianumbrid/partiid"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "Impordi seerianumbrid/partiid"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "Pole millelegi saadavust kontrollida."
-
-#~ msgid ""
-#~ "Please put this document inside your return parcel.<br/>\n"
-#~ "                                Your parcel must be sent to this address:"
-#~ msgstr ""
-#~ "Palun pange see dokument tagastuspakki.<br/>\n"
-#~ "Teie pakk tuleb saata sellele aadressile:"
-
-#~ msgid "Sendcloud Connector"
-#~ msgstr "Sendcloud ühendus"
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "Süsteemi ühendamine tarnefirmaga"
-
-#~ msgid "Shiprocket Connector"
-#~ msgstr "Shiprocketi liides"
-
-#~ msgid "Starshipit Connector"
-#~ msgstr "Starshipiti liides"
-
-#~ msgid ""
-#~ "Technical field used to compute whether the button \"Check Availability\" "
-#~ "should be displayed."
-#~ msgstr ""
-#~ "Tehniline väli mida kasutatakse otsustamisel, kas \"Kontrolli saadavust\" "
-#~ "nupp peaks olema kuvatud."
-
-#~ msgid "UPS Connector"
-#~ msgstr "UPS ühendus"
-
-#~ msgid "USPS Connector"
-#~ msgstr "USPS ühendus"
-
-#~ msgid "Website Messages"
-#~ msgstr "Veebilehe sõnumid"
-
-#~ msgid "Website communication history"
-#~ msgstr "Veebilehe suhtluse ajalugu"
-
-#~ msgid "bpost Connector"
-#~ msgstr "bposti liides"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "Demo partii/seerianumber"
-
-#~ msgid "Demo Product"
-#~ msgstr "Demo toode"
-
-#~ msgid "Final Location"
-#~ msgstr "Lõppasukoht"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "Tegevus toob toote vahepealsesse asukohta. See tegevus on osa tegevuste "
-#~ "ahelast lõppsihtkohta."
-
-#~ msgid "On hand:"
-#~ msgstr "Laos:"
-
-#~ msgid "Real Quantity"
-#~ msgstr "Tegelik kogus"

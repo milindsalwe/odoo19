@@ -112,6 +112,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple purchase "
 "lines."
 msgstr "Та олон худалдан авалтын мөрд орсон барааны тоог өөрчлөх боломжгүй."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Барааны хувилбар үүсгэдэггүй шинж чанарын утгууд"

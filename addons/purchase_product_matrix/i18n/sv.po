@@ -112,6 +112,3 @@ msgid ""
 "lines."
 msgstr ""
 "Du kan inte ändra kvantiteten för en produkt som finns i flera inköpsrader."
-
-#~ msgid "Product attribute values that do not create variants"
-#~ msgstr "Produktattributvärden som inte skapar varianter"

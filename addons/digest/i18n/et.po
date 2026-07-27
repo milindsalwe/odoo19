@@ -659,10 +659,3 @@ msgstr "kord kvartalis"
 #: code:addons/digest/models/digest.py:0
 msgid "weekly"
 msgstr "iganädalane"
-
-#~ msgid ""
-#~ "Type \"@\" to notify someone in a message, or \"#\" to link to a channel. "
-#~ "Try to notify @OdooBot to test the feature."
-#~ msgstr ""
-#~ "Sisesta \"@\", et kellegile kirjutada või \"#\", et linkida kanal. Proovi "
-#~ "sisestada @OdooBot, et testida funktsiooni. "

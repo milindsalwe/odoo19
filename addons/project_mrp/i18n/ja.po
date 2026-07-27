@@ -83,14 +83,3 @@ msgstr "在庫移動"
 #: model:ir.model,name:project_mrp.model_stock_rule
 msgid "Stock Rule"
 msgstr "在庫ルール"
-
-#~ msgid ""
-#~ "Bills of materials allow you to define the list of required raw materials "
-#~ "used to make a finished product; through a manufacturing order or a pack "
-#~ "of products."
-#~ msgstr ""
-#~ "部品表では、製造オーダーまたはプロダクトパックを通じて完成品を製造するため"
-#~ "に必要な原材料のリストを定義することができます。"
-
-#~ msgid "No bill of materials found. Let's create one."
-#~ msgstr "部品表が見つかりません。作成しましょう。"

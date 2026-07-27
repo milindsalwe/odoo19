@@ -317,12 +317,3 @@ msgstr "XXXX XXXX XXXX XXXX"
 #: code:addons/payment_demo/models/payment_transaction.py:0
 msgid "You selected the following demo payment status: %s"
 msgstr "Вы выбрали следующий статус демо-платежа: %s"
-
-#~ msgid "Capture Amount Manually"
-#~ msgstr "Захватить сумму вручную"
-
-#~ msgid "Demo providers should never be enabled."
-#~ msgstr "Демонстрационные провайдеры никогда не должны быть включены."
-
-#~ msgid "Test Mode"
-#~ msgstr "Тестовый режим"

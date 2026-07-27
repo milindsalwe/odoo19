@@ -116,24 +116,3 @@ msgid ""
 "You cannot change the quantity of a product present in multiple sale lines."
 msgstr ""
 "Du kan ikke ændre mængden af et produkt, som er fordelt på flere salgslinjer."
-
-#~ msgid "Add product mode"
-#~ msgstr "Tilføj produkttilstand"
-
-#~ msgid ""
-#~ "Configurator: choose attribute values to add the matching product variant "
-#~ "to the order.\n"
-#~ "Grid: add several variants at once from the grid of attribute values"
-#~ msgstr ""
-#~ "Konfigurator: Vælg attributværder for at tilføje den matchende "
-#~ "produktvariant til ordren.\n"
-#~ "Gitter: Tilføj flere varianter samtidigt fra gitteret med attributværdier"
-
-#~ msgid "Order Grid Entry"
-#~ msgstr "Bestillingsgitter"
-
-#~ msgid "Product Configurator"
-#~ msgstr "Produktkonfigurator"
-
-#~ msgid "Sales Variant Selection"
-#~ msgstr "Udvalg af salgsvarianter"

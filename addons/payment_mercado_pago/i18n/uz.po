@@ -540,7 +540,3 @@ msgid ""
 msgstr ""
 "To‘lovingiz qabul qilindi. Hisobotingizda to‘lovni bayonot tavsifi sifatida "
 "ko‘rasiz."
-
-#, fuzzy
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Mercado Pago hisobingiz bilan aloqani uzing"

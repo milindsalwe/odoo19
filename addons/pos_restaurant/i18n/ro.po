@@ -1668,33 +1668,3 @@ msgstr ""
 #: code:addons/pos_restaurant/static/src/app/screens/split_bill_screen/split_bill_screen.xml:0
 msgid "product(s) selected"
 msgstr ""
-
-#~ msgid "Allow Bill Splitting"
-#~ msgstr "Permiteți defalcarea facturilor"
-
-#~ msgid "Enables Bill Splitting in the Point of Sale."
-#~ msgstr "Activare divizare factura în punctul de vânzare."
-
-#~ msgid "Pos Iface Splitbill"
-#~ msgstr "Pos Iface Factură defalcată"
-
-#~ msgid "Split total or order lines"
-#~ msgstr "Divizare total sau linii de comandă"
-
-#~ msgid "Options"
-#~ msgstr "Opțiuni"
-
-#~ msgid "Sides"
-#~ msgstr "Garnituri"
-
-#~ msgid " and $1"
-#~ msgstr " și 1"
-
-#~ msgid "Message"
-#~ msgstr "Mesaj"
-
-#~ msgid "Note"
-#~ msgstr "Notă"
-
-#~ msgid "Split"
-#~ msgstr "Separă"

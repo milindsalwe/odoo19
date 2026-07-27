@@ -489,6 +489,3 @@ msgid ""
 msgstr ""
 "Votre paiement a été crédité. Dans votre récapitulatif, vous verrez les "
 "frais sous la forme d'un descripteur de relevé."
-
-#~ msgid "Disconnect Your Mercado Pago Account"
-#~ msgstr "Déconnecter votre compte Mercado Pago"

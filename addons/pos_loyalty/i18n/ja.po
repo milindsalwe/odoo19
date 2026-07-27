@@ -671,8 +671,8 @@ msgid ""
 "The report action to be executed when creating a coupon/gift card/loyalty "
 "card in the PoS."
 msgstr ""
-"POSでクーポン/ギフトカード/ロイヤリティカードを作成する際に実行される"
-"レポートアクション。"
+"POSでクーポン/ギフトカード/ロイヤリティカードを作成する際に実行されるレポート"
+"アクション。"
 
 #. module: pos_loyalty
 #. odoo-javascript
@@ -862,7 +862,8 @@ msgstr "物理的なギフトカードの数量や価格は変更できません
 #. odoo-javascript
 #: code:addons/pos_loyalty/static/src/app/screens/product_screen/order_summary/order_summary.js:0
 msgid "You cannot set negative quantity or price to gift card or ewallet."
-msgstr "ギフトカードまたはeウォレットに負の数量または価格を設定することはできません"
+msgstr ""
+"ギフトカードまたはeウォレットに負の数量または価格を設定することはできません"
 
 #. module: pos_loyalty
 #. odoo-python
@@ -904,6 +905,3 @@ msgstr ""
 #: code:addons/pos_loyalty/receipt/pos_order_receipt.py:0
 msgid "used"
 msgstr ""
-
-#~ msgid "Reset Programs"
-#~ msgstr "プログラムをリセット"

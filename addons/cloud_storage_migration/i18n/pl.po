@@ -114,7 +114,8 @@ msgstr "Nazwa wyświetlana"
 #. odoo-python
 #: code:addons/cloud_storage_migration/models/ir_attachment.py:0
 msgid "Failed to upload attachment %(id)s to cloud storage: %(code)s"
-msgstr "Nie udało się przesłać załącznika %(id)s do pamięci w chmurze: %(code)s"
+msgstr ""
+"Nie udało się przesłać załącznika %(id)s do pamięci w chmurze: %(code)s"
 
 #. module: cloud_storage_migration
 #: model:ir.model.fields,field_description:cloud_storage_migration.field_cloud_storage_migration_report__has_attachment_rel
@@ -152,8 +153,8 @@ msgid ""
 "Indicates whether this model has a relational field linking to ir.attachment "
 "model"
 msgstr ""
-"Wskazuje, czy ten model posiada pole relacyjne łączące się z modelem "
-"ir.attachment"
+"Wskazuje, czy ten model posiada pole relacyjne łączące się z modelem ir."
+"attachment"
 
 #. module: cloud_storage_migration
 #: model:ir.model.fields,field_description:cloud_storage_migration.field_cloud_storage_migration_report__all_max_size

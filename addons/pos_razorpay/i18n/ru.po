@@ -168,7 +168,8 @@ msgstr ""
 #: code:addons/pos_razorpay/models/pos_payment_method.py:0
 msgid ""
 "Razorpay POS payment request expected errorCode not found in the response"
-msgstr "В запросе на оплату Razorpay POS ожидаемый errorCode не найден в ответе"
+msgstr ""
+"В запросе на оплату Razorpay POS ожидаемый errorCode не найден в ответе"
 
 #. module: pos_razorpay
 #. odoo-python

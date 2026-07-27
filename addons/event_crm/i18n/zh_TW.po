@@ -252,15 +252,16 @@ msgid ""
 "Filter the attendees to include those of this specific event category. If "
 "not set, no event category restriction will be applied."
 msgstr ""
-"篩選出席者以包括此特定活動類別的出席者。如果未設置,則不會應用任何活動類別限制"
-"。"
+"篩選出席者以包括此特定活動類別的出席者。如果未設置,則不會應用任何活動類別限"
+"制。"
 
 #. module: event_crm
 #: model:ir.model.fields,help:event_crm.field_event_lead_rule__event_id
 msgid ""
 "Filter the attendees to include those of this specific event. If not set, no "
 "event restriction will be applied."
-msgstr "篩選出席者以包括此特定活動的出席者。如果未設置,則不會應用任何事件限制。"
+msgstr ""
+"篩選出席者以包括此特定活動的出席者。如果未設置,則不會應用任何事件限制。"
 
 #. module: event_crm
 #: model_terms:ir.ui.view,arch_db:event_crm.event_lead_rule_view_form

@@ -198,8 +198,8 @@ msgstr ""
 "deltagere have en email adresse. Dog adlyder visse arrangementer ikke denne "
 "betingelse. Så længe arrangementerne ikke er korrekte, vil kalenderne ikke "
 "blive synkroniseret.\n"
-"Enten opdater arrangementerne/deltagerne, eller arkiver disse arrangementer %"
-"(details)s:\n"
+"Enten opdater arrangementerne/deltagerne, eller arkiver disse arrangementer "
+"%(details)s:\n"
 "%(invalid_events)s"
 
 #. module: microsoft_calendar
@@ -452,36 +452,3 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:microsoft_calendar.microsoft_calendar_reset_account_view_form
 msgid "What should happen to previously synced events?"
 msgstr ""
-
-#~ msgid "Client Secret"
-#~ msgstr "Klienthemmelighed"
-
-#~ msgid "Confirm"
-#~ msgstr "Bekræft"
-
-#~ msgid "Delete from Odoo"
-#~ msgstr "Slet fra Odoo"
-
-#~ msgid "Delete from both"
-#~ msgstr "Slet fra begge"
-
-#~ msgid "Delete from the current Microsoft Calendar account"
-#~ msgstr "Slet fra den nuværende Microsoft Kalender konto"
-
-#~ msgid "Leave them untouched"
-#~ msgstr "Lad dem være uberørte"
-
-#~ msgid "Next Synchronization"
-#~ msgstr "Næste synkronisering"
-
-#~ msgid "Reset Outlook Calendar Account"
-#~ msgstr "Nulstil Outlook Kalender Konto"
-
-#~ msgid "Synchronize all existing events"
-#~ msgstr "Synkroniser alle eksisterende arrangementer"
-
-#~ msgid "Synchronize only new events"
-#~ msgstr "Synkroniser kun nye arrangementer"
-
-#~ msgid "User's Existing Events"
-#~ msgstr "Brugers Eksisterende Arrangementer"

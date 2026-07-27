@@ -37,7 +37,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-10 17:36+0000\n"
+"POT-Creation-Date: 2026-07-26 19:08+0000\n"
 "PO-Revision-Date: 2026-06-21 14:43+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Hebrew <https://translate.odoo.com/projects/odoo-master/stock/"
@@ -67,8 +67,8 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"העברות%(transfer_list)s: עליך לספק אצווה/מספר סידורי עבור מוצרים%"
-"(product_list)s."
+"העברות%(transfer_list)s: עליך לספק אצווה/מספר סידורי עבור "
+"מוצרים%(product_list)s."
 
 #. module: stock
 #: model:ir.model.fields,help:stock.field_product_product__serial_prefix_format
@@ -226,8 +226,8 @@ msgid ""
 "%(operations)s have default source or destination locations within warehouse "
 "%(warehouse)s, therefore you cannot archive it."
 msgstr ""
-"%(operations)sיש למיקומים המקוריים או היעדים בתוך המחסן הגדרות ברירת מחדל %"
-"(warehouse)s,לכן אין אפשרות להכניס אותו לארכיון."
+"%(operations)sיש למיקומים המקוריים או היעדים בתוך המחסן הגדרות ברירת מחדל "
+"%(warehouse)s,לכן אין אפשרות להכניס אותו לארכיון."
 
 #. module: stock
 #. odoo-python
@@ -248,8 +248,8 @@ msgid ""
 "%(warehouse)s can only provide %(free_qty)s %(uom)s, while the quantity to "
 "order is %(qty_to_order)s %(uom)s."
 msgstr ""
-"%(warehouse)s יכול לספק%(free_qty)s%(uom)s בזמן שהכמות שהוזמנה היא%"
-"(qty_to_order)s%(uom)s."
+"%(warehouse)s יכול לספק%(free_qty)s%(uom)s בזמן שהכמות שהוזמנה "
+"היא%(qty_to_order)s%(uom)s."
 
 #. module: stock
 #. odoo-python
@@ -534,13 +534,13 @@ msgid ""
 "        <t t-else=\"\">\n"
 "            We are glad to inform you that your order has been shipped.\n"
 "        </t>\n"
-"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and "
-"object.carrier_tracking_ref\">\n"
+"        <t t-if=\"hasattr(object, 'carrier_tracking_ref') and object."
+"carrier_tracking_ref\">\n"
 "            Your tracking reference is\n"
 "            <strong>\n"
 "            <t t-if=\"object.carrier_tracking_url\">\n"
-"                <t t-set=\"multiple_carrier_tracking\" t-"
-"value=\"object.get_multiple_carrier_tracking()\"/>\n"
+"                <t t-set=\"multiple_carrier_tracking\" t-value=\"object."
+"get_multiple_carrier_tracking()\"/>\n"
 "                <t t-if=\"multiple_carrier_tracking\">\n"
 "                    <t t-foreach=\"multiple_carrier_tracking\" t-"
 "as=\"line\">\n"
@@ -575,7 +575,7 @@ msgstr ""
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.report_picking
 msgid ""
-"<i class=\"fa fa-exclamation-triangle\"/>\n"
+"<i class=\"oi\" data-icon=\"warning\"/>\n"
 "                                All products could not be reserved. Click on "
 "the \"Reserve\" button to try to reserve products."
 msgstr ""
@@ -1806,8 +1806,8 @@ msgstr "לא ניתן למצוא מסלול כללי %s."
 #. odoo-python
 #: code:addons/stock/models/stock_package.py:0
 msgid ""
-"Can't move a container having packages in another location (%"
-"(old_location)s) to a different location (%(new_location)s)."
+"Can't move a container having packages in another location "
+"(%(old_location)s) to a different location (%(new_location)s)."
 msgstr ""
 
 #. module: stock
@@ -1926,8 +1926,8 @@ msgstr "שינוי המוצר מותר רק במצב 'טיוטה'."
 #. module: stock
 #: model:ir.model.fields,help:stock.field_res_config_settings__barcode_separator
 msgid ""
-"Character(s) used to separate data contained within an aggregate barcode "
-"(i.e. a barcode containing multiple barcode encodings)"
+"Character(s) used to separate data contained within an aggregate barcode (i."
+"e. a barcode containing multiple barcode encodings)"
 msgstr ""
 
 #. module: stock
@@ -3488,12 +3488,6 @@ msgstr "עוקבים"
 #: model:ir.model.fields,field_description:stock.field_stock_picking__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "עוקבים (לקוחות/ספקים)"
-
-#. module: stock
-#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
-#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
-msgstr "פונט מדהים למשל עבור משימות fa-tasks"
 
 #. module: stock
 #. odoo-javascript
@@ -5296,6 +5290,12 @@ msgstr "מרץ"
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_form
 msgid "Mark as To Do"
+msgstr ""
+
+#. module: stock
+#: model:ir.model.fields,help:stock.field_stock_lot__activity_type_icon
+#: model:ir.model.fields,help:stock.field_stock_picking__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
 msgstr ""
 
 #. module: stock
@@ -7992,8 +7992,8 @@ msgstr ""
 #: code:addons/stock/models/stock_location.py:0
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
-"Rule %(rule)s belongs to %(rule_company)s while the route belongs to %"
-"(route_company)s."
+"Rule %(rule)s belongs to %(rule_company)s while the route belongs to "
+"%(route_company)s."
 msgstr ""
 "חוק %(rule)s שייך ל%(rule_company)s בזמן שהמסלול שייך ל%(route_company)s."
 
@@ -8331,8 +8331,8 @@ msgstr "מספרים סידוריים"
 #. odoo-python
 #: code:addons/stock/models/stock_move_line.py:0
 msgid ""
-"Serial number (%(serial_number)s) already exists in location(s): %"
-"(location_list)s. Please correct the serial number encoded."
+"Serial number (%(serial_number)s) already exists in location(s): "
+"%(location_list)s. Please correct the serial number encoded."
 msgstr ""
 "מספר סידורי (%(serial_number)s) כבר נמצא במיקום(ים): %(location_list)s. אנא "
 "תקן את מספר הסידורי המוזן."
@@ -9192,8 +9192,8 @@ msgstr "המספר אצווה/המספר הסידורי (%s) מקושר למוצ
 #. odoo-python
 #: code:addons/stock/models/stock_quant.py:0
 msgid ""
-"The Serial Number (%(serial_number)s) is already used in location(s): %"
-"(location_list)s.\n"
+"The Serial Number (%(serial_number)s) is already used in location(s): "
+"%(location_list)s.\n"
 "\n"
 "Is this expected? For example, this can occur if a delivery operation is "
 "validated before its corresponding receipt operation is validated. In this "
@@ -10116,11 +10116,11 @@ msgstr "סוג הפעילות החריגה ברשומה."
 #. odoo-python
 #: code:addons/stock/models/stock_move.py:0
 msgid ""
-"Unavailable Serial numbers. Please correct the serial numbers encoded: %"
-"(serial_numbers_to_locations)s"
+"Unavailable Serial numbers. Please correct the serial numbers encoded: "
+"%(serial_numbers_to_locations)s"
 msgstr ""
-"מספרי סידורים לא זמינים. אנא תקן את מספרי הסידורים שהוקלדו:%"
-"(serial_numbers_to_locations)s"
+"מספרי סידורים לא זמינים. אנא תקן את מספרי הסידורים שהוקלדו:"
+"%(serial_numbers_to_locations)s"
 
 #. module: stock
 #. odoo-javascript
@@ -10619,8 +10619,8 @@ msgstr "כאשר המוצר נכנס"
 #: code:addons/stock/models/stock_rule.py:0
 msgid ""
 "When products are needed in <b>%(destination)s</b>, <br> <b>%(operation)s</"
-"b> are created from <b>%(source_location)s</b> to fulfill the need. %"
-"(suffix)s"
+"b> are created from <b>%(source_location)s</b> to fulfill the need. "
+"%(suffix)s"
 msgstr ""
 
 #. module: stock
@@ -10634,8 +10634,8 @@ msgstr ""
 #. module: stock
 #: model:ir.model.fields,help:stock.field_stock_rule__location_dest_from_rule
 msgid ""
-"When set to True the destination location of the stock.move will be the "
-"rule.Otherwise, it takes it from the picking type."
+"When set to True the destination location of the stock.move will be the rule."
+"Otherwise, it takes it from the picking type."
 msgstr ""
 "כאשר הערך מוגדר כ-True, מיקום היעד של תנועת המלאי (stock.move) יהיה לפי "
 "הכלל. אחרת, הוא יילקח מסוג האיסוף (picking type)."
@@ -10872,11 +10872,11 @@ msgstr "לא ניתן להשבית מיקומים%s כי הם עדיין מכי�
 #. odoo-python
 #: code:addons/stock/models/stock_location.py:0
 msgid ""
-"You cannot archive location %(location)s because it is used by warehouse %"
-"(warehouse)s"
+"You cannot archive location %(location)s because it is used by warehouse "
+"%(warehouse)s"
 msgstr ""
-"לא ניתן להכניס לארכיון מיקום %(location)s כי הוא נמצא בשימוש ע\"י מחסן%"
-"(warehouse)s"
+"לא ניתן להכניס לארכיון מיקום %(location)s כי הוא נמצא בשימוש ע\"י "
+"מחסן%(warehouse)s"
 
 #. module: stock
 #. odoo-python
@@ -11069,8 +11069,8 @@ msgid ""
 "You still have ongoing operations for operation types %(operations)s in "
 "warehouse %(warehouse)s"
 msgstr ""
-"יש לך עדיין פעולות מתבצעות עבור סוגי פעולות %(operations)s במחסן %"
-"(warehouse)s"
+"יש לך עדיין פעולות מתבצעות עבור סוגי פעולות %(operations)s במחסן "
+"%(warehouse)s"
 
 #. module: stock
 #. odoo-javascript
@@ -11381,152 +11381,3 @@ msgstr ""
 msgid ""
 "{{ object.company_id.name }} Delivery Order (Ref {{ object.name or 'n/a' }})"
 msgstr ""
-
-#~ msgid "Choose your date"
-#~ msgstr "בחר את התאריך שלך"
-
-#~ msgid "Location Barcode"
-#~ msgstr "איתור ברקוד"
-
-#~ msgid "Stock Quantity History"
-#~ msgstr "היסטורית כמות מלאי"
-
-#~ msgid "Demo Display Name"
-#~ msgstr "תצוגת שם דמו"
-
-#~ msgid "Dispatch Management System"
-#~ msgstr "מערכת ניהול משלוחים"
-
-#~ msgid "Expected Delivery:"
-#~ msgstr "מועד אספקה משוער:"
-
-#~ msgid ""
-#~ "If this checkbox is ticked, Odoo will automatically show the reception "
-#~ "report (if there are moves to allocate to) when validating."
-#~ msgstr ""
-#~ "אם תיבה זו מסומנת, אודו יראה אוטומטית את דוח הקבלה (אם יש העברות שצריך "
-#~ "להקצות להן) כאשר יאומת."
-
-#~ msgid "No %s selected or a delivery order selected"
-#~ msgstr "לא %sנבחר או הזמנת משלוח נבחרה."
-
-#~ msgid "Print Label"
-#~ msgstr "הדפס תווית"
-
-#~ msgid "Reason"
-#~ msgstr "סיבה"
-
-#~ msgid "Show Reception Report at Validation"
-#~ msgstr "הצג דוח קבלה לאחר תיקוף"
-
-#~ msgid "Stock Reception Report"
-#~ msgstr "דו\"ח קבלת מלאי"
-
-#~ msgid "This report cannot be used for done and not done %s at the same time"
-#~ msgstr "לא ניתן להשתמש בדו\"ח זה לביצוע ולא לביצוע %s בו-זמנית"
-
-#~ msgid ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "                                All products could not be reserved. Click "
-#~ "on the \"Check Availability\" button to try to reserve products."
-#~ msgstr ""
-#~ "<i class=\"fa fa-exclamation-triangle\"/>\n"
-#~ "לא ניתן היה לשמור את כל המוצרים. לחץ על כפתור \"בדוק זמינות\" כדי לנסות "
-#~ "לשמור מוצרים."
-
-#~ msgid "Check Availability"
-#~ msgstr "בדוק זמינות"
-
-#~ msgid "Click or press enter to add a description"
-#~ msgstr "לחץ או הקש על Enter  על מנת להוסיף תיאור"
-
-#~ msgid "Compute shipping costs and ship with DHL"
-#~ msgstr "חשב עלויות המשלוח ושלח באמצעות  DHL"
-
-#~ msgid "Compute shipping costs and ship with Easypost"
-#~ msgstr "חשב עלויות המשלוח ושלח באמצעות Easypost"
-
-#~ msgid "Compute shipping costs and ship with FedEx"
-#~ msgstr "חשב עלויות המשלוח ושלח באמצעות FedEx"
-
-#~ msgid "Compute shipping costs and ship with Sendcloud"
-#~ msgstr "חישוב עלויות משלוח ושלח עם Sendcloud"
-
-#~ msgid "Compute shipping costs and ship with Shiprocket"
-#~ msgstr "חישוב עלויות משלוח ושלח עם Shiprocket"
-
-#~ msgid "Compute shipping costs and ship with Starshipit"
-#~ msgstr "חישוב עלויות משלוח ושלח עם Starshipit"
-
-#~ msgid "Compute shipping costs and ship with UPS"
-#~ msgstr "חשב עלויות המשלוח ושלח באמצעות UPS"
-
-#~ msgid "Compute shipping costs and ship with USPS"
-#~ msgstr "חשב עלויות המשלוח ושלח באמצעות USPS"
-
-#~ msgid "Compute shipping costs and ship with bpost"
-#~ msgstr "חשב עלויות המשלוח ושלח באמצעות bpost"
-
-#~ msgid "DHL Express Connector"
-#~ msgstr "DHL Expressחיבור ל"
-
-#~ msgid "Default Return Name"
-#~ msgstr "ברירת המחדל של שם ההחזרה"
-
-#~ msgid "Demo Address and Name"
-#~ msgstr "כתובת ושם דמו"
-
-#~ msgid "Easypost Connector"
-#~ msgstr "חיבור ל Easypost"
-
-#~ msgid "FedEx Connector"
-#~ msgstr "חיבור ל FedEx"
-
-#~ msgid "Generate Serials/Lots"
-#~ msgstr "צור מספר סידורי/אצווה"
-
-#~ msgid "Import Serials/Lots"
-#~ msgstr "ייבא מספרים סידורים/מספרי אצווה"
-
-#~ msgid "Nothing to check the availability for."
-#~ msgstr "אין דבר לבדוק עבורו זמינות."
-
-#~ msgid "Shipping Connectors"
-#~ msgstr "חיבורים לחברות שילוח"
-
-#~ msgid "UPS Connector"
-#~ msgstr "חיבור ל UPS"
-
-#~ msgid "USPS Connector"
-#~ msgstr "חיבור ל USPS"
-
-#~ msgid "Website Messages"
-#~ msgstr "הודעות מאתר האינטרנט"
-
-#~ msgid "Website communication history"
-#~ msgstr "היסטורית התקשרויות מאתר האינטרנט"
-
-#~ msgid "bpost Connector"
-#~ msgstr "חיבור ל bpost"
-
-#~ msgid "Demo Lot/SN"
-#~ msgstr "אצווה\\מספר סידורי דמו"
-
-#~ msgid "Demo Product"
-#~ msgstr "מוצר דמו"
-
-#~ msgid "Final Location"
-#~ msgstr "מיקום סופי"
-
-#~ msgid ""
-#~ "The operation brings the products to the intermediate location.But this "
-#~ "operation is part of a chain of operations targeting the final location."
-#~ msgstr ""
-#~ "הפעולה מביאה את המוצרים למקום הביניים. אבל הפעולה הזו היא חלק משרשרת "
-#~ "פעולות המכוונת למיקום הסופי."
-
-#~ msgid "On hand:"
-#~ msgstr "במלאי"
-
-#~ msgid "Real Quantity"
-#~ msgstr "כמות אמיתית"

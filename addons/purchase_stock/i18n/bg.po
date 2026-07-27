@@ -704,12 +704,12 @@ msgstr "точка за заявка"
 #: model:ir.model.fields,help:purchase_stock.field_res_users__on_time_rate
 msgid ""
 "Over the past x days; the number of products received on time divided by the "
-"number of ordered products.x is either the System Parameter "
-"purchase_stock.on_time_delivery_days or the default 365"
+"number of ordered products.x is either the System Parameter purchase_stock."
+"on_time_delivery_days or the default 365"
 msgstr ""
 "През последните x дни; броят продукти, получени навреме, разделен на броя на "
-"поръчаните продукти.x е или системният параметър "
-"purchase_stock.on_time_delivery_days, или 365 по подразбиране"
+"поръчаните продукти.x е или системният параметър purchase_stock."
+"on_time_delivery_days, или 365 по подразбиране"
 
 #. module: purchase_stock
 #: model:ir.model.fields,field_description:purchase_stock.field_product_product__purchase_order_line_ids
@@ -1297,9 +1297,3 @@ msgstr ""
 #: code:addons/purchase_stock/static/src/product_catalog/search/search_panel.xml:0
 msgid "x"
 msgstr ""
-
-#~ msgid "Incoterm Location"
-#~ msgstr "Място на условието на доставка"
-
-#~ msgid "Stock Valuation"
-#~ msgstr "Оценка на запасите"

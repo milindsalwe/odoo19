@@ -336,7 +336,8 @@ msgstr "La freqüència de notificació hauria de ser superior a 0"
 #. odoo-python
 #: code:addons/data_recycle/models/data_recycle_model.py:0
 msgid "This model doesn't manage archived records. Only deletion is possible."
-msgstr "Aquest model no gestiona els registres arxivats. Només es pot eliminar."
+msgstr ""
+"Aquest model no gestiona els registres arxivats. Només es pot eliminar."
 
 #. module: data_recycle
 #: model:ir.model.fields,field_description:data_recycle.field_data_recycle_model__time_field_id
@@ -389,9 +390,3 @@ msgstr "aquí"
 #: model_terms:ir.ui.view,arch_db:data_recycle.notification
 msgid "records to clean with the '"
 msgstr "registres a netejar amb el '"
-
-#~ msgid "Discard"
-#~ msgstr "Descartar"
-
-#~ msgid "Discarded"
-#~ msgstr "Descartat"

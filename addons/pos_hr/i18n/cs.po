@@ -410,6 +410,3 @@ msgid ""
 msgstr ""
 "Zaměstnance nelze smazat, protože může být používán v aktivní pokladní "
 "relaci. Nejprve uzavřete tuto relaci (relace): \n"
-
-#~ msgid "Closed Register"
-#~ msgstr "Pokladna zavřená"

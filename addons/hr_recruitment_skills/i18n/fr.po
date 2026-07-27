@@ -321,7 +321,3 @@ msgstr "si coché, ce type de compétence devient un type de certification"
 #: model_terms:ir.ui.view,arch_db:hr_recruitment_skills.hr_applicant_skill_view_form
 msgid "indefinite"
 msgstr "indéfini"
-
-#~ msgid "This score reflects skills and degree match"
-#~ msgstr ""
-#~ "Ce score reflète la correspondance entre les compétences et le diplôme"

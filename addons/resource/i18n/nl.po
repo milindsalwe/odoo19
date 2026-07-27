@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0beta\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-17 17:38+0000\n"
+"POT-Creation-Date: 2026-07-26 19:10+0000\n"
 "PO-Revision-Date: 2026-06-22 00:53+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Dutch <https://translate.odoo.com/projects/odoo-master/"
@@ -66,7 +66,7 @@ msgstr ""
 
 #. module: resource
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_multi_create_form
-msgid "<i class=\"fa fa-long-arrow-right\" title=\"to\"/>"
+msgid "<i class=\"oi\" data-icon=\"east\" title=\"to\"/>"
 msgstr ""
 
 #. module: resource
@@ -1002,102 +1002,3 @@ msgid "You cannot compute the intervals without a calendar on no resource."
 msgstr ""
 "Je kunt de intervallen niet berekenen zonder een agenda of geen enkele "
 "resource."
-
-#~ msgid "2 Week's Calendar"
-#~ msgstr "Kalender van 2 weken"
-
-#~ msgid "<span class=\"ms-2\">hours/day</span>"
-#~ msgstr "<span class=\"ms-2\">uren/dag</span>"
-
-#~ msgid "<span class=\"ms-2\">hours/week</span>"
-#~ msgstr "<span class=\"ms-2\">uur/week</span>"
-
-#~ msgid "<span>hours/week</span>"
-#~ msgstr "<span>uur/week</span>"
-
-#~ msgid ""
-#~ "Are you sure you want to switch to a 1-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr ""
-#~ "Ben je zeker dat je de kalenderweergave naar 1 week wilt wisselen? Alle "
-#~ "werkboekingen zullen verloren gaan."
-
-#~ msgid ""
-#~ "Are you sure you want to switch to a 2-week calendar? All work entries "
-#~ "will be lost."
-#~ msgstr ""
-#~ "Ben je zeker dat je de kalenderweergave naar 2 weken wilt wisselen? Alle "
-#~ "werkboekingen zullen verloren gaan."
-
-#~ msgid "Attendances can't overlap."
-#~ msgstr "Aanwezigheden kunnen niet overlappen."
-
-#~ msgid "Avg"
-#~ msgstr "Gem"
-
-#~ msgid "Calendar in 2 weeks mode"
-#~ msgstr "Kalender in 2 weken weergave"
-
-#~ msgid "Explanation"
-#~ msgstr "Uitleg"
-
-#~ msgid "First"
-#~ msgstr "Eerste"
-
-#~ msgid "First week"
-#~ msgstr "Eerste week"
-
-#~ msgid "Required Full Time"
-#~ msgstr "Voltijds vereist"
-
-#~ msgid "Second"
-#~ msgstr "Seconde"
-
-#~ msgid "Second week"
-#~ msgstr "Tweede week"
-
-#~ msgid "Switch"
-#~ msgstr "Wissel"
-
-#~ msgid "Switch to 1-week calendar"
-#~ msgstr "Overschakelen naar 1-week-kalender"
-
-#~ msgid "Switch to 2-weeks calendar"
-#~ msgstr "Overschakelen naar 2-weken-kalender"
-
-#~ msgid ""
-#~ "The current week (from %(first_day)s to %(last_day)s) corresponds to %"
-#~ "(number)s week."
-#~ msgstr ""
-#~ "De huidige week (van %(first_day)s tot %(last_day)s) komt overeen met "
-#~ "week %(number)s."
-
-#~ msgid "Total"
-#~ msgstr "Totaal"
-
-#~ msgid "Week 1 Working Hours"
-#~ msgstr "Week 1 Werktijden"
-
-#~ msgid "Week 2 Working Hours"
-#~ msgstr "Week 2 Werktijden"
-
-#~ msgid "Week Number"
-#~ msgstr "Weeknummer"
-
-#~ msgid "Working Time 1st Week"
-#~ msgstr "Werktijd 1e week"
-
-#~ msgid "Working Time 2nd Week"
-#~ msgstr "Werktijd 2e week"
-
-#~ msgid ""
-#~ "You cannot define hours and duration based attendances for the same day."
-#~ msgstr ""
-#~ "Je kunt geen aanwezigheden op basis van uren en duur voor dezelfde dag "
-#~ "definiëren."
-
-#~ msgid "even"
-#~ msgstr "even"
-
-#~ msgid "odd"
-#~ msgstr "oneven"
