@@ -265,6 +265,25 @@ class ResPartner(models.Model):
             self_partner._get_peppol_edi_format(),
             partner=self_partner,
         )
+
+        if new_value == 'not_valid' and self_partner.routing_scheme in ('0208', '9925'):
+            if self_partner.routing_scheme == '0208':
+                fallback_eas = '9925'
+                fallback_endpoint = f'BE{self_partner.routing_endpoint}'
+            else:
+                fallback_eas = '0208'
+                fallback_endpoint = self_partner.routing_endpoint[2:]
+
+            fallback_identifier = f'{fallback_eas}:{fallback_endpoint}'
+            fallback_value = self._get_peppol_verification_state(
+                fallback_identifier,
+                self_partner._get_peppol_edi_format(),
+                partner=self_partner,
+            )
+            if fallback_value in ('valid', 'not_valid_format'):
+                self_partner.routing_identifier = fallback_identifier
+                new_value = fallback_value
+
         if old_value != new_value:
             self_partner.peppol_verification_state = new_value
             (self_partner._origin or self_partner)._log_verification_state_update(old_value, new_value)
