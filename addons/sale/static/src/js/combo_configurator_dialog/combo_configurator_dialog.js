@@ -15,7 +15,7 @@ import { QuantityButtons } from '../quantity_buttons/quantity_buttons';
 
 export class ComboConfiguratorDialog extends Component {
     static template = 'sale.ComboConfiguratorDialog';
-    static components = { Dialog, ProductCard, QuantityButtons };
+    static components = { Dialog, ProductCard,  QuantityButtons, SubItemQuantityButtons: QuantityButtons};
     static props = {
         product_tmpl_id: Number,
         display_name: String,
@@ -45,14 +45,15 @@ export class ComboConfiguratorDialog extends Component {
         this.dialog = useService('dialog');
         this.env.dialogData.dismiss = !this.props.edit && this.props.discard.bind(this);
         this.state = proxy({
-            // Maps combo ids to selected combo items.
-            // Note that selected combo items can be modified (i.e. their `no_variant` PTAVs can be
-            // updated), so this map stores deep copies to avoid modifying the props.
-            selectedComboItems: new Map(),
+            // Map<comboId, Map<comboItemId, { quantity: Number, item: ProductComboItem }>>
+            selectedItems: new Map(),
             quantity: this.props.quantity,
             basePrice: this.props.price,
             isLoading: false,
         });
+        for(const combo of this.props.combos){
+            this.state.selectedItems.set(combo.id, new Map());
+        }
         this._initSelectedComboItems();
         this.getPriceUrl = '/sale/combo_configurator/get_price';
         this.getValuesUrl = '/sale/product_configurator/get_values';
@@ -66,60 +67,31 @@ export class ComboConfiguratorDialog extends Component {
     }
 
     /**
-     * Select the provided combo item, and open the product configurator iff the combo item's
-     * product is configurable.
+     * Fills selectedItemsList and the quantity object in case of Edit Configuration
      *
-     * @param {Number} comboId The id of the combo to which the combo item belongs.
+     */
+    _initSelectedComboItems() {
+        for (const combo of this.props.combos) {
+            const comboItems = this.state.selectedItems.get(combo.id);
+            for(const comboItem of combo.selectedComboItems) {
+                comboItems.set(comboItem.id, {
+                    selected_qty: comboItem.selected_qty,
+                    item: comboItem.deepCopy(),
+                });
+            }
+        }
+    }
+
+    /**
+     * Select the provided combo item, and increase it's quantity by 1
+     *
+     * @param {ProductCombo} combo The combo to which the combo item belongs.
      * @param {ProductComboItem} comboItem The combo item to select.
      */
-    async selectComboItem(comboId, comboItem) {
-        // Use up-to-date selected PTAVs and custom values to populate the product configurator.
-        comboItem = this.getSelectedOrProvidedComboItem(comboId, comboItem);
-        let product = comboItem.product;
-        if (comboItem.is_configurable) {
-            const productConfiguratorData = await rpc(this.getValuesUrl,
-                {
-                    product_template_id: product.product_tmpl_id,
-                    quantity: 1,
-                    currency_id: this.props.currency_id,
-                    so_date: this.props.date,
-                    company_id: this.props.company_id,
-                    pricelist_id: this.props.pricelist_id,
-                    ptav_ids:  product.selectedPtavIds,
-                    only_main_product: true,
-                    show_packaging: false,
-                    ...this._getAdditionalRpcParams(),
-                });
-            const { products } = productConfiguratorData;
-            this.dialog.add(ProductConfiguratorDialog, {
-                productTemplateId: product.product_tmpl_id,
-                products: products,
-                optionalProducts: [],
-                customPtavs: product.selectedCustomPtavs,
-                companyId: this.props.company_id,
-                pricelistId: this.props.pricelist_id,
-                currencyId: this.props.currency_id,
-                soDate: this.props.date,
-                edit: true, // Hide the optional products, if any.
-                options: {
-                    canChangeVariant: false,
-                    showQuantity: false,
-                    showPrice: false,
-                },
-                size: "md",
-                save: async configuredProduct => {
-                    const selectedComboItem = comboItem.deepCopy();
-                    selectedComboItem.product.ptals = configuredProduct.attribute_lines.map(
-                        ProductTemplateAttributeLine.fromProductConfiguratorPtal
-                    );
-                    this.state.selectedComboItems.set(comboId, selectedComboItem);
-                },
-                discard: () => {},
-                ...this._getAdditionalDialogProps(),
-            });
-        } else {
-            this.state.selectedComboItems.set(comboId, comboItem.deepCopy());
-        }
+    async selectComboItem(combo, comboItem) {
+        const currentQuantity = this.state.selectedItems.get(combo.id).get(comboItem.id)?.selected_qty ?? 0;
+        const targetQuantity = combo.included_qty === 1 ? 1 : currentQuantity + 1;
+        await this.setItemQuantity(combo.id, comboItem, targetQuantity);
     }
 
     /**
@@ -142,20 +114,148 @@ export class ComboConfiguratorDialog extends Component {
     }
 
     /**
-     * Return the selected or provided combo item.
+     * Sets the quantity of a specific combo item.
      *
-     * If the provided combo item was already selected, then it may contain stale data (i.e.
-     * selected PTAVs, custom values), and we should rely on the data in `state.selectedComboItems`
-     * instead. Otherwise, the data in the provided combo item is up-to-date and can be used.
+     * @param {Number} comboId The id of the sub-combo
+     * @param {ProductComboItem} comboItem The combo item to set the quantity.
+     * @param {Number} quantity The new quantity to be assigned to the item
+     * @param {ProductComboItem} configuredItem The combo item to set the quantity with the configuration done
+     */
+    async setItemQuantity(comboId, comboItem, quantity, configuredItem = null) {
+        const combo = this.props.combos.find(c => c.id === comboId);
+        const comboItems = this.state.selectedItems.get(comboId);
+
+        if (combo.included_qty === 1 && quantity > 0) {
+            // Only one item can be selected at a time for this combo: selecting a
+            // new one clears whatever was previously selected.
+            comboItems.clear();
+        }
+        let currentItemQuantity = comboItems.get(comboItem.id)?.selected_qty ?? 0;
+        const otherItemsQuantity = this.totalQuantityForCombo(comboId) - currentItemQuantity;
+        const maxAvailable = combo.included_qty - otherItemsQuantity;
+        const newQuantity = Math.max(0, Math.min(quantity, maxAvailable));
+
+        if (
+            newQuantity > currentItemQuantity
+            && currentItemQuantity === 0
+            && comboItem.is_configurable
+            && !configuredItem
+        ) {
+            await this.handleConfigurableItem(comboId, comboItem);
+            return;
+        }
+
+        if (newQuantity === 0) {
+            comboItems.delete(comboItem.id);
+        } else {
+            // Reuse the already-configured item (e.g. selected PTAVs) if there is
+            // one, so that increasing the quantity doesn't lose the configuration.
+            const item = configuredItem || comboItems.get(comboItem.id)?.item || comboItem;
+            comboItems.set(comboItem.id, { selected_qty: newQuantity, item });
+        }
+    }
+
+    /**
+     * Opens the configurator for a combo item and adds one quantity of the configured variant to the combo.
      *
-     * @param {Number} comboId The id of the combo to which the combo item belongs.
-     * @param {ProductComboItem} comboItem The provided combo item.
-     * @return {ProductComboItem} The selected or provided combo item.
+     * @param {Number} comboId The id of the sub-combo
+     * @param {ProductComboItem} comboItem The combo item to configure and add.
+     */
+    async handleConfigurableItem(comboId, comboItem) {
+        const product = comboItem.product;
+
+        const productConfiguratorData = await rpc(this.getValuesUrl,
+            {
+                product_template_id: product.product_tmpl_id,
+                quantity: 1,
+                currency_id: this.props.currency_id,
+                so_date: this.props.date,
+                company_id: this.props.company_id,
+                pricelist_id: this.props.pricelist_id,
+                ptav_ids:  product.selectedPtavIds,
+                only_main_product: true,
+                show_packaging: false,
+                ...this._getAdditionalRpcParams(),
+            });
+        const { products } = productConfiguratorData;
+
+        this.dialog.add(ProductConfiguratorDialog, {
+            productTemplateId: product.product_tmpl_id,
+            products: products,
+            optionalProducts: [],
+            customPtavs: product.selectedCustomPtavs,
+            companyId: this.props.company_id,
+            pricelistId: this.props.pricelist_id,
+            currencyId: this.props.currency_id,
+            soDate: this.props.date,
+            edit: true, // Hide the optional products, if any.
+            options: {
+                canChangeVariant: false,
+                showQuantity: false,
+                showPrice: false,
+            },
+            size: "md",
+            save: async configuredProduct => {
+                const selectedComboItem = comboItem.deepCopy();
+                selectedComboItem.product.ptals = configuredProduct.attribute_lines.map(
+                    ProductTemplateAttributeLine.fromProductConfiguratorPtal
+                );
+                const currentQuantity = this.state.selectedItems.get(comboId).get(comboItem.id)?.selected_qty ?? 0;
+                await this.setItemQuantity(comboId, comboItem, currentQuantity + 1, selectedComboItem);
+            },
+            discard: () => {},
+            ...this._getAdditionalDialogProps(),
+        });
+    }
+
+    /**
+     * Returns the total amount of selected products inside this specific sub-combo
+     *
+     * @param {Number} comboId The id of the sub-combo to be checked
+     */
+    totalQuantityForCombo(comboId) {
+        let total = 0;
+        for (const { selected_qty } of this.state.selectedItems.get(comboId).values()) {
+            total += selected_qty;
+        }
+        return total;
+    }
+
+    /**
+     * Returns the display text representing the selected quantity for a combo.
+     *
+     * @param {Object} combo The sub-combo whose selected quantity text should be computed.
+     * @returns {String} The formatted selected quantity text.
+     */
+    getSelectedComboItemsText(combo) {
+        return `${this.totalQuantityForCombo(combo.id)}/${combo.included_qty}`;
+    }
+
+    /**
+     * Returns the quantity currently selected for a specific combo item.
+     *
+     * Intended to be used from the template in place of the old
+     * `state.qty[comboId][comboItemId]` lookup.
+     *
+     * @param {Number} comboId The id of the sub-combo.
+     * @param {Number} comboItemId The id of the combo item.
+     * @return {Number} The selected quantity, or 0 if not selected.
+     */
+    getItemQuantity(comboId, comboItemId) {
+        return this.state.selectedItems.get(comboId)?.get(comboItemId)?.selected_qty ?? 0;
+    }
+
+    /**
+     * Return the selected item for a combo item, falling back to the item as
+     * provided by the combo definition if nothing is selected yet.
+     * Intended for use from the template.
+     *
+     * @param {Number} comboId
+     * @param {ProductComboItem} comboItem
+     * @return {ProductComboItem}
      */
     getSelectedOrProvidedComboItem(comboId, comboItem) {
-        const selectedComboItem = this.state.selectedComboItems.get(comboId);
-        const isComboItemAlreadySelected = selectedComboItem?.id === comboItem.id;
-        return isComboItemAlreadySelected ? selectedComboItem : comboItem;
+        return this.state.selectedItems.get(comboId)?.get(comboItem.id)?.item ?? comboItem;
     }
 
     get totalMessage() {
@@ -177,7 +277,7 @@ export class ComboConfiguratorDialog extends Component {
      * @return {Boolean} Whether a combo item has been selected for each combo.
      */
     get areAllCombosSelected() {
-        return this.state.selectedComboItems.size === this.props.combos.length;
+        return this.props.combos.every(combo => this.totalQuantityForCombo(combo.id) === combo.included_qty);
     }
 
     async confirm(options) {
@@ -196,18 +296,6 @@ export class ComboConfiguratorDialog extends Component {
     }
 
     /**
-     * Initialize the selected combo item in each combo.
-     */
-    _initSelectedComboItems() {
-        for (const combo of this.props.combos) {
-            const comboItem = combo.selectedComboItem;
-            if (comboItem) {
-                this.state.selectedComboItems.set(combo.id, comboItem.deepCopy());
-            }
-        }
-    }
-
-    /**
      * Return the total price per unit.
      *
      * The total price is the sum of:
@@ -218,9 +306,12 @@ export class ComboConfiguratorDialog extends Component {
      * @return {Number} The total price.
      */
     get _comboPrice() {
-        const extraPrice = Array.from(this.state.selectedComboItems.values()).reduce(
-            (price, item) => price + item.totalExtraPrice, 0
-        );
+        let extraPrice = 0;
+        for (const comboItems of this.state.selectedItems.values()) {
+            for (const { selected_qty, item } of comboItems.values()) {
+                extraPrice += item.totalExtraPrice * selected_qty;
+            }
+        }
         return this.state.basePrice + extraPrice;
     }
 
@@ -239,12 +330,16 @@ export class ComboConfiguratorDialog extends Component {
      * @return {ProductComboItem[]} The sorted selected combo items.
      */
     get _selectedComboItems() {
-        const sortedItems = new Map([...this.state.selectedComboItems.entries()].sort(
-            (entry1, entry2) =>
-                this.props.combos.findIndex(combo => combo.id === entry1[0])
-                - this.props.combos.findIndex(combo => combo.id === entry2[0])
-        ));
-        return Array.from(sortedItems.values());
+        debugger;
+        const items = [];
+        for (const comboItems of this.state.selectedItems.values()) {
+            for (const { selected_qty, item } of comboItems.values()) {
+                const copy = item.deepCopy();
+                copy.selected_qty = selected_qty;
+                items.push(copy);
+            }
+        }
+        return items;
     }
 
     /**
@@ -263,5 +358,10 @@ export class ComboConfiguratorDialog extends Component {
      */
     _getAdditionalDialogProps() {
         return {};
+    }
+
+
+    get allCombos() {
+        return [...this.unconfigurableCombos, ...this.configurableCombos]; // o [...this.unconfigurableCombos, ...this.configurableCombos] se serve un ordine specifico
     }
 }

@@ -194,6 +194,7 @@ export const saleProductMixin = () => ({
     },
 
     async _openComboConfigurator({ edit = false, data } = {}) {
+        debugger;
         const saleOrder = this.props.record.model.root.data;
         const comboLineRecord = this.props.record;
         const comboItemLineRecords = getLinkedSaleOrderLines(comboLineRecord).filter(record => !!record.data.combo_item_id);
@@ -201,6 +202,7 @@ export const saleProductMixin = () => ({
             id: record.data.combo_item_id.id,
             no_variant_ptav_ids: edit ? this._getNoVariantPtavIds(record.data) : [],
             custom_ptavs: edit ? await this._getCustomPtavs(record.data) : [],
+            quantity: record.data.selected_combo_item_qty,
         })));
         const { combos, ...remainingData } = await rpc('/sale/combo_configurator/get_data', {
             product_tmpl_id: comboLineRecord.data.product_template_id.id,

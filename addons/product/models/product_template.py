@@ -76,6 +76,13 @@ class ProductTemplate(models.Model):
         comodel_name='product.combo',
         check_company=True,
     )
+    sellable_combo_ids = fields.Many2many(
+        string="Sellable Combo Choices",
+        comodel_name='product.combo',
+        compute='_compute_sellable_combo_ids',
+        help="Combo choices available in the Sales/eCommerce flow. Upsell combos are "
+             "POS-specific and excluded here.",
+    )
     service_tracking = fields.Selection(selection=[
             ('no', 'Nothing'),
         ],
@@ -483,6 +490,13 @@ class ProductTemplate(models.Model):
         pricelist_active = self.env.user._has_group('product.group_product_pricelist')
         for template in self:
             template.show_sales_price_page = pricelist_active and template.sale_ok
+
+    @api.depends('combo_ids', 'combo_ids.is_upsell')
+    def _compute_sellable_combo_ids(self):
+        for template in self:
+            template.sellable_combo_ids = template.combo_ids.filtered(
+                lambda c: not c.is_upsell
+            )
 
     @api.model
     def _get_weight_uom_id_from_ir_config_parameter(self):
