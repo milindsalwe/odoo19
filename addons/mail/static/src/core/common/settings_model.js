@@ -1,54 +1,66 @@
 import { hasHardwareAcceleration } from "@mail/utils/common/misc";
 import { _t } from "@web/core/l10n/translation";
 import { browser } from "@web/core/browser/browser";
-import { fields, Record } from "@mail/model/export";
+import { Record, fields, syncWithLocalStorage } from "@mail/model/export";
 import { rpc } from "@web/core/network/rpc";
 
 export class Settings extends Record {
     static singleton = true;
 
     id;
+    /** @type {number|undefined} server side res.users of these settings */
+    user_id;
 
     setup() {
         super.setup();
+        this.onChange(
+            () => [this._blurPerformanceWarningBase],
+            function onChangeBlurPerformanceWarningBase() {
+                this.blurPerformanceWarningDismissed = false;
+            },
+            { immediate: true }
+        );
+        this.onChange(
+            () => [this.cameraInputDeviceId],
+            function onChangeCameraInputDeviceId() {
+                this.cameraFacingMode = undefined;
+            },
+            { immediate: true }
+        );
         this.hasCanvasFilterSupport =
             typeof document.createElement("canvas").getContext("2d").filter !== "undefined";
     }
 
-    // Notification settings
     /**
-     * @type {"mentions"|"all"|"no_notif"}
+     * Raw server value; the server sends `false` for default (which is Mentions).
+     *
+     * @type {"all"|"no_notif"|false}
      */
-    channel_notifications = fields.Attr("mentions", {
-        compute() {
-            return this.channel_notifications === false ? "mentions" : this.channel_notifications;
-        },
-    });
-    messageSound = fields.Attr(true, { localStorage: true });
-    useCallAutoFocus = fields.Attr(true, { localStorage: true });
+    channel_notifications;
+    /** @type {"mentions"|"all"|"no_notif"} */
+    get channelNotifications() {
+        return this.channel_notifications === false ? "mentions" : this.channel_notifications;
+    }
+    messageSound = syncWithLocalStorage(this, true);
+    useCallAutoFocus = syncWithLocalStorage(this, true);
 
     // Voice settings
     // DeviceId of the audio input selected by the user
-    audioInputDeviceId = fields.Attr("", { localStorage: true });
-    audioOutputDeviceId = fields.Attr("", { localStorage: true });
-    cameraInputDeviceId = fields.Attr("", {
-        localStorage: true,
-        onUpdate() {
-            this.cameraFacingMode = undefined;
-        },
-    });
-    usePushToTalk = fields.Attr(false, { localStorage: true });
-    voiceActiveDuration = fields.Attr(200, { localStorage: true });
+    audioInputDeviceId = syncWithLocalStorage(this, "");
+    audioOutputDeviceId = syncWithLocalStorage(this, "");
+    cameraInputDeviceId = syncWithLocalStorage(this, "");
+    usePushToTalk = syncWithLocalStorage(this, false);
+    voiceActiveDuration = syncWithLocalStorage(this, 200);
     volumes = fields.Many("Volume");
     volumeSettingsTimeouts = new Map();
     // Normalized [0, 1] volume at which the voice activation system must consider the user as "talking".
-    voiceActivationThreshold = fields.Attr(0.05, { localStorage: true });
+    voiceActivationThreshold = syncWithLocalStorage(this, 0.05);
     // true if listening to keyboard input to register the push to talk key.
     isRegisteringKey = false;
-    pushToTalkKey = fields.Attr("", { localStorage: true });
+    pushToTalkKey = syncWithLocalStorage(this, "");
 
     // Video settings
-    backgroundBlurAmount = fields.Attr(10, { localStorage: true });
+    backgroundBlurAmount = syncWithLocalStorage(this, 10);
     /**
      * Chosen meeting grid layout, persisted across meetings. Holds every
      * {@link import("@mail/discuss/call/common/call_layout").CallLayout} except "discuss" (which
@@ -56,19 +68,25 @@ export class Settings extends Record {
      *
      * @type {import("@mail/discuss/call/common/call_layout").CallLayout}
      */
-    callLayout = fields.Attr("auto", { localStorage: true });
-    edgeBlurAmount = fields.Attr(10, { localStorage: true });
-    showOnlyVideo = fields.Attr(false, { localStorage: true });
-    useBlur = fields.Attr(false, { localStorage: true });
-    blurPerformanceWarning = fields.Attr(false, {
-        compute() {
-            const rtc = this.store.rtc;
-            if (!rtc || !this.useBlur) {
-                return false;
-            }
-            return this.useBlur && rtc.cameraTrack && !hasHardwareAcceleration();
-        },
-    });
+    callLayout = syncWithLocalStorage(this, "auto");
+    edgeBlurAmount = syncWithLocalStorage(this, 10);
+    showOnlyVideo = syncWithLocalStorage(this, false);
+    useBlur = syncWithLocalStorage(this, false);
+    /**
+     * Manual dismissal of the blur performance warning; reset whenever the
+     * warning condition itself changes, so a new occurrence shows again.
+     */
+    blurPerformanceWarningDismissed = false;
+    get _blurPerformanceWarningBase() {
+        const rtc = this.store.rtc;
+        if (!rtc || !this.useBlur) {
+            return false;
+        }
+        return Boolean(this.useBlur && rtc.cameraTrack && !hasHardwareAcceleration());
+    }
+    get blurPerformanceWarning() {
+        return this._blurPerformanceWarningBase && !this.blurPerformanceWarningDismissed;
+    }
     cameraFacingMode = undefined;
 
     logRtc = false;

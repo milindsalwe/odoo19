@@ -73,6 +73,7 @@ patch(webModels.ResUsersSettings.prototype, {
             const volumeSettings = ResUsersSettingsVolumes.discuss_users_settings_volume_format(
                 settings.volume_settings_ids
             );
+            delete res.volume_settings_ids;
             res.volumes = [["ADD", volumeSettings]];
         }
         return res;

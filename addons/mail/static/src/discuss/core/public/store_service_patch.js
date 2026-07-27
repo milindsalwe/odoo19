@@ -7,13 +7,13 @@ const storeServicePatch = {
     setup() {
         super.setup();
         /** @type {string|undefined} */
-        this.companyName;
+        this.companyName = undefined;
         /** @type {boolean|undefined} */
-        this.inPublicPage;
+        this.inPublicPage = undefined;
         /** @type {boolean|undefined} */
-        this.isChannelTokenSecret;
+        this.isChannelTokenSecret = undefined;
         /** @type {boolean|undefined} */
-        this.is_welcome_page_displayed;
+        this.is_welcome_page_displayed = undefined;
     },
 };
 

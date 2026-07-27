@@ -19,7 +19,7 @@ const messagingMenuItemPatch = {
         this.channelDropdownState = useDropdownState();
         this.channel = props.static(
             "channel",
-            types.instanceOf(this.store["discuss.channel"].Class).optional()
+            types.instanceOf(this.store["discuss.channel"]).optional()
         );
         this.isDiscussSidebarChannelActions = true;
         this.threadActions = useThreadActions({ thread: () => this.channel?.thread });
@@ -50,8 +50,8 @@ const messagingMenuItemPatch = {
     get actionsDropdownState() {
         return this.channel ? this.channelDropdownState : super.actionsDropdownState;
     },
-    get actionsPartition() {
-        return this.channel ? this.threadActions.partition : super.actionsPartition;
+    _computeActionsPartition() {
+        return this.channel ? this.threadActions.partition : super._computeActionsPartition();
     },
     get actionsTitle() {
         return this.channel?.isChatChannel
@@ -75,7 +75,7 @@ const messagingMenuItemPatch = {
             (this.channel.channel_type === "channel" &&
                 this.channel.needactionMessages.length === 0)
                 ? this.channel.newestPersistentOfAllMessage
-                : this.channel.needactionMessages.at(-1);
+                : this.channel.sortedNeedactionMessages.at(-1);
         const swipeRight = this.channel.isUnread
             ? {
                   action: () => this.channel.thread.markAsRead(),

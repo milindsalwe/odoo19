@@ -35,7 +35,9 @@ export class DiscussClientAction extends Component {
         this.store = useService("mail.store");
         useOnChange(
             () => [this.action()],
-            (action) => this.restoreDiscussThread(action)
+            (action) => {
+                this.restoreDiscussThread(action);
+            }
         );
         onMounted(() => (this.store.discuss.isActive = true));
         onWillUnmount(() => (this.store.discuss.isActive = false));
@@ -43,8 +45,8 @@ export class DiscussClientAction extends Component {
 
     getActiveId(action) {
         return (
-            action.context.active_id ??
-            action.params?.active_id ??
+            action?.context?.active_id ??
+            action?.params?.active_id ??
             this.store["mail.thread"].localIdToActiveId(this.store.discuss.thread?.localId) ??
             (this.env.services.ui.isSmall ? undefined : this.store.discuss.lastActiveId)
         );

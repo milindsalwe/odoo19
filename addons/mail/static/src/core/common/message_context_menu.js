@@ -17,8 +17,8 @@ export class MessageContextMenu extends Component {
         this.props = props({
             anchorRef: t.signal(t.instanceOf(HTMLElement)),
             dropdownState: t.instanceOf(DropdownState),
-            message: t.instanceOf(this.store["mail.message"].Class),
-            thread: t.instanceOf(this.store["mail.thread"].Class).optional(),
+            message: t.instanceOf(this.store["mail.message"]),
+            thread: t.instanceOf(this.store["mail.thread"]).optional(),
         });
         this.messageActions = useMessageActions({
             message: () => this.props.message,

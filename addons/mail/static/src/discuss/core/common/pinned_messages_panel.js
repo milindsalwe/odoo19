@@ -18,12 +18,14 @@ export class PinnedMessagesPanel extends Component {
         this.store = useService("mail.store");
         this.offlineService = useService("offline");
         this.props = props({
-            channel: t.instanceOf(this.store["discuss.channel"].Class),
+            channel: t.instanceOf(this.store["discuss.channel"]),
             close: t.function([t.instanceOf(MouseEvent)]).optional(),
         });
         useOnChange(
             () => [this.props.channel],
-            (channel) => channel.fetchPinnedMessages()
+            (channel) => {
+                channel.fetchPinnedMessages();
+            }
         );
     }
 
