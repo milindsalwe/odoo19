@@ -12,7 +12,6 @@ import { KioskGreetings } from "@hr_attendance/components/greetings/greetings";
 import { KioskPinCode } from "@hr_attendance/components/pin_code/pin_code";
 import { KioskBarcodeScanner } from "@hr_attendance/components/kiosk_barcode/kiosk_barcode";
 import { browser } from "@web/core/browser/browser";
-import { isIosApp } from "@web/core/browser/feature_detection";
 import { DocumentationLink } from "@web/views/widgets/documentation_link/documentation_link";
 import { NewEmployeeDialog } from "@hr_attendance/components/new_employee_dialog/new_employee_dialog";
 import { session } from "@web/session";
@@ -134,10 +133,40 @@ class kioskAttendanceApp extends Component{
     }
 
     async makeRpcWithGeolocation(route, params) {
+<<<<<<< 1ba8014dc0a6024e1f35e43839fd4075fde2c147
         if (!this.props.deviceTrackingEnabled || !navigator.geolocation || isIosApp()) {
             // iOS app lacks permissions or tracking disabled
             return rpc(route, { ...params });
+||||||| 41acc488aaf195af963309d378d8f45b0d2613b6
+        if (!isIosApp()) { // iOS app lacks permissions to call `getCurrentPosition`
+            return new Promise((resolve) => {
+                navigator.geolocation.getCurrentPosition(
+                    async ({ coords: { latitude, longitude } }) => {
+                        const result = await rpc(route, {
+                            ...params,
+                            latitude,
+                            longitude,
+                        });
+                        resolve(result);
+                    },
+                    async (err) => {
+                        const result = await rpc(route, {
+                            ...params
+                        });
+                        resolve(result);
+                    },
+                    { enableHighAccuracy: true }
+                );
+            });
         }
+        else {
+            return rpc(route, {...params})
+=======
+        if (!navigator.geolocation) {
+            return rpc(route, {...params})
+>>>>>>> a8eec1f7c05c274a07968c88034f7ee33e80fa38
+        }
+<<<<<<< 1ba8014dc0a6024e1f35e43839fd4075fde2c147
 
         return new Promise((resolve) => {
             navigator.geolocation.getCurrentPosition(
@@ -158,6 +187,28 @@ class kioskAttendanceApp extends Component{
                 { enableHighAccuracy: true }
             );
         });
+||||||| 41acc488aaf195af963309d378d8f45b0d2613b6
+=======
+        return new Promise((resolve) => {
+            navigator.geolocation.getCurrentPosition(
+                async ({ coords: { latitude, longitude } }) => {
+                    const result = await rpc(route, {
+                        ...params,
+                        latitude,
+                        longitude,
+                    });
+                    resolve(result);
+                },
+                async (err) => {
+                    const result = await rpc(route, {
+                        ...params
+                    });
+                    resolve(result);
+                },
+                { enableHighAccuracy: true }
+            );
+        });
+>>>>>>> a8eec1f7c05c274a07968c88034f7ee33e80fa38
     }
 
     async onManualSelection(employeeId, enteredPin) {
