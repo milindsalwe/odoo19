@@ -1,0 +1,242 @@
+# Part of Odoo. See LICENSE file for full copyright and licensing details.
+from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
+
+from odoo.exceptions import UserError
+from odoo.tests import tagged
+
+from odoo.addons.account.tests.test_account_move_send import TestAccountMoveSendCommon
+from odoo.addons.l10n_cn_edi_baiwang.models.baiwang_client import BaiwangClient
+
+
+@tagged('post_install_l10n', 'post_install', '-at_install')
+class TestL10nCnBaiwangFlow(TestAccountMoveSendCommon):
+
+    @classmethod
+    @TestAccountMoveSendCommon.setup_country('cn')
+    def setUpClass(cls):
+        super().setUpClass()
+        company = cls.company_data['company']
+        company.write({
+            'vat': '91310115MA1K39423D',
+            'l10n_cn_baiwang_org_auth_code': 'demo-org',
+            'l10n_cn_baiwang_subscription_status': 'authorized',
+        })
+        cls.partner_a.country_id = cls.env.ref('base.cn')
+
+        tax_cat = cls.env['l10n_cn_edi.tax.category'].sudo().create({'name': 'Test', 'code': '1010101010000000000'})
+        cls.product_a.product_tmpl_id.l10n_cn_tax_category_id = tax_cat.id
+        cls.product_b.product_tmpl_id.l10n_cn_tax_category_id = tax_cat.id
+
+        private_key = cls.env['certificate.key']._generate_rsa_private_key(company, name='baiwang_test_proxy_key_global')
+        cls.env['account_edi_proxy_client.user'].create({
+            'id_client': 'baiwang-test-client-global',
+            'company_id': company.id,
+            'edi_identification': company.vat,
+            'private_key_id': private_key.id,
+            'proxy_type': 'l10n_cn_edi_baiwang',
+            'edi_mode': company.l10n_cn_edi_mode,
+            'refresh_token': 'ZGVtbw==',
+        })
+        company._compute_l10n_cn_baiwang_proxy_user_id()
+
+    def setUp(self):
+        super().setUp()
+        # Patch the ORM class directly to avoid fragile string-path patches.
+        proxy_class = self.env['account_edi_proxy_client.user'].__class__
+
+        patch.object(proxy_class, '_make_request',
+                     return_value={'id_client': 'mock_id', 'refresh_token': 'mock_token'}).start()
+
+        patch.object(proxy_class, '_l10n_cn_baiwang_contact_proxy',
+                     return_value={'success': True, 'response': {'success': True}, 'subscription_status': 'authorized', 'org_auth_code': 'mock_org'}).start()
+
+        self.addCleanup(patch.stopall)
+
+    def _create_posted_invoice(self):
+        invoice = self.init_invoice(
+            'out_invoice',
+            partner=self.partner_a,
+            products=self.product_a,
+            taxes=self.tax_sale_a,
+        )
+        invoice.action_post()
+        return invoice
+
+    def test_01_offline_issue_does_not_mark_failed(self):
+        invoice = self._create_posted_invoice()
+
+        with patch(
+            'odoo.addons.l10n_cn_edi_baiwang.models.account_move.BaiwangClient.ensure_connection',
+            side_effect=UserError('Offline: DNS failure'),
+        ), patch(
+            'odoo.addons.l10n_cn_edi_baiwang.models.account_move.BaiwangClient.issue_invoice',
+            side_effect=AssertionError('issue_invoice should not be called when connectivity precheck fails'),
+        ):
+            error_message = invoice._l10n_cn_baiwang_issue_invoice()
+
+        self.assertEqual(error_message, 'Offline: DNS failure')
+        self.assertNotEqual(invoice.l10n_cn_baiwang_state, 'failed')
+        self.assertFalse(invoice.l10n_cn_baiwang_serial_no)
+
+    def test_02_reversal_wizard_propagates_red_form_reason(self):
+        invoice = self._create_posted_invoice()
+
+        wizard = self.env['account.move.reversal'].with_context(
+            active_ids=invoice.ids,
+            active_model='account.move',
+        ).create({
+            'journal_id': invoice.journal_id.id,
+            'reason': 'placeholder',
+            'l10n_cn_baiwang_red_form_type': '02',
+        })
+        wizard.reverse_moves()
+
+        self.assertEqual(wizard.new_move_ids.move_type, 'out_refund')
+        self.assertEqual(wizard.new_move_ids.l10n_cn_baiwang_red_form_type, '02')
+
+    def test_03_call_api_routes_through_proxy_wrapper(self):
+        company = self.company_data['company']
+        client = BaiwangClient(company)
+
+        result = client.query_invoice({'foo': 'bar'})
+        self.assertEqual(result, {'success': True})
+
+    def test_04_subscribe_action_uses_iap_callback_url(self):
+        company = self.company_data['company']
+        settings = self.env['res.config.settings'].create({'company_id': company.id})
+
+        action = settings.action_l10n_cn_baiwang_subscribe()
+
+        self.assertEqual(action['type'], 'ir.actions.act_url')
+        parsed = urlsplit(action['url'])
+        query = parse_qs(parsed.query)
+        self.assertEqual(query.get('taxNo'), [company.vat])
+        self.assertTrue(query.get('requestId'))
+        self.assertTrue(query.get('callbackUrl'))
+        self.assertIn('/l10n_cn_edi_baiwang/callback/order_complete', query['callbackUrl'][0])
+        self.assertIn('requestId=', query['callbackUrl'][0])
+
+    def test_07_red_form_required_only_for_draft_refund_of_issued_invoice(self):
+        invoice = self._create_posted_invoice()
+        invoice.l10n_cn_baiwang_invoice_no = '24442000000071309399'
+
+        wizard = self.env['account.move.reversal'].with_context(
+            active_ids=invoice.ids,
+            active_model='account.move',
+        ).create({
+            'journal_id': invoice.journal_id.id,
+            'reason': 'placeholder',
+            'l10n_cn_baiwang_red_form_type': '01',
+        })
+        wizard.reverse_moves()
+        credit_note = wizard.new_move_ids
+
+        self.assertEqual(credit_note.state, 'draft')
+        self.assertTrue(credit_note.l10n_cn_baiwang_red_form_required)
+
+    def test_09_send_print_registers_and_uses_baiwang_extra_edi(self):
+        invoice = self._create_posted_invoice()
+        send_model = self.env['account.move.send']
+
+        all_extra_edis = send_model._get_all_extra_edis()
+        self.assertIn('cn_baiwang', all_extra_edis)
+        self.assertTrue(all_extra_edis['cn_baiwang']['is_applicable'](invoice))
+
+        invoices_data = {
+            invoice: {
+                'extra_edis': {'cn_baiwang'},
+            },
+        }
+        with patch.object(invoice.__class__, '_l10n_cn_baiwang_issue_invoice', return_value='Proxy error'):
+            send_model._call_web_service_before_invoice_pdf_render(invoices_data)
+
+        self.assertIn('error', invoices_data[invoice])
+        self.assertIn('Proxy error', invoices_data[invoice]['error']['errors'])
+
+    def test_10_red_form_status_cron_handles_empty_queue(self):
+        # Cron runs as superuser in production; use sudo here to mirror it.
+        self.env['l10n_cn_edi.document'].sudo()._cron_check_red_form_status()
+
+    def test_11_red_form_pending_to_confirmed_lifecycle(self):
+        """Mock the B2B workflow where a red form goes to Pending, then is approved by the buyer."""
+        invoice = self._create_posted_invoice()
+        invoice.l10n_cn_baiwang_invoice_no = '24442000000071309399'
+
+        # 1. Create the Reversal (Credit Note)
+        wizard = self.env['account.move.reversal'].with_context(
+            active_ids=invoice.ids,
+            active_model='account.move',
+        ).create({
+            'journal_id': invoice.journal_id.id,
+            'reason': 'Customer rejected goods',
+            'l10n_cn_baiwang_red_form_type': '02',
+        })
+        wizard.reverse_moves()
+        credit_note = wizard.new_move_ids
+
+        # 2. Mock the Red Form Request to return '02' (Pending)
+        pending_response = {
+            'success': True,
+            'response': [{
+                'redConfirmUuid': 'mock-uuid-123',
+                'redConfirmNo': 'mock-no-456',
+                'confirmState': '02',
+            }],
+        }
+
+        # Patch the ORM class directly; string-path patches can miss dynamic model classes.
+        proxy_class = self.env['account_edi_proxy_client.user'].__class__
+
+        with patch.object(
+            proxy_class, '_l10n_cn_baiwang_contact_proxy',
+            return_value={'success': True, 'response': pending_response},
+        ):
+            credit_note.action_request_baiwang_red_form()
+
+        # Assert UI state changed to pending
+        edi_doc = credit_note.l10n_cn_edi_document_ids[0]
+        self.assertEqual(edi_doc.state, 'red_form_pending')
+        self.assertEqual(credit_note.l10n_cn_baiwang_red_form_status, 'red_form_pending')
+
+        # 3. Mock the Cron Job polling Baiwang and discovering it is now '01' (Approved)
+        approved_response = {
+            'success': True,
+            'response': [{
+                'confirmState': '01',
+                'redConfirmNo': 'mock-no-456',
+                'redInvoiceNo': 'mock-red-fapiao-789',
+                # 'redInvoiceDate': '20260715123000',
+            }],
+        }
+
+        # _cron_check_red_form_status validates outbound red forms for this workflow.
+        proxy_class = self.env['account_edi_proxy_client.user'].__class__
+        with patch.object(
+            proxy_class, '_l10n_cn_baiwang_contact_proxy',
+            return_value=approved_response,
+        ):
+            self.env['l10n_cn_edi.document'].sudo()._cron_check_red_form_status()
+
+        # Assert UI state fully resolved and Fapiao number populated
+        self.assertEqual(edi_doc.state, 'red_form_confirmed')
+        self.assertEqual(credit_note.l10n_cn_baiwang_red_form_status, 'red_form_confirmed')
+        self.assertEqual(credit_note.l10n_cn_baiwang_state, 'issued')
+        self.assertEqual(credit_note.l10n_cn_baiwang_invoice_no, 'mock-red-fapiao-789')
+
+    def test_13_proportional_global_discount(self):
+        invoice = self.env['account.move'].create({
+            'move_type': 'out_invoice',
+            'partner_id': self.partner_a.id,
+            'invoice_line_ids': [
+                (0, 0, {'product_id': self.product_a.id, 'price_unit': 600.0, 'quantity': 1.0}),
+                (0, 0, {'product_id': self.product_b.id, 'price_unit': 900.0, 'quantity': 2.0}),
+                (0, 0, {'name': 'Global Discount', 'price_unit': -240.0, 'quantity': 1.0}),
+            ],
+        })
+        payload_lines = invoice._l10n_cn_baiwang_prepare_lines()
+        self.assertEqual(len(payload_lines), 4)
+        self.assertEqual(payload_lines[1]['invoiceLineNature'], '1')
+        self.assertEqual(payload_lines[3]['invoiceLineNature'], '1')
+        self.assertAlmostEqual(payload_lines[1]['goodsTotalPrice'], -60.0)
+        self.assertAlmostEqual(payload_lines[3]['goodsTotalPrice'], -180.0)
